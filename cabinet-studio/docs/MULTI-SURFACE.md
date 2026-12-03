@@ -8,7 +8,6 @@
 - IMG_0118.jpeg: outside plate, three GX5 and three empty cutouts, unidentified reversed connector.
 - IMG_0120.jpeg: exterior rotary disconnect, I/O pushbutton, mushroom E-stop and AC meter.
 - IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp: door PE ring lug close-up.
-- IMG_0115.png: mobile editor screenshot.
 
 The V0.2.1 evidence restoration now includes the referenced original image files and SHA-256 manifest. Owner reports cabinet and door grounding; PE block to left of S0. No measured earth continuity or 360-degree cable shield termination has been verified. PE and DC return remain distinct.
 
@@ -22,4 +21,8 @@ v2 uses a separate local storage key. A previous local autosave is preserved and
 Each mounting surface has separately editable width and height and measured flag. Review examines all surfaces and excludes cross-surface overlap comparisons. Trace displays reachable terminal counts by surface; select a surface button to follow a circuit. Wire exports include conditional-contact metadata. The evidence selector contains E05–E10 references; extract the separate evidence archive at repository root for the files, or run scripts/build.py after extraction to embed them. Missing evidence files are reported without blocking rebuild.
 
 ## Evidence restoration (V0.2.1)
-All E01–E27 references are backed by repository originals. `evidence/manifest.json` tracks byte checksums and the one duplicate alias. Standalone embedded previews and original links are available. The historical V0.1 preview is restored; a new multi-surface browser screenshot remains pending.
+All active E01–E27 references (excluding retired E09) are backed by repository originals. `evidence/manifest.json` tracks byte checksums and the one duplicate alias. Standalone embedded previews and original links are available. The historical V0.1 preview is restored; a new multi-surface browser screenshot remains pending.
+
+
+### V0.2.2 identification
+Wire markers default to stable connection IDs. Physical insulation color and its evidence status are distinct from function colors. Terminal markers use component ID and pin ID. Marker CSV lists both ends of each physical wire and terminal CSV lists all addressable pins. E09 Working Copy screenshot is retired; preserve all other evidence IDs. Browser regression and measured wiring verification remain pending.

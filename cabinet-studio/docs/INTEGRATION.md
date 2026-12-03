@@ -21,4 +21,8 @@ See docs/CODEX-HANDOFF.md for electrical commissioning blockers. Do not run seed
 
 ## Evidence import status — supersedes earlier pending-image notes
 
-V0.2.1 restores the original desktop PNG and 28 original uploaded image paths (27 distinct) with a manifest. Two non-machine/private images remain local. Evidence gallery previews are embedded. Schema, seed helper and browser smoke test still require import and update; the new version has not yet been browser-regression tested.
+V0.2.1 restores the original desktop PNG and 27 original uploaded image paths (26 distinct) with a manifest. Two non-machine/private images remain local. Evidence gallery previews are embedded. Schema, seed helper and browser smoke test still require import and update; the new version has not yet been browser-regression tested.
+
+
+### V0.2.2 identification
+Wire markers default to stable connection IDs. Physical insulation color and its evidence status are distinct from function colors. Terminal markers use component ID and pin ID. Marker CSV lists both ends of each physical wire and terminal CSV lists all addressable pins. E09 Working Copy screenshot is retired; preserve all other evidence IDs. Browser regression and measured wiring verification remain pending.

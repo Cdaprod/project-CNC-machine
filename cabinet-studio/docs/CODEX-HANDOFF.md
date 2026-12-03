@@ -33,4 +33,8 @@ Open this repository, inspect AGENTS.md and the latest projects/cnc-6040.json, r
 Read docs/MULTI-SURFACE.md. Preserve surface IDs, condition fields and new component/wire IDs; implement measured per-surface dimensions, evidence ingestion and safe merge of locally exported v1 project edits before replacing starter. Never mark inferred wiring verified.
 
 ## Evidence restoration (V0.2.1)
-Preserve E01–E27 and `evidence/manifest.json`; all catalog entries now have original paths and SHA-256 checksums. Keep legacy evidence JPEGs for compatibility. Cached resized previews in `evidence/previews.json` enable offline HTML. Rebuilding does not replace original photographs or user-recorded geometry. `docs/preview.png` is the restored V0.1 screenshot; regenerate a real current screenshot after browser testing.
+Preserve active evidence IDs E01–E27 (E09 retired) and `evidence/manifest.json`; all catalog entries now have original paths and SHA-256 checksums. Keep legacy evidence JPEGs for compatibility. Cached resized previews in `evidence/previews.json` enable offline HTML. Rebuilding does not replace original photographs or user-recorded geometry. `docs/preview.png` is the restored V0.1 screenshot; regenerate a real current screenshot after browser testing.
+
+
+### V0.2.2 identification
+Wire markers default to stable connection IDs. Physical insulation color and its evidence status are distinct from function colors. Terminal markers use component ID and pin ID. Marker CSV lists both ends of each physical wire and terminal CSV lists all addressable pins. E09 Working Copy screenshot is retired; preserve all other evidence IDs. Browser regression and measured wiring verification remain pending.
