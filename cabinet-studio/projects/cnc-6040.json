@@ -527,7 +527,7 @@
     },
     {
       "id": "F01",
-      "name": "Fuse 01",
+      "name": "Fuse 01 · X driver",
       "x": 25,
       "y": 184,
       "w": 8,
@@ -558,7 +558,7 @@
     },
     {
       "id": "F02",
-      "name": "Fuse 02",
+      "name": "Fuse 02 · Y driver",
       "x": 34,
       "y": 184,
       "w": 8,
@@ -589,7 +589,7 @@
     },
     {
       "id": "F03",
-      "name": "Fuse 03",
+      "name": "Fuse 03 · Z driver",
       "x": 43,
       "y": 184,
       "w": 8,
@@ -620,7 +620,7 @@
     },
     {
       "id": "F04",
-      "name": "Fuse 04",
+      "name": "Fuse 04 · Doesbot GRBL",
       "x": 52,
       "y": 184,
       "w": 6,
@@ -651,7 +651,7 @@
     },
     {
       "id": "F05",
-      "name": "Fuse 05",
+      "name": "Fuse 05 · 5 V converter",
       "x": 59,
       "y": 184,
       "w": 6,
@@ -682,7 +682,7 @@
     },
     {
       "id": "F06",
-      "name": "Fuse 06",
+      "name": "Fuse 06 · Contactor seal-in",
       "x": 66,
       "y": 184,
       "w": 6,
@@ -713,7 +713,7 @@
     },
     {
       "id": "F07",
-      "name": "Fuse 07",
+      "name": "Fuse 07 · SPARE — unassigned",
       "x": 73,
       "y": 184,
       "w": 6,
@@ -738,7 +738,7 @@
           "verified": false
         }
       ],
-      "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
+      "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified. Intentionally unassigned; no input bridge or outgoing wire proposed.",
       "evidence": "E03",
       "surface": "backplate"
     },
@@ -5705,6 +5705,48 @@
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W129",
+      "from": {
+        "component": "DC1",
+        "pin": "OUT+"
+      },
+      "to": {
+        "component": "MCU1",
+        "pin": "5V?"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W129",
+      "notes": "Alternative proposed regulated 5 V gateway supply; verify converter output, board input rating and existing Doesbot/USB power path. Do not connect parallel 5 V sources or backfeed USB/controller. Confirm non-isolated return/reference arrangement.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W130",
+      "from": {
+        "component": "DC1",
+        "pin": "OUT-"
+      },
+      "to": {
+        "component": "MCU1",
+        "pin": "GND"
+      },
+      "domain": "return",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W130",
+      "notes": "Alternative proposed regulated 5 V gateway supply; verify converter output, board input rating and existing Doesbot/USB power path. Do not connect parallel 5 V sources or backfeed USB/controller. Confirm non-isolated return/reference arrangement.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     }
   ],
   "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.",
@@ -5967,6 +6009,11 @@
       "id": "D09",
       "status": "planned",
       "text": "Separate mounting surfaces share a single terminal graph. Door front/back orientation, connector plate dimensions and hinge routing are provisional. Conditional contacts excluded from default trace."
+    },
+    {
+      "id": "D10",
+      "status": "planned",
+      "text": "F01–F06 proposed branch paths are shown explicitly. F07 remains spare and unbridged. F05 converter output to MCU1 is conditional on confirming the existing supply arrangement and preventing backfeed; no physical wire is asserted installed."
     }
   ],
   "layoutRevision": 2,
