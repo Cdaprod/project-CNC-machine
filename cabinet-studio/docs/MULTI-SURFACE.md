@@ -17,3 +17,6 @@ X/Y paired NC switches in series, Z one NC, GX3 1 signal / 2 return / 3 spare: a
 
 ## Preservation
 v2 uses a separate local storage key. A previous local autosave is preserved and can be exported using the header button before authoring the new starter. Older JSON can be imported as-is with an explicit warning; reconcile it with new additions before replacing authoritative repository JSON. All existing IDs retained. Export JSON before switching versions. Existing project seed generator should not overwrite this state.
+
+## Editor refinements
+Each mounting surface has separately editable width and height and measured flag. Review examines all surfaces and excludes cross-surface overlap comparisons. Trace displays reachable terminal counts by surface; select a surface button to follow a circuit. Wire exports include conditional-contact metadata. The evidence selector contains E05–E10 references; extract the separate evidence archive at repository root for the files, or run scripts/build.py after extraction to embed them. Missing evidence files are reported without blocking rebuild.

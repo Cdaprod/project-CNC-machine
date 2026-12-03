@@ -1717,7 +1717,7 @@
         }
       ],
       "notes": "Panel connector location approximate; actual pin mapping to verify. Three GX5 installed in staggered pattern; axis order and rear-view handedness provisional. Pin graphic schematic, not keyed mating-face pinout.",
-      "evidence": "E01",
+      "evidence": "E07",
       "surface": "panel-a"
     },
     {
@@ -1766,7 +1766,7 @@
         }
       ],
       "notes": "Panel connector location approximate; actual pin mapping to verify. Three GX5 installed in staggered pattern; axis order and rear-view handedness provisional. Pin graphic schematic, not keyed mating-face pinout.",
-      "evidence": "E01",
+      "evidence": "E07",
       "surface": "panel-a"
     },
     {
@@ -1815,7 +1815,7 @@
         }
       ],
       "notes": "Panel connector location approximate; actual pin mapping to verify. Three GX5 installed in staggered pattern; axis order and rear-view handedness provisional. Pin graphic schematic, not keyed mating-face pinout.",
-      "evidence": "E01",
+      "evidence": "E07",
       "surface": "panel-a"
     },
     {
@@ -1852,7 +1852,7 @@
         }
       ],
       "notes": "Planned field connector; exact installation/pin assignments unknown. Open holes in photo; intended GX3 locations provisional, not installed. Proposed allocation only: 1 signal, 2 return, 3 spare.",
-      "evidence": "E01",
+      "evidence": "E07",
       "surface": "panel-a"
     },
     {
@@ -1889,7 +1889,7 @@
         }
       ],
       "notes": "Planned field connector; exact installation/pin assignments unknown. Open holes in photo; intended GX3 locations provisional, not installed. Proposed allocation only: 1 signal, 2 return, 3 spare.",
-      "evidence": "E01",
+      "evidence": "E07",
       "surface": "panel-a"
     },
     {
@@ -1926,7 +1926,7 @@
         }
       ],
       "notes": "Planned field connector; exact installation/pin assignments unknown. Open holes in photo; intended GX3 locations provisional, not installed. Proposed allocation only: 1 signal, 2 return, 3 spare.",
-      "evidence": "E01",
+      "evidence": "E07",
       "surface": "panel-a"
     },
     {
@@ -2301,7 +2301,7 @@
         }
       ],
       "notes": "Physical safety circuit not validated; placeholder only. Door-mounted mushroom observed IMG_0116/0120; contact NC identity and wire endpoints unverified.",
-      "evidence": "E01",
+      "evidence": "E05",
       "surface": "door"
     },
     {
@@ -2344,7 +2344,7 @@
         }
       ],
       "notes": "Placeholder, actual hardware and location unknown. Combined green I/red O station observed; actual contact positions unknown.",
-      "evidence": "E01",
+      "evidence": "E05",
       "surface": "door"
     },
     {
@@ -2363,7 +2363,7 @@
       "placementVerified": false,
       "pins": [],
       "notes": "External red/yellow rotary handle observed; mechanical linkage to S0, not electrical terminal.",
-      "evidence": ""
+      "evidence": "E05"
     },
     {
       "id": "METER1",
@@ -2400,7 +2400,7 @@
         }
       ],
       "notes": "Door meter observed. Exact model, supply and current sensing topology unknown; no guessed mains connections.",
-      "evidence": ""
+      "evidence": "E05"
     },
     {
       "id": "PE-DOOR",
@@ -2425,7 +2425,7 @@
         }
       ],
       "notes": "Green/yellow ring lug visible IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; continuity untested.",
-      "evidence": ""
+      "evidence": "E10"
     },
     {
       "id": "PE-CAB",
@@ -2598,7 +2598,7 @@
       "placementVerified": false,
       "pins": [],
       "notes": "Photo IMG_0118 shows connector at far right of motor plate, solder-side facing out; function and pin count not established. Do not equate to spindle.",
-      "evidence": ""
+      "evidence": "E07"
     },
     {
       "id": "J-PROBE",
@@ -5472,6 +5472,42 @@
       "id": "E04",
       "file": "evidence/controller.jpg",
       "description": "Controller and driver area, original IMG_0021.jpeg"
+    },
+    {
+      "id": "E05",
+      "file": "evidence/originals/IMG_0116.jpeg",
+      "description": "Inside door, controls, harness and bonding lead",
+      "availability": "local evidence archive"
+    },
+    {
+      "id": "E06",
+      "file": "evidence/originals/IMG_0117.jpeg",
+      "description": "Rear connector terminals and controller edge",
+      "availability": "local evidence archive"
+    },
+    {
+      "id": "E07",
+      "file": "evidence/originals/IMG_0118.jpeg",
+      "description": "Motor connector plate exterior and vacant holes",
+      "availability": "local evidence archive"
+    },
+    {
+      "id": "E08",
+      "file": "evidence/originals/IMG_0120.jpeg",
+      "description": "Exterior door controls and meter",
+      "availability": "local evidence archive"
+    },
+    {
+      "id": "E09",
+      "file": "evidence/originals/IMG_0115.png",
+      "description": "Mobile editor reference",
+      "availability": "local evidence archive"
+    },
+    {
+      "id": "E10",
+      "file": "evidence/originals/IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp",
+      "description": "Door grounding lug close-up",
+      "availability": "local evidence archive"
     }
   ],
   "decisions": [
