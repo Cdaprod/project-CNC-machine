@@ -1,6 +1,6 @@
 # Cabinet evidence archive
 
-The original image bytes are stored in [originals/](originals/), with a machine-readable [SHA-256 and Git blob manifest](manifest.json). There are 28 original file paths representing 27 distinct reference images. One exact duplicate retains its original filename; it has no duplicate gallery entry.
+The original image bytes are stored in [originals/](originals/), with a machine-readable [SHA-256 and Git blob manifest](manifest.json). There are 27 original file paths representing 26 distinct reference images. One exact duplicate retains its original filename; it has no duplicate gallery entry.
 
 The four legacy JPEGs at this folder's root remain for compatibility. `previews.json` contains lightweight JPEG previews keyed by original file path, embedded in standalone `index.html`. Use the original images for close inspection. A photo is not evidence that a specific circuit has been tested.
 
@@ -14,7 +14,6 @@ The four legacy JPEGs at this folder's root remain for compatibility. `previews.
 | E06 | Rear connector terminals and controller edge | [IMG_0117.jpeg](originals/IMG_0117.jpeg) |
 | E07 | Motor connector plate exterior and vacant holes | [IMG_0118.jpeg](originals/IMG_0118.jpeg) |
 | E08 | Exterior door controls and meter | [IMG_0120.jpeg](originals/IMG_0120.jpeg) |
-| E09 | Actual V0.1 mobile editor screenshot | [IMG_0115.png](originals/IMG_0115.png) |
 | E10 | Door grounding lug close-up | [IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp](originals/IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp) |
 | E11 | Controller mounting elevation and USB-side clearance | [IMG_0019.jpeg](originals/IMG_0019.jpeg) |
 | E12 | Lower cabinet overview: drives and controller | [IMG_0020.jpeg](originals/IMG_0020.jpeg) |
@@ -35,3 +34,5 @@ The four legacy JPEGs at this folder's root remain for compatibility. `previews.
 | E27 | Earlier cabinet layout and wiring design board | [IMG_9975.jpeg](originals/IMG_9975.jpeg) |
 
 The personal workshop portrait and unrelated checkout-error screenshot were not published to this public branch; they remain in the local archive. See the manifest for details.
+
+E09 retired at owner request; other evidence IDs remain stable.

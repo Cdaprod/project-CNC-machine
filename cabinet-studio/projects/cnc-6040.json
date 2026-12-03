@@ -3024,9 +3024,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W001",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W002",
@@ -3043,9 +3045,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W002",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W003",
@@ -3062,9 +3066,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W003",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W004",
@@ -3081,9 +3087,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W004",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W005",
@@ -3100,9 +3108,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W005",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W006",
@@ -3119,9 +3129,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W006",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W007",
@@ -3138,9 +3150,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W007",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W008",
@@ -3157,9 +3171,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W008",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W009",
@@ -3176,9 +3192,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W009",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W010",
@@ -3195,9 +3213,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W010",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W011",
@@ -3214,9 +3234,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W011",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W012",
@@ -3233,9 +3255,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W012",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W013",
@@ -3252,9 +3276,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W013",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W014",
@@ -3271,9 +3297,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W014",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W015",
@@ -3290,9 +3318,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W015",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W016",
@@ -3309,9 +3339,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W016",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W017",
@@ -3328,9 +3360,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W017",
       "notes": "Proposed pre-fuse distribution; approved bridge and aggregate rating required.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W018",
@@ -3347,9 +3381,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W018",
       "notes": "Proposed pre-fuse distribution; approved bridge and aggregate rating required.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W019",
@@ -3366,9 +3402,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W019",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W020",
@@ -3385,9 +3423,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W020",
       "notes": "Proposed separate return group; verify terminal bridge compatibility and ampacity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W021",
@@ -3404,9 +3444,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W021",
       "notes": "Proposed separate return group; verify terminal bridge compatibility and ampacity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W022",
@@ -3423,9 +3465,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W022",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W023",
@@ -3442,9 +3486,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W023",
       "notes": "Proposed pre-fuse distribution; approved bridge and aggregate rating required.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W024",
@@ -3461,9 +3507,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W024",
       "notes": "Proposed pre-fuse distribution; approved bridge and aggregate rating required.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W025",
@@ -3480,9 +3528,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W025",
       "notes": "Proposed only; not a verified physical connection.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W026",
@@ -3499,9 +3549,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W026",
       "notes": "Proposed separate return group; verify terminal bridge compatibility and ampacity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W027",
@@ -3518,9 +3570,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W027",
       "notes": "Expected through-terminal continuity, not yet tested.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W028",
@@ -3537,9 +3591,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W028",
       "notes": "Expected through-terminal continuity, not yet tested.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W029",
@@ -3556,9 +3612,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W029",
       "notes": "Expected through-terminal continuity, not yet tested.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W030",
@@ -3575,9 +3633,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W030",
       "notes": "Expected through-terminal continuity, not yet tested.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W031",
@@ -3594,9 +3654,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W031",
       "notes": "Expected through-terminal continuity, not yet tested.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W032",
@@ -3613,9 +3675,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W032",
       "notes": "Expected through-terminal continuity, not yet tested.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W033",
@@ -3632,9 +3696,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W033",
       "notes": "Expected through-terminal continuity, not yet tested.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W034",
@@ -3651,9 +3717,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W034",
       "notes": "Expected through-terminal continuity, not yet tested.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W035",
@@ -3670,9 +3738,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W035",
       "notes": "Expected through-terminal continuity, not yet tested.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W036",
@@ -3689,9 +3759,11 @@
       "status": "planned",
       "color": "#9aaabd",
       "gauge": "",
-      "label": "",
+      "label": "W036",
       "notes": "Expected through-terminal continuity, not yet tested.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W037",
@@ -3708,9 +3780,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W037",
       "notes": "Proposed continuity with an intact fitted fuse only; trace is not a fuse-state simulation.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W038",
@@ -3727,9 +3801,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W038",
       "notes": "Proposed continuity with an intact fitted fuse only; trace is not a fuse-state simulation.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W039",
@@ -3746,9 +3822,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W039",
       "notes": "Proposed continuity with an intact fitted fuse only; trace is not a fuse-state simulation.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W040",
@@ -3765,9 +3843,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W040",
       "notes": "Proposed continuity with an intact fitted fuse only; trace is not a fuse-state simulation.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W041",
@@ -3784,9 +3864,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W041",
       "notes": "Proposed continuity with an intact fitted fuse only; trace is not a fuse-state simulation.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W042",
@@ -3803,9 +3885,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W042",
       "notes": "Proposed continuity with an intact fitted fuse only; trace is not a fuse-state simulation.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W043",
@@ -3822,9 +3906,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W043",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W044",
@@ -3841,9 +3927,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W044",
       "notes": "Expected through terminal; verify.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W045",
@@ -3860,9 +3948,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W045",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W046",
@@ -3879,9 +3969,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W046",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W047",
@@ -3898,10 +3990,12 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W047",
       "notes": "Conditional normally-closed contact; not a permanent bridge.",
       "route": [],
-      "condition": "NC closed"
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W048",
@@ -3918,9 +4012,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W048",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W049",
@@ -3937,10 +4033,12 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W049",
       "notes": "Conditional normally-closed contact; not a permanent bridge.",
       "route": [],
-      "condition": "NC closed"
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W050",
@@ -3957,9 +4055,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W050",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W051",
@@ -3976,9 +4076,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W051",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W052",
@@ -3995,9 +4097,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W052",
       "notes": "Expected through terminal; verify.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W053",
@@ -4014,9 +4118,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W053",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W054",
@@ -4033,9 +4139,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W054",
       "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W055",
@@ -4052,9 +4160,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W055",
       "notes": "Prior proposed motor factory lead green; verify continuity and phase polarity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W056",
@@ -4071,9 +4181,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W056",
       "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W057",
@@ -4090,9 +4202,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W057",
       "notes": "Prior proposed motor factory lead red; verify continuity and phase polarity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W058",
@@ -4109,9 +4223,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W058",
       "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W059",
@@ -4128,9 +4244,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W059",
       "notes": "Prior proposed motor factory lead blue; verify continuity and phase polarity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W060",
@@ -4147,9 +4265,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W060",
       "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W061",
@@ -4166,9 +4286,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W061",
       "notes": "Prior proposed motor factory lead yellow; verify continuity and phase polarity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W062",
@@ -4185,9 +4307,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W062",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W063",
@@ -4204,9 +4328,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W063",
       "notes": "Expected through terminal; verify.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W064",
@@ -4223,9 +4349,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W064",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W065",
@@ -4242,9 +4370,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W065",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W066",
@@ -4261,10 +4391,12 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W066",
       "notes": "Conditional normally-closed contact; not a permanent bridge.",
       "route": [],
-      "condition": "NC closed"
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W067",
@@ -4281,9 +4413,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W067",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W068",
@@ -4300,10 +4434,12 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W068",
       "notes": "Conditional normally-closed contact; not a permanent bridge.",
       "route": [],
-      "condition": "NC closed"
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W069",
@@ -4320,9 +4456,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W069",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W070",
@@ -4339,9 +4477,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W070",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W071",
@@ -4358,9 +4498,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W071",
       "notes": "Expected through terminal; verify.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W072",
@@ -4377,9 +4519,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W072",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W073",
@@ -4396,9 +4540,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W073",
       "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W074",
@@ -4415,9 +4561,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W074",
       "notes": "Prior proposed motor factory lead green; verify continuity and phase polarity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W075",
@@ -4434,9 +4582,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W075",
       "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W076",
@@ -4453,9 +4603,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W076",
       "notes": "Prior proposed motor factory lead red; verify continuity and phase polarity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W077",
@@ -4472,9 +4624,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W077",
       "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W078",
@@ -4491,9 +4645,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W078",
       "notes": "Prior proposed motor factory lead blue; verify continuity and phase polarity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W079",
@@ -4510,9 +4666,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W079",
       "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W080",
@@ -4529,9 +4687,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W080",
       "notes": "Prior proposed motor factory lead yellow; verify continuity and phase polarity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W081",
@@ -4548,9 +4708,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W081",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W082",
@@ -4567,9 +4729,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W082",
       "notes": "Expected through terminal; verify.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W083",
@@ -4586,9 +4750,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W083",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W084",
@@ -4605,9 +4771,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W084",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W085",
@@ -4624,10 +4792,12 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W085",
       "notes": "Conditional normally-closed contact; not a permanent bridge.",
       "route": [],
-      "condition": "NC closed"
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W086",
@@ -4644,9 +4814,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W086",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W087",
@@ -4663,9 +4835,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W087",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W088",
@@ -4682,9 +4856,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W088",
       "notes": "Expected through terminal; verify.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W089",
@@ -4701,9 +4877,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W089",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W090",
@@ -4720,9 +4898,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W090",
       "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W091",
@@ -4739,9 +4919,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W091",
       "notes": "Prior proposed motor factory lead green; verify continuity and phase polarity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W092",
@@ -4758,9 +4940,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W092",
       "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W093",
@@ -4777,9 +4961,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W093",
       "notes": "Prior proposed motor factory lead red; verify continuity and phase polarity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W094",
@@ -4796,9 +4982,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W094",
       "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W095",
@@ -4815,9 +5003,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W095",
       "notes": "Prior proposed motor factory lead blue; verify continuity and phase polarity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W096",
@@ -4834,9 +5024,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W096",
       "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W097",
@@ -4853,9 +5045,11 @@
       "status": "planned",
       "color": "#e85a55",
       "gauge": "",
-      "label": "",
+      "label": "W097",
       "notes": "Prior proposed motor factory lead yellow; verify continuity and phase polarity.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W098",
@@ -4872,9 +5066,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W098",
       "notes": "Proposed probe path; verify actual interface.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W099",
@@ -4891,9 +5087,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W099",
       "notes": "Proposed probe path; verify actual interface.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W100",
@@ -4910,9 +5108,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W100",
       "notes": "Proposed probe path; verify actual interface.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W101",
@@ -4929,9 +5129,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W101",
       "notes": "Proposed probe path; verify actual interface.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W102",
@@ -4948,9 +5150,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W102",
       "notes": "Proposed probe path; verify actual interface.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W103",
@@ -4967,9 +5171,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W103",
       "notes": "Proposed probe path; verify actual interface.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W104",
@@ -4986,9 +5192,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W104",
       "notes": "Expected through terminal; verify.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W105",
@@ -5005,9 +5213,11 @@
       "status": "planned",
       "color": "#60a5fa",
       "gauge": "",
-      "label": "",
+      "label": "W105",
       "notes": "Expected through terminal; verify.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W106",
@@ -5024,9 +5234,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W106",
       "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W107",
@@ -5043,9 +5255,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W107",
       "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W108",
@@ -5062,9 +5276,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W108",
       "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W109",
@@ -5081,9 +5297,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W109",
       "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W110",
@@ -5100,9 +5318,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W110",
       "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W111",
@@ -5119,9 +5339,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W111",
       "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W112",
@@ -5138,9 +5360,11 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W112",
       "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W113",
@@ -5157,10 +5381,12 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W113",
       "notes": "Conditional contact; not a permanent continuity bridge.",
       "route": [],
-      "condition": "NC closed"
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W114",
@@ -5177,10 +5403,12 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W114",
       "notes": "Conditional contact; not a permanent continuity bridge.",
       "route": [],
-      "condition": "NC closed"
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W115",
@@ -5197,10 +5425,12 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W115",
       "notes": "Conditional contact; not a permanent continuity bridge.",
       "route": [],
-      "condition": "START pressed"
+      "condition": "START pressed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W116",
@@ -5217,10 +5447,12 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "",
+      "label": "W116",
       "notes": "Conditional contact; not a permanent continuity bridge.",
       "route": [],
-      "condition": "K1 energized"
+      "condition": "K1 energized",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W117",
@@ -5237,9 +5469,11 @@
       "status": "wired",
       "color": "#67d998",
       "gauge": "",
-      "label": "",
+      "label": "W117",
       "notes": "Owner reports cabinet/door bonding; visible door lug, far endpoint not independently traced; no continuity or impedance test.",
-      "route": []
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "observed"
     },
     {
       "id": "W118",
@@ -5256,9 +5490,11 @@
       "status": "planned",
       "color": "#67d998",
       "gauge": "",
-      "label": "",
+      "label": "W118",
       "notes": "Proposed bonding documentation; verify actual termination, conductor and continuity.",
-      "route": []
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "proposed"
     },
     {
       "id": "W119",
@@ -5275,9 +5511,11 @@
       "status": "planned",
       "color": "#67d998",
       "gauge": "",
-      "label": "",
+      "label": "W119",
       "notes": "Proposed bonding documentation; verify actual termination, conductor and continuity.",
-      "route": []
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "proposed"
     },
     {
       "id": "W120",
@@ -5294,9 +5532,11 @@
       "status": "planned",
       "color": "#67d998",
       "gauge": "",
-      "label": "",
+      "label": "W120",
       "notes": "Proposed bonding documentation; verify actual termination, conductor and continuity.",
-      "route": []
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "proposed"
     },
     {
       "id": "W121",
@@ -5313,9 +5553,11 @@
       "status": "planned",
       "color": "#67d998",
       "gauge": "",
-      "label": "",
+      "label": "W121",
       "notes": "Proposed bonding documentation; verify actual termination, conductor and continuity.",
-      "route": []
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "proposed"
     },
     {
       "id": "W122",
@@ -5332,9 +5574,11 @@
       "status": "planned",
       "color": "#67d998",
       "gauge": "",
-      "label": "",
+      "label": "W122",
       "notes": "Proposed bonding documentation; verify actual termination, conductor and continuity.",
-      "route": []
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "proposed"
     },
     {
       "id": "W123",
@@ -5351,9 +5595,11 @@
       "status": "planned",
       "color": "#67d998",
       "gauge": "",
-      "label": "",
+      "label": "W123",
       "notes": "Proposed bonding documentation; verify actual termination, conductor and continuity.",
-      "route": []
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "proposed"
     },
     {
       "id": "W124",
@@ -5370,9 +5616,11 @@
       "status": "planned",
       "color": "#67d998",
       "gauge": "",
-      "label": "",
+      "label": "W124",
       "notes": "Provisional common PE block topology; verify actual construction.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W125",
@@ -5389,9 +5637,11 @@
       "status": "planned",
       "color": "#67d998",
       "gauge": "",
-      "label": "",
+      "label": "W125",
       "notes": "Provisional common PE block topology; verify actual construction.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W126",
@@ -5408,9 +5658,11 @@
       "status": "planned",
       "color": "#67d998",
       "gauge": "",
-      "label": "",
+      "label": "W126",
       "notes": "Provisional common PE block topology; verify actual construction.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W127",
@@ -5427,9 +5679,11 @@
       "status": "planned",
       "color": "#67d998",
       "gauge": "",
-      "label": "",
+      "label": "W127",
       "notes": "Provisional common PE block topology; verify actual construction.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     },
     {
       "id": "W128",
@@ -5446,9 +5700,11 @@
       "status": "planned",
       "color": "#67d998",
       "gauge": "",
-      "label": "",
+      "label": "W128",
       "notes": "Provisional common PE block topology; verify actual construction.",
-      "route": []
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     }
   ],
   "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.",
@@ -5519,14 +5775,6 @@
       "description": "Exterior door controls and meter",
       "sha256": "679e33ce0aa75181fc6afc6b32a7a4dfa3b89ae1cdfdab134df80dd7af1a458a",
       "gitBlobSha": "0c6ec34de3e5ff406feafd13ce3d5bbdc32d190b",
-      "availability": "repository"
-    },
-    {
-      "id": "E09",
-      "file": "evidence/originals/IMG_0115.png",
-      "description": "Actual V0.1 mobile editor screenshot",
-      "sha256": "9ac9a632c3d328e2d082755302af0f6fc49213cc80e54b895d90ccb151c8ff33",
-      "gitBlobSha": "af3a300cef04fb144b9ac801ec5a31b533e9df12",
       "availability": "repository"
     },
     {
@@ -5751,5 +5999,8 @@
       "width": 480,
       "height": 320
     }
+  ],
+  "retiredEvidenceFiles": [
+    "evidence/originals/IMG_0115.png"
   ]
 }

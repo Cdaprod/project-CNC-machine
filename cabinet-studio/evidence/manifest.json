@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Conversation-uploaded CNC cabinet reference images; original bytes preserved",
-  "uniqueEvidenceCount": 27,
-  "originalFileCount": 28,
+  "uniqueEvidenceCount": 26,
+  "originalFileCount": 27,
   "originals": [
     {
       "id": "E01",
@@ -70,14 +70,6 @@
       "description": "Exterior door controls and meter",
       "sha256": "679e33ce0aa75181fc6afc6b32a7a4dfa3b89ae1cdfdab134df80dd7af1a458a",
       "gitBlobSha": "0c6ec34de3e5ff406feafd13ce3d5bbdc32d190b",
-      "availability": "repository"
-    },
-    {
-      "id": "E09",
-      "file": "evidence/originals/IMG_0115.png",
-      "description": "Actual V0.1 mobile editor screenshot",
-      "sha256": "9ac9a632c3d328e2d082755302af0f6fc49213cc80e54b895d90ccb151c8ff33",
-      "gitBlobSha": "af3a300cef04fb144b9ac801ec5a31b533e9df12",
       "availability": "repository"
     },
     {
@@ -247,5 +239,12 @@
     "file": "docs/preview.png",
     "gitBlobSha": "acc661252ce13fe1031456014f2a9f9eff8e33a3",
     "description": "Original V0.1 desktop browser screenshot; historical preview, not current V0.2.1 browser test"
-  }
+  },
+  "removed": [
+    {
+      "id": "E09",
+      "filename": "IMG_0115.png",
+      "reason": "Working Copy mobile screenshot removed from current project at owner request; ID retired."
+    }
+  ]
 }

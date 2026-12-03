@@ -2,13 +2,13 @@
 
 **V0.2.1 — Offline multi-surface cabinet editor · CNC-6040 starter project**
 
-Open `index.html` in a desktop browser. The starter cabinet, component footprints, proposed wiring graph, and 27 reference image previews are already embedded. Full-resolution originals are retained in the repository. No account, package manager, external libraries, Docker or internet required. The HTML file can be copied independently of this repository.
+Open `index.html` in a desktop browser. The starter cabinet, component footprints, proposed wiring graph, and 26 reference image previews are already embedded. Full-resolution originals are retained in the repository. No account, package manager, external libraries, Docker or internet required. The HTML file can be copied independently of this repository.
 
 ![Cabinet Studio actual V0.1 desktop browser preview](docs/preview.png)
 
 *Original V0.1 desktop screenshot. The current editor adds multi-surface placement and tracing; this historical screenshot is not a V0.2.1 browser verification.*
 
-[Actual mobile preview](evidence/originals/IMG_0115.png) · [Full photographic evidence catalog (27 distinct images)](evidence/README.md)
+[Full photographic evidence catalog (26 distinct images)](evidence/README.md)
 
 ## Start here
 
@@ -45,7 +45,7 @@ index.html                    self-contained runnable application
 index.template.html           editable source template (HTML/CSS/JS)
 projects/cnc-6040.json        starter / working project authority
 projects/schema.json          pending import / update for multi-surface fields
-evidence/                     28 original image paths (27 unique), previews and manifest
+evidence/                     27 original image paths (26 unique), previews and manifest
 docs/CODEX-HANDOFF.md         context, decisions, next tasks
 docs/DATA-MODEL.md            data semantics and verification workflow
 docs/preview.png              actual browser screenshot
@@ -86,4 +86,8 @@ See [multi-surface documentation](docs/MULTI-SURFACE.md). Use the surface select
 
 ## V0.2.1 evidence restoration
 
-Restores the original `docs/preview.png` and archives the uploaded cabinet references with SHA-256 checksums. The standalone gallery embeds 27 image previews and links to originals. Existing V0.2 local edits are preserved; the evidence catalog is merged by original file path or known legacy alias, not by replacing the project. Original photograph metadata and physical verification remain distinct.
+Restores the original `docs/preview.png` and archives the uploaded cabinet references with SHA-256 checksums. The standalone gallery embeds 26 image previews and links to originals. Existing V0.2 local edits are preserved; the evidence catalog is merged by original file path or known legacy alias, not by replacing the project. Original photograph metadata and physical verification remain distinct.
+
+## V0.2.2 wire and terminal identification
+
+Select Function colors or Conductor colors. Function colors distinguish power domains, motion phases, latch, limits, probe and PE; they are not physical conductor instructions. Physical conductor colors default to unknown unless observed or explicitly proposed. Green/yellow PE uses a striped display. Select Selected labels, All wire IDs, All terminal IDs, All labels, or No labels. Wire marker defaults to its stable W-number, and terminal markers are component:pin. Export wire schedule, terminal schedule and two-end marker-label CSV. Existing electrical endpoints remain unchanged. E09 Working Copy screenshot removed; previous saved catalogs filter that retired file.
