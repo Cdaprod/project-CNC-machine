@@ -2,8 +2,13 @@ import json, base64, mimetypes
 from pathlib import Path
 r = Path(__file__).resolve().parents[1]
 p = json.loads((r/'projects/cnc-6040.json').read_text())
+cache = r/'evidence/previews.json'
+previews = json.loads(cache.read_text()) if cache.is_file() else {}
 photos = {}
 for e in p['evidence']:
+    if e['file'] in previews:
+        photos[e['id']] = previews[e['file']]
+        continue
     f = r/e['file']
     if not f.is_file():
         print('Evidence not present in this checkout:', e['file'])
