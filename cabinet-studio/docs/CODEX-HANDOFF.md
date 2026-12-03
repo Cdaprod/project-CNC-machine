@@ -28,3 +28,6 @@ Related repositories: `Cdaprod/din-rail-component-library` (mechanical library, 
 ## First Codex instruction
 
 Open this repository, inspect AGENTS.md and the latest projects/cnc-6040.json, run the browser editor without adding dependencies, then continue from the handoff above. Do not recreate the project, overwrite user edits, or silently fill in measurements, electrical pins, or wiring. Prioritize a practical fast cabinet authoring workflow; use the existing DIN rail library as a reusable source of mechanical parts.
+
+## 2026-12-03 multi-surface update
+Read docs/MULTI-SURFACE.md. Preserve surface IDs, condition fields and new component/wire IDs; implement measured per-surface dimensions, evidence ingestion and safe merge of locally exported v1 project edits before replacing starter. Never mark inferred wiring verified.

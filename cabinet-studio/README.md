@@ -75,3 +75,7 @@ The smoke test injects the standalone HTML into a browser page; it exercises ren
 ## Safety / limitations
 
 This application is a documentation and placement tool, with a static connectivity graph. No exact cabinet dimensions, physical terminal pin locations, or complete installed wire connections have been verified in the starter. It does not simulate energized circuits, fault currents, coil/contact behavior, thermal effects, insulation distances or safety category performance. It cannot certify a cabinet or authorize energization. Do not use provisional diagrams as installation instructions. De-energize and verify isolation before inspection; follow manufacturer instructions and obtain qualified electrical review before commissioning. Physical components, breakers, fuses, contactor ratings, safety circuit and protective earth require independent verification.
+
+## V0.2 multi-surface update
+
+See [multi-surface documentation](docs/MULTI-SURFACE.md). Use the surface selector to inspect door, connector plates and machine field wiring. Cross-surface trace is global; NC assumptions are optional. Previous local autosaves are preserved separately.
