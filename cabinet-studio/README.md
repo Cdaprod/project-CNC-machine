@@ -1,14 +1,18 @@
 # Cabinet Studio
 
-**V0.1.0 — Offline physical-first cabinet editor · CNC-6040 starter project**
+**V0.2.1 — Offline multi-surface cabinet editor · CNC-6040 starter project**
 
-Open `index.html` in a desktop browser. The starter cabinet, component footprints, proposed DC wiring graph, and four reference photographs are already embedded. No account, package manager, external libraries, Docker or internet required. The HTML file can be copied independently of this repository.
+Open `index.html` in a desktop browser. The starter cabinet, component footprints, proposed wiring graph, and 27 reference image previews are already embedded. Full-resolution originals are retained in the repository. No account, package manager, external libraries, Docker or internet required. The HTML file can be copied independently of this repository.
 
-![Cabinet Studio actual browser preview](docs/preview.png)
+![Cabinet Studio actual V0.1 desktop browser preview](docs/preview.png)
+
+*Original V0.1 desktop screenshot. The current editor adds multi-surface placement and tracing; this historical screenshot is not a V0.2.1 browser verification.*
+
+[Actual mobile preview](evidence/originals/IMG_0115.png) · [Full photographic evidence catalog (27 distinct images)](evidence/README.md)
 
 ## Start here
 
-1. Extract the ZIP and open `index.html`. On a Mac, use Chrome, Safari or Firefox. If file-origin storage or opening is restricted, run `python3 -m http.server 8765 --bind 127.0.0.1` from this folder and open `http://127.0.0.1:8765/`.
+1. Open `index.html` from the repository or extracted ZIP. On a Mac, use Chrome, Safari or Firefox. If file-origin storage or opening is restricted, run `python3 -m http.server 8765 --bind 127.0.0.1` from this folder and open `http://127.0.0.1:8765/`.
 2. Select **Reference photographs** to review the supplied evidence.
 3. Measure the actual mounting area (width, height, depth). The seeded 450 × 550 × 160 mm enclosure is a placeholder, NOT the measured enclosure. Enter your values and check Measured cabinet only after confirming them.
 4. **As recorded** displays observed hardware. The placement is estimated until corrected. Select or drag a component; enter measured X/Y, width/height/depth in its inspector. Verify dimensions and recorded position independently. Coordinates originate at the mounting area's upper-left corner; +X right, +Y down.
@@ -40,14 +44,14 @@ Open `index.html` in a desktop browser. The starter cabinet, component footprint
 index.html                    self-contained runnable application
 index.template.html           editable source template (HTML/CSS/JS)
 projects/cnc-6040.json        starter / working project authority
-projects/schema.json          project JSON Schema (v1)
-evidence/                     four supplied cabinet photographs
+projects/schema.json          pending import / update for multi-surface fields
+evidence/                     28 original image paths (27 unique), previews and manifest
 docs/CODEX-HANDOFF.md         context, decisions, next tasks
 docs/DATA-MODEL.md            data semantics and verification workflow
 docs/preview.png              actual browser screenshot
 scripts/build.py              embed current JSON + photos in index.html
-scripts/seed.py               original fixture generator (DO NOT run on edited project)
-tests/smoke.py                optional Playwright browser checks
+scripts/seed.py               original fixture generator (pending import; do not overwrite edited state)
+tests/smoke.py                original smoke test pending import and multi-surface update
 AGENTS.md                     agent instructions
 ```
 
@@ -61,9 +65,9 @@ Python standard library only for generating HTML:
 python3 scripts/build.py
 ```
 
-This embeds `projects/cnc-6040.json` and the referenced evidence JPEGs into `index.html`. Do not hand-edit the generated HTML; edit `index.template.html` and rebuild. Do not execute `scripts/seed.py` after user data has been recorded: it replaces the initial JSON fixture.
+This embeds `projects/cnc-6040.json` and the cached reference image previews into `index.html` (falling back to original files when no preview is available). Do not hand-edit the generated HTML; edit `index.template.html` and rebuild. Do not execute `scripts/seed.py` after user data has been recorded: it replaces the initial JSON fixture.
 
-Optional smoke test (requires Playwright and Chromium):
+Original smoke-test command (requires Playwright, Chromium and importing the pending test file):
 
 ```sh
 python3 -m pip install playwright
@@ -79,3 +83,7 @@ This application is a documentation and placement tool, with a static connectivi
 ## V0.2 multi-surface update
 
 See [multi-surface documentation](docs/MULTI-SURFACE.md). Use the surface selector to inspect door, connector plates and machine field wiring. Cross-surface trace is global; NC assumptions are optional. Previous local autosaves are preserved separately.
+
+## V0.2.1 evidence restoration
+
+Restores the original `docs/preview.png` and archives the uploaded cabinet references with SHA-256 checksums. The standalone gallery embeds 27 image previews and links to originals. Existing V0.2 local edits are preserved; the evidence catalog is merged by original file path or known legacy alias, not by replacing the project. Original photograph metadata and physical verification remain distinct.

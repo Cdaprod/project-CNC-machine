@@ -31,3 +31,6 @@ Open this repository, inspect AGENTS.md and the latest projects/cnc-6040.json, r
 
 ## 2026-12-03 multi-surface update
 Read docs/MULTI-SURFACE.md. Preserve surface IDs, condition fields and new component/wire IDs; implement measured per-surface dimensions, evidence ingestion and safe merge of locally exported v1 project edits before replacing starter. Never mark inferred wiring verified.
+
+## Evidence restoration (V0.2.1)
+Preserve E01–E27 and `evidence/manifest.json`; all catalog entries now have original paths and SHA-256 checksums. Keep legacy evidence JPEGs for compatibility. Cached resized previews in `evidence/previews.json` enable offline HTML. Rebuilding does not replace original photographs or user-recorded geometry. `docs/preview.png` is the restored V0.1 screenshot; regenerate a real current screenshot after browser testing.

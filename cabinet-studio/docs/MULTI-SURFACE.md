@@ -10,7 +10,7 @@
 - IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp: door PE ring lug close-up.
 - IMG_0115.png: mobile editor screenshot.
 
-Original image bytes are not committed by this patch; names are evidence references, not verified remote files. Owner reports cabinet and door grounding; PE block to left of S0. No measured earth continuity or 360-degree cable shield termination has been verified. PE and DC return remain distinct.
+The V0.2.1 evidence restoration now includes the referenced original image files and SHA-256 manifest. Owner reports cabinet and door grounding; PE block to left of S0. No measured earth continuity or 360-degree cable shield termination has been verified. PE and DC return remain distinct.
 
 ## Limits and motors
 X/Y paired NC switches in series, Z one NC, GX3 1 signal / 2 return / 3 spare: all proposed, not installed wiring. Verify actual switches, GRBL input bias/inversion, pin numbering from keyed mating and solder faces. GX5 phase pairs 1/2 and 4/5 based on prior plan; polarity provisional; 3 unused. Spindle, pump, probe connector assignments remain provisional; unknown auxiliary connector not silently identified.
@@ -20,3 +20,6 @@ v2 uses a separate local storage key. A previous local autosave is preserved and
 
 ## Editor refinements
 Each mounting surface has separately editable width and height and measured flag. Review examines all surfaces and excludes cross-surface overlap comparisons. Trace displays reachable terminal counts by surface; select a surface button to follow a circuit. Wire exports include conditional-contact metadata. The evidence selector contains E05–E10 references; extract the separate evidence archive at repository root for the files, or run scripts/build.py after extraction to embed them. Missing evidence files are reported without blocking rebuild.
+
+## Evidence restoration (V0.2.1)
+All E01–E27 references are backed by repository originals. `evidence/manifest.json` tracks byte checksums and the one duplicate alias. Standalone embedded previews and original links are available. The historical V0.1 preview is restored; a new multi-surface browser screenshot remains pending.
