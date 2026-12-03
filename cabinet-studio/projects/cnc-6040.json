@@ -1,0 +1,6053 @@
+{
+  "schemaVersion": 1,
+  "name": "CNC-6040 / Main enclosure",
+  "units": "mm",
+  "cabinet": {
+    "width": 450,
+    "height": 550,
+    "depth": 160,
+    "verified": false
+  },
+  "components": [
+    {
+      "id": "RAIL1",
+      "name": "TH35 rail (nominal)",
+      "x": 18,
+      "y": 82,
+      "w": 410,
+      "h": 35,
+      "depth": null,
+      "kind": "rail",
+      "domain": "mechanical",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [],
+      "notes": "Rail position and length estimated; measure actual profile and usable length.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "RAIL2",
+      "name": "TH35 rail (nominal)",
+      "x": 18,
+      "y": 215,
+      "w": 260,
+      "h": 35,
+      "depth": null,
+      "kind": "rail",
+      "domain": "mechanical",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [],
+      "notes": "Rail position and length estimated; measure actual profile and usable length.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "RAIL3",
+      "name": "TH35 rail (nominal)",
+      "x": 18,
+      "y": 385,
+      "w": 410,
+      "h": 35,
+      "depth": null,
+      "kind": "rail",
+      "domain": "mechanical",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [],
+      "notes": "Rail position and length estimated; measure actual profile and usable length.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "DUCT1",
+      "name": "Horizontal wiring duct",
+      "x": 18,
+      "y": 319,
+      "w": 410,
+      "h": 40,
+      "depth": null,
+      "kind": "duct",
+      "domain": "mechanical",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [],
+      "notes": "",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "S0",
+      "name": "Rotary disconnect",
+      "x": 27,
+      "y": 28,
+      "w": 66,
+      "h": 74,
+      "depth": null,
+      "kind": "switch",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "LINE?",
+          "x": 33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "LOAD?",
+          "x": 33,
+          "y": 74,
+          "verified": false
+        }
+      ],
+      "notes": "Exact switch model and poles unknown.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "Q0",
+      "name": "Input breaker",
+      "x": 107,
+      "y": 29,
+      "w": 39,
+      "h": 86,
+      "depth": null,
+      "kind": "breaker",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "LINE?",
+          "x": 19.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "LOAD?",
+          "x": 19.5,
+          "y": 86,
+          "verified": false
+        }
+      ],
+      "notes": "Nameplate/rating to verify.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "TBAC-L1",
+      "name": "AC terminal",
+      "x": 151,
+      "y": 49,
+      "w": 9,
+      "h": 65,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "L1?",
+          "x": 4.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L2?",
+          "x": 4.5,
+          "y": 65,
+          "verified": false
+        }
+      ],
+      "notes": "Actual terminal level/bridge assignments unknown.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "TBAC-L2",
+      "name": "AC terminal",
+      "x": 161,
+      "y": 49,
+      "w": 9,
+      "h": 65,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "L1?",
+          "x": 4.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L2?",
+          "x": 4.5,
+          "y": 65,
+          "verified": false
+        }
+      ],
+      "notes": "Actual terminal level/bridge assignments unknown.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "K1",
+      "name": "CJX2-1810",
+      "x": 179,
+      "y": 27,
+      "w": 65,
+      "h": 91,
+      "depth": null,
+      "kind": "contactor",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "1L1",
+          "x": 13,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "3L2",
+          "x": 26,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "5L3",
+          "x": 39,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "13NO",
+          "x": 52,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "2T1",
+          "x": 13,
+          "y": 91,
+          "verified": false
+        },
+        {
+          "id": "4T2",
+          "x": 26,
+          "y": 91,
+          "verified": false
+        },
+        {
+          "id": "6T3",
+          "x": 39,
+          "y": 91,
+          "verified": false
+        },
+        {
+          "id": "14NO",
+          "x": 52,
+          "y": 91,
+          "verified": false
+        },
+        {
+          "id": "A1",
+          "x": 0,
+          "y": 30.33,
+          "verified": false
+        },
+        {
+          "id": "A2",
+          "x": 0,
+          "y": 60.67,
+          "verified": false
+        }
+      ],
+      "notes": "Coil voltage, duty and load/inrush suitability unverified; A1/A2 locations illustrative.",
+      "evidence": "E02",
+      "surface": "backplate"
+    },
+    {
+      "id": "K1-AUX",
+      "name": "F8-11",
+      "x": 247,
+      "y": 30,
+      "w": 17,
+      "h": 85,
+      "depth": null,
+      "kind": "aux",
+      "domain": "control",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "NO?1",
+          "x": 5.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "NC?1",
+          "x": 11.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "NO?2",
+          "x": 5.67,
+          "y": 85,
+          "verified": false
+        },
+        {
+          "id": "NC?2",
+          "x": 11.33,
+          "y": 85,
+          "verified": false
+        }
+      ],
+      "notes": "User reports auxiliary used for E-stop seal-in; exact contact numbers/endpoint wiring unverified.",
+      "evidence": "E02",
+      "surface": "backplate"
+    },
+    {
+      "id": "TBAC-R1",
+      "name": "AC terminal",
+      "x": 277,
+      "y": 49,
+      "w": 9,
+      "h": 65,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "T1?",
+          "x": 4.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "T2?",
+          "x": 4.5,
+          "y": 65,
+          "verified": false
+        }
+      ],
+      "notes": "Actual terminal level/bridge assignments unknown.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "TBAC-R2",
+      "name": "AC terminal",
+      "x": 287,
+      "y": 49,
+      "w": 9,
+      "h": 65,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "T1?",
+          "x": 4.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "T2?",
+          "x": 4.5,
+          "y": 65,
+          "verified": false
+        }
+      ],
+      "notes": "Actual terminal level/bridge assignments unknown.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "TBAC-R3",
+      "name": "AC terminal",
+      "x": 297,
+      "y": 49,
+      "w": 9,
+      "h": 65,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "T1?",
+          "x": 4.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "T2?",
+          "x": 4.5,
+          "y": 65,
+          "verified": false
+        }
+      ],
+      "notes": "Actual terminal level/bridge assignments unknown.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "QF1",
+      "name": "Kerwinn KWB8Z-63-H",
+      "x": 309,
+      "y": 27,
+      "w": 43,
+      "h": 91,
+      "depth": null,
+      "kind": "breaker",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "IN1?",
+          "x": 14.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "IN2?",
+          "x": 28.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "OUT1?",
+          "x": 14.33,
+          "y": 91,
+          "verified": false
+        },
+        {
+          "id": "OUT2?",
+          "x": 28.67,
+          "y": 91,
+          "verified": false
+        }
+      ],
+      "notes": "Visible 1000 V DC marking; verify AC rating/approval before use.",
+      "evidence": "E02",
+      "surface": "backplate"
+    },
+    {
+      "id": "QF2",
+      "name": "CNYH DZ47-63 C3",
+      "x": 355,
+      "y": 27,
+      "w": 22,
+      "h": 91,
+      "depth": null,
+      "kind": "breaker",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "IN?",
+          "x": 11,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "OUT?",
+          "x": 11,
+          "y": 91,
+          "verified": false
+        }
+      ],
+      "notes": "Actual load assignment, rating and approval unverified.",
+      "evidence": "E02",
+      "surface": "backplate"
+    },
+    {
+      "id": "QF3",
+      "name": "CNYH DZ47-63 C3",
+      "x": 379,
+      "y": 27,
+      "w": 22,
+      "h": 91,
+      "depth": null,
+      "kind": "breaker",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "IN?",
+          "x": 11,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "OUT?",
+          "x": 11,
+          "y": 91,
+          "verified": false
+        }
+      ],
+      "notes": "Actual load assignment, rating and approval unverified.",
+      "evidence": "E02",
+      "surface": "backplate"
+    },
+    {
+      "id": "F01",
+      "name": "Fuse 01 · X driver",
+      "x": 25,
+      "y": 184,
+      "w": 8,
+      "h": 70,
+      "depth": null,
+      "kind": "fuse",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "IN",
+          "x": 4,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "OUT",
+          "x": 4,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "F02",
+      "name": "Fuse 02 · Y driver",
+      "x": 34,
+      "y": 184,
+      "w": 8,
+      "h": 70,
+      "depth": null,
+      "kind": "fuse",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "IN",
+          "x": 4,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "OUT",
+          "x": 4,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "F03",
+      "name": "Fuse 03 · Z driver",
+      "x": 43,
+      "y": 184,
+      "w": 8,
+      "h": 70,
+      "depth": null,
+      "kind": "fuse",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "IN",
+          "x": 4,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "OUT",
+          "x": 4,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "F04",
+      "name": "Fuse 04 · Doesbot GRBL",
+      "x": 52,
+      "y": 184,
+      "w": 6,
+      "h": 70,
+      "depth": null,
+      "kind": "fuse",
+      "domain": "control",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "IN",
+          "x": 3,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "OUT",
+          "x": 3,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "F05",
+      "name": "Fuse 05 · 5 V converter",
+      "x": 59,
+      "y": 184,
+      "w": 6,
+      "h": 70,
+      "depth": null,
+      "kind": "fuse",
+      "domain": "control",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "IN",
+          "x": 3,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "OUT",
+          "x": 3,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "F06",
+      "name": "Fuse 06 · Contactor seal-in",
+      "x": 66,
+      "y": 184,
+      "w": 6,
+      "h": 70,
+      "depth": null,
+      "kind": "fuse",
+      "domain": "control",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "IN",
+          "x": 3,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "OUT",
+          "x": 3,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "F07",
+      "name": "Fuse 07 · SPARE — unassigned",
+      "x": 73,
+      "y": 184,
+      "w": 6,
+      "h": 70,
+      "depth": null,
+      "kind": "fuse",
+      "domain": "unknown",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "IN",
+          "x": 3,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "OUT",
+          "x": 3,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified. Intentionally unassigned; no input bridge or outgoing wire proposed.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "TB01",
+      "name": "Double-level 1",
+      "x": 86,
+      "y": 184,
+      "w": 7,
+      "h": 70,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "U.in",
+          "x": 2.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "TB02",
+      "name": "Double-level 2",
+      "x": 94,
+      "y": 184,
+      "w": 7,
+      "h": 70,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "U.in",
+          "x": 2.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "TB03",
+      "name": "Double-level 3",
+      "x": 102,
+      "y": 184,
+      "w": 7,
+      "h": 70,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "U.in",
+          "x": 2.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "TB04",
+      "name": "Double-level 4",
+      "x": 110,
+      "y": 184,
+      "w": 7,
+      "h": 70,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "control",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "U.in",
+          "x": 2.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "TB05",
+      "name": "Double-level 5",
+      "x": 118,
+      "y": 184,
+      "w": 7,
+      "h": 70,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "control",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "U.in",
+          "x": 2.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "PSU-02",
+      "name": "Mornsun LI75-20B24R2S",
+      "x": 128,
+      "y": 148,
+      "w": 43,
+      "h": 151,
+      "depth": null,
+      "kind": "psu",
+      "domain": "control",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "+V1",
+          "x": 8.6,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "+V2",
+          "x": 17.2,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "-V1",
+          "x": 25.8,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "-V2",
+          "x": 34.4,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "PE",
+          "x": 10.75,
+          "y": 151,
+          "verified": false
+        },
+        {
+          "id": "N",
+          "x": 21.5,
+          "y": 151,
+          "verified": false
+        },
+        {
+          "id": "L",
+          "x": 32.25,
+          "y": 151,
+          "verified": false
+        }
+      ],
+      "notes": "24 V 3.2 A nameplate. Terminal order illustrative; verify physical markings.",
+      "evidence": "E03",
+      "surface": "backplate"
+    },
+    {
+      "id": "PSU-01",
+      "name": "NVVV NDR-480-24",
+      "x": 176,
+      "y": 143,
+      "w": 108,
+      "h": 159,
+      "depth": null,
+      "kind": "psu",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "+V1",
+          "x": 21.6,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "+V2",
+          "x": 43.2,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "-V1",
+          "x": 64.8,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "-V2",
+          "x": 86.4,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "PE",
+          "x": 27,
+          "y": 159,
+          "verified": false
+        },
+        {
+          "id": "N",
+          "x": 54,
+          "y": 159,
+          "verified": false
+        },
+        {
+          "id": "L",
+          "x": 81,
+          "y": 159,
+          "verified": false
+        }
+      ],
+      "notes": "24 V 20 A nameplate. User reports main contactor controls AC input. Exact poles not verified.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "VFD1",
+      "name": "A2-4015M VFD",
+      "x": 304,
+      "y": 143,
+      "w": 120,
+      "h": 164,
+      "depth": null,
+      "kind": "vfd",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "AC1?",
+          "x": 12,
+          "y": 164,
+          "verified": false
+        },
+        {
+          "id": "AC2?",
+          "x": 24,
+          "y": 164,
+          "verified": false
+        },
+        {
+          "id": "PE?",
+          "x": 36,
+          "y": 164,
+          "verified": false
+        },
+        {
+          "id": "U",
+          "x": 48,
+          "y": 164,
+          "verified": false
+        },
+        {
+          "id": "V",
+          "x": 60,
+          "y": 164,
+          "verified": false
+        },
+        {
+          "id": "W",
+          "x": 72,
+          "y": 164,
+          "verified": false
+        },
+        {
+          "id": "FWD?",
+          "x": 84,
+          "y": 164,
+          "verified": false
+        },
+        {
+          "id": "GND?",
+          "x": 96,
+          "y": 164,
+          "verified": false
+        },
+        {
+          "id": "AVI?",
+          "x": 108,
+          "y": 164,
+          "verified": false
+        }
+      ],
+      "notes": "1.5 kW; reported input 95–135 VAC 14 A. Exact terminal layout and disconnect method need manufacturer verification.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "FL1",
+      "name": "Aerodev PNF221-G-3A(SJ)",
+      "x": 24,
+      "y": 271,
+      "w": 59,
+      "h": 38,
+      "depth": null,
+      "kind": "filter",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "PE?",
+          "x": 29.5,
+          "y": 38,
+          "verified": false
+        },
+        {
+          "id": "IN-L?",
+          "x": 0,
+          "y": 12.67,
+          "verified": false
+        },
+        {
+          "id": "IN-N?",
+          "x": 0,
+          "y": 25.33,
+          "verified": false
+        },
+        {
+          "id": "OUT-L?",
+          "x": 59,
+          "y": 12.67,
+          "verified": false
+        },
+        {
+          "id": "OUT-N?",
+          "x": 59,
+          "y": 25.33,
+          "verified": false
+        }
+      ],
+      "notes": "3 A filter; not sized for full cabinet or large PSU/VFD. Actual connection unknown.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "DRV-X",
+      "name": "DM542T X",
+      "x": 23,
+      "y": 377,
+      "w": 42,
+      "h": 128,
+      "depth": null,
+      "kind": "driver",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "PUL+",
+          "x": 6,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "PUL-",
+          "x": 12,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "DIR+",
+          "x": 18,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "DIR-",
+          "x": 24,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "ENA+",
+          "x": 30,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "ENA-",
+          "x": 36,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "V+",
+          "x": 6,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "V-",
+          "x": 12,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "A+",
+          "x": 18,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "A-",
+          "x": 24,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "B+",
+          "x": 30,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "B-",
+          "x": 36,
+          "y": 128,
+          "verified": false
+        }
+      ],
+      "notes": "Driver current settings and terminal ordering must be verified; pin positions illustrative.",
+      "evidence": "E04",
+      "surface": "backplate"
+    },
+    {
+      "id": "DRV-Y",
+      "name": "DM542T Y",
+      "x": 70,
+      "y": 377,
+      "w": 42,
+      "h": 128,
+      "depth": null,
+      "kind": "driver",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "PUL+",
+          "x": 6,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "PUL-",
+          "x": 12,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "DIR+",
+          "x": 18,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "DIR-",
+          "x": 24,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "ENA+",
+          "x": 30,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "ENA-",
+          "x": 36,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "V+",
+          "x": 6,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "V-",
+          "x": 12,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "A+",
+          "x": 18,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "A-",
+          "x": 24,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "B+",
+          "x": 30,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "B-",
+          "x": 36,
+          "y": 128,
+          "verified": false
+        }
+      ],
+      "notes": "Driver current settings and terminal ordering must be verified; pin positions illustrative.",
+      "evidence": "E04",
+      "surface": "backplate"
+    },
+    {
+      "id": "DRV-Z",
+      "name": "DM542T Z",
+      "x": 117,
+      "y": 377,
+      "w": 42,
+      "h": 128,
+      "depth": null,
+      "kind": "driver",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "PUL+",
+          "x": 6,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "PUL-",
+          "x": 12,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "DIR+",
+          "x": 18,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "DIR-",
+          "x": 24,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "ENA+",
+          "x": 30,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "ENA-",
+          "x": 36,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "V+",
+          "x": 6,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "V-",
+          "x": 12,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "A+",
+          "x": 18,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "A-",
+          "x": 24,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "B+",
+          "x": 30,
+          "y": 128,
+          "verified": false
+        },
+        {
+          "id": "B-",
+          "x": 36,
+          "y": 128,
+          "verified": false
+        }
+      ],
+      "notes": "Driver current settings and terminal ordering must be verified; pin positions illustrative.",
+      "evidence": "E04",
+      "surface": "backplate"
+    },
+    {
+      "id": "CTRL1",
+      "name": "Doesbot GRBL 1.1",
+      "x": 172,
+      "y": 376,
+      "w": 89,
+      "h": 116,
+      "depth": null,
+      "kind": "controller",
+      "domain": "control",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "USB",
+          "x": 29.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "UART",
+          "x": 59.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "VIN",
+          "x": 29.67,
+          "y": 116,
+          "verified": false
+        },
+        {
+          "id": "GND",
+          "x": 59.33,
+          "y": 116,
+          "verified": false
+        },
+        {
+          "id": "Xlim",
+          "x": 0,
+          "y": 19.33,
+          "verified": false
+        },
+        {
+          "id": "Ylim",
+          "x": 0,
+          "y": 38.67,
+          "verified": false
+        },
+        {
+          "id": "Zlim",
+          "x": 0,
+          "y": 58,
+          "verified": false
+        },
+        {
+          "id": "Probe",
+          "x": 0,
+          "y": 77.33,
+          "verified": false
+        },
+        {
+          "id": "SIG-GND",
+          "x": 0,
+          "y": 96.67,
+          "verified": false
+        },
+        {
+          "id": "X.STEP",
+          "x": 89,
+          "y": 14.5,
+          "verified": false
+        },
+        {
+          "id": "X.DIR",
+          "x": 89,
+          "y": 29,
+          "verified": false
+        },
+        {
+          "id": "Y.STEP",
+          "x": 89,
+          "y": 43.5,
+          "verified": false
+        },
+        {
+          "id": "Y.DIR",
+          "x": 89,
+          "y": 58,
+          "verified": false
+        },
+        {
+          "id": "Z.STEP",
+          "x": 89,
+          "y": 72.5,
+          "verified": false
+        },
+        {
+          "id": "Z.DIR",
+          "x": 89,
+          "y": 87,
+          "verified": false
+        },
+        {
+          "id": "EN",
+          "x": 89,
+          "y": 101.5,
+          "verified": false
+        }
+      ],
+      "notes": "Board on raised acrylic plate. Planned move right without rotation; connector positions illustrative. Verify inputs/outputs before wiring.",
+      "evidence": "E04",
+      "plannedPosition": {
+        "x": 300,
+        "y": 376
+      },
+      "surface": "backplate"
+    },
+    {
+      "id": "MCU1",
+      "name": "ESP32-C3 gateway (on controller)",
+      "x": 193,
+      "y": 404,
+      "w": 26,
+      "h": 38,
+      "depth": null,
+      "kind": "module",
+      "domain": "control",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "5V?",
+          "x": 5.2,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "GND",
+          "x": 10.4,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "RX",
+          "x": 15.6,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "TX",
+          "x": 20.8,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "notes": "Mounted on controller, deliberate footprint overlap. Voltage/backfeed verification required.",
+      "evidence": "E04",
+      "plannedPosition": {
+        "x": 321,
+        "y": 404
+      },
+      "surface": "backplate"
+    },
+    {
+      "id": "FAN1",
+      "name": "Cabinet fan",
+      "x": 359,
+      "y": 477,
+      "w": 68,
+      "h": 65,
+      "depth": null,
+      "kind": "fan",
+      "domain": "unknown",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "+?",
+          "x": 22.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "-?",
+          "x": 45.33,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "notes": "Voltage and supply assignment not confirmed.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "J-MOT-X",
+      "name": "GX5 motor X",
+      "x": 40,
+      "y": 25,
+      "w": 22,
+      "h": 22,
+      "depth": null,
+      "kind": "connector",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "1",
+          "x": 11,
+          "y": 4,
+          "verified": false
+        },
+        {
+          "id": "2",
+          "x": 17.657395614066075,
+          "y": 8.836881039375369,
+          "verified": false
+        },
+        {
+          "id": "3",
+          "x": 15.114496766047312,
+          "y": 16.663118960624633,
+          "verified": false
+        },
+        {
+          "id": "4",
+          "x": 6.885503233952689,
+          "y": 16.663118960624633,
+          "verified": false
+        },
+        {
+          "id": "5",
+          "x": 4.3426043859339245,
+          "y": 8.836881039375369,
+          "verified": false
+        }
+      ],
+      "notes": "Panel connector location approximate; actual pin mapping to verify. Three GX5 installed in staggered pattern; axis order and rear-view handedness provisional. Pin graphic schematic, not keyed mating-face pinout.",
+      "evidence": "E07",
+      "surface": "panel-a"
+    },
+    {
+      "id": "J-MOT-Y",
+      "name": "GX5 motor Y",
+      "x": 106,
+      "y": 73,
+      "w": 22,
+      "h": 22,
+      "depth": null,
+      "kind": "connector",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "1",
+          "x": 11,
+          "y": 4,
+          "verified": false
+        },
+        {
+          "id": "2",
+          "x": 17.657395614066075,
+          "y": 8.836881039375369,
+          "verified": false
+        },
+        {
+          "id": "3",
+          "x": 15.114496766047312,
+          "y": 16.663118960624633,
+          "verified": false
+        },
+        {
+          "id": "4",
+          "x": 6.885503233952689,
+          "y": 16.663118960624633,
+          "verified": false
+        },
+        {
+          "id": "5",
+          "x": 4.3426043859339245,
+          "y": 8.836881039375369,
+          "verified": false
+        }
+      ],
+      "notes": "Panel connector location approximate; actual pin mapping to verify. Three GX5 installed in staggered pattern; axis order and rear-view handedness provisional. Pin graphic schematic, not keyed mating-face pinout.",
+      "evidence": "E07",
+      "surface": "panel-a"
+    },
+    {
+      "id": "J-MOT-Z",
+      "name": "GX5 motor Z",
+      "x": 172,
+      "y": 25,
+      "w": 22,
+      "h": 22,
+      "depth": null,
+      "kind": "connector",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "1",
+          "x": 11,
+          "y": 4,
+          "verified": false
+        },
+        {
+          "id": "2",
+          "x": 17.657395614066075,
+          "y": 8.836881039375369,
+          "verified": false
+        },
+        {
+          "id": "3",
+          "x": 15.114496766047312,
+          "y": 16.663118960624633,
+          "verified": false
+        },
+        {
+          "id": "4",
+          "x": 6.885503233952689,
+          "y": 16.663118960624633,
+          "verified": false
+        },
+        {
+          "id": "5",
+          "x": 4.3426043859339245,
+          "y": 8.836881039375369,
+          "verified": false
+        }
+      ],
+      "notes": "Panel connector location approximate; actual pin mapping to verify. Three GX5 installed in staggered pattern; axis order and rear-view handedness provisional. Pin graphic schematic, not keyed mating-face pinout.",
+      "evidence": "E07",
+      "surface": "panel-a"
+    },
+    {
+      "id": "J-LIM-X",
+      "name": "GX3 limit X",
+      "x": 40,
+      "y": 73,
+      "w": 20,
+      "h": 20,
+      "depth": null,
+      "kind": "connector",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "1",
+          "x": 10,
+          "y": 4,
+          "verified": false
+        },
+        {
+          "id": "2",
+          "x": 4,
+          "y": 14,
+          "verified": false
+        },
+        {
+          "id": "3",
+          "x": 16,
+          "y": 14,
+          "verified": false
+        }
+      ],
+      "notes": "Planned field connector; exact installation/pin assignments unknown. Open holes in photo; intended GX3 locations provisional, not installed. Proposed allocation only: 1 signal, 2 return, 3 spare.",
+      "evidence": "E07",
+      "surface": "panel-a"
+    },
+    {
+      "id": "J-LIM-Y",
+      "name": "GX3 limit Y",
+      "x": 106,
+      "y": 25,
+      "w": 20,
+      "h": 20,
+      "depth": null,
+      "kind": "connector",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "1",
+          "x": 10,
+          "y": 4,
+          "verified": false
+        },
+        {
+          "id": "2",
+          "x": 4,
+          "y": 14,
+          "verified": false
+        },
+        {
+          "id": "3",
+          "x": 16,
+          "y": 14,
+          "verified": false
+        }
+      ],
+      "notes": "Planned field connector; exact installation/pin assignments unknown. Open holes in photo; intended GX3 locations provisional, not installed. Proposed allocation only: 1 signal, 2 return, 3 spare.",
+      "evidence": "E07",
+      "surface": "panel-a"
+    },
+    {
+      "id": "J-LIM-Z",
+      "name": "GX3 limit Z",
+      "x": 172,
+      "y": 73,
+      "w": 20,
+      "h": 20,
+      "depth": null,
+      "kind": "connector",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "1",
+          "x": 10,
+          "y": 4,
+          "verified": false
+        },
+        {
+          "id": "2",
+          "x": 4,
+          "y": 14,
+          "verified": false
+        },
+        {
+          "id": "3",
+          "x": 16,
+          "y": 14,
+          "verified": false
+        }
+      ],
+      "notes": "Planned field connector; exact installation/pin assignments unknown. Open holes in photo; intended GX3 locations provisional, not installed. Proposed allocation only: 1 signal, 2 return, 3 spare.",
+      "evidence": "E07",
+      "surface": "panel-a"
+    },
+    {
+      "id": "J-SPINDLE",
+      "name": "Spindle connector",
+      "x": 65,
+      "y": 48,
+      "w": 25,
+      "h": 25,
+      "depth": null,
+      "kind": "connector",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "1",
+          "x": 5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "2",
+          "x": 10,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "3",
+          "x": 15,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "4",
+          "x": 20,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "notes": "User intends four pins including PE; exact installed connection unknown. Separate spindle port; four-pin plan retained, exact installed pin count/phase/PE assignment unverified.",
+      "evidence": "E01",
+      "surface": "panel-b"
+    },
+    {
+      "id": "SIG1",
+      "name": "Field X",
+      "x": 180,
+      "y": 397,
+      "w": 15,
+      "h": 52,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "SIG.in",
+          "x": 5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "0V.in",
+          "x": 10,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "SIG.out",
+          "x": 5,
+          "y": 52,
+          "verified": false
+        },
+        {
+          "id": "0V.out",
+          "x": 10,
+          "y": 52,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "SIG2",
+      "name": "Field Y",
+      "x": 197,
+      "y": 397,
+      "w": 15,
+      "h": 52,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "SIG.in",
+          "x": 5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "0V.in",
+          "x": 10,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "SIG.out",
+          "x": 5,
+          "y": 52,
+          "verified": false
+        },
+        {
+          "id": "0V.out",
+          "x": 10,
+          "y": 52,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "SIG3",
+      "name": "Field Z",
+      "x": 214,
+      "y": 397,
+      "w": 15,
+      "h": 52,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "SIG.in",
+          "x": 5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "0V.in",
+          "x": 10,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "SIG.out",
+          "x": 5,
+          "y": 52,
+          "verified": false
+        },
+        {
+          "id": "0V.out",
+          "x": 10,
+          "y": 52,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "SIG4",
+      "name": "Field PROBE",
+      "x": 231,
+      "y": 397,
+      "w": 15,
+      "h": 52,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "SIG.in",
+          "x": 5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "0V.in",
+          "x": 10,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "SIG.out",
+          "x": 5,
+          "y": 52,
+          "verified": false
+        },
+        {
+          "id": "0V.out",
+          "x": 10,
+          "y": 52,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "SIG5",
+      "name": "Field SPARE1",
+      "x": 248,
+      "y": 397,
+      "w": 15,
+      "h": 52,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "SIG.in",
+          "x": 5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "0V.in",
+          "x": 10,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "SIG.out",
+          "x": 5,
+          "y": 52,
+          "verified": false
+        },
+        {
+          "id": "0V.out",
+          "x": 10,
+          "y": 52,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "SIG6",
+      "name": "Field SPARE2",
+      "x": 265,
+      "y": 397,
+      "w": 15,
+      "h": 52,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "SIG.in",
+          "x": 5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "0V.in",
+          "x": 10,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "SIG.out",
+          "x": 5,
+          "y": 52,
+          "verified": false
+        },
+        {
+          "id": "0V.out",
+          "x": 10,
+          "y": 52,
+          "verified": false
+        }
+      ],
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "DC1",
+      "name": "24V → 5V converter",
+      "x": 264,
+      "y": 278,
+      "w": 34,
+      "h": 30,
+      "depth": null,
+      "kind": "converter",
+      "domain": "control",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "IN+",
+          "x": 11.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "IN-",
+          "x": 22.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "OUT+",
+          "x": 11.33,
+          "y": 30,
+          "verified": false
+        },
+        {
+          "id": "OUT-",
+          "x": 22.67,
+          "y": 30,
+          "verified": false
+        }
+      ],
+      "notes": "User owns converter boards; exact model, size, mounted location and output verification unknown.",
+      "evidence": "E01",
+      "surface": "backplate"
+    },
+    {
+      "id": "ESTOP",
+      "name": "E-stop NC (location TBD)",
+      "x": 340,
+      "y": 95,
+      "w": 34,
+      "h": 28,
+      "depth": null,
+      "kind": "switch",
+      "domain": "control",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "NC1",
+          "x": 17,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "NC2",
+          "x": 17,
+          "y": 28,
+          "verified": false
+        }
+      ],
+      "notes": "Physical safety circuit not validated; placeholder only. Door-mounted mushroom observed IMG_0116/0120; contact NC identity and wire endpoints unverified.",
+      "evidence": "E05",
+      "surface": "door"
+    },
+    {
+      "id": "START",
+      "name": "Start / Stop station",
+      "x": 340,
+      "y": 230,
+      "w": 34,
+      "h": 28,
+      "depth": null,
+      "kind": "switch",
+      "domain": "control",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "NO1",
+          "x": 17,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "NO2",
+          "x": 17,
+          "y": 28,
+          "verified": false
+        },
+        {
+          "id": "STOP.NC1",
+          "x": 7,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "STOP.NC2",
+          "x": 7,
+          "y": 28,
+          "verified": false
+        }
+      ],
+      "notes": "Placeholder, actual hardware and location unknown. Combined green I/red O station observed; actual contact positions unknown.",
+      "evidence": "E05",
+      "surface": "door"
+    },
+    {
+      "id": "DOOR-HANDLE",
+      "name": "Rotary disconnect handle",
+      "surface": "door",
+      "x": 305,
+      "y": 360,
+      "w": 60,
+      "h": 65,
+      "depth": null,
+      "kind": "other",
+      "domain": "mechanical",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [],
+      "notes": "External red/yellow rotary handle observed; mechanical linkage to S0, not electrical terminal.",
+      "evidence": "E05"
+    },
+    {
+      "id": "METER1",
+      "name": "AC volt/amp panel meter",
+      "surface": "door",
+      "x": 285,
+      "y": 305,
+      "w": 55,
+      "h": 32,
+      "depth": null,
+      "kind": "other",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "SUPPLY?",
+          "x": 12,
+          "y": 32,
+          "verified": false
+        },
+        {
+          "id": "RETURN?",
+          "x": 25,
+          "y": 32,
+          "verified": false
+        },
+        {
+          "id": "SENSE?",
+          "x": 40,
+          "y": 32,
+          "verified": false
+        }
+      ],
+      "notes": "Door meter observed. Exact model, supply and current sensing topology unknown; no guessed mains connections.",
+      "evidence": "E05"
+    },
+    {
+      "id": "PE-DOOR",
+      "name": "Door bonding stud",
+      "surface": "door",
+      "x": 32,
+      "y": 500,
+      "w": 22,
+      "h": 22,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "PE",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "PE",
+          "x": 11,
+          "y": 11,
+          "verified": false
+        }
+      ],
+      "notes": "Green/yellow ring lug visible IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; continuity untested.",
+      "evidence": "E10"
+    },
+    {
+      "id": "PE-CAB",
+      "name": "Cabinet chassis stud",
+      "surface": "backplate",
+      "x": 7,
+      "y": 515,
+      "w": 20,
+      "h": 20,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "PE",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "PE",
+          "x": 10,
+          "y": 10,
+          "verified": false
+        }
+      ],
+      "notes": "Owner reports cabinet bonded; location illustrative; identify actual end of door lead.",
+      "evidence": ""
+    },
+    {
+      "id": "PE1",
+      "name": "Small protective-earth block",
+      "surface": "backplate",
+      "x": 3,
+      "y": 49,
+      "w": 20,
+      "h": 62,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "PE",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "IN",
+          "x": 5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "DOOR",
+          "x": 10,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "CHASSIS",
+          "x": 15,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "PSU-M",
+          "x": 5,
+          "y": 62,
+          "verified": false
+        },
+        {
+          "id": "PSU-C",
+          "x": 10,
+          "y": 62,
+          "verified": false
+        },
+        {
+          "id": "VFD",
+          "x": 15,
+          "y": 62,
+          "verified": false
+        }
+      ],
+      "notes": "Owner reports small ground block left of rotary disconnect on AC DIN rail. Terminal count, assignments and bonding method provisional; verify rated PE block.",
+      "evidence": ""
+    },
+    {
+      "id": "PE-IN",
+      "name": "Incoming protective earth",
+      "surface": "panel-b",
+      "x": 15,
+      "y": 25,
+      "w": 25,
+      "h": 25,
+      "depth": null,
+      "kind": "connector",
+      "domain": "PE",
+      "status": "unknown",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "PE",
+          "x": 12,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "notes": "Incoming PE interface location/type not observed.",
+      "evidence": ""
+    },
+    {
+      "id": "PE-PLATE-A",
+      "name": "Connector plate A bond",
+      "surface": "panel-a",
+      "x": 325,
+      "y": 85,
+      "w": 22,
+      "h": 22,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "PE",
+      "status": "unknown",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "PE",
+          "x": 11,
+          "y": 11,
+          "verified": false
+        }
+      ],
+      "notes": "Verify continuity to cabinet; metal connector shells are not automatically verified bonded.",
+      "evidence": ""
+    },
+    {
+      "id": "PE-PLATE-B",
+      "name": "Connector plate B bond",
+      "surface": "panel-b",
+      "x": 210,
+      "y": 85,
+      "w": 22,
+      "h": 22,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "PE",
+      "status": "unknown",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "PE",
+          "x": 11,
+          "y": 11,
+          "verified": false
+        }
+      ],
+      "notes": "Verify plate bond and shielding arrangements.",
+      "evidence": ""
+    },
+    {
+      "id": "J-AUX-OBS",
+      "name": "Unidentified installed/reversed connector",
+      "surface": "panel-a",
+      "x": 255,
+      "y": 34,
+      "w": 25,
+      "h": 25,
+      "depth": null,
+      "kind": "connector",
+      "domain": "unknown",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [],
+      "notes": "Photo IMG_0118 shows connector at far right of motor plate, solder-side facing out; function and pin count not established. Do not equate to spindle.",
+      "evidence": "E07"
+    },
+    {
+      "id": "J-PROBE",
+      "name": "Probe interface",
+      "surface": "panel-b",
+      "x": 110,
+      "y": 48,
+      "w": 20,
+      "h": 20,
+      "depth": null,
+      "kind": "connector",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "1",
+          "x": 6,
+          "y": 4,
+          "verified": false
+        },
+        {
+          "id": "2",
+          "x": 14,
+          "y": 4,
+          "verified": false
+        }
+      ],
+      "notes": "Connector style and panel position proposed; probe interface voltage/polarity unverified.",
+      "evidence": ""
+    },
+    {
+      "id": "J-PUMP",
+      "name": "Coolant pump interface",
+      "surface": "panel-b",
+      "x": 155,
+      "y": 48,
+      "w": 20,
+      "h": 20,
+      "depth": null,
+      "kind": "connector",
+      "domain": "unknown",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "1",
+          "x": 6,
+          "y": 4,
+          "verified": false
+        },
+        {
+          "id": "2",
+          "x": 14,
+          "y": 4,
+          "verified": false
+        }
+      ],
+      "notes": "Two-pin pump connector planned; voltage and allocation not established.",
+      "evidence": ""
+    },
+    {
+      "id": "LS-X-MIN",
+      "name": "X MIN limit switch",
+      "surface": "machine",
+      "x": 45,
+      "y": 25,
+      "w": 62,
+      "h": 38,
+      "depth": null,
+      "kind": "switch",
+      "domain": "signal",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "COM",
+          "x": 0,
+          "y": 19,
+          "verified": false
+        },
+        {
+          "id": "NC",
+          "x": 62,
+          "y": 10,
+          "verified": false
+        },
+        {
+          "id": "NO",
+          "x": 62,
+          "y": 28,
+          "verified": false
+        }
+      ],
+      "notes": "Switch count owner-reported; actual location, contact type and orientation unverified. NC series circuit is a proposal only.",
+      "evidence": ""
+    },
+    {
+      "id": "LS-X-MAX",
+      "name": "X MAX limit switch",
+      "surface": "machine",
+      "x": 150,
+      "y": 25,
+      "w": 62,
+      "h": 38,
+      "depth": null,
+      "kind": "switch",
+      "domain": "signal",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "COM",
+          "x": 0,
+          "y": 19,
+          "verified": false
+        },
+        {
+          "id": "NC",
+          "x": 62,
+          "y": 10,
+          "verified": false
+        },
+        {
+          "id": "NO",
+          "x": 62,
+          "y": 28,
+          "verified": false
+        }
+      ],
+      "notes": "Switch count owner-reported; actual location, contact type and orientation unverified. NC series circuit is a proposal only.",
+      "evidence": ""
+    },
+    {
+      "id": "MOT-X",
+      "name": "X stepper motor",
+      "surface": "machine",
+      "x": 320,
+      "y": 25,
+      "w": 95,
+      "h": 58,
+      "depth": null,
+      "kind": "other",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "A+",
+          "x": 0,
+          "y": 10,
+          "verified": false
+        },
+        {
+          "id": "A-",
+          "x": 0,
+          "y": 22,
+          "verified": false
+        },
+        {
+          "id": "B+",
+          "x": 0,
+          "y": 34,
+          "verified": false
+        },
+        {
+          "id": "B-",
+          "x": 0,
+          "y": 46,
+          "verified": false
+        }
+      ],
+      "notes": "Motor phase polarity provisional; verify windings and lead identities.",
+      "evidence": ""
+    },
+    {
+      "id": "LS-Y-MIN",
+      "name": "Y MIN limit switch",
+      "surface": "machine",
+      "x": 45,
+      "y": 115,
+      "w": 62,
+      "h": 38,
+      "depth": null,
+      "kind": "switch",
+      "domain": "signal",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "COM",
+          "x": 0,
+          "y": 19,
+          "verified": false
+        },
+        {
+          "id": "NC",
+          "x": 62,
+          "y": 10,
+          "verified": false
+        },
+        {
+          "id": "NO",
+          "x": 62,
+          "y": 28,
+          "verified": false
+        }
+      ],
+      "notes": "Switch count owner-reported; actual location, contact type and orientation unverified. NC series circuit is a proposal only.",
+      "evidence": ""
+    },
+    {
+      "id": "LS-Y-MAX",
+      "name": "Y MAX limit switch",
+      "surface": "machine",
+      "x": 150,
+      "y": 115,
+      "w": 62,
+      "h": 38,
+      "depth": null,
+      "kind": "switch",
+      "domain": "signal",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "COM",
+          "x": 0,
+          "y": 19,
+          "verified": false
+        },
+        {
+          "id": "NC",
+          "x": 62,
+          "y": 10,
+          "verified": false
+        },
+        {
+          "id": "NO",
+          "x": 62,
+          "y": 28,
+          "verified": false
+        }
+      ],
+      "notes": "Switch count owner-reported; actual location, contact type and orientation unverified. NC series circuit is a proposal only.",
+      "evidence": ""
+    },
+    {
+      "id": "MOT-Y",
+      "name": "Y stepper motor",
+      "surface": "machine",
+      "x": 320,
+      "y": 115,
+      "w": 95,
+      "h": 58,
+      "depth": null,
+      "kind": "other",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "A+",
+          "x": 0,
+          "y": 10,
+          "verified": false
+        },
+        {
+          "id": "A-",
+          "x": 0,
+          "y": 22,
+          "verified": false
+        },
+        {
+          "id": "B+",
+          "x": 0,
+          "y": 34,
+          "verified": false
+        },
+        {
+          "id": "B-",
+          "x": 0,
+          "y": 46,
+          "verified": false
+        }
+      ],
+      "notes": "Motor phase polarity provisional; verify windings and lead identities.",
+      "evidence": ""
+    },
+    {
+      "id": "LS-Z-HOME",
+      "name": "Z HOME limit switch",
+      "surface": "machine",
+      "x": 45,
+      "y": 205,
+      "w": 62,
+      "h": 38,
+      "depth": null,
+      "kind": "switch",
+      "domain": "signal",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "COM",
+          "x": 0,
+          "y": 19,
+          "verified": false
+        },
+        {
+          "id": "NC",
+          "x": 62,
+          "y": 10,
+          "verified": false
+        },
+        {
+          "id": "NO",
+          "x": 62,
+          "y": 28,
+          "verified": false
+        }
+      ],
+      "notes": "Switch count owner-reported; actual location, contact type and orientation unverified. NC series circuit is a proposal only.",
+      "evidence": ""
+    },
+    {
+      "id": "MOT-Z",
+      "name": "Z stepper motor",
+      "surface": "machine",
+      "x": 320,
+      "y": 205,
+      "w": 95,
+      "h": 58,
+      "depth": null,
+      "kind": "other",
+      "domain": "motion",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "A+",
+          "x": 0,
+          "y": 10,
+          "verified": false
+        },
+        {
+          "id": "A-",
+          "x": 0,
+          "y": 22,
+          "verified": false
+        },
+        {
+          "id": "B+",
+          "x": 0,
+          "y": 34,
+          "verified": false
+        },
+        {
+          "id": "B-",
+          "x": 0,
+          "y": 46,
+          "verified": false
+        }
+      ],
+      "notes": "Motor phase polarity provisional; verify windings and lead identities.",
+      "evidence": ""
+    },
+    {
+      "id": "PROBE1",
+      "name": "Touch probe",
+      "surface": "machine",
+      "x": 235,
+      "y": 275,
+      "w": 65,
+      "h": 30,
+      "depth": null,
+      "kind": "other",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "SIG",
+          "x": 0,
+          "y": 10,
+          "verified": false
+        },
+        {
+          "id": "RETURN",
+          "x": 0,
+          "y": 22,
+          "verified": false
+        }
+      ],
+      "notes": "Probe wiring and type unverified.",
+      "evidence": ""
+    }
+  ],
+  "connections": [
+    {
+      "id": "W001",
+      "from": {
+        "component": "F01",
+        "pin": "OUT"
+      },
+      "to": {
+        "component": "TB01",
+        "pin": "U.in"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W001",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W002",
+      "from": {
+        "component": "TB01",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "DRV-X",
+        "pin": "V+"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W002",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W003",
+      "from": {
+        "component": "TB01",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "DRV-X",
+        "pin": "V-"
+      },
+      "domain": "return",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W003",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W004",
+      "from": {
+        "component": "F02",
+        "pin": "OUT"
+      },
+      "to": {
+        "component": "TB02",
+        "pin": "U.in"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W004",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W005",
+      "from": {
+        "component": "TB02",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "DRV-Y",
+        "pin": "V+"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W005",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W006",
+      "from": {
+        "component": "TB02",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "DRV-Y",
+        "pin": "V-"
+      },
+      "domain": "return",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W006",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W007",
+      "from": {
+        "component": "F03",
+        "pin": "OUT"
+      },
+      "to": {
+        "component": "TB03",
+        "pin": "U.in"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W007",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W008",
+      "from": {
+        "component": "TB03",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "DRV-Z",
+        "pin": "V+"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W008",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W009",
+      "from": {
+        "component": "TB03",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "DRV-Z",
+        "pin": "V-"
+      },
+      "domain": "return",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W009",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W010",
+      "from": {
+        "component": "F04",
+        "pin": "OUT"
+      },
+      "to": {
+        "component": "TB04",
+        "pin": "U.in"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W010",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W011",
+      "from": {
+        "component": "TB04",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "CTRL1",
+        "pin": "VIN"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W011",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W012",
+      "from": {
+        "component": "TB04",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "CTRL1",
+        "pin": "GND"
+      },
+      "domain": "return",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W012",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W013",
+      "from": {
+        "component": "F05",
+        "pin": "OUT"
+      },
+      "to": {
+        "component": "TB05",
+        "pin": "U.in"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W013",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W014",
+      "from": {
+        "component": "TB05",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "DC1",
+        "pin": "IN+"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W014",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W015",
+      "from": {
+        "component": "TB05",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "DC1",
+        "pin": "IN-"
+      },
+      "domain": "return",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W015",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W016",
+      "from": {
+        "component": "PSU-01",
+        "pin": "+V1"
+      },
+      "to": {
+        "component": "F01",
+        "pin": "IN"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W016",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W017",
+      "from": {
+        "component": "F01",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "F02",
+        "pin": "IN"
+      },
+      "domain": "motion",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W017",
+      "notes": "Proposed pre-fuse distribution; approved bridge and aggregate rating required.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W018",
+      "from": {
+        "component": "F02",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "F03",
+        "pin": "IN"
+      },
+      "domain": "motion",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W018",
+      "notes": "Proposed pre-fuse distribution; approved bridge and aggregate rating required.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W019",
+      "from": {
+        "component": "PSU-01",
+        "pin": "-V1"
+      },
+      "to": {
+        "component": "TB01",
+        "pin": "L.in"
+      },
+      "domain": "return",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W019",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W020",
+      "from": {
+        "component": "TB01",
+        "pin": "L.in"
+      },
+      "to": {
+        "component": "TB02",
+        "pin": "L.in"
+      },
+      "domain": "return",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W020",
+      "notes": "Proposed separate return group; verify terminal bridge compatibility and ampacity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W021",
+      "from": {
+        "component": "TB02",
+        "pin": "L.in"
+      },
+      "to": {
+        "component": "TB03",
+        "pin": "L.in"
+      },
+      "domain": "return",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W021",
+      "notes": "Proposed separate return group; verify terminal bridge compatibility and ampacity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W022",
+      "from": {
+        "component": "PSU-02",
+        "pin": "+V1"
+      },
+      "to": {
+        "component": "F04",
+        "pin": "IN"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W022",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W023",
+      "from": {
+        "component": "F04",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "F05",
+        "pin": "IN"
+      },
+      "domain": "control",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W023",
+      "notes": "Proposed pre-fuse distribution; approved bridge and aggregate rating required.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W024",
+      "from": {
+        "component": "F05",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "F06",
+        "pin": "IN"
+      },
+      "domain": "control",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W024",
+      "notes": "Proposed pre-fuse distribution; approved bridge and aggregate rating required.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W025",
+      "from": {
+        "component": "PSU-02",
+        "pin": "-V1"
+      },
+      "to": {
+        "component": "TB04",
+        "pin": "L.in"
+      },
+      "domain": "return",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W025",
+      "notes": "Proposed only; not a verified physical connection.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W026",
+      "from": {
+        "component": "TB04",
+        "pin": "L.in"
+      },
+      "to": {
+        "component": "TB05",
+        "pin": "L.in"
+      },
+      "domain": "return",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W026",
+      "notes": "Proposed separate return group; verify terminal bridge compatibility and ampacity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W027",
+      "from": {
+        "component": "TB01",
+        "pin": "U.in"
+      },
+      "to": {
+        "component": "TB01",
+        "pin": "U.out"
+      },
+      "domain": "motion",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W027",
+      "notes": "Expected through-terminal continuity, not yet tested.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W028",
+      "from": {
+        "component": "TB01",
+        "pin": "L.in"
+      },
+      "to": {
+        "component": "TB01",
+        "pin": "L.out"
+      },
+      "domain": "return",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W028",
+      "notes": "Expected through-terminal continuity, not yet tested.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W029",
+      "from": {
+        "component": "TB02",
+        "pin": "U.in"
+      },
+      "to": {
+        "component": "TB02",
+        "pin": "U.out"
+      },
+      "domain": "motion",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W029",
+      "notes": "Expected through-terminal continuity, not yet tested.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W030",
+      "from": {
+        "component": "TB02",
+        "pin": "L.in"
+      },
+      "to": {
+        "component": "TB02",
+        "pin": "L.out"
+      },
+      "domain": "return",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W030",
+      "notes": "Expected through-terminal continuity, not yet tested.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W031",
+      "from": {
+        "component": "TB03",
+        "pin": "U.in"
+      },
+      "to": {
+        "component": "TB03",
+        "pin": "U.out"
+      },
+      "domain": "motion",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W031",
+      "notes": "Expected through-terminal continuity, not yet tested.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W032",
+      "from": {
+        "component": "TB03",
+        "pin": "L.in"
+      },
+      "to": {
+        "component": "TB03",
+        "pin": "L.out"
+      },
+      "domain": "return",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W032",
+      "notes": "Expected through-terminal continuity, not yet tested.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W033",
+      "from": {
+        "component": "TB04",
+        "pin": "U.in"
+      },
+      "to": {
+        "component": "TB04",
+        "pin": "U.out"
+      },
+      "domain": "control",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W033",
+      "notes": "Expected through-terminal continuity, not yet tested.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W034",
+      "from": {
+        "component": "TB04",
+        "pin": "L.in"
+      },
+      "to": {
+        "component": "TB04",
+        "pin": "L.out"
+      },
+      "domain": "return",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W034",
+      "notes": "Expected through-terminal continuity, not yet tested.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W035",
+      "from": {
+        "component": "TB05",
+        "pin": "U.in"
+      },
+      "to": {
+        "component": "TB05",
+        "pin": "U.out"
+      },
+      "domain": "control",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W035",
+      "notes": "Expected through-terminal continuity, not yet tested.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W036",
+      "from": {
+        "component": "TB05",
+        "pin": "L.in"
+      },
+      "to": {
+        "component": "TB05",
+        "pin": "L.out"
+      },
+      "domain": "return",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W036",
+      "notes": "Expected through-terminal continuity, not yet tested.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W037",
+      "from": {
+        "component": "F01",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "F01",
+        "pin": "OUT"
+      },
+      "domain": "motion",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W037",
+      "notes": "Proposed continuity with an intact fitted fuse only; trace is not a fuse-state simulation.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W038",
+      "from": {
+        "component": "F02",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "F02",
+        "pin": "OUT"
+      },
+      "domain": "motion",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W038",
+      "notes": "Proposed continuity with an intact fitted fuse only; trace is not a fuse-state simulation.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W039",
+      "from": {
+        "component": "F03",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "F03",
+        "pin": "OUT"
+      },
+      "domain": "motion",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W039",
+      "notes": "Proposed continuity with an intact fitted fuse only; trace is not a fuse-state simulation.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W040",
+      "from": {
+        "component": "F04",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "F04",
+        "pin": "OUT"
+      },
+      "domain": "control",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W040",
+      "notes": "Proposed continuity with an intact fitted fuse only; trace is not a fuse-state simulation.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W041",
+      "from": {
+        "component": "F05",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "F05",
+        "pin": "OUT"
+      },
+      "domain": "control",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W041",
+      "notes": "Proposed continuity with an intact fitted fuse only; trace is not a fuse-state simulation.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W042",
+      "from": {
+        "component": "F06",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "F06",
+        "pin": "OUT"
+      },
+      "domain": "control",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W042",
+      "notes": "Proposed continuity with an intact fitted fuse only; trace is not a fuse-state simulation.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W043",
+      "from": {
+        "component": "CTRL1",
+        "pin": "Xlim"
+      },
+      "to": {
+        "component": "SIG1",
+        "pin": "SIG.out"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W043",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W044",
+      "from": {
+        "component": "SIG1",
+        "pin": "SIG.out"
+      },
+      "to": {
+        "component": "SIG1",
+        "pin": "SIG.in"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W044",
+      "notes": "Expected through terminal; verify.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W045",
+      "from": {
+        "component": "SIG1",
+        "pin": "SIG.in"
+      },
+      "to": {
+        "component": "J-LIM-X",
+        "pin": "1"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W045",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W046",
+      "from": {
+        "component": "J-LIM-X",
+        "pin": "1"
+      },
+      "to": {
+        "component": "LS-X-MIN",
+        "pin": "COM"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W046",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W047",
+      "from": {
+        "component": "LS-X-MIN",
+        "pin": "COM"
+      },
+      "to": {
+        "component": "LS-X-MIN",
+        "pin": "NC"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W047",
+      "notes": "Conditional normally-closed contact; not a permanent bridge.",
+      "route": [],
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W048",
+      "from": {
+        "component": "LS-X-MIN",
+        "pin": "NC"
+      },
+      "to": {
+        "component": "LS-X-MAX",
+        "pin": "COM"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W048",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W049",
+      "from": {
+        "component": "LS-X-MAX",
+        "pin": "COM"
+      },
+      "to": {
+        "component": "LS-X-MAX",
+        "pin": "NC"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W049",
+      "notes": "Conditional normally-closed contact; not a permanent bridge.",
+      "route": [],
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W050",
+      "from": {
+        "component": "LS-X-MAX",
+        "pin": "NC"
+      },
+      "to": {
+        "component": "J-LIM-X",
+        "pin": "2"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W050",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W051",
+      "from": {
+        "component": "J-LIM-X",
+        "pin": "2"
+      },
+      "to": {
+        "component": "SIG1",
+        "pin": "0V.in"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W051",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W052",
+      "from": {
+        "component": "SIG1",
+        "pin": "0V.in"
+      },
+      "to": {
+        "component": "SIG1",
+        "pin": "0V.out"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W052",
+      "notes": "Expected through terminal; verify.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W053",
+      "from": {
+        "component": "SIG1",
+        "pin": "0V.out"
+      },
+      "to": {
+        "component": "CTRL1",
+        "pin": "SIG-GND"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W053",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W054",
+      "from": {
+        "component": "DRV-X",
+        "pin": "A+"
+      },
+      "to": {
+        "component": "J-MOT-X",
+        "pin": "1"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W054",
+      "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W055",
+      "from": {
+        "component": "J-MOT-X",
+        "pin": "1"
+      },
+      "to": {
+        "component": "MOT-X",
+        "pin": "A+"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W055",
+      "notes": "Prior proposed motor factory lead green; verify continuity and phase polarity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W056",
+      "from": {
+        "component": "DRV-X",
+        "pin": "A-"
+      },
+      "to": {
+        "component": "J-MOT-X",
+        "pin": "2"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W056",
+      "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W057",
+      "from": {
+        "component": "J-MOT-X",
+        "pin": "2"
+      },
+      "to": {
+        "component": "MOT-X",
+        "pin": "A-"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W057",
+      "notes": "Prior proposed motor factory lead red; verify continuity and phase polarity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W058",
+      "from": {
+        "component": "DRV-X",
+        "pin": "B+"
+      },
+      "to": {
+        "component": "J-MOT-X",
+        "pin": "4"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W058",
+      "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W059",
+      "from": {
+        "component": "J-MOT-X",
+        "pin": "4"
+      },
+      "to": {
+        "component": "MOT-X",
+        "pin": "B+"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W059",
+      "notes": "Prior proposed motor factory lead blue; verify continuity and phase polarity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W060",
+      "from": {
+        "component": "DRV-X",
+        "pin": "B-"
+      },
+      "to": {
+        "component": "J-MOT-X",
+        "pin": "5"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W060",
+      "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W061",
+      "from": {
+        "component": "J-MOT-X",
+        "pin": "5"
+      },
+      "to": {
+        "component": "MOT-X",
+        "pin": "B-"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W061",
+      "notes": "Prior proposed motor factory lead yellow; verify continuity and phase polarity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W062",
+      "from": {
+        "component": "CTRL1",
+        "pin": "Ylim"
+      },
+      "to": {
+        "component": "SIG2",
+        "pin": "SIG.out"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W062",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W063",
+      "from": {
+        "component": "SIG2",
+        "pin": "SIG.out"
+      },
+      "to": {
+        "component": "SIG2",
+        "pin": "SIG.in"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W063",
+      "notes": "Expected through terminal; verify.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W064",
+      "from": {
+        "component": "SIG2",
+        "pin": "SIG.in"
+      },
+      "to": {
+        "component": "J-LIM-Y",
+        "pin": "1"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W064",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W065",
+      "from": {
+        "component": "J-LIM-Y",
+        "pin": "1"
+      },
+      "to": {
+        "component": "LS-Y-MIN",
+        "pin": "COM"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W065",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W066",
+      "from": {
+        "component": "LS-Y-MIN",
+        "pin": "COM"
+      },
+      "to": {
+        "component": "LS-Y-MIN",
+        "pin": "NC"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W066",
+      "notes": "Conditional normally-closed contact; not a permanent bridge.",
+      "route": [],
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W067",
+      "from": {
+        "component": "LS-Y-MIN",
+        "pin": "NC"
+      },
+      "to": {
+        "component": "LS-Y-MAX",
+        "pin": "COM"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W067",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W068",
+      "from": {
+        "component": "LS-Y-MAX",
+        "pin": "COM"
+      },
+      "to": {
+        "component": "LS-Y-MAX",
+        "pin": "NC"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W068",
+      "notes": "Conditional normally-closed contact; not a permanent bridge.",
+      "route": [],
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W069",
+      "from": {
+        "component": "LS-Y-MAX",
+        "pin": "NC"
+      },
+      "to": {
+        "component": "J-LIM-Y",
+        "pin": "2"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W069",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W070",
+      "from": {
+        "component": "J-LIM-Y",
+        "pin": "2"
+      },
+      "to": {
+        "component": "SIG2",
+        "pin": "0V.in"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W070",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W071",
+      "from": {
+        "component": "SIG2",
+        "pin": "0V.in"
+      },
+      "to": {
+        "component": "SIG2",
+        "pin": "0V.out"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W071",
+      "notes": "Expected through terminal; verify.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W072",
+      "from": {
+        "component": "SIG2",
+        "pin": "0V.out"
+      },
+      "to": {
+        "component": "CTRL1",
+        "pin": "SIG-GND"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W072",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W073",
+      "from": {
+        "component": "DRV-Y",
+        "pin": "A+"
+      },
+      "to": {
+        "component": "J-MOT-Y",
+        "pin": "1"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W073",
+      "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W074",
+      "from": {
+        "component": "J-MOT-Y",
+        "pin": "1"
+      },
+      "to": {
+        "component": "MOT-Y",
+        "pin": "A+"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W074",
+      "notes": "Prior proposed motor factory lead green; verify continuity and phase polarity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W075",
+      "from": {
+        "component": "DRV-Y",
+        "pin": "A-"
+      },
+      "to": {
+        "component": "J-MOT-Y",
+        "pin": "2"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W075",
+      "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W076",
+      "from": {
+        "component": "J-MOT-Y",
+        "pin": "2"
+      },
+      "to": {
+        "component": "MOT-Y",
+        "pin": "A-"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W076",
+      "notes": "Prior proposed motor factory lead red; verify continuity and phase polarity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W077",
+      "from": {
+        "component": "DRV-Y",
+        "pin": "B+"
+      },
+      "to": {
+        "component": "J-MOT-Y",
+        "pin": "4"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W077",
+      "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W078",
+      "from": {
+        "component": "J-MOT-Y",
+        "pin": "4"
+      },
+      "to": {
+        "component": "MOT-Y",
+        "pin": "B+"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W078",
+      "notes": "Prior proposed motor factory lead blue; verify continuity and phase polarity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W079",
+      "from": {
+        "component": "DRV-Y",
+        "pin": "B-"
+      },
+      "to": {
+        "component": "J-MOT-Y",
+        "pin": "5"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W079",
+      "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W080",
+      "from": {
+        "component": "J-MOT-Y",
+        "pin": "5"
+      },
+      "to": {
+        "component": "MOT-Y",
+        "pin": "B-"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W080",
+      "notes": "Prior proposed motor factory lead yellow; verify continuity and phase polarity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W081",
+      "from": {
+        "component": "CTRL1",
+        "pin": "Zlim"
+      },
+      "to": {
+        "component": "SIG3",
+        "pin": "SIG.out"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W081",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W082",
+      "from": {
+        "component": "SIG3",
+        "pin": "SIG.out"
+      },
+      "to": {
+        "component": "SIG3",
+        "pin": "SIG.in"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W082",
+      "notes": "Expected through terminal; verify.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W083",
+      "from": {
+        "component": "SIG3",
+        "pin": "SIG.in"
+      },
+      "to": {
+        "component": "J-LIM-Z",
+        "pin": "1"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W083",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W084",
+      "from": {
+        "component": "J-LIM-Z",
+        "pin": "1"
+      },
+      "to": {
+        "component": "LS-Z-HOME",
+        "pin": "COM"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W084",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W085",
+      "from": {
+        "component": "LS-Z-HOME",
+        "pin": "COM"
+      },
+      "to": {
+        "component": "LS-Z-HOME",
+        "pin": "NC"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W085",
+      "notes": "Conditional normally-closed contact; not a permanent bridge.",
+      "route": [],
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W086",
+      "from": {
+        "component": "LS-Z-HOME",
+        "pin": "NC"
+      },
+      "to": {
+        "component": "J-LIM-Z",
+        "pin": "2"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W086",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W087",
+      "from": {
+        "component": "J-LIM-Z",
+        "pin": "2"
+      },
+      "to": {
+        "component": "SIG3",
+        "pin": "0V.in"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W087",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W088",
+      "from": {
+        "component": "SIG3",
+        "pin": "0V.in"
+      },
+      "to": {
+        "component": "SIG3",
+        "pin": "0V.out"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W088",
+      "notes": "Expected through terminal; verify.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W089",
+      "from": {
+        "component": "SIG3",
+        "pin": "0V.out"
+      },
+      "to": {
+        "component": "CTRL1",
+        "pin": "SIG-GND"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W089",
+      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W090",
+      "from": {
+        "component": "DRV-Z",
+        "pin": "A+"
+      },
+      "to": {
+        "component": "J-MOT-Z",
+        "pin": "1"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W090",
+      "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W091",
+      "from": {
+        "component": "J-MOT-Z",
+        "pin": "1"
+      },
+      "to": {
+        "component": "MOT-Z",
+        "pin": "A+"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W091",
+      "notes": "Prior proposed motor factory lead green; verify continuity and phase polarity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W092",
+      "from": {
+        "component": "DRV-Z",
+        "pin": "A-"
+      },
+      "to": {
+        "component": "J-MOT-Z",
+        "pin": "2"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W092",
+      "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W093",
+      "from": {
+        "component": "J-MOT-Z",
+        "pin": "2"
+      },
+      "to": {
+        "component": "MOT-Z",
+        "pin": "A-"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W093",
+      "notes": "Prior proposed motor factory lead red; verify continuity and phase polarity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W094",
+      "from": {
+        "component": "DRV-Z",
+        "pin": "B+"
+      },
+      "to": {
+        "component": "J-MOT-Z",
+        "pin": "4"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W094",
+      "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W095",
+      "from": {
+        "component": "J-MOT-Z",
+        "pin": "4"
+      },
+      "to": {
+        "component": "MOT-Z",
+        "pin": "B+"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W095",
+      "notes": "Prior proposed motor factory lead blue; verify continuity and phase polarity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W096",
+      "from": {
+        "component": "DRV-Z",
+        "pin": "B-"
+      },
+      "to": {
+        "component": "J-MOT-Z",
+        "pin": "5"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W096",
+      "notes": "Prior proposed GX5 phase-pair allocation, polarity tentative; verify pin numbering and actual wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W097",
+      "from": {
+        "component": "J-MOT-Z",
+        "pin": "5"
+      },
+      "to": {
+        "component": "MOT-Z",
+        "pin": "B-"
+      },
+      "domain": "motion",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#e85a55",
+      "gauge": "",
+      "label": "W097",
+      "notes": "Prior proposed motor factory lead yellow; verify continuity and phase polarity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W098",
+      "from": {
+        "component": "CTRL1",
+        "pin": "Probe"
+      },
+      "to": {
+        "component": "SIG4",
+        "pin": "SIG.out"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W098",
+      "notes": "Proposed probe path; verify actual interface.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W099",
+      "from": {
+        "component": "SIG4",
+        "pin": "SIG.in"
+      },
+      "to": {
+        "component": "J-PROBE",
+        "pin": "1"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W099",
+      "notes": "Proposed probe path; verify actual interface.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W100",
+      "from": {
+        "component": "J-PROBE",
+        "pin": "1"
+      },
+      "to": {
+        "component": "PROBE1",
+        "pin": "SIG"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W100",
+      "notes": "Proposed probe path; verify actual interface.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W101",
+      "from": {
+        "component": "PROBE1",
+        "pin": "RETURN"
+      },
+      "to": {
+        "component": "J-PROBE",
+        "pin": "2"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W101",
+      "notes": "Proposed probe path; verify actual interface.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W102",
+      "from": {
+        "component": "J-PROBE",
+        "pin": "2"
+      },
+      "to": {
+        "component": "SIG4",
+        "pin": "0V.in"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W102",
+      "notes": "Proposed probe path; verify actual interface.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W103",
+      "from": {
+        "component": "SIG4",
+        "pin": "0V.out"
+      },
+      "to": {
+        "component": "CTRL1",
+        "pin": "SIG-GND"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W103",
+      "notes": "Proposed probe path; verify actual interface.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W104",
+      "from": {
+        "component": "SIG4",
+        "pin": "SIG.in"
+      },
+      "to": {
+        "component": "SIG4",
+        "pin": "SIG.out"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W104",
+      "notes": "Expected through terminal; verify.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W105",
+      "from": {
+        "component": "SIG4",
+        "pin": "0V.in"
+      },
+      "to": {
+        "component": "SIG4",
+        "pin": "0V.out"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "W105",
+      "notes": "Expected through terminal; verify.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W106",
+      "from": {
+        "component": "F06",
+        "pin": "OUT"
+      },
+      "to": {
+        "component": "ESTOP",
+        "pin": "NC1"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W106",
+      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W107",
+      "from": {
+        "component": "ESTOP",
+        "pin": "NC2"
+      },
+      "to": {
+        "component": "START",
+        "pin": "STOP.NC1"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W107",
+      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W108",
+      "from": {
+        "component": "START",
+        "pin": "STOP.NC2"
+      },
+      "to": {
+        "component": "START",
+        "pin": "NO1"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W108",
+      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W109",
+      "from": {
+        "component": "START",
+        "pin": "STOP.NC2"
+      },
+      "to": {
+        "component": "K1-AUX",
+        "pin": "NO?1"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W109",
+      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W110",
+      "from": {
+        "component": "START",
+        "pin": "NO2"
+      },
+      "to": {
+        "component": "K1",
+        "pin": "A1"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W110",
+      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W111",
+      "from": {
+        "component": "K1-AUX",
+        "pin": "NO?2"
+      },
+      "to": {
+        "component": "K1",
+        "pin": "A1"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W111",
+      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W112",
+      "from": {
+        "component": "K1",
+        "pin": "A2"
+      },
+      "to": {
+        "component": "PSU-02",
+        "pin": "-V2"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W112",
+      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W113",
+      "from": {
+        "component": "ESTOP",
+        "pin": "NC1"
+      },
+      "to": {
+        "component": "ESTOP",
+        "pin": "NC2"
+      },
+      "domain": "control",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W113",
+      "notes": "Conditional contact; not a permanent continuity bridge.",
+      "route": [],
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W114",
+      "from": {
+        "component": "START",
+        "pin": "STOP.NC1"
+      },
+      "to": {
+        "component": "START",
+        "pin": "STOP.NC2"
+      },
+      "domain": "control",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W114",
+      "notes": "Conditional contact; not a permanent continuity bridge.",
+      "route": [],
+      "condition": "NC closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W115",
+      "from": {
+        "component": "START",
+        "pin": "NO1"
+      },
+      "to": {
+        "component": "START",
+        "pin": "NO2"
+      },
+      "domain": "control",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W115",
+      "notes": "Conditional contact; not a permanent continuity bridge.",
+      "route": [],
+      "condition": "START pressed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W116",
+      "from": {
+        "component": "K1-AUX",
+        "pin": "NO?1"
+      },
+      "to": {
+        "component": "K1-AUX",
+        "pin": "NO?2"
+      },
+      "domain": "control",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W116",
+      "notes": "Conditional contact; not a permanent continuity bridge.",
+      "route": [],
+      "condition": "K1 energized",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W117",
+      "from": {
+        "component": "PE-DOOR",
+        "pin": "PE"
+      },
+      "to": {
+        "component": "PE-CAB",
+        "pin": "PE"
+      },
+      "domain": "PE",
+      "kind": "wire",
+      "status": "wired",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W117",
+      "notes": "Owner reports cabinet/door bonding; visible door lug, far endpoint not independently traced; no continuity or impedance test.",
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "observed"
+    },
+    {
+      "id": "W118",
+      "from": {
+        "component": "PE-IN",
+        "pin": "PE"
+      },
+      "to": {
+        "component": "PE1",
+        "pin": "IN"
+      },
+      "domain": "PE",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W118",
+      "notes": "Proposed bonding documentation; verify actual termination, conductor and continuity.",
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "proposed"
+    },
+    {
+      "id": "W119",
+      "from": {
+        "component": "PE1",
+        "pin": "CHASSIS"
+      },
+      "to": {
+        "component": "PE-CAB",
+        "pin": "PE"
+      },
+      "domain": "PE",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W119",
+      "notes": "Proposed bonding documentation; verify actual termination, conductor and continuity.",
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "proposed"
+    },
+    {
+      "id": "W120",
+      "from": {
+        "component": "PE1",
+        "pin": "PSU-M"
+      },
+      "to": {
+        "component": "PSU-01",
+        "pin": "PE"
+      },
+      "domain": "PE",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W120",
+      "notes": "Proposed bonding documentation; verify actual termination, conductor and continuity.",
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "proposed"
+    },
+    {
+      "id": "W121",
+      "from": {
+        "component": "PE1",
+        "pin": "PSU-C"
+      },
+      "to": {
+        "component": "PSU-02",
+        "pin": "PE"
+      },
+      "domain": "PE",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W121",
+      "notes": "Proposed bonding documentation; verify actual termination, conductor and continuity.",
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "proposed"
+    },
+    {
+      "id": "W122",
+      "from": {
+        "component": "PE-CAB",
+        "pin": "PE"
+      },
+      "to": {
+        "component": "PE-PLATE-A",
+        "pin": "PE"
+      },
+      "domain": "PE",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W122",
+      "notes": "Proposed bonding documentation; verify actual termination, conductor and continuity.",
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "proposed"
+    },
+    {
+      "id": "W123",
+      "from": {
+        "component": "PE-CAB",
+        "pin": "PE"
+      },
+      "to": {
+        "component": "PE-PLATE-B",
+        "pin": "PE"
+      },
+      "domain": "PE",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W123",
+      "notes": "Proposed bonding documentation; verify actual termination, conductor and continuity.",
+      "route": [],
+      "conductorColor": "green/yellow",
+      "conductorColorStatus": "proposed"
+    },
+    {
+      "id": "W124",
+      "from": {
+        "component": "PE1",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "PE1",
+        "pin": "DOOR"
+      },
+      "domain": "PE",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W124",
+      "notes": "Provisional common PE block topology; verify actual construction.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W125",
+      "from": {
+        "component": "PE1",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "PE1",
+        "pin": "CHASSIS"
+      },
+      "domain": "PE",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W125",
+      "notes": "Provisional common PE block topology; verify actual construction.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W126",
+      "from": {
+        "component": "PE1",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "PE1",
+        "pin": "PSU-M"
+      },
+      "domain": "PE",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W126",
+      "notes": "Provisional common PE block topology; verify actual construction.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W127",
+      "from": {
+        "component": "PE1",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "PE1",
+        "pin": "PSU-C"
+      },
+      "domain": "PE",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W127",
+      "notes": "Provisional common PE block topology; verify actual construction.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W128",
+      "from": {
+        "component": "PE1",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "PE1",
+        "pin": "VFD"
+      },
+      "domain": "PE",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W128",
+      "notes": "Provisional common PE block topology; verify actual construction.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W129",
+      "from": {
+        "component": "DC1",
+        "pin": "OUT+"
+      },
+      "to": {
+        "component": "MCU1",
+        "pin": "5V?"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W129",
+      "notes": "Alternative proposed regulated 5 V gateway supply; verify converter output, board input rating and existing Doesbot/USB power path. Do not connect parallel 5 V sources or backfeed USB/controller. Confirm non-isolated return/reference arrangement.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W130",
+      "from": {
+        "component": "DC1",
+        "pin": "OUT-"
+      },
+      "to": {
+        "component": "MCU1",
+        "pin": "GND"
+      },
+      "domain": "return",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#9aaabd",
+      "gauge": "",
+      "label": "W130",
+      "notes": "Alternative proposed regulated 5 V gateway supply; verify converter output, board input rating and existing Doesbot/USB power path. Do not connect parallel 5 V sources or backfeed USB/controller. Confirm non-isolated return/reference arrangement.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    }
+  ],
+  "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.",
+  "evidence": [
+    {
+      "id": "E01",
+      "file": "evidence/originals/IMG_9865.jpeg",
+      "description": "Cabinet overview",
+      "sha256": "231c0b9f5ee37e153ca030dfd82932e68c890f1179f736a2ecc82ce1289a57f5",
+      "gitBlobSha": "112efd05e043d3001a1d71ac36e70e71ae5cd5f8",
+      "availability": "repository",
+      "legacyFile": "evidence/cabinet-overview.jpg"
+    },
+    {
+      "id": "E02",
+      "file": "evidence/originals/IMG_0106.jpeg",
+      "description": "AC section: contactor and breakers",
+      "sha256": "4638989e04ea6aab207443f23b6a9e3a6697be656429de15ae65aa24efbab391",
+      "gitBlobSha": "1d7e776984ee073ae8686f39304f5af5be25a386",
+      "availability": "repository",
+      "legacyFile": "evidence/ac-section.jpg"
+    },
+    {
+      "id": "E03",
+      "file": "evidence/originals/IMG_0105.jpeg",
+      "description": "DC distribution: fuse holders, terminals and Mornsun",
+      "sha256": "4614664a76698989ae822ed1714aa5737abdb2ecd19955cc39da672950040973",
+      "gitBlobSha": "e3a23cf0f471fc68db6e78919f3a958889da759a",
+      "availability": "repository",
+      "legacyFile": "evidence/dc-section.jpg"
+    },
+    {
+      "id": "E04",
+      "file": "evidence/originals/IMG_0021.jpeg",
+      "description": "Controller and driver area",
+      "sha256": "3204f2719ce6cf0effe81d99673893f9f265de274c76fcf0ab8ab36670ecb14d",
+      "gitBlobSha": "46a2ae8b3ec26406c5b685e8dc01afa15cc640d4",
+      "availability": "repository",
+      "legacyFile": "evidence/controller.jpg"
+    },
+    {
+      "id": "E05",
+      "file": "evidence/originals/IMG_0116.jpeg",
+      "description": "Inside door: controls, harness and bonding lead",
+      "sha256": "5b3c2f1f482490bca6d4ecb19736278bc4f095a1a782dede56e33034d2fa2715",
+      "gitBlobSha": "987ee4cd3a619c38d6ba4e2a1834cd5ae304cca8",
+      "availability": "repository"
+    },
+    {
+      "id": "E06",
+      "file": "evidence/originals/IMG_0117.jpeg",
+      "description": "Rear connector terminals and controller edge",
+      "sha256": "91d136b7ca222525291257b4e254ee11ca709a861249d9eac2f6237bf960922e",
+      "gitBlobSha": "5e2b5c76209aa39440a5275c2512265e9bc20b92",
+      "availability": "repository"
+    },
+    {
+      "id": "E07",
+      "file": "evidence/originals/IMG_0118.jpeg",
+      "description": "Motor connector plate exterior and vacant holes",
+      "sha256": "9ff56d65bd367830a655abdf35b9b79ee403934892c63a5fc7d56deb33b589c3",
+      "gitBlobSha": "34228ab65ed48a964587bd4bad720c87aaabe981",
+      "availability": "repository"
+    },
+    {
+      "id": "E08",
+      "file": "evidence/originals/IMG_0120.jpeg",
+      "description": "Exterior door controls and meter",
+      "sha256": "679e33ce0aa75181fc6afc6b32a7a4dfa3b89ae1cdfdab134df80dd7af1a458a",
+      "gitBlobSha": "0c6ec34de3e5ff406feafd13ce3d5bbdc32d190b",
+      "availability": "repository"
+    },
+    {
+      "id": "E10",
+      "file": "evidence/originals/IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp",
+      "description": "Door grounding lug close-up",
+      "sha256": "e124e4a71d2655a5cd96c8c6b363b88b4dda1763496fd46697bff1c47bbe302c",
+      "gitBlobSha": "667169a7b01d22161493df6767068681a7f66df8",
+      "availability": "repository"
+    },
+    {
+      "id": "E11",
+      "file": "evidence/originals/IMG_0019.jpeg",
+      "description": "Controller mounting elevation and USB-side clearance",
+      "sha256": "32114a3e622395dbb515d6fc7d4e09dcc93b5e6c7c59226237d8dd31234c0fd9",
+      "gitBlobSha": "42ef185d792638662aed19ec693dfb878cac17e8",
+      "availability": "repository"
+    },
+    {
+      "id": "E12",
+      "file": "evidence/originals/IMG_0020.jpeg",
+      "description": "Lower cabinet overview: drives and controller",
+      "sha256": "31d8db0a29b4affe80eaabcca7d8c90d6fa986dbf19f41e6ce1127efd31abdcf",
+      "gitBlobSha": "e8e3671e3d63bba10eef0151dccd47606406e2be",
+      "availability": "repository"
+    },
+    {
+      "id": "E13",
+      "file": "evidence/originals/IMG_0022.jpeg",
+      "description": "Controller DIN mounting and adjacent wiring clearance",
+      "sha256": "396ea8fda3bed10743cb9ca1e82de6da7373db362be31e9100e4e004740820c8",
+      "gitBlobSha": "06131d9567dae25e2bbf8cbe9109a3970ac142ee",
+      "availability": "repository"
+    },
+    {
+      "id": "E14",
+      "file": "evidence/originals/IMG_0023(1).jpeg",
+      "description": "Close-up of controller expansion headers and driver clearance",
+      "sha256": "953c209ced0f98ab72fd5d776bccc3e656e164628bf2dd08964ea925e3bfbadf",
+      "gitBlobSha": "be1cc4cab859af2c3d7fc1df029c3b29dd977fc2",
+      "availability": "repository"
+    },
+    {
+      "id": "E15",
+      "file": "evidence/originals/IMG_5D5EB78B-A567-4700-A54A-74787258A12A.jpeg",
+      "description": "Additional enclosure reference",
+      "sha256": "f06d349db9af5c1a7a054413aca6626055bde747ff796add8f2e218b0734f766",
+      "gitBlobSha": "eb09950c419c8c39723c46ff4b784bba7cd88578",
+      "availability": "repository"
+    },
+    {
+      "id": "E16",
+      "file": "evidence/originals/IMG_9861.jpeg",
+      "description": "Cabinet internal overview",
+      "sha256": "4d31f9503dbd9a3fcebfb28773b11e222e28ec25c7bfbcd4d0b29dacc4807b91",
+      "gitBlobSha": "a3b387cd949eac5d483f36df1c14e2b8cc8004f5",
+      "availability": "repository"
+    },
+    {
+      "id": "E17",
+      "file": "evidence/originals/IMG_9862.jpeg",
+      "description": "Aviation connector plate and connector hardware",
+      "sha256": "ad853ad1f53ac3a92bab21a3d766dd56496cf3f910aaf575d45fe1eb9b6fb488",
+      "gitBlobSha": "d2331a360aea06687eb44bcdce86312318c2f972",
+      "availability": "repository"
+    },
+    {
+      "id": "E18",
+      "file": "evidence/originals/IMG_9863.jpeg",
+      "description": "Connector cutouts and panel hardware",
+      "sha256": "677bcba4698bd3e8d53b44ec510e6ecd377ca81978ca93630f65b5017fcb1906",
+      "gitBlobSha": "ca0cd6e34976f99f63fff3bf7b7881d2bde81f56",
+      "availability": "repository"
+    },
+    {
+      "id": "E19",
+      "file": "evidence/originals/IMG_9864.jpeg",
+      "description": "Cabinet side opening and connector clearance",
+      "sha256": "d060d417b2398064b859608fe9ac9fec087caa7519b50595c54a042aa5bb4ac9",
+      "gitBlobSha": "0f74c8e3067f336778d5f17f4ef9f72ab291adeb",
+      "availability": "repository"
+    },
+    {
+      "id": "E20",
+      "file": "evidence/originals/IMG_9866.jpeg",
+      "description": "Open cabinet in workshop context",
+      "sha256": "d2d48f71810f2887bb1caa348e17416aec761d9eaab4582e84dd3da26194a9db",
+      "gitBlobSha": "5fda9c6f91eac37cf2739ac5f7a4e714c4a8f02a",
+      "availability": "repository"
+    },
+    {
+      "id": "E21",
+      "file": "evidence/originals/IMG_9867.jpeg",
+      "description": "Doesbot board and connector backs",
+      "sha256": "5cfdac49212589a4c6e01e7e624a0a99a5a9b6af93bbcdeaa58ac96b42c67827",
+      "gitBlobSha": "1c4487d7a601c2ee0bce2933d61ede86652a6077",
+      "availability": "repository"
+    },
+    {
+      "id": "E22",
+      "file": "evidence/originals/IMG_9870.jpeg",
+      "description": "CNC workbench and machine placement",
+      "sha256": "69c0c8c16c2966e6f33c29b0b9e26718daadb833df759c9ff7d079f18699c3dc",
+      "gitBlobSha": "fbcba344de3fa8ff2550c87c97e9257088368e69",
+      "availability": "repository"
+    },
+    {
+      "id": "E23",
+      "file": "evidence/originals/IMG_9872.jpeg",
+      "description": "Cabinet and workbench side clearance",
+      "sha256": "ea4081b3c16b50777d309c31f0d4ad74bdac10c217df31b8d7336e3cf472d286",
+      "gitBlobSha": "086979288ffc4b0693e3f37db567e2fab5ad3fbb",
+      "availability": "repository"
+    },
+    {
+      "id": "E24",
+      "file": "evidence/originals/IMG_9873(1).jpeg",
+      "description": "Workbench support and enclosure location",
+      "sha256": "e01455a6ff41a54a5a3e562a38b896d316b10a7d2723de3396e9903690162395",
+      "gitBlobSha": "b26d67fe2732d23e29f077585fbbc143fa42078a",
+      "availability": "repository"
+    },
+    {
+      "id": "E25",
+      "file": "evidence/originals/IMG_9874.jpeg",
+      "description": "Machine frame and cable routing",
+      "sha256": "f18c1732626e4b904acdcbaaa8651fc8c64956549858b027699382c68848eb00",
+      "gitBlobSha": "335692a8065890368388af0e260307665cb0703a",
+      "availability": "repository"
+    },
+    {
+      "id": "E26",
+      "file": "evidence/originals/IMG_9877.jpeg",
+      "description": "24V distribution and EMI filter",
+      "sha256": "9005eb7b5b4e23403cb6da105d72cd0d32cb952edbffd5660f21c364670a385b",
+      "gitBlobSha": "f0304ce9cd42e92c19a0e937bebc4f9aa0808209",
+      "availability": "repository"
+    },
+    {
+      "id": "E27",
+      "file": "evidence/originals/IMG_9975.jpeg",
+      "description": "Earlier cabinet layout and wiring design board",
+      "sha256": "387f625c05d3632802d64d42bcd561aac6e36a6435b6fedd1269cc68362fa772",
+      "gitBlobSha": "a15c7462535e5d520aa3ec05f2231eb322e48fb1",
+      "availability": "repository"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D01",
+      "text": "Mornsun control supply independent of contactor; controller/buck/latch parallel fused branches.",
+      "status": "planned"
+    },
+    {
+      "id": "D02",
+      "text": "K1 main contacts reportedly switch NVVV and VFD AC inputs; exact poles/ratings and safety performance unverified.",
+      "status": "reported"
+    },
+    {
+      "id": "D03",
+      "text": "Auxiliary NO reportedly used for seal-in; coil voltage and contact identities unknown.",
+      "status": "reported"
+    },
+    {
+      "id": "D04",
+      "text": "Keep 0V-M and 0V-C separate load return banks; intentional reference link only after interface review. No positive supply tie.",
+      "status": "planned"
+    },
+    {
+      "id": "D05",
+      "text": "Lower rail target: X, Y, Z drivers, signal terminals, Doesbot. Retain board orientation and USB clearance.",
+      "status": "planned"
+    },
+    {
+      "id": "D06",
+      "text": "AC wiring, PE, E-stop, VFD, motor pinouts and STEP/DIR wiring are deliberately not populated as verified wires.",
+      "status": "unknown"
+    },
+    {
+      "id": "D07",
+      "status": "installed",
+      "text": "Owner reports door and cabinet bonded and a small PE block left of rotary disconnect. 360° shield terminations and measured PE continuity are not established."
+    },
+    {
+      "id": "D08",
+      "status": "planned",
+      "text": "X/Y paired NC series switch proposal, Z single NC. GX3 pin 1 signal / 2 return / 3 spare is provisional. No 24 V on passive input harness. Verify GRBL inversion, switch type and polarity before use."
+    },
+    {
+      "id": "D09",
+      "status": "planned",
+      "text": "Separate mounting surfaces share a single terminal graph. Door front/back orientation, connector plate dimensions and hinge routing are provisional. Conditional contacts excluded from default trace."
+    },
+    {
+      "id": "D10",
+      "status": "planned",
+      "text": "F01–F06 proposed branch paths are shown explicitly. F07 remains spare and unbridged. F05 converter output to MCU1 is conditional on confirming the existing supply arrangement and preventing backfeed; no physical wire is asserted installed."
+    }
+  ],
+  "layoutRevision": 2,
+  "surfaces": [
+    {
+      "id": "backplate",
+      "name": "Cabinet backplate"
+    },
+    {
+      "id": "door",
+      "name": "Door · inside",
+      "width": 450,
+      "height": 550
+    },
+    {
+      "id": "panel-a",
+      "name": "Connector plate · inside",
+      "width": 360,
+      "height": 125
+    },
+    {
+      "id": "panel-b",
+      "name": "Spindle / auxiliary panel",
+      "width": 250,
+      "height": 125
+    },
+    {
+      "id": "machine",
+      "name": "Machine field devices",
+      "width": 480,
+      "height": 320
+    }
+  ],
+  "retiredEvidenceFiles": [
+    "evidence/originals/IMG_0115.png"
+  ]
+}
