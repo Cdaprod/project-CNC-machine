@@ -106,21 +106,9 @@
           "x": 33,
           "y": 74,
           "verified": false
-        },
-        {
-          "id": "N.LINE?",
-          "x": 49.5,
-          "y": 0,
-          "verified": false
-        },
-        {
-          "id": "N.LOAD?",
-          "x": 49.5,
-          "y": 74,
-          "verified": false
         }
       ],
-      "notes": "Exact switch model and poles unknown. Owner reports METER1 loses supply when S0 is open; actual switched poles and terminal mapping not established.\nCandidate two-pole disconnect model; verify actual L/N poles and incoming supply topology. LINE?/LOAD? represent proposed line role, N.LINE?/N.LOAD? provisional neutral role.",
+      "notes": "Rotary main disconnect. Owner reports meter supply downstream of S0 and off when S0 opens. Actual poles, physical conductor endpoints and line/neutral pin identities untraced.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -151,7 +139,7 @@
           "verified": false
         }
       ],
-      "notes": "Nameplate/rating to verify.\nCandidate upstream line protection; actual order, poles, and rating unknown.",
+      "notes": "Existing breaker, upstream/downstream endpoint assignments untraced. Do not infer order from placement.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -371,7 +359,7 @@
           "verified": false
         }
       ],
-      "notes": "Actual terminal level/bridge assignments unknown.\nCandidate post-S0 line distribution, actual jumpers and pin identities unknown.",
+      "notes": "Existing AC terminal bank position; actual terminal level, jumper and wire destinations untraced.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -402,7 +390,7 @@
           "verified": false
         }
       ],
-      "notes": "Actual terminal level/bridge assignments unknown.\nCandidate post-S0 neutral distribution, actual jumpers and pin identities unknown.",
+      "notes": "Existing AC terminal bank position; actual terminal level, jumper and wire destinations untraced.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -476,7 +464,7 @@
           "verified": false
         }
       ],
-      "notes": "Visible 1000 V DC marking; verify AC rating/approval before use. Photo label Power Supply Breaker; DC marking visible. AC suitability, load assignment, and upstream/downstream wiring not verified. Do not assign to AC feed until confirmed.\nCandidate motion branch protection LOCATION ONLY. Existing 1000 VDC-marked breaker is not approved here for AC; verify AC suitability or replace with correctly rated device.",
+      "notes": "Existing two-pole breaker, photographed label Power Supply Breaker (E02). Owner reports installed wiring. Exact pole endpoints untraced. DC marking visible; electrical suitability is a separate review, not a proposed replacement in this record.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -507,7 +495,7 @@
           "verified": false
         }
       ],
-      "notes": "Actual load assignment, rating and approval unverified. C3 shown in photo; not a confirmed VFD or NVVV branch device. No inferred assignment.\nCandidate Mornsun control branch only; C3 rating/inrush and approval require verification.",
+      "notes": "Existing CNYH DZ47-63 C3 breaker. White conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -538,7 +526,7 @@
           "verified": false
         }
       ],
-      "notes": "Actual load assignment, rating and approval unverified. C3 shown in photo; not a confirmed VFD or NVVV branch device. No inferred assignment.\nCandidate spindle branch protection LOCATION ONLY. Existing C3 is unsuitable for the reported 14 A VFD input; replacement and sizing required.",
+      "notes": "Existing CNYH DZ47-63 C3 breaker. Black conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -2416,7 +2404,7 @@
           "verified": false
         }
       ],
-      "notes": "Owner reports meter is powered from load side of S0 and monitors incoming cabinet current on AC neutral (not DC negative). Meter loses supply when S0 opens. Actual model, terminals, current sensor type and routing unverified; do not connect sensing input in series with mains by inference.\nMeter supply is after S0 and before K1; owner reports incoming neutral current sensing. Sensor type and exact terminals unconfirmed. SENSE? intentionally has no galvanic graph connection.",
+      "notes": "Owner reports meter supply downstream of S0, off when S0 opens, and senses incoming current on AC neutral. Actual supply terminals, sensor type and sensing path untraced. No galvanic connection inferred to sense pin.",
       "evidence": "E05"
     },
     {
@@ -5782,591 +5770,9 @@
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W131",
-      "from": {
-        "component": "Q0",
-        "pin": "LOAD?"
-      },
-      "to": {
-        "component": "S0",
-        "pin": "LINE?"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W131",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Input order assumed, not traced. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W132",
-      "from": {
-        "component": "S0",
-        "pin": "LINE?"
-      },
-      "to": {
-        "component": "S0",
-        "pin": "LOAD?"
-      },
-      "kind": "internal",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W132",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Provisional line pole. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown",
-      "condition": "S0 closed"
-    },
-    {
-      "id": "W133",
-      "from": {
-        "component": "S0",
-        "pin": "N.LINE?"
-      },
-      "to": {
-        "component": "S0",
-        "pin": "N.LOAD?"
-      },
-      "kind": "internal",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "N",
-      "color": "#cbd5e1",
-      "gauge": "",
-      "label": "W133",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Provisional neutral pole. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown",
-      "condition": "S0 closed"
-    },
-    {
-      "id": "W134",
-      "from": {
-        "component": "S0",
-        "pin": "LOAD?"
-      },
-      "to": {
-        "component": "TBAC-R1",
-        "pin": "T1?"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W134",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate post-disconnect line distribution. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W135",
-      "from": {
-        "component": "S0",
-        "pin": "N.LOAD?"
-      },
-      "to": {
-        "component": "TBAC-R2",
-        "pin": "T1?"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "N",
-      "color": "#cbd5e1",
-      "gauge": "",
-      "label": "W135",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate post-disconnect neutral distribution. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W136",
-      "from": {
-        "component": "TBAC-R1",
-        "pin": "T1?"
-      },
-      "to": {
-        "component": "TBAC-R1",
-        "pin": "T2?"
-      },
-      "kind": "internal",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W136",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate terminal continuity. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W137",
-      "from": {
-        "component": "TBAC-R2",
-        "pin": "T1?"
-      },
-      "to": {
-        "component": "TBAC-R2",
-        "pin": "T2?"
-      },
-      "kind": "internal",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "N",
-      "color": "#cbd5e1",
-      "gauge": "",
-      "label": "W137",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate terminal continuity. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W138",
-      "from": {
-        "component": "TBAC-R1",
-        "pin": "T2?"
-      },
-      "to": {
-        "component": "QF1",
-        "pin": "IN1?"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W138",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. MOTION branch location; AC-rated replacement or suitability required. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W139",
-      "from": {
-        "component": "QF1",
-        "pin": "IN1?"
-      },
-      "to": {
-        "component": "QF1",
-        "pin": "OUT1?"
-      },
-      "kind": "internal",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W139",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate replacement breaker contact. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown",
-      "condition": "QF closed"
-    },
-    {
-      "id": "W140",
-      "from": {
-        "component": "QF1",
-        "pin": "OUT1?"
-      },
-      "to": {
-        "component": "K1",
-        "pin": "1L1"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W140",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Motion branch to candidate K1 pole. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W141",
-      "from": {
-        "component": "K1",
-        "pin": "1L1"
-      },
-      "to": {
-        "component": "K1",
-        "pin": "2T1"
-      },
-      "kind": "internal",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W141",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate motion contact. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown",
-      "condition": "K1 energized"
-    },
-    {
-      "id": "W142",
-      "from": {
-        "component": "K1",
-        "pin": "2T1"
-      },
-      "to": {
-        "component": "PSU-01",
-        "pin": "L"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W142",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate switched motion supply. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W143",
-      "from": {
-        "component": "TBAC-R1",
-        "pin": "T2?"
-      },
-      "to": {
-        "component": "QF2",
-        "pin": "IN?"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W143",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate control branch protection. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W144",
-      "from": {
-        "component": "QF2",
-        "pin": "IN?"
-      },
-      "to": {
-        "component": "QF2",
-        "pin": "OUT?"
-      },
-      "kind": "internal",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W144",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate control breaker contact. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown",
-      "condition": "QF closed"
-    },
-    {
-      "id": "W145",
-      "from": {
-        "component": "QF2",
-        "pin": "OUT?"
-      },
-      "to": {
-        "component": "PSU-02",
-        "pin": "L"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W145",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate unswitched control supply; filter assignment unresolved. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W146",
-      "from": {
-        "component": "TBAC-R1",
-        "pin": "T2?"
-      },
-      "to": {
-        "component": "QF3",
-        "pin": "IN?"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W146",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. SPINDLE branch location; C3 MUST NOT be used for reported 14 A load. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W147",
-      "from": {
-        "component": "QF3",
-        "pin": "IN?"
-      },
-      "to": {
-        "component": "QF3",
-        "pin": "OUT?"
-      },
-      "kind": "internal",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W147",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate replacement breaker contact. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown",
-      "condition": "QF closed"
-    },
-    {
-      "id": "W148",
-      "from": {
-        "component": "QF3",
-        "pin": "OUT?"
-      },
-      "to": {
-        "component": "K1",
-        "pin": "3L2"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W148",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Spindle branch to candidate separate K1 pole. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W149",
-      "from": {
-        "component": "K1",
-        "pin": "3L2"
-      },
-      "to": {
-        "component": "K1",
-        "pin": "4T2"
-      },
-      "kind": "internal",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W149",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate spindle contact. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown",
-      "condition": "K1 energized"
-    },
-    {
-      "id": "W150",
-      "from": {
-        "component": "K1",
-        "pin": "4T2"
-      },
-      "to": {
-        "component": "VFD1",
-        "pin": "AC1?"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W150",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate switched VFD line; verify manufacturer and stop design. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W151",
-      "from": {
-        "component": "TBAC-R2",
-        "pin": "T2?"
-      },
-      "to": {
-        "component": "PSU-01",
-        "pin": "N"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "N",
-      "color": "#cbd5e1",
-      "gauge": "",
-      "label": "W151",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate motion neutral. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W152",
-      "from": {
-        "component": "TBAC-R2",
-        "pin": "T2?"
-      },
-      "to": {
-        "component": "PSU-02",
-        "pin": "N"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "N",
-      "color": "#cbd5e1",
-      "gauge": "",
-      "label": "W152",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate control neutral. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W153",
-      "from": {
-        "component": "TBAC-R2",
-        "pin": "T2?"
-      },
-      "to": {
-        "component": "VFD1",
-        "pin": "AC2?"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "N",
-      "color": "#cbd5e1",
-      "gauge": "",
-      "label": "W153",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Candidate VFD neutral. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W154",
-      "from": {
-        "component": "TBAC-R1",
-        "pin": "T2?"
-      },
-      "to": {
-        "component": "METER1",
-        "pin": "SUPPLY?"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "L",
-      "color": "#f472b6",
-      "gauge": "",
-      "label": "W154",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Meter supply role only, confirm actual terminal. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W155",
-      "from": {
-        "component": "TBAC-R2",
-        "pin": "T2?"
-      },
-      "to": {
-        "component": "METER1",
-        "pin": "RETURN?"
-      },
-      "kind": "wire",
-      "domain": "AC",
-      "status": "planned",
-      "acCandidate": true,
-      "acRole": "N",
-      "color": "#cbd5e1",
-      "gauge": "",
-      "label": "W155",
-      "notes": "BLOCKED DESIGN CANDIDATE — NOT INSTALLATION WIRING. Meter return role only, confirm actual terminal. Actual terminals, protection, conductor sizing and ratings require qualified verification.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
     }
   ],
-  "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.",
+  "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.",
   "evidence": [
     {
       "id": "E01",
@@ -6639,13 +6045,8 @@
     },
     {
       "id": "D12",
-      "status": "planned",
-      "text": "AC architecture recorded separately from physical wire graph: independent control supply, K1-switched motion and VFD branches with suitable branch protection pending rating/terminal assignment. No guessed AC wires."
-    },
-    {
-      "id": "D12",
-      "status": "planned",
-      "text": "AC planning overlay adds candidate branch relationships using QF1 motion, QF2 control, QF3 spindle locations. All blocked for installation. QF1 AC rating unverified, QF3 C3 not suitable for reported VFD current. No measured wiring asserted; meter sense is non-galvanic metadata only."
+      "status": "recorded",
+      "text": "Owner corrected scope to as-built documentation. Withdraw hypothetical AC candidate links; observations are not electrical graph edges. Unknown destinations must remain untraced rather than invented."
     }
   ],
   "layoutRevision": 3,
@@ -6684,91 +6085,119 @@
   ],
   "controlRevision": 1,
   "powerArchitecture": {
-    "status": "candidate AC planning overlay; blocked for installation",
+    "status": "as-built evidence capture; incomplete point-to-point trace",
     "meter": {
-      "supply": "S0 downstream L/N; before K1",
-      "currentSensing": "incoming AC neutral downstream of S0 (owner report); sensor type and terminals unresolved",
-      "deenergizedWhen": "S0 open"
+      "supply": "owner reports downstream of S0; off when S0 opens",
+      "currentSensing": "owner reports incoming cabinet AC neutral",
+      "sensorType": "unidentified"
     },
     "branches": [
       {
-        "id": "AC-CONTROL",
-        "source": "S0 load-side distribution",
-        "protection": "AC-rated branch protection TBD",
         "load": "PSU-02",
-        "switching": "independent of K1"
+        "relationship": "owner reports control/latching supply",
+        "endpoints": "untraced"
       },
       {
-        "id": "AC-MOTION",
-        "source": "S0 load-side distribution",
-        "protection": "AC-rated branch protection TBD",
-        "switching": "K1 main contacts",
-        "load": "PSU-01"
+        "load": "PSU-01",
+        "relationship": "owner reports K1-controlled",
+        "endpoints": "untraced"
       },
       {
-        "id": "AC-SPINDLE",
-        "source": "S0 load-side distribution",
-        "protection": "AC-rated branch protection TBD",
-        "switching": "K1 main contacts (reported design intent; VFD manufacturer and stop design review required)",
-        "load": "VFD1"
+        "load": "VFD1",
+        "relationship": "owner reports K1-controlled",
+        "endpoints": "untraced"
       }
     ],
     "breakerInventory": [
       {
         "id": "Q0",
-        "assignment": "Candidate upstream line protection; actual order, poles, and rating unknown."
+        "assignment": "existing hardware; exact circuit endpoints untraced"
       },
       {
         "id": "QF1",
-        "assignment": "Candidate motion branch protection LOCATION ONLY. Existing 1000 VDC-marked breaker is not approved here for AC; verify AC suitability or replace with correctly rated device."
+        "assignment": "existing hardware; exact circuit endpoints untraced"
       },
       {
         "id": "QF2",
-        "assignment": "Candidate Mornsun control branch only; C3 rating/inrush and approval require verification."
+        "assignment": "existing hardware; exact circuit endpoints untraced"
       },
       {
         "id": "QF3",
-        "assignment": "Candidate spindle branch protection LOCATION ONLY. Existing C3 is unsuitable for the reported 14 A VFD input; replacement and sizing required."
+        "assignment": "existing hardware; exact circuit endpoints untraced"
       }
     ],
     "unresolved": [
-      "S0 pole map and mains entry",
-      "AC terminal block jumpers",
-      "breaker AC ratings and assignments",
-      "K1 main pole routing and ratings",
-      "meter supply terminals and current sensor type",
-      "coil voltage/polarity and auxiliary terminal numbers",
-      "second NC device in reference drawing",
-      "QF1 AC suitability or replacement; QF3 replacement for VFD branch; confirm QF2 rating and actual loads",
-      "Q0 input ordering, line/neutral disconnect pole mapping, TBAC distribution roles and K1 pole assignments are assumed, not traced"
-    ],
-    "candidateConnectionIds": [
-      "W131",
-      "W132",
-      "W133",
-      "W134",
-      "W135",
-      "W136",
-      "W137",
-      "W138",
-      "W139",
-      "W140",
-      "W141",
-      "W142",
-      "W143",
-      "W144",
-      "W145",
-      "W146",
-      "W147",
-      "W148",
-      "W149",
-      "W150",
-      "W151",
-      "W152",
-      "W153",
-      "W154",
-      "W155"
+      "Q0 and QF1–QF3 point-to-point conductor destinations",
+      "S0 actual pole and supply mapping",
+      "AC terminal block levels and bridges",
+      "K1 main contact pole wiring",
+      "meter supply terminals and current sensor",
+      "coil polarity and exact auxiliary terminal numbers; reference schematic illustrates topology, not verified pin mapping"
     ]
   },
-  "powerRevision": 1
+  "powerRevision": 2,
+  "asBuiltObservations": [
+    {
+      "id": "O-AC01",
+      "component": "QF1",
+      "state": "owner-reported installed",
+      "evidence": "E02 + owner",
+      "description": "Power Supply Breaker label; existing wiring reported, exact terminal-to-terminal paths not established."
+    },
+    {
+      "id": "O-AC02",
+      "component": "QF2",
+      "pin": "IN?",
+      "physicalSide": "top",
+      "conductorColor": "white",
+      "state": "photo-visible end",
+      "evidence": "E02",
+      "description": "White conductor enters upper terminal; remote end not visible. IN? is a drawing locator, not a verified line-side role."
+    },
+    {
+      "id": "O-AC03",
+      "component": "QF3",
+      "pin": "IN?",
+      "physicalSide": "top",
+      "conductorColor": "black",
+      "state": "photo-visible end",
+      "evidence": "E02",
+      "description": "Black conductor enters upper terminal; remote end not visible. IN? is a drawing locator, not a verified line-side role."
+    },
+    {
+      "id": "O-AC04",
+      "component": "K1-AUX",
+      "state": "photo-visible wiring",
+      "evidence": "E02 + owner",
+      "description": "Red conductors visible at top and bottom of snap-on F8-11; exact NO contact numbers and remote ends untraced."
+    },
+    {
+      "id": "O-AC05",
+      "component": "METER1",
+      "state": "owner-reported relationship",
+      "evidence": "E05/E08 + owner",
+      "description": "Meter loses power with S0 open; incoming AC neutral current sensing reported. Exact sensing hardware untraced."
+    },
+    {
+      "id": "O-AC06",
+      "component": "K1",
+      "state": "owner-reported relationship",
+      "evidence": "E02 + owner",
+      "description": "Controls larger PSU and VFD; exact main pole terminal destinations untraced."
+    },
+    {
+      "id": "O-AC07",
+      "component": "START",
+      "state": "reference topology",
+      "evidence": "Owner-supplied circuit and E05",
+      "description": "START NO and K1 auxiliary NO in parallel with NC STOP/E-stop chain; reference topology, exact installed terminals and polarity not established."
+    },
+    {
+      "id": "O-AC08",
+      "component": "Q0",
+      "state": "owner-reported installed",
+      "evidence": "E01 + owner",
+      "description": "Existing breaker; physical endpoints untraced."
+    }
+  ]
 }

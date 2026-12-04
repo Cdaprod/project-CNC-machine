@@ -23,3 +23,5 @@ V0.2.6: physical wire/bridge overview uses dedicated fuse lanes and shared obsta
 [Control / AC functional reference](control-ac-reference.svg) (not physical wire guide).
 
 V0.2.8: AC candidate links shown in proposed guides only; blocked for installation. See [AC branch plan](../AC-BRANCH-PLAN.md).
+
+V0.2.9: speculative AC overlay withdrawn; as-built observations and visible untraced breaker ends included.

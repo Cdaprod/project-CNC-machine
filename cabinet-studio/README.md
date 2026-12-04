@@ -115,3 +115,7 @@ The starter opens in Proposed layout / Wiring, with dashed proposed connections 
 ## V0.2.8 — AC planning overlay and control routing
 
 [AC branch planning and limitations](docs/AC-BRANCH-PLAN.md). Candidate QF paths are blocked for installation and excluded from continuity trace. All guides regenerated.
+
+## V0.2.9 — as-built evidence correction
+
+[Existing AC wiring evidence](docs/AC-BRANCH-PLAN.md). Speculative AC branch assignments withdrawn. Observed conductor ends and owner-reported relationships are documented separately from complete graph edges.

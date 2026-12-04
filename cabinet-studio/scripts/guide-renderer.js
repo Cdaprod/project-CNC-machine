@@ -24,7 +24,7 @@ function render(p,sid,view='planned'){
  const by=new Map(p.components.map(c=>[c.id,c]));
  const visible=c=>c&&c.status!=='removed'&&(view==='planned'||c.status!=='planned');
  const parts=p.components.filter(c=>visible(c)&&surfaceOf(c)===sid);
- const wires=p.connections.filter(w=>w.status!=='removed'&&(view==='planned'||w.status!=='planned')&&visible(by.get(w.from.component))&&visible(by.get(w.to.component))&&[w.from,w.to].some(e=>surfaceOf(by.get(e.component))===sid));
+ const wires=p.connections.filter(w=>!w.acCandidate&&w.status!=='removed'&&(view==='planned'||w.status!=='planned')&&visible(by.get(w.from.component))&&visible(by.get(w.to.component))&&[w.from,w.to].some(e=>surfaceOf(by.get(e.component))===sid));
  const W=1440,margin=48,body=[],font='Arial, Helvetica, sans-serif';
  const text=(x,y,v,size=18,fill='#172b42',anchor='start',weight='normal')=>body.push('<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+fill+'" text-anchor="'+anchor+'" font-weight="'+weight+'">'+esc(v)+'</text>');
  const rect=(x,y,w,h,fill,stroke='none',extra='')=>body.push('<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="4" fill="'+fill+'" stroke="'+stroke+'" '+extra+'/>');
@@ -36,7 +36,7 @@ function render(p,sid,view='planned'){
  text(margin,121,p.name+'  |  '+parts.length+' components  |  '+wires.length+' connection records',18,'#475569');
  rect(margin,139,W-2*margin,68,'#fff4db','#b45309');
  text(margin+16,164,'REFERENCE ONLY — not an electrical safety or energization approval.',19,'#92400e','start','bold');
- text(margin+16,189,'Geometry '+(bounds.verified?'marked measured':'provisional')+'; dashed = planned. AC candidates are BLOCKED for installation. Colors are not insulation.',17,'#92400e');
+ text(margin+16,189,'Geometry '+(bounds.verified?'marked measured':'provisional')+'; dashed = planned. Unknown observed ends are not graph links. Colors are not insulation.',17,'#92400e');
  const legend=[['24V motion','#b91c1c'],['Control / latch','#b45309'],['Return','#475569'],['Signals','#0369a1'],['Motor phases','#7c3aed'],['PE','#15803d'],['AC','#334155']];
  legend.forEach(([label,c],i)=>{const x=margin+i*191;line(x,232,x+24,232,c,5);text(x+31,238,label,16)});
  text(margin,270,'01 / Physical overview — locate equipment and terminal dots; use indexed schedules below for exact endpoints.',19,'#172b42','start','bold');
@@ -69,6 +69,7 @@ function render(p,sid,view='planned'){
   for(const t of c.pins||[]){body.push('<circle cx="'+X(o.x+t.x)+'" cy="'+Y(o.y+t.y)+'" r="3.3" fill="'+(t.verified?'#15803d':'#f59e0b')+'" stroke="#172b42" stroke-width=".7"><title>'+esc(c.id+':'+t.id)+'</title></circle>')}
  }
  for(const l of labels){rect(l.xx-l.ww/2,l.yy-13,l.ww,18,'#ffffff',l.c);text(l.xx,l.yy,l.marker,13,l.c,'middle','bold')}
+ for(const o of p.asBuiltObservations||[]){const c=by.get(o.component);if(!c||!parts.includes(c)||!o.pin)continue;const t=c.pins.find(t=>t.id===o.pin);if(!t)continue;const q=pos(p,c,view),x=X(q.x+t.x),y=Y(q.y+t.y),z=Y(q.y+t.y-5);line(x,y,x,z,'#94a3b8',5);line(x,y,x,z,o.conductorColor==='black'?'#111827':'#ffffff',2.5);body.push('<circle cx="'+x+'" cy="'+z+'" r="4" fill="#fff" stroke="#0369a1" stroke-width="2"><title>'+esc(o.id+' untraced remote end')+'</title></circle>');}
  let y=294+mapH+28;
  text(margin,y,'Physical wires and bridges shown; internal links listed below. Orange rings = unresolved paths.',17,'#475569');
  y+=43;text(margin,y,'02 / Connection schedule — exact endpoints and evidence status',24,'#10243b','start','bold');y+=27;
@@ -98,6 +99,7 @@ function render(p,sid,view='planned'){
    }
    y+=8;
  }
+ const observations=(p.asBuiltObservations||[]).filter(o=>{const c=by.get(o.component);return c&&surfaceOf(c)===sid;});if(observations.length){y+=34;text(margin,y,'04 / As-built observations — not complete electrical paths',24,'#10243b','start','bold');y+=24;for(const o of observations){const line1=o.id+' · '+o.component+' · '+o.state+' · '+o.evidence,ls=wrap(o.description,120),rh=44+ls.length*22;rect(margin,y,W-2*margin,rh,'#eff6ff','#bfdbfe');text(margin+12,y+22,line1,17,'#075985','start','bold');ls.forEach((l,i)=>text(margin+12,y+45+i*22,l,16));y+=rh+5}}
  y+=27;text(margin,y,'Generated from project JSON · '+view+' / '+sid+' · not a measured cable length or certified schematic.',17,'#475569');
  const H=y+35;
  return '<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" font-family="'+font+'"><title>'+esc(s.name+' '+view+' wiring guide')+'</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="'+W+'" height="'+H+'" fill="#ffffff"/>'+body.join('\n')+'</svg>\n';

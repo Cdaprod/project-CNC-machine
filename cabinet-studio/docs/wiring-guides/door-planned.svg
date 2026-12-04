@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3011" viewBox="0 0 1440 3011" font-family="Arial, Helvetica, sans-serif"><title>Door · inside planned wiring guide</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="1440" height="3011" fill="#ffffff"/><text x="48" y="51" font-size="19" fill="#075985" text-anchor="start" font-weight="bold">CABINET STUDIO / WIRING GUIDE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3117" viewBox="0 0 1440 3117" font-family="Arial, Helvetica, sans-serif"><title>Door · inside planned wiring guide</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="1440" height="3117" fill="#ffffff"/><text x="48" y="51" font-size="19" fill="#075985" text-anchor="start" font-weight="bold">CABINET STUDIO / WIRING GUIDE</text>
 <text x="48" y="92" font-size="32" fill="#10243b" text-anchor="start" font-weight="bold">Door · inside — Proposed layout</text>
-<text x="48" y="121" font-size="18" fill="#475569" text-anchor="start" font-weight="normal">CNC-6040 / Main enclosure  |  6 components  |  11 connection records</text>
+<text x="48" y="121" font-size="18" fill="#475569" text-anchor="start" font-weight="normal">CNC-6040 / Main enclosure  |  6 components  |  9 connection records</text>
 <rect x="48" y="139" width="1344" height="68" rx="4" fill="#fff4db" stroke="#b45309" />
 <text x="64" y="164" font-size="19" fill="#92400e" text-anchor="start" font-weight="bold">REFERENCE ONLY — not an electrical safety or energization approval.</text>
-<text x="64" y="189" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">Geometry provisional; dashed = planned. AC candidates are BLOCKED for installation. Colors are not insulation.</text>
+<text x="64" y="189" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">Geometry provisional; dashed = planned. Unknown observed ends are not graph links. Colors are not insulation.</text>
 <path d="M48 232 L72 232" stroke="#b91c1c" stroke-width="5" fill="none"/>
 <text x="79" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">24V motion</text>
 <path d="M239 232 L263 232" stroke="#b45309" stroke-width="5" fill="none"/>
@@ -55,8 +55,6 @@
 <g><title>W110 ESTOP:NC2 → K1:A1 | planned</title><path d="M596.25 546 L596.25 574.575" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M596.25 546 L596.25 574.575" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
 <g><title>W111 K1-AUX:NO?2 → START:STOP.NC1 | planned</title><path d="M724.5 483 L724.5 454.425" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M724.5 483 L724.5 454.425" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
 <g><title>W117 PE-DOOR:PE → PE-CAB:PE | wired</title><path d="M1143 1536 L1143 1482.6750000000002" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M1143 1536 L1143 1482.6750000000002" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="none" stroke-linejoin="round"/><path d="M1143 1536 L1143 1482.6750000000002" fill="none" stroke="#eab308" stroke-width=".85" stroke-dasharray="3 6"/></g>
-<g><title>W154 TBAC-R1:T2? → METER1:SUPPLY? | planned</title><path d="M958.5 690 L958.5 718.575" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M958.5 690 L958.5 718.575" fill="none" stroke="#be185d" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
-<g><title>W155 TBAC-R2:T2? → METER1:RETURN? | planned</title><path d="M987.75 690 L987.75 718.575" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M987.75 690 L987.75 718.575" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
 <text x="596.25" y="519.5" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">ESTOP</text>
 <circle cx="596.25" cy="483" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>ESTOP:NC1</title></circle>
 <circle cx="596.25" cy="546" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>ESTOP:NC2</title></circle>
@@ -169,81 +167,71 @@
 <text x="60" y="2288" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
 <text x="193" y="2288" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: green/yellow / observed</text>
 <text x="608" y="2288" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
-<rect x="48" y="2298" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
-<rect x="48" y="2298" width="5" height="58" rx="4" fill="#be185d" stroke="none" />
-<text x="60" y="2320" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W154</text>
-<text x="193" y="2320" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">TBAC-R1:T2? [Cabinet backplate]</text>
-<text x="608" y="2320" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">METER1:SUPPLY? [Door · inside]</text>
-<text x="1023" y="2320" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">BLOCKED AC CANDIDATE</text>
-<text x="60" y="2346" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
-<text x="193" y="2346" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
-<text x="608" y="2346" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
-<rect x="48" y="2356" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
-<rect x="48" y="2356" width="5" height="58" rx="4" fill="#475569" stroke="none" />
-<text x="60" y="2378" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W155</text>
-<text x="193" y="2378" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">TBAC-R2:T2? [Cabinet backplate]</text>
-<text x="608" y="2378" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">METER1:RETURN? [Door · inside]</text>
-<text x="1023" y="2378" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">BLOCKED AC CANDIDATE</text>
-<text x="60" y="2404" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
-<text x="193" y="2404" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
-<text x="608" y="2404" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
-<text x="48" y="2459" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">03 / Terminal locator — component ID, local terminal and attached markers</text>
-<rect x="48" y="2483" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
-<text x="58" y="2506" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">ESTOP · Emergency stop mushroom  |  installed  |  X 153 / Y 59 mm</text>
-<rect x="48" y="2519" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
-<text x="60" y="2539" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">ESTOP:NC1</text>
-<text x="458" y="2539" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17 / Y 0 mm</text>
-<text x="788" y="2539" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
-<text x="968" y="2539" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W107, W113</text>
-<rect x="48" y="2548" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
-<text x="60" y="2568" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">ESTOP:NC2</text>
-<text x="458" y="2568" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17 / Y 28 mm</text>
-<text x="788" y="2568" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
-<text x="968" y="2568" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W110, W113</text>
-<rect x="48" y="2585" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
-<text x="58" y="2608" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">START · Combined green START / red STOP station (single cutout)  |  installed  |  X 220 / Y 59 mm</text>
-<rect x="48" y="2621" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
-<text x="60" y="2641" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">START:NO1</text>
-<text x="458" y="2641" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17 / Y 0 mm</text>
-<text x="788" y="2641" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
-<text x="968" y="2641" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W106, W115</text>
-<rect x="48" y="2650" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
-<text x="60" y="2670" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">START:NO2</text>
-<text x="458" y="2670" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17 / Y 28 mm</text>
-<text x="788" y="2670" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
-<text x="968" y="2670" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W108, W115</text>
-<rect x="48" y="2679" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
-<text x="60" y="2699" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">START:STOP.NC1</text>
-<text x="458" y="2699" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 7 / Y 0 mm</text>
-<text x="788" y="2699" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
-<text x="968" y="2699" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W108, W111, W114</text>
-<rect x="48" y="2708" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
-<text x="60" y="2728" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">START:STOP.NC2</text>
-<text x="458" y="2728" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 7 / Y 28 mm</text>
-<text x="788" y="2728" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
-<text x="968" y="2728" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W107, W114</text>
-<rect x="48" y="2745" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
-<text x="58" y="2768" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">METER1 · AC volt/amp panel meter  |  installed  |  X 319 / Y 119 mm</text>
-<rect x="48" y="2781" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
-<text x="60" y="2801" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">METER1:SUPPLY?</text>
-<text x="458" y="2801" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 12 / Y 32 mm</text>
-<text x="788" y="2801" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
-<text x="968" y="2801" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W154</text>
-<rect x="48" y="2810" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
-<text x="60" y="2830" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">METER1:RETURN?</text>
-<text x="458" y="2830" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 25 / Y 32 mm</text>
-<text x="788" y="2830" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
-<text x="968" y="2830" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W155</text>
-<rect x="48" y="2839" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
-<text x="60" y="2859" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">METER1:SENSE?</text>
-<text x="458" y="2859" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 40 / Y 32 mm</text>
-<text x="788" y="2859" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
-<text x="968" y="2859" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
-<rect x="48" y="2876" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
-<text x="58" y="2899" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">PE-DOOR · Door bonding stud  |  installed  |  X 402 / Y 516 mm</text>
-<rect x="48" y="2912" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
-<text x="60" y="2932" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE-DOOR:PE</text>
-<text x="458" y="2932" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 11 mm</text>
-<text x="788" y="2932" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
-<text x="968" y="2932" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W117</text>
-<text x="48" y="2976" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Generated from project JSON · planned / door · not a measured cable length or certified schematic.</text></svg>
+<text x="48" y="2343" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">03 / Terminal locator — component ID, local terminal and attached markers</text>
+<rect x="48" y="2367" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="2390" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">ESTOP · Emergency stop mushroom  |  installed  |  X 153 / Y 59 mm</text>
+<rect x="48" y="2403" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2423" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">ESTOP:NC1</text>
+<text x="458" y="2423" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17 / Y 0 mm</text>
+<text x="788" y="2423" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2423" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W107, W113</text>
+<rect x="48" y="2432" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2452" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">ESTOP:NC2</text>
+<text x="458" y="2452" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17 / Y 28 mm</text>
+<text x="788" y="2452" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2452" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W110, W113</text>
+<rect x="48" y="2469" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="2492" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">START · Combined green START / red STOP station (single cutout)  |  installed  |  X 220 / Y 59 mm</text>
+<rect x="48" y="2505" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2525" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">START:NO1</text>
+<text x="458" y="2525" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17 / Y 0 mm</text>
+<text x="788" y="2525" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2525" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W106, W115</text>
+<rect x="48" y="2534" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2554" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">START:NO2</text>
+<text x="458" y="2554" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17 / Y 28 mm</text>
+<text x="788" y="2554" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2554" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W108, W115</text>
+<rect x="48" y="2563" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2583" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">START:STOP.NC1</text>
+<text x="458" y="2583" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 7 / Y 0 mm</text>
+<text x="788" y="2583" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2583" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W108, W111, W114</text>
+<rect x="48" y="2592" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2612" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">START:STOP.NC2</text>
+<text x="458" y="2612" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 7 / Y 28 mm</text>
+<text x="788" y="2612" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2612" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W107, W114</text>
+<rect x="48" y="2629" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="2652" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">METER1 · AC volt/amp panel meter  |  installed  |  X 319 / Y 119 mm</text>
+<rect x="48" y="2665" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2685" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">METER1:SUPPLY?</text>
+<text x="458" y="2685" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 12 / Y 32 mm</text>
+<text x="788" y="2685" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2685" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2694" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2714" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">METER1:RETURN?</text>
+<text x="458" y="2714" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 25 / Y 32 mm</text>
+<text x="788" y="2714" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2714" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2723" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2743" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">METER1:SENSE?</text>
+<text x="458" y="2743" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 40 / Y 32 mm</text>
+<text x="788" y="2743" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2743" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2760" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="2783" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">PE-DOOR · Door bonding stud  |  installed  |  X 402 / Y 516 mm</text>
+<rect x="48" y="2796" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2816" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE-DOOR:PE</text>
+<text x="458" y="2816" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 11 mm</text>
+<text x="788" y="2816" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2816" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W117</text>
+<text x="48" y="2867" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">04 / As-built observations — not complete electrical paths</text>
+<rect x="48" y="2891" width="1344" height="66" rx="4" fill="#eff6ff" stroke="#bfdbfe" />
+<text x="60" y="2913" font-size="17" fill="#075985" text-anchor="start" font-weight="bold">O-AC05 · METER1 · owner-reported relationship · E05/E08 + owner</text>
+<text x="60" y="2936" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Meter loses power with S0 open; incoming AC neutral current sensing reported. Exact sensing hardware untraced.</text>
+<rect x="48" y="2962" width="1344" height="88" rx="4" fill="#eff6ff" stroke="#bfdbfe" />
+<text x="60" y="2984" font-size="17" fill="#075985" text-anchor="start" font-weight="bold">O-AC07 · START · reference topology · Owner-supplied circuit and E05</text>
+<text x="60" y="3007" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">START NO and K1 auxiliary NO in parallel with NC STOP/E-stop chain; reference topology, exact installed terminals and</text>
+<text x="60" y="3029" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">polarity not established.</text>
+<text x="48" y="3082" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Generated from project JSON · planned / door · not a measured cable length or certified schematic.</text></svg>

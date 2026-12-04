@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2431" viewBox="0 0 1440 2431" font-family="Arial, Helvetica, sans-serif"><title>Door · inside recorded wiring guide</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="1440" height="2431" fill="#ffffff"/><text x="48" y="51" font-size="19" fill="#075985" text-anchor="start" font-weight="bold">CABINET STUDIO / WIRING GUIDE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2653" viewBox="0 0 1440 2653" font-family="Arial, Helvetica, sans-serif"><title>Door · inside recorded wiring guide</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="1440" height="2653" fill="#ffffff"/><text x="48" y="51" font-size="19" fill="#075985" text-anchor="start" font-weight="bold">CABINET STUDIO / WIRING GUIDE</text>
 <text x="48" y="92" font-size="32" fill="#10243b" text-anchor="start" font-weight="bold">Door · inside — As recorded</text>
 <text x="48" y="121" font-size="18" fill="#475569" text-anchor="start" font-weight="normal">CNC-6040 / Main enclosure  |  6 components  |  1 connection records</text>
 <rect x="48" y="139" width="1344" height="68" rx="4" fill="#fff4db" stroke="#b45309" />
 <text x="64" y="164" font-size="19" fill="#92400e" text-anchor="start" font-weight="bold">REFERENCE ONLY — not an electrical safety or energization approval.</text>
-<text x="64" y="189" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">Geometry provisional; dashed = planned. AC candidates are BLOCKED for installation. Colors are not insulation.</text>
+<text x="64" y="189" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">Geometry provisional; dashed = planned. Unknown observed ends are not graph links. Colors are not insulation.</text>
 <path d="M48 232 L72 232" stroke="#b91c1c" stroke-width="5" fill="none"/>
 <text x="79" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">24V motion</text>
 <path d="M239 232 L263 232" stroke="#b45309" stroke-width="5" fill="none"/>
@@ -145,4 +145,12 @@
 <text x="458" y="2352" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 11 mm</text>
 <text x="788" y="2352" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
 <text x="968" y="2352" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W117</text>
-<text x="48" y="2396" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Generated from project JSON · recorded / door · not a measured cable length or certified schematic.</text></svg>
+<text x="48" y="2403" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">04 / As-built observations — not complete electrical paths</text>
+<rect x="48" y="2427" width="1344" height="66" rx="4" fill="#eff6ff" stroke="#bfdbfe" />
+<text x="60" y="2449" font-size="17" fill="#075985" text-anchor="start" font-weight="bold">O-AC05 · METER1 · owner-reported relationship · E05/E08 + owner</text>
+<text x="60" y="2472" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Meter loses power with S0 open; incoming AC neutral current sensing reported. Exact sensing hardware untraced.</text>
+<rect x="48" y="2498" width="1344" height="88" rx="4" fill="#eff6ff" stroke="#bfdbfe" />
+<text x="60" y="2520" font-size="17" fill="#075985" text-anchor="start" font-weight="bold">O-AC07 · START · reference topology · Owner-supplied circuit and E05</text>
+<text x="60" y="2543" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">START NO and K1 auxiliary NO in parallel with NC STOP/E-stop chain; reference topology, exact installed terminals and</text>
+<text x="60" y="2565" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">polarity not established.</text>
+<text x="48" y="2618" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Generated from project JSON · recorded / door · not a measured cable length or certified schematic.</text></svg>
