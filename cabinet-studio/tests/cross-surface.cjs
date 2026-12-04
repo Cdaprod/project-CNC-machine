@@ -22,8 +22,8 @@ test('door and cabinet have independent page-local ports and the same global con
  assert.notEqual(p.components.find(c=>c.id===w.from.component).surface,p.components.find(c=>c.id===w.to.component).surface);
  assert.ok(a[w.id]?.cross);
  assert.ok(b[w.id]?.cross);
- assert.deepEqual(a[w.id].portal,[p.crossSurfacePorts.door.x,p.crossSurfacePorts.door.y]);
- assert.deepEqual(b[w.id].portal,[p.crossSurfacePorts.backplate.x,p.crossSurfacePorts.backplate.y]);
+ assert.deepEqual(a[w.id].portal,[p.harnessPorts.door.backplate.x,p.harnessPorts.door.backplate.y]);
+ assert.deepEqual(b[w.id].portal,[p.harnessPorts.backplate.door.x,p.harnessPorts.backplate.door.y]);
  for(const r of [a[w.id],b[w.id]])if(!r.unrouted){assert.ok(r.paths[0].length>=2);for(let i=1;i<r.paths[0].length;i++){const [x,y]=r.paths[0][i-1],[z,v]=r.paths[0][i];assert.ok(x===z||y===v,'orthogonal segment required')}}
 });
 test('a malformed cross-page manual route remains unresolved instead of drawing over hardware',()=>{
@@ -37,3 +37,6 @@ test('observed segment ends never appear as invented electrical endpoints',()=>{
  for(const w of p.connections)for(const e of [w.from,w.to])assert.ok(componentPins.has(e.component+'::'+e.pin));
  for(const o of p.asBuiltObservations){assert.ok(o.component||o.surface);if(o.drawnPath)for(const point of o.drawnPath){assert.equal(point.length,2);assert.ok(point.every(Number.isFinite))}}
 });
+
+test('destination groups are distinct and migration never changes netlist',()=>{const groups=R.harnessGroups(p,'backplate',p.connections);assert.deepEqual(Object.fromEntries(groups.map(g=>[g.remote,g.wires.length])),{'panel-a':19,'panel-b':4,door:4});assert.equal(new Set(groups.map(g=>[g.port.x,g.port.y].join(','))).size,3);const q=copy(p);delete q.harnessPorts;delete q.harnessRevision;const before=JSON.stringify(q.connections);R.migrateHarness(q,p);assert.equal(JSON.stringify(q.connections),before);assert.deepEqual(q.harnessPorts,p.harnessPorts);});
+test('every cross-page route uses its destination-specific local port',()=>{for(const s of p.surfaces){const routes=R.batch(p,s.id,'planned',true);for(const group of R.harnessGroups(p,s.id,p.connections)){for(const w of group.wires){const r=routes[w.id];assert.ok(r?.cross,w.id);assert.deepEqual(r.portal,[group.port.x,group.port.y],w.id);assert.equal(r.unrouted,false,w.id);}}}});

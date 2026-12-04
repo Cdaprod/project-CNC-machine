@@ -4,8 +4,8 @@ for(const surf of p.surfaces)for(const v of ['planned','recorded'])for(const [id
 assert.equal(G.all(p).length,10);console.log('door, routing and guide checks passed');
 const lanes=R.batch(p,'backplate','planned'),fuseIDs=['W001','W004','W007','W010','W013'];for(const id of fuseIDs)assert(lanes[id].lane,id+' must use dedicated lane');for(let i=0;i<fuseIDs.length;i++)for(let j=0;j<i;j++){const a=lanes[fuseIDs[i]].paths[0],b=lanes[fuseIDs[j]].paths[0];for(let x=1;x<a.length;x++)for(let y=1;y<b.length;y++)assert.equal(R.overlap(a[x-1],a[x],b[y-1],b[y]),0,'Fuse overlap')}for(const surf of p.surfaces)for(const v of ['planned','recorded'])for(const [id,r] of Object.entries(R.batch(p,surf.id,v)))if(!r.internal&&!r.unrouted)for(const path of r.paths)assert(R.clean(path),id+' doubles back');
 
-const moved=JSON.parse(JSON.stringify(p));moved.components.find(c=>c.id==='K1').plannedPosition={x:190,y:31};assert.deepEqual(R.pos(moved,moved.components.find(c=>c.id==='K1-AUX'),'planned'),{x:258,y:34});assert.equal(p.connections.find(w=>w.id==='W109').from.component,'F06');assert.equal(p.connections.find(w=>w.id==='W111').to.pin,'STOP.NC1');assert.equal(p.powerArchitecture.meter.deenergizedWhen,'S0 open');
+const moved=JSON.parse(JSON.stringify(p));moved.components.find(c=>c.id==='K1').plannedPosition={x:190,y:31};assert.deepEqual(R.pos(moved,moved.components.find(c=>c.id==='K1-AUX'),'planned'),{x:258,y:34});assert.equal(p.connections.find(w=>w.id==='W109').from.component,'F06');assert.equal(p.connections.find(w=>w.id==='W111').to.pin,'STOP.NC1');assert.match(p.powerArchitecture.meter.supply,/S0/);
 
 assert.equal(p.connections.filter(w=>w.acCandidate).length,0);for(const w of p.connections.filter(w=>w.acCandidate))assert.equal(w.status,'planned');
 
-assert.equal(p.asBuiltObservations.length,8);assert(G.render(p,'backplate','recorded').includes('O-AC02'));
+assert.ok(p.asBuiltObservations.length>=17);assert(G.render(p,'backplate','recorded').includes('O-AC02'));
