@@ -59,7 +59,7 @@ function render(p,sid,view='planned'){
  const routing=R.batch(p,sid,view,view==='planned');
  const labels=[],reserved=[];
  for(const c of parts){const o=pos(p,c,view);if(['rail','duct'].includes(c.kind))continue;const size=Math.min(17,Math.max(10,c.w*scale/Math.max(3,c.id.length)*1.5)),xx=X(o.x+c.w/2),yy=Y(o.y+c.h/2);reserved.push([xx-c.id.length*size*.3-4,yy-14,xx+c.id.length*size*.3+4,yy+7]);}
- for(const w of wires){const r=routing[w.id];if(!r)continue;if(r.unrouted){for(const q of r.paths){if(!q[0])continue;body.push('<circle cx="'+X(q[0][0])+'" cy="'+Y(q[0][1])+'" r="6" fill="none" stroke="#b45309" stroke-width="2"><title>'+esc(w.id+' unresolved route')+'</title></circle>')}if(!r.cross)continue;}const a=r.paths[0];if(a.length<2)continue;const c=color(w),d=a.map((q,i)=>(i?'L':'M')+X(q[0])+' '+Y(q[1])).join(' '),dash=w.condition||w.kind==='internal'?'2 5':w.status==='planned'?'8 5':'none';body.push('<g><title>'+esc(w.id+' '+key(w.from)+' → '+key(w.to)+' | '+w.status)+'</title><path d="'+d+'" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+(w.kind==='internal'?1.5:2.8)+'" stroke-dasharray="'+dash+'" stroke-linejoin="round"/>'+(w.domain==='PE'?'<path d="'+d+'" fill="none" stroke="#eab308" stroke-width="1.2" stroke-dasharray="3 6"/>':'')+'</g>');
+ for(const w of wires){if(w.kind==='internal')continue;const r=routing[w.id];if(!r)continue;if(r.unrouted){for(const q of r.paths){if(!q[0])continue;body.push('<circle cx="'+X(q[0][0])+'" cy="'+Y(q[0][1])+'" r="6" fill="none" stroke="#b45309" stroke-width="2"><title>'+esc(w.id+' unresolved route')+'</title></circle>')}if(!r.cross)continue;}const a=r.paths[0];if(a.length<2)continue;const c=color(w),d=a.map((q,i)=>(i?'L':'M')+X(q[0])+' '+Y(q[1])).join(' '),dash=w.condition||w.kind==='internal'?'2 5':w.status==='planned'?'8 5':'none';body.push('<g><title>'+esc(w.id+' '+key(w.from)+' → '+key(w.to)+' | '+w.status)+'</title><path d="'+d+'" fill="none" stroke="#ffffff" stroke-width="'+(r.lane?2.4:3.1)+'" stroke-opacity=".95"/><path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+(w.kind==='bridge'?2.2:r.lane?1.65:2.0)+'" stroke-dasharray="'+dash+'" stroke-linejoin="round"/>'+(w.domain==='PE'?'<path d="'+d+'" fill="none" stroke="#eab308" stroke-width=".85" stroke-dasharray="3 6"/>':'')+'</g>');
   if(w.kind==='internal')continue;
   const seg=a.slice(1).map((b,i)=>({a:a[i],b,len:Math.hypot(b[0]-a[i][0],b[1]-a[i][1])})).sort((a,b)=>b.len-a.len);
   const marker=w.label||w.id,ww=Math.max(38,marker.length*8+12);
@@ -70,7 +70,7 @@ function render(p,sid,view='planned'){
  }
  for(const l of labels){rect(l.xx-l.ww/2,l.yy-13,l.ww,18,'#ffffff',l.c);text(l.xx,l.yy,l.marker,13,l.c,'middle','bold')}
  let y=294+mapH+28;
- text(margin,y,'Wire markers shown where space permits. Orange rings = unresolved paths. All endpoints are listed below.',17,'#475569');
+ text(margin,y,'Physical wires and bridges shown; internal links listed below. Orange rings = unresolved paths.',17,'#475569');
  y+=43;text(margin,y,'02 / Connection schedule — exact endpoints and evidence status',24,'#10243b','start','bold');y+=27;
  const cols=[margin+12,margin+145,margin+560,margin+975];
  rect(margin,y,W-2*margin,34,'#17344b');['Marker / kind','From component:terminal','To component:terminal','State / condition'].forEach((v,i)=>text(cols[i],y+23,v,17,'#ffffff','start','bold'));y+=34;

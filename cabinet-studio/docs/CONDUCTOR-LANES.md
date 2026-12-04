@@ -1,0 +1,7 @@
+# V0.2.6 conductor lane regression fix
+
+The prior clearance-only router selected almost coincident edges and sometimes doubled back at terminal escapes. The five fuse-to-terminal wires W001/W004/W007/W010/W013 now have separately spaced, layout-relative orthogonal lane preferences, validated against obstacles before use. Driver supply/return pairs have duct and side-channel preferences where clearance allows. Generic routes penalize shared edges more strongly, avoid reversing at terminal escape, and reject self-overlapping paths. Cross-surface stubs extend only as far as free space permits. No connectivity, component positions or verification status changed.
+
+The default physical view omits internal graph edges (they remain in trace and schedules); bridges remain visible. Circuit filter isolates power, fuse bank, signals, PE and AC. Trace terminal isolates the reachable graph rather than overlaying the entire cabinet; clicking a wire clears the previous trace. Thin strokes and smaller cross-surface markers improve distinction. All ten static guides regenerated.
+
+Routes are proposed diagram geometry, not a measured wiring plan. Shared wire corridors may still be necessary, and crossing/spacing, EMI segregation, conductor size, duct fill and clearance remain unverified. Orange rings represent unresolved connections. Device footprints and pin coordinates are provisional. Browser/iOS visual testing remains outstanding.

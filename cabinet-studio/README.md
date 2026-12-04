@@ -103,3 +103,7 @@ The starter opens in Proposed layout / Wiring, with dashed proposed connections 
 ## V0.2.5
 
 [Door alignment, obstacle routing and compact export](docs/DOOR-ROUTING.md). All 10 static guides regenerated. Export → Copy surface positions for a small placement-only handoff.
+
+## V0.2.6 — conductor lane regression fix
+
+[Routing and trace changes](docs/CONDUCTOR-LANES.md). Dedicated fuse lanes, thinner wires, circuit isolation and physical/internal display layers. All guides regenerated.
