@@ -61,23 +61,21 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  for(const w of [...ws].sort((a,b)=>Number(!!a.acCandidate)-Number(!!b.acCandidate))){const a=ep(w.from),z=ep(w.to),cross=sf(by.get(w.from.component))!==sf(by.get(w.to.component)),local=sf(by.get(w.from.component))===sid?w.from:w.to;if(!a||!z){result[w.id]={paths:[],unrouted:true};continue}if(cross){
  const q=ep(local),goal=portal&&Number.isFinite(portal.x)&&Number.isFinite(portal.y)?[portal.x,portal.y]:null,manual=w.surfaceRoutes?.[sid]||[];
  if(!goal||!bound(goal)){result[w.id]={paths:[[q]],cross:true,unrouted:true,reason:'Cross-surface transition port is missing or outside surface bounds'};continue}
- let best=null;
- for(const u of ex(local)){if(manual.length){
-  const pts=[u,...manual,goal];
-  if(pts.slice(1).every((point,i)=>clear(pts[i],point))){
-   const path=clean([q,...pts]);
-   if(path){best={paths:[path],cost:path.reduce((sum,point,i)=>i?sum+Math.abs(point[0]-path[i-1][0])+Math.abs(point[1]-path[i-1][1]):0,0)};break}
+ let best=null;const laneIndex=Math.abs([...w.id].reduce((n,c)=>n+c.charCodeAt(0),0))%7;
+ const perimeter=[Math.max(2,Math.min(16,4+laneIndex*1.5)),Math.max(2,H-4-laneIndex*1.5)];
+ for(const u of ex(local)){
+  const options=manual.length?[[u,...manual,goal]]:[
+   [u,[goal[0],u[1]],goal],[u,[u[0],goal[1]],goal],
+   ...perimeter.map(y=>[u,[u[0],y],[goal[0],y],goal]),
+   [u,[W-2,u[1]],[W-2,goal[1]],goal],
+   [u,[2,u[1]],[2,goal[1]],[goal[0],goal[1]]]
+  ];
+  for(const points of options){if(!points.slice(1).every((point,i)=>clear(points[i],point)))continue;const path=clean([q,...points]);if(!path)continue;
+   const cost=path.slice(1).reduce((n,z,i)=>n+Math.abs(z[0]-path[i][0])+Math.abs(z[1]-path[i][1]),0);
+   if(!best||cost<best.cost)best={paths:[path],cost};
   }
- }else{
-  const route=search(u,goal,w.domain,q,goal);
-  if(!route)continue;
-  const path=clean([q,...route.points]);
-  if(!path)continue;
-  const cost=route.cost+Math.abs(q[0]-u[0])+Math.abs(q[1]-u[1]);
-  if(!best||cost<best.cost)best={paths:[path],cost,chain:route.chain};
- }}
- if(best){if(best.chain)for(let i=1;i<best.chain.length;i++){const k=ek(best.chain[i-1],best.chain[i]);if(!used.has(k))used.set(k,[]);used.get(k).push(w.domain)}
-  result[w.id]={paths:best.paths,cross:true,unrouted:false,portal:goal,routeAuthority:manual.length?'manual':'diagram-only auto'};continue}
+ }
+ if(best){result[w.id]={paths:best.paths,cross:true,unrouted:false,portal:goal,routeAuthority:manual.length?'manual':'diagram-only bounded corridor'};continue}
  result[w.id]={paths:[[q],[goal]],cross:true,unrouted:true,portal:goal,reason:manual.length?'Cross-surface waypoints obstructed or non-orthogonal':'No clear route to transition port'};continue
 }if(w.kind!=='wire'){result[w.id]={paths:[[a,z]],internal:true,unrouted:false};continue}
  if(preferred.has(w.id)){result[w.id]={paths:[preferred.get(w.id)],lane:true};continue}
