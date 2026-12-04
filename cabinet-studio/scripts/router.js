@@ -43,7 +43,7 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&w.id==='W109')){const a=ep(w.from),z=ep(w.to),fs=parts.filter(c=>/^F0[1-7]$/.test(c.id)),ts=parts.filter(c=>/^TB0[1-5]$/.test(c.id)),k=by.get('K1'),ko=pos(p,k,v),x=(Math.max(...fs.map(c=>pos(p,c,v).x+c.w))+Math.min(...ts.map(c=>pos(p,c,v).x)))/2;register(w,[[a[0],a[1]+8],[x,a[1]+8],[x,ko.y+k.h+9],[ko.x+k.w+1.4,ko.y+k.h+9],[ko.x+k.w+1.4,z[1]-8],[z[0],z[1]-8]]);}
  for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&w.id==='W112')){const a=ep(w.from),z=ep(w.to),k=by.get('K1'),ko=pos(p,k,v),x=ko.x-4,y=z[1]-10;register(w,[[x,a[1]],[x,y],[z[0],y]]);}
  }
- const xs=new Set([0,W,2,W-2]),ys=new Set([0,H,2,H-2]);for(const r of obs){for(const x of [r.x,r.r,r.x-2,r.r+2])if(x>=0&&x<=W)xs.add(x);for(const y of [r.y,r.b,r.y-2,r.b+2])if(y>=0&&y<=H)ys.add(y)}
+ const xs=new Set([0,W,2,W-2]),ys=new Set([0,H,2,H-2]);const portal=p.crossSurfacePorts?.[sid];if(portal&&Number.isFinite(portal.x)&&Number.isFinite(portal.y)){xs.add(portal.x);ys.add(portal.y);}for(const r of obs){for(const x of [r.x,r.r,r.x-2,r.r+2])if(x>=0&&x<=W)xs.add(x);for(const y of [r.y,r.b,r.y-2,r.b+2])if(y>=0&&y<=H)ys.add(y)}
  for(const path of preferred.values())for(const q of path){xs.add(q[0]);ys.add(q[1]);}
  for(const d of ducts){ys.add((d.y+d.b)/2);xs.add(d.x);xs.add(d.r)}
  for(const w of ws.filter(w=>w.kind==='wire'))for(const e of [w.from,w.to])if(sf(by.get(e.component))===sid)for(const q of ex(e)){xs.add(q[0]);ys.add(q[1])}
@@ -58,7 +58,28 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  while(heap.length){const [s,f]=pop(),n=Math.floor(s/3),dir=s%3;if(f>dist[s]+h(n)+1e-7)continue;if(n===B){end=s;break}const opts=[];if(edges[n]&1)opts.push([n+1,1]);if(edges[n]&2)opts.push([n+nx,2]);if(n%nx&&edges[n-1]&1)opts.push([n-1,1]);if(n>=nx&&edges[n-nx]&2)opts.push([n-nx,2]);for(const [m,d] of opts){const a=point(n),b=point(m);if(n===A&&((b[0]-a[0])*(start[0]-source[0])+(b[1]-a[1])*(start[1]-source[1])<0)||m===B&&((b[0]-a[0])*(target[0]-goal[0])+(b[1]-a[1])*(target[1]-goal[1])<0))continue;const len=Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1]),mid=[(a[0]+b[0])/2,(a[1]+b[1])/2],duct=ducts.some(r=>inside(mid,r)),u=used.get(ek(n,m))||[],cost=len*(duct?.7:1)+len*(obs.some(r=>{const dx=Math.max(r.x-mid[0],0,mid[0]-r.r),dy=Math.max(r.y-mid[1],0,mid[1]-r.b);return dx+dy<1.8})?.32:0)+len*u.reduce((a,x)=>a+(x===domain?4:9),0)+reserve.reduce((s,q)=>s+overlap(a,b,q[0],q[1])*12,0)+(dir&&dir!==d?12:0),z=m*3+d,g=dist[s]+cost;if(g+1e-7<dist[z]){dist[z]=g;prev[z]=s;push(z,g+h(m))}}}
  if(end<0)return null;const chain=[];for(let s=end;s>=0;s=prev[s])chain.push(Math.floor(s/3));chain.reverse();return {chain,cost:dist[end],points:chain.map(point)}}
  const result={};
- for(const w of [...ws].sort((a,b)=>Number(!!a.acCandidate)-Number(!!b.acCandidate))){const a=ep(w.from),z=ep(w.to),cross=sf(by.get(w.from.component))!==sf(by.get(w.to.component)),local=sf(by.get(w.from.component))===sid?w.from:w.to;if(!a||!z){result[w.id]={paths:[],unrouted:true};continue}if(cross){const q=ep(local),e=ex(local)[0];let z=e;if(e){const dx=Math.sign(e[0]-q[0]),dy=Math.sign(e[1]-q[1]);for(const n of [12,9,6,3]){const k=[e[0]+dx*n,e[1]+dy*n];if(clear(e,k)){z=k;break}}}result[w.id]={paths:[z?[q,z]:[q]],cross:true,unrouted:!z};continue}if(w.kind!=='wire'){result[w.id]={paths:[[a,z]],internal:true,unrouted:false};continue}
+ for(const w of [...ws].sort((a,b)=>Number(!!a.acCandidate)-Number(!!b.acCandidate))){const a=ep(w.from),z=ep(w.to),cross=sf(by.get(w.from.component))!==sf(by.get(w.to.component)),local=sf(by.get(w.from.component))===sid?w.from:w.to;if(!a||!z){result[w.id]={paths:[],unrouted:true};continue}if(cross){
+ const q=ep(local),goal=portal&&Number.isFinite(portal.x)&&Number.isFinite(portal.y)?[portal.x,portal.y]:null,manual=w.surfaceRoutes?.[sid]||[];
+ if(!goal||!bound(goal)){result[w.id]={paths:[[q]],cross:true,unrouted:true,reason:'Cross-surface transition port is missing or outside surface bounds'};continue}
+ let best=null;
+ for(const u of ex(local)){if(manual.length){
+  const pts=[u,...manual,goal];
+  if(pts.slice(1).every((point,i)=>clear(pts[i],point))){
+   const path=clean([q,...pts]);
+   if(path){best={paths:[path],cost:path.reduce((sum,point,i)=>i?sum+Math.abs(point[0]-path[i-1][0])+Math.abs(point[1]-path[i-1][1]):0,0)};break}
+  }
+ }else{
+  const route=search(u,goal,w.domain,q,goal);
+  if(!route)continue;
+  const path=clean([q,...route.points]);
+  if(!path)continue;
+  const cost=route.cost+Math.abs(q[0]-u[0])+Math.abs(q[1]-u[1]);
+  if(!best||cost<best.cost)best={paths:[path],cost,chain:route.chain};
+ }}
+ if(best){if(best.chain)for(let i=1;i<best.chain.length;i++){const k=ek(best.chain[i-1],best.chain[i]);if(!used.has(k))used.set(k,[]);used.get(k).push(w.domain)}
+  result[w.id]={paths:best.paths,cross:true,unrouted:false,portal:goal,routeAuthority:manual.length?'manual':'diagram-only auto'};continue}
+ result[w.id]={paths:[[q],[goal]],cross:true,unrouted:true,portal:goal,reason:manual.length?'Cross-surface waypoints obstructed or non-orthogonal':'No clear route to transition port'};continue
+}if(w.kind!=='wire'){result[w.id]={paths:[[a,z]],internal:true,unrouted:false};continue}
  if(preferred.has(w.id)){result[w.id]={paths:[preferred.get(w.id)],lane:true};continue}
  const aa=ex(w.from),bb=ex(w.to);if(w.route?.length){let best=null;for(const u of aa)for(const v of bb){const q=[u,...w.route,v];if(q.slice(1).every((x,i)=>clear(q[i],x)))best=clean([a,...q,z])}result[w.id]=best?{paths:[best]}:{paths:[[a],[z]],unrouted:true,reason:'Manual waypoints obstructed or non-orthogonal'};continue}
  let best=null;for(const u of aa)for(const v of bb){const r=search(u,v,w.domain,a,z);if(!r)continue;const cost=r.cost+Math.abs(a[0]-u[0])+Math.abs(a[1]-u[1])+Math.abs(z[0]-v[0])+Math.abs(z[1]-v[1]);if(!best||cost<best.cost)best={...r,cost}}
