@@ -36,7 +36,7 @@ function render(p,sid,view='planned'){
  text(margin,121,p.name+'  |  '+parts.length+' components  |  '+wires.length+' connection records',18,'#475569');
  rect(margin,139,W-2*margin,68,'#fff4db','#b45309');
  text(margin+16,164,'REFERENCE ONLY — not an electrical safety or energization approval.',19,'#92400e','start','bold');
- text(margin+16,189,'Geometry '+(bounds.verified?'marked measured':'provisional')+'; dashed = planned. Unknown observed ends are not graph links. Colors are not insulation.',17,'#92400e');
+ text(margin+16,189,'Geometry '+(bounds.verified?'marked measured':'provisional')+'; dashed = planned. Open blue rings = partial observed wires with unknown ends. Function colors ≠ insulation.',17,'#92400e');
  const legend=[['24V motion','#b91c1c'],['Control / latch','#b45309'],['Return','#475569'],['Signals','#0369a1'],['Motor phases','#7c3aed'],['PE','#15803d'],['AC','#334155']];
  legend.forEach(([label,c],i)=>{const x=margin+i*191;line(x,232,x+24,232,c,5);text(x+31,238,label,16)});
  text(margin,270,'01 / Physical overview — locate equipment and terminal dots; use indexed schedules below for exact endpoints.',19,'#172b42','start','bold');
@@ -69,7 +69,23 @@ function render(p,sid,view='planned'){
   for(const t of c.pins||[]){body.push('<circle cx="'+X(o.x+t.x)+'" cy="'+Y(o.y+t.y)+'" r="3.3" fill="'+(t.verified?'#15803d':'#f59e0b')+'" stroke="#172b42" stroke-width=".7"><title>'+esc(c.id+':'+t.id)+'</title></circle>')}
  }
  for(const l of labels){rect(l.xx-l.ww/2,l.yy-13,l.ww,18,'#ffffff',l.c);text(l.xx,l.yy,l.marker,13,l.c,'middle','bold')}
- for(const o of p.asBuiltObservations||[]){const c=by.get(o.component);if(!c||!parts.includes(c)||!o.pin)continue;const t=c.pins.find(t=>t.id===o.pin);if(!t)continue;const q=pos(p,c,view),x=X(q.x+t.x),y=Y(q.y+t.y),z=Y(q.y+t.y-5);line(x,y,x,z,'#94a3b8',5);line(x,y,x,z,o.conductorColor==='black'?'#111827':'#ffffff',2.5);body.push('<circle cx="'+x+'" cy="'+z+'" r="4" fill="#fff" stroke="#0369a1" stroke-width="2"><title>'+esc(o.id+' untraced remote end')+'</title></circle>');}
+ for(const o of p.asBuiltObservations||[]){
+ const c=by.get(o.component),os=o.surface||(c?surfaceOf(c):'backplate');if(os!==sid||(c&&!parts.includes(c)))continue;
+ let a=null;if(c&&o.pin){const t=c.pins.find(t=>t.id===o.pin);if(t){const q=pos(p,c,view);a=[q.x+t.x,q.y+t.y]}}
+ if(!a&&c&&o.localAnchor){const q=pos(p,c,view);a=[q.x+o.localAnchor[0],q.y+o.localAnchor[1]]}
+ if(!a&&Array.isArray(o.start))a=o.start;
+ if(!a){if(c){const q=pos(p,c,view);text(X(q.x+c.w/2),Y(q.y)-11,o.id+' · UNTRACED',11,'#b45309','middle','bold')}continue}
+ const pts=[a,...(o.drawnPath||[])],drawn=pts.length===1?[a,[a[0],a[1]-5]]:pts;
+ const d=drawn.map((q,i)=>(i?'L':'M')+X(q[0])+' '+Y(q[1])).join(' ');
+ const physical={red:'#dc2626',black:'#111827',white:'#fafafa',green:'#16a34a','green/yellow':'#16a34a',blue:'#2563eb',unknown:'#64748b'}[o.conductorColor]||'#64748b';
+ body.push('<path d="'+d+'" fill="none" stroke="#94a3b8" stroke-width="6"/><path d="'+d+'" fill="none" stroke="'+physical+'" stroke-width="3"/>');
+ const z=drawn[drawn.length-1],xx=X(z[0]),yy=Y(z[1]);body.push('<circle cx="'+xx+'" cy="'+yy+'" r="5.2" fill="#fff" stroke="#0369a1" stroke-width="2"><title>'+esc(o.id+' observed physical end, remote endpoint unknown')+'</title></circle>');
+ text(xx+6,yy-9,o.id+' · OPEN',12,'#075985','start','bold');
+ }
+ const port=p.crossSurfacePorts?.[sid];if(port&&Number.isFinite(port.x)&&Number.isFinite(port.y)){
+ const xx=X(port.x),yy=Y(port.y);body.push('<circle cx="'+xx+'" cy="'+yy+'" r="8" fill="#dbeafe" stroke="#0369a1" stroke-width="2" stroke-dasharray="3 3"><title>'+esc('Page transition · '+(port.label||'unmeasured'))+'</title></circle>');
+ text(Math.min(W-margin-15,xx-10),yy-12,'↔ PAGE / HARNESS PORT',13,'#075985','end','bold');
+ }
  let y=294+mapH+28;
  text(margin,y,'Physical wires and bridges shown; internal links listed below. Orange rings = unresolved paths.',17,'#475569');
  y+=43;text(margin,y,'02 / Connection schedule — exact endpoints and evidence status',24,'#10243b','start','bold');y+=27;

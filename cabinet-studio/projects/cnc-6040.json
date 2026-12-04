@@ -6152,7 +6152,17 @@
       "conductorColor": "white",
       "state": "photo-visible end",
       "evidence": "E02",
-      "description": "White conductor enters upper terminal; remote end not visible. IN? is a drawing locator, not a verified line-side role."
+      "description": "White conductor enters upper terminal; remote end not visible. IN? is a drawing locator, not a verified line-side role.",
+      "drawnPath": [
+        [
+          366,
+          15
+        ],
+        [
+          372,
+          12
+        ]
+      ]
     },
     {
       "id": "O-AC03",
@@ -6162,14 +6172,24 @@
       "conductorColor": "black",
       "state": "photo-visible end",
       "evidence": "E02",
-      "description": "Black conductor enters upper terminal; remote end not visible. IN? is a drawing locator, not a verified line-side role."
+      "description": "Black conductor enters upper terminal; remote end not visible. IN? is a drawing locator, not a verified line-side role.",
+      "drawnPath": [
+        [
+          390,
+          13
+        ],
+        [
+          392,
+          9
+        ]
+      ]
     },
     {
       "id": "O-AC04",
       "component": "K1-AUX",
       "state": "photo-visible wiring",
       "evidence": "E02 + owner",
-      "description": "Red conductors visible at top and bottom of snap-on F8-11; exact NO contact numbers and remote ends untraced."
+      "description": "Red conductors visible at top and bottom of snap-on F8-11; exact NO contact numbers and remote ends untraced. Two independent red visible segments are represented as annotations O-AC09/10; exact contact mapping remains unknown."
     },
     {
       "id": "O-AC05",
@@ -6198,6 +6218,332 @@
       "state": "owner-reported installed",
       "evidence": "E01 + owner",
       "description": "Existing breaker; physical endpoints untraced."
+    },
+    {
+      "id": "O-AC09",
+      "component": "K1-AUX",
+      "localAnchor": [
+        8,
+        0
+      ],
+      "drawnPath": [
+        [
+          255,
+          20
+        ],
+        [
+          255,
+          14
+        ]
+      ],
+      "conductorColor": "red",
+      "state": "photo-visible partial conductor",
+      "evidence": "E02 + 2026-12-04 photograph",
+      "description": "Red wire visible leaving upper F8-11 contact area. Anchor is an illustrative face location, not verified NO/NC terminal assignment."
+    },
+    {
+      "id": "O-AC10",
+      "component": "K1-AUX",
+      "localAnchor": [
+        8,
+        85
+      ],
+      "drawnPath": [
+        [
+          255,
+          123
+        ],
+        [
+          256,
+          130
+        ]
+      ],
+      "conductorColor": "red",
+      "state": "photo-visible partial conductor",
+      "evidence": "E02 + 2026-12-04 photograph",
+      "description": "Red wire visible leaving lower F8-11 contact area. Remote termination unknown; no contact role inferred."
+    },
+    {
+      "id": "O-AC11",
+      "component": "QF2",
+      "pin": "OUT?",
+      "drawnPath": [
+        [
+          366,
+          130
+        ],
+        [
+          369,
+          134
+        ]
+      ],
+      "conductorColor": "red",
+      "state": "photo-visible partial conductor",
+      "evidence": "2026-12-04 photograph",
+      "description": "Red conductor visible below QF2. OUT? is only a drawing locator; remote endpoint and line/load role unverified."
+    },
+    {
+      "id": "O-AC12",
+      "component": "QF3",
+      "pin": "OUT?",
+      "drawnPath": [
+        [
+          390,
+          130
+        ],
+        [
+          399,
+          135
+        ]
+      ],
+      "conductorColor": "black",
+      "state": "photo-visible partial conductor",
+      "evidence": "2026-12-04 photograph",
+      "description": "Dark lower lead emerging from QF3 area; physical endpoint, conductor color and electrical role require tracing."
+    },
+    {
+      "id": "O-DOOR01",
+      "component": "ESTOP",
+      "localAnchor": [
+        17,
+        0
+      ],
+      "drawnPath": [
+        [
+          170,
+          44
+        ],
+        [
+          183,
+          38
+        ]
+      ],
+      "conductorColor": "red",
+      "state": "photo-visible local harness",
+      "evidence": "2026-12-04 door photograph",
+      "description": "Red conductor near door-mounted emergency-stop contact block. Anchor and path are schematic approximations, not a verified NC terminal designation."
+    },
+    {
+      "id": "O-DOOR02",
+      "component": "START",
+      "localAnchor": [
+        7,
+        0
+      ],
+      "drawnPath": [
+        [
+          227,
+          43
+        ],
+        [
+          247,
+          31
+        ]
+      ],
+      "conductorColor": "red",
+      "state": "photo-visible local harness",
+      "evidence": "2026-12-04 door photograph",
+      "description": "Red conductor near the NO/NC START station, looping above door hardware. Exact contact designation and remote termination unknown."
+    },
+    {
+      "id": "O-DOOR03",
+      "component": "START",
+      "localAnchor": [
+        24,
+        28
+      ],
+      "drawnPath": [
+        [
+          261,
+          110
+        ],
+        [
+          289,
+          127
+        ]
+      ],
+      "conductorColor": "black",
+      "state": "photo-visible local harness",
+      "evidence": "2026-12-04 door photograph",
+      "description": "Dark control conductor routed from door control area into harness; paths illustrative, terminal assignment unverified."
+    },
+    {
+      "id": "O-DOOR04",
+      "component": "METER1",
+      "localAnchor": [
+        52,
+        13
+      ],
+      "drawnPath": [
+        [
+          389,
+          132
+        ],
+        [
+          419,
+          139
+        ]
+      ],
+      "conductorColor": "black",
+      "state": "photo-visible local harness",
+      "evidence": "2026-12-04 door photograph",
+      "description": "Dark meter-side cable visible toward hinge wiring. This annotation does not assert power, sensing, or neutral connectivity."
+    },
+    {
+      "id": "O-DOOR05",
+      "surface": "door",
+      "start": [
+        418,
+        175
+      ],
+      "drawnPath": [
+        [
+          439,
+          175
+        ],
+        [
+          442,
+          195
+        ]
+      ],
+      "conductorColor": "unknown",
+      "state": "photo-visible harness crossing",
+      "evidence": "2026-12-04 door photograph",
+      "description": "Cabinet-to-door hinge harness visibly contains multiple conductors. Individual ends, colors, count and cable length remain unresolved. This is a nonconductive spatial annotation."
     }
-  ]
+  ],
+  "crossSurfacePorts": {
+    "backplate": {
+      "x": 444,
+      "y": 16,
+      "label": "Cabinet → door / outgoing harness",
+      "verified": false
+    },
+    "door": {
+      "x": 444,
+      "y": 96,
+      "label": "Door hinge → cabinet harness",
+      "verified": false
+    },
+    "panel-a": {
+      "x": 354,
+      "y": 16,
+      "label": "Connector plate entry",
+      "verified": false
+    },
+    "panel-b": {
+      "x": 244,
+      "y": 16,
+      "label": "Auxiliary panel entry",
+      "verified": false
+    },
+    "machine": {
+      "x": 474,
+      "y": 16,
+      "label": "Field cable entry",
+      "verified": false
+    }
+  },
+  "asBuiltWalkthrough": [
+    {
+      "id": "P01",
+      "title": "Incoming mains and protective earth",
+      "surface": "backplate",
+      "focus": "S0",
+      "state": "unresolved",
+      "detail": "Begin at the physical cable entry and protective-earth termination. Identify each existing conductor separately; no assumed L/N/PE terminal assignment or energized testing.",
+      "notes": ""
+    },
+    {
+      "id": "P02",
+      "title": "S0 rotary disconnect: actual poles",
+      "surface": "backplate",
+      "focus": "S0",
+      "state": "unresolved",
+      "detail": "Record photographed incoming and load-side terminals. Meter de-energizes when S0 is open per owner observation; pole mapping is not yet established.",
+      "notes": ""
+    },
+    {
+      "id": "P03",
+      "title": "Existing Q0 breaker and terminal bank",
+      "surface": "backplate",
+      "focus": "Q0",
+      "state": "unresolved",
+      "detail": "Trace both ends of existing incoming breaker wires and TBAC-L terminals. Their electrical ordering relative to S0 is unknown.",
+      "notes": ""
+    },
+    {
+      "id": "P04",
+      "title": "AC distribution terminal bank",
+      "surface": "backplate",
+      "focus": "TBAC-R1",
+      "state": "unresolved",
+      "detail": "Identify each TBAC-R conductor and real physical jumper. Nearby copper or red bridge appearance is not sufficient proof of electrical continuity.",
+      "notes": ""
+    },
+    {
+      "id": "P05",
+      "title": "QF1 power-supply breaker",
+      "surface": "backplate",
+      "focus": "QF1",
+      "state": "unresolved",
+      "detail": "The installed two-pole device is labelled Power Supply Breaker. Record individual wires and plate ratings before associating it with an AC load.",
+      "notes": ""
+    },
+    {
+      "id": "P06",
+      "title": "QF2 and QF3 existing conductors",
+      "surface": "backplate",
+      "focus": "QF2",
+      "state": "partially observed",
+      "detail": "White conductor visible above QF2 and black conductor above QF3; lower red/dark wires observed. Remote ends and breaker assignments remain unknown.",
+      "notes": ""
+    },
+    {
+      "id": "P07",
+      "title": "K1 main contacts and F8-11",
+      "surface": "backplate",
+      "focus": "K1",
+      "state": "partially observed",
+      "detail": "Contactor CJX2-1810 has attached F8-11. Inspect main 1L1/3L2/5L3 and 2T1/4T2/6T3 separately from auxiliary NO/NC and coil terminals.",
+      "notes": ""
+    },
+    {
+      "id": "P08",
+      "title": "PSU-02 control/latching supply",
+      "surface": "backplate",
+      "focus": "PSU-02",
+      "state": "unresolved",
+      "detail": "Mornsun small control supply is reported to provide latch/control power. Establish exact AC supply and coil circuit without joining separate 0 V nets.",
+      "notes": ""
+    },
+    {
+      "id": "P09",
+      "title": "PSU-01 and VFD1 mains branches",
+      "surface": "backplate",
+      "focus": "PSU-01",
+      "state": "unresolved",
+      "detail": "Owner reports K1 controls PSU-01 and VFD1. Record installed power conductors and branch protection independently; do not infer topology from adjacency.",
+      "notes": ""
+    },
+    {
+      "id": "P10",
+      "title": "Cabinet-to-door hinge harness",
+      "surface": "door",
+      "focus": "START",
+      "state": "partially observed",
+      "detail": "Use cross-surface Wire mode: select cabinet terminal, switch to Door · inside, select matching terminal; both endpoints must be established before recording as installed.",
+      "notes": ""
+    },
+    {
+      "id": "P11",
+      "title": "Door controls, meter and PE bond",
+      "surface": "door",
+      "focus": "METER1",
+      "state": "partially observed",
+      "detail": "Identify E-stop NC, START NO/STOP NC, meter supply/sensing and independent door PE bond. Device photos show local conductors, not full circuit connectivity.",
+      "notes": ""
+    }
+  ],
+  "wiringModelRevision": 1
 }
