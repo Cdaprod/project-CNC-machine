@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1699" viewBox="0 0 1440 1699" font-family="Arial, Helvetica, sans-serif"><title>Spindle / auxiliary panel recorded wiring guide</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="1440" height="1699" fill="#ffffff"/><text x="48" y="51" font-size="19" fill="#075985" text-anchor="start" font-weight="bold">CABINET STUDIO / WIRING GUIDE</text>
+<text x="48" y="92" font-size="32" fill="#10243b" text-anchor="start" font-weight="bold">Spindle / auxiliary panel — As recorded</text>
+<text x="48" y="121" font-size="18" fill="#475569" text-anchor="start" font-weight="normal">CNC-6040 / Main enclosure  |  3 components  |  0 connection records</text>
+<rect x="48" y="139" width="1344" height="68" rx="4" fill="#fff4db" stroke="#b45309" />
+<text x="64" y="164" font-size="19" fill="#92400e" text-anchor="start" font-weight="bold">REFERENCE ONLY — not an electrical safety or energization approval.</text>
+<text x="64" y="189" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">Geometry provisional; dashed = planned; dotted = conditional/internal. Function colors are not insulation colors.</text>
+<path d="M48 232 L72 232" stroke="#b91c1c" stroke-width="5" fill="none"/>
+<text x="79" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">24V motion</text>
+<path d="M239 232 L263 232" stroke="#b45309" stroke-width="5" fill="none"/>
+<text x="270" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Control / latch</text>
+<path d="M430 232 L454 232" stroke="#475569" stroke-width="5" fill="none"/>
+<text x="461" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Return</text>
+<path d="M621 232 L645 232" stroke="#0369a1" stroke-width="5" fill="none"/>
+<text x="652" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Signals</text>
+<path d="M812 232 L836 232" stroke="#7c3aed" stroke-width="5" fill="none"/>
+<text x="843" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Motor phases</text>
+<path d="M1003 232 L1027 232" stroke="#15803d" stroke-width="5" fill="none"/>
+<text x="1034" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">PE</text>
+<path d="M1194 232 L1218 232" stroke="#334155" stroke-width="5" fill="none"/>
+<text x="1225" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">AC</text>
+<text x="48" y="270" font-size="19" fill="#172b42" text-anchor="start" font-weight="bold">01 / Physical overview — locate equipment and terminal dots; use indexed schedules below for exact endpoints.</text>
+<rect x="48" y="294" width="1344" height="784.0000000000001" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="159.9999999999999" y="406" width="1120" height="560" rx="4" fill="#e7edf3" stroke="#64748b" />
+<text x="159.9999999999999" y="397" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">0</text>
+<text x="383.9999999999999" y="397" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">50</text>
+<text x="608" y="397" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">100</text>
+<text x="832" y="397" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">150</text>
+<text x="1056" y="397" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">200</text>
+<text x="1280" y="397" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">250</text>
+<text x="152.9999999999999" y="410" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">0</text>
+<text x="152.9999999999999" y="634" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">50</text>
+<text x="152.9999999999999" y="858" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">100</text>
+<rect x="451.19999999999993" y="621.04" width="112.00000000000001" height="112.00000000000001" rx="4" fill="#bac6d1" stroke="#64748b" />
+<rect x="227.19999999999987" y="518" width="112.00000000000001" height="112.00000000000001" rx="4" fill="#bac6d1" stroke="#64748b" />
+<rect x="1100.8" y="786.8" width="98.56" height="98.56" rx="4" fill="#d4dce4" stroke="#64748b" />
+<text x="507.19999999999993" y="682.04" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">J-SPINDLE</text>
+<circle cx="473.5999999999999" cy="621.04" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-SPINDLE:1</title></circle>
+<circle cx="495.99999999999994" cy="621.04" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-SPINDLE:2</title></circle>
+<circle cx="518.3999999999999" cy="621.04" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-SPINDLE:3</title></circle>
+<circle cx="540.8" cy="621.04" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-SPINDLE:4</title></circle>
+<text x="283.19999999999993" y="579" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">PE-IN</text>
+<circle cx="280.9599999999999" cy="518" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE-IN:PE</title></circle>
+<text x="1150.08" y="841.08" font-size="14.783999999999999" fill="#172b42" text-anchor="middle" font-weight="bold">PE-PLATE-B</text>
+<circle cx="1150.08" cy="836.08" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE-PLATE-B:PE</title></circle>
+<text x="48" y="1106" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Overview wire markers shown where space permits. All included connections and terminal IDs are listed below.</text>
+<text x="48" y="1149" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">02 / Connection schedule — exact endpoints and evidence status</text>
+<rect x="48" y="1176" width="1344" height="34" rx="4" fill="#17344b" stroke="none" />
+<text x="60" y="1199" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">Marker / kind</text>
+<text x="193" y="1199" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">From component:terminal</text>
+<text x="608" y="1199" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">To component:terminal</text>
+<text x="1023" y="1199" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">State / condition</text>
+<text x="60" y="1235" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">No non-proposed connection records on this surface. This is not evidence of an unwired cabinet.</text>
+<text x="48" y="1307" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">03 / Terminal locator — component ID, local terminal and attached markers</text>
+<rect x="48" y="1331" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="1354" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">J-SPINDLE · Spindle connector  |  installed  |  X 65 / Y 48 mm</text>
+<rect x="48" y="1367" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1387" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-SPINDLE:1</text>
+<text x="458" y="1387" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 5 / Y 0 mm</text>
+<text x="788" y="1387" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1387" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1396" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="1416" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-SPINDLE:2</text>
+<text x="458" y="1416" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 10 / Y 0 mm</text>
+<text x="788" y="1416" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1416" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1425" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1445" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-SPINDLE:3</text>
+<text x="458" y="1445" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 15 / Y 0 mm</text>
+<text x="788" y="1445" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1445" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1454" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="1474" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-SPINDLE:4</text>
+<text x="458" y="1474" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 20 / Y 0 mm</text>
+<text x="788" y="1474" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1474" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1491" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="1514" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">PE-IN · Incoming protective earth  |  unknown  |  X 15 / Y 25 mm</text>
+<rect x="48" y="1527" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1547" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE-IN:PE</text>
+<text x="458" y="1547" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 12 / Y 0 mm</text>
+<text x="788" y="1547" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1547" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1564" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="1587" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">PE-PLATE-B · Connector plate B bond  |  unknown  |  X 210 / Y 85 mm</text>
+<rect x="48" y="1600" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1620" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE-PLATE-B:PE</text>
+<text x="458" y="1620" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 11 mm</text>
+<text x="788" y="1620" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1620" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<text x="48" y="1664" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Generated from project JSON · recorded / panel-b · not a measured cable length or certified schematic.</text></svg>

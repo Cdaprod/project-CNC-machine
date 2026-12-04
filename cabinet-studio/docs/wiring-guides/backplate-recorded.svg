@@ -1,0 +1,1190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="8276" viewBox="0 0 1440 8276" font-family="Arial, Helvetica, sans-serif"><title>Cabinet backplate recorded wiring guide</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="1440" height="8276" fill="#ffffff"/><text x="48" y="51" font-size="19" fill="#075985" text-anchor="start" font-weight="bold">CABINET STUDIO / WIRING GUIDE</text>
+<text x="48" y="92" font-size="32" fill="#10243b" text-anchor="start" font-weight="bold">Cabinet backplate — As recorded</text>
+<text x="48" y="121" font-size="18" fill="#475569" text-anchor="start" font-weight="normal">CNC-6040 / Main enclosure  |  40 components  |  1 connection records</text>
+<rect x="48" y="139" width="1344" height="68" rx="4" fill="#fff4db" stroke="#b45309" />
+<text x="64" y="164" font-size="19" fill="#92400e" text-anchor="start" font-weight="bold">REFERENCE ONLY — not an electrical safety or energization approval.</text>
+<text x="64" y="189" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">Geometry provisional; dashed = planned; dotted = conditional/internal. Function colors are not insulation colors.</text>
+<path d="M48 232 L72 232" stroke="#b91c1c" stroke-width="5" fill="none"/>
+<text x="79" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">24V motion</text>
+<path d="M239 232 L263 232" stroke="#b45309" stroke-width="5" fill="none"/>
+<text x="270" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Control / latch</text>
+<path d="M430 232 L454 232" stroke="#475569" stroke-width="5" fill="none"/>
+<text x="461" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Return</text>
+<path d="M621 232 L645 232" stroke="#0369a1" stroke-width="5" fill="none"/>
+<text x="652" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Signals</text>
+<path d="M812 232 L836 232" stroke="#7c3aed" stroke-width="5" fill="none"/>
+<text x="843" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Motor phases</text>
+<path d="M1003 232 L1027 232" stroke="#15803d" stroke-width="5" fill="none"/>
+<text x="1034" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">PE</text>
+<path d="M1194 232 L1218 232" stroke="#334155" stroke-width="5" fill="none"/>
+<text x="1225" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">AC</text>
+<text x="48" y="270" font-size="19" fill="#172b42" text-anchor="start" font-weight="bold">01 / Physical overview — locate equipment and terminal dots; use indexed schedules below for exact endpoints.</text>
+<rect x="48" y="294" width="1344" height="1350" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="213.75" y="350.25" width="1012.5" height="1237.5" rx="4" fill="#e7edf3" stroke="#64748b" />
+<text x="213.75" y="341.25" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">0</text>
+<text x="326.25" y="341.25" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">50</text>
+<text x="438.75" y="341.25" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">100</text>
+<text x="551.25" y="341.25" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">150</text>
+<text x="663.75" y="341.25" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">200</text>
+<text x="776.25" y="341.25" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">250</text>
+<text x="888.75" y="341.25" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">300</text>
+<text x="1001.25" y="341.25" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">350</text>
+<text x="1113.75" y="341.25" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">400</text>
+<text x="1226.25" y="341.25" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">450</text>
+<text x="206.75" y="354.25" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">0</text>
+<text x="206.75" y="466.75" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">50</text>
+<text x="206.75" y="579.25" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">100</text>
+<text x="206.75" y="691.75" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">150</text>
+<text x="206.75" y="804.25" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">200</text>
+<text x="206.75" y="916.75" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">250</text>
+<text x="206.75" y="1029.25" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">300</text>
+<text x="206.75" y="1141.75" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">350</text>
+<text x="206.75" y="1254.25" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">400</text>
+<text x="206.75" y="1366.75" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">450</text>
+<text x="206.75" y="1479.25" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">500</text>
+<text x="206.75" y="1591.75" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">550</text>
+<rect x="254.25" y="534.75" width="922.5" height="78.75" rx="4" fill="#b7c4d0" stroke="#64748b" />
+<rect x="254.25" y="834" width="585" height="78.75" rx="4" fill="#b7c4d0" stroke="#64748b" />
+<rect x="254.25" y="1216.5" width="922.5" height="78.75" rx="4" fill="#b7c4d0" stroke="#64748b" />
+<rect x="254.25" y="1068" width="922.5" height="90" rx="4" fill="#a6b6c4" stroke="#64748b" />
+<rect x="274.5" y="413.25" width="148.5" height="166.5" rx="4" fill="#f1d5a0" stroke="#64748b" />
+<rect x="454.5" y="415.5" width="87.75" height="193.5" rx="4" fill="#f8fafc" stroke="#64748b" />
+<rect x="553.5" y="460.5" width="20.25" height="146.25" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="576" y="460.5" width="20.25" height="146.25" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="616.5" y="411" width="146.25" height="204.75" rx="4" fill="#475569" stroke="#64748b" />
+<rect x="769.5" y="417.75" width="38.25" height="191.25" rx="4" fill="#dbe5ef" stroke="#64748b" />
+<rect x="837" y="460.5" width="20.25" height="146.25" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="859.5" y="460.5" width="20.25" height="146.25" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="882" y="460.5" width="20.25" height="146.25" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="909" y="411" width="96.75" height="204.75" rx="4" fill="#f8fafc" stroke="#64748b" />
+<rect x="1012.5" y="411" width="49.5" height="204.75" rx="4" fill="#f8fafc" stroke="#64748b" />
+<rect x="1066.5" y="411" width="49.5" height="204.75" rx="4" fill="#f8fafc" stroke="#64748b" />
+<rect x="270" y="764.25" width="18" height="157.5" rx="4" fill="#35465b" stroke="#64748b" />
+<rect x="290.25" y="764.25" width="18" height="157.5" rx="4" fill="#35465b" stroke="#64748b" />
+<rect x="310.5" y="764.25" width="18" height="157.5" rx="4" fill="#35465b" stroke="#64748b" />
+<rect x="330.75" y="764.25" width="13.5" height="157.5" rx="4" fill="#35465b" stroke="#64748b" />
+<rect x="346.5" y="764.25" width="13.5" height="157.5" rx="4" fill="#35465b" stroke="#64748b" />
+<rect x="362.25" y="764.25" width="13.5" height="157.5" rx="4" fill="#35465b" stroke="#64748b" />
+<rect x="378" y="764.25" width="13.5" height="157.5" rx="4" fill="#35465b" stroke="#64748b" />
+<rect x="407.25" y="764.25" width="15.75" height="157.5" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="425.25" y="764.25" width="15.75" height="157.5" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="443.25" y="764.25" width="15.75" height="157.5" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="461.25" y="764.25" width="15.75" height="157.5" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="479.25" y="764.25" width="15.75" height="157.5" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="501.75" y="683.25" width="96.75" height="339.75" rx="4" fill="#dbe5ef" stroke="#64748b" />
+<rect x="609.75" y="672" width="243" height="357.75" rx="4" fill="#dbe5ef" stroke="#64748b" />
+<rect x="897.75" y="672" width="270" height="369" rx="4" fill="#35465b" stroke="#64748b" />
+<rect x="267.75" y="960" width="132.75" height="85.5" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="265.5" y="1198.5" width="94.5" height="288" rx="4" fill="#35465b" stroke="#64748b" />
+<rect x="371.25" y="1198.5" width="94.5" height="288" rx="4" fill="#35465b" stroke="#64748b" />
+<rect x="477" y="1198.5" width="94.5" height="288" rx="4" fill="#35465b" stroke="#64748b" />
+<rect x="600.75" y="1196.25" width="200.25" height="261" rx="4" fill="#2d6550" stroke="#64748b" />
+<rect x="648" y="1259.25" width="58.5" height="85.5" rx="4" fill="#466a80" stroke="#64748b" />
+<rect x="1021.5" y="1423.5" width="153" height="146.25" rx="4" fill="#475569" stroke="#64748b" />
+<rect x="229.5" y="1509" width="45" height="45" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="220.5" y="460.5" width="45" height="139.5" rx="4" fill="#d4dce4" stroke="#64748b" />
+<g><title>W117 PE-DOOR:PE → PE-CAB:PE | wired</title><path d="M252 1531.5 L252 1491" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M252 1531.5 L252 1491" fill="none" stroke="#15803d" stroke-width="2.8" stroke-dasharray="none" stroke-linejoin="round"/><path d="M252 1531.5 L252 1491" fill="none" stroke="#eab308" stroke-width="1.2" stroke-dasharray="3 6"/></g>
+<text x="348.75" y="501.5" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">S0</text>
+<circle cx="348.75" cy="413.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>S0:LINE?</title></circle>
+<circle cx="348.75" cy="579.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>S0:LOAD?</title></circle>
+<text x="498.375" y="517.25" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">Q0</text>
+<circle cx="498.375" cy="415.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>Q0:LINE?</title></circle>
+<circle cx="498.375" cy="609" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>Q0:LOAD?</title></circle>
+<text transform="translate(563.625 533.625) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#172b42" stroke="#e7edf3" stroke-width="2" paint-order="stroke">TBAC-L1</text>
+<circle cx="563.625" cy="460.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TBAC-L1:L1?</title></circle>
+<circle cx="563.625" cy="606.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TBAC-L1:L2?</title></circle>
+<text transform="translate(586.125 533.625) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#172b42" stroke="#e7edf3" stroke-width="2" paint-order="stroke">TBAC-L2</text>
+<circle cx="586.125" cy="460.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TBAC-L2:L1?</title></circle>
+<circle cx="586.125" cy="606.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TBAC-L2:L2?</title></circle>
+<text x="689.625" y="518.375" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">K1</text>
+<circle cx="645.75" cy="411" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:1L1</title></circle>
+<circle cx="675" cy="411" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:3L2</title></circle>
+<circle cx="704.25" cy="411" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:5L3</title></circle>
+<circle cx="733.5" cy="411" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:13NO</title></circle>
+<circle cx="645.75" cy="615.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:2T1</title></circle>
+<circle cx="675" cy="615.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:4T2</title></circle>
+<circle cx="704.25" cy="615.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:6T3</title></circle>
+<circle cx="733.5" cy="615.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:14NO</title></circle>
+<circle cx="616.5" cy="479.2425" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:A1</title></circle>
+<circle cx="616.5" cy="547.5074999999999" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:A2</title></circle>
+<text x="788.625" y="518.375" font-size="10" fill="#172b42" text-anchor="middle" font-weight="bold">K1-AUX</text>
+<circle cx="782.2574999999999" cy="417.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1-AUX:NO?1</title></circle>
+<circle cx="794.9925" cy="417.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1-AUX:NC?1</title></circle>
+<circle cx="782.2574999999999" cy="609" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1-AUX:NO?2</title></circle>
+<circle cx="794.9925" cy="609" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1-AUX:NC?2</title></circle>
+<text transform="translate(847.125 533.625) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#172b42" stroke="#e7edf3" stroke-width="2" paint-order="stroke">TBAC-R1</text>
+<circle cx="847.125" cy="460.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TBAC-R1:T1?</title></circle>
+<circle cx="847.125" cy="606.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TBAC-R1:T2?</title></circle>
+<text transform="translate(869.625 533.625) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#172b42" stroke="#e7edf3" stroke-width="2" paint-order="stroke">TBAC-R2</text>
+<circle cx="869.625" cy="460.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TBAC-R2:T1?</title></circle>
+<circle cx="869.625" cy="606.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TBAC-R2:T2?</title></circle>
+<text transform="translate(892.125 533.625) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#172b42" stroke="#e7edf3" stroke-width="2" paint-order="stroke">TBAC-R3</text>
+<circle cx="892.125" cy="460.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TBAC-R3:T1?</title></circle>
+<circle cx="892.125" cy="606.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TBAC-R3:T2?</title></circle>
+<text x="957.375" y="518.375" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">QF1</text>
+<circle cx="941.2425" cy="411" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>QF1:IN1?</title></circle>
+<circle cx="973.5075" cy="411" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>QF1:IN2?</title></circle>
+<circle cx="941.2425" cy="615.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>QF1:OUT1?</title></circle>
+<circle cx="973.5075" cy="615.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>QF1:OUT2?</title></circle>
+<text x="1037.25" y="518.375" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">QF2</text>
+<circle cx="1037.25" cy="411" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>QF2:IN?</title></circle>
+<circle cx="1037.25" cy="615.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>QF2:OUT?</title></circle>
+<text x="1091.25" y="518.375" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">QF3</text>
+<circle cx="1091.25" cy="411" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>QF3:IN?</title></circle>
+<circle cx="1091.25" cy="615.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>QF3:OUT?</title></circle>
+<text transform="translate(279 843) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff" stroke="#26384c" stroke-width="2" paint-order="stroke">F01</text>
+<circle cx="279" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F01:IN</title></circle>
+<circle cx="279" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F01:OUT</title></circle>
+<text transform="translate(299.25 843) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff" stroke="#26384c" stroke-width="2" paint-order="stroke">F02</text>
+<circle cx="299.25" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F02:IN</title></circle>
+<circle cx="299.25" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F02:OUT</title></circle>
+<text transform="translate(319.5 843) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff" stroke="#26384c" stroke-width="2" paint-order="stroke">F03</text>
+<circle cx="319.5" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F03:IN</title></circle>
+<circle cx="319.5" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F03:OUT</title></circle>
+<text transform="translate(337.5 843) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff" stroke="#26384c" stroke-width="2" paint-order="stroke">F04</text>
+<circle cx="337.5" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F04:IN</title></circle>
+<circle cx="337.5" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F04:OUT</title></circle>
+<text transform="translate(353.25 843) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff" stroke="#26384c" stroke-width="2" paint-order="stroke">F05</text>
+<circle cx="353.25" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F05:IN</title></circle>
+<circle cx="353.25" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F05:OUT</title></circle>
+<text transform="translate(369 843) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff" stroke="#26384c" stroke-width="2" paint-order="stroke">F06</text>
+<circle cx="369" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F06:IN</title></circle>
+<circle cx="369" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F06:OUT</title></circle>
+<text transform="translate(384.75 843) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff" stroke="#26384c" stroke-width="2" paint-order="stroke">F07</text>
+<circle cx="384.75" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F07:IN</title></circle>
+<circle cx="384.75" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>F07:OUT</title></circle>
+<text transform="translate(415.125 843) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#172b42" stroke="#e7edf3" stroke-width="2" paint-order="stroke">TB01</text>
+<circle cx="412.4925" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB01:U.in</title></circle>
+<circle cx="417.7575" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB01:L.in</title></circle>
+<circle cx="412.4925" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB01:U.out</title></circle>
+<circle cx="417.7575" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB01:L.out</title></circle>
+<text transform="translate(433.125 843) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#172b42" stroke="#e7edf3" stroke-width="2" paint-order="stroke">TB02</text>
+<circle cx="430.4925" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB02:U.in</title></circle>
+<circle cx="435.7575" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB02:L.in</title></circle>
+<circle cx="430.4925" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB02:U.out</title></circle>
+<circle cx="435.7575" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB02:L.out</title></circle>
+<text transform="translate(451.125 843) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#172b42" stroke="#e7edf3" stroke-width="2" paint-order="stroke">TB03</text>
+<circle cx="448.4925" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB03:U.in</title></circle>
+<circle cx="453.7575" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB03:L.in</title></circle>
+<circle cx="448.4925" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB03:U.out</title></circle>
+<circle cx="453.7575" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB03:L.out</title></circle>
+<text transform="translate(469.125 843) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#172b42" stroke="#e7edf3" stroke-width="2" paint-order="stroke">TB04</text>
+<circle cx="466.4925" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB04:U.in</title></circle>
+<circle cx="471.7575" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB04:L.in</title></circle>
+<circle cx="466.4925" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB04:U.out</title></circle>
+<circle cx="471.7575" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB04:L.out</title></circle>
+<text transform="translate(487.125 843) rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="#172b42" stroke="#e7edf3" stroke-width="2" paint-order="stroke">TB05</text>
+<circle cx="484.4925" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB05:U.in</title></circle>
+<circle cx="489.7575" cy="764.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB05:L.in</title></circle>
+<circle cx="484.4925" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB05:U.out</title></circle>
+<circle cx="489.7575" cy="921.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>TB05:L.out</title></circle>
+<text x="550.125" y="858.125" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">PSU-02</text>
+<circle cx="521.0999999999999" cy="683.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-02:+V1</title></circle>
+<circle cx="540.45" cy="683.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-02:+V2</title></circle>
+<circle cx="559.8" cy="683.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-02:-V1</title></circle>
+<circle cx="579.1500000000001" cy="683.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-02:-V2</title></circle>
+<circle cx="525.9375" cy="1023" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-02:PE</title></circle>
+<circle cx="550.125" cy="1023" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-02:N</title></circle>
+<circle cx="574.3125" cy="1023" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-02:L</title></circle>
+<text x="731.25" y="855.875" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">PSU-01</text>
+<circle cx="658.3499999999999" cy="672" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-01:+V1</title></circle>
+<circle cx="706.95" cy="672" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-01:+V2</title></circle>
+<circle cx="755.5500000000001" cy="672" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-01:-V1</title></circle>
+<circle cx="804.15" cy="672" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-01:-V2</title></circle>
+<circle cx="670.5" cy="1029.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-01:PE</title></circle>
+<circle cx="731.25" cy="1029.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-01:N</title></circle>
+<circle cx="792" cy="1029.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PSU-01:L</title></circle>
+<text x="1032.75" y="861.5" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">VFD1</text>
+<circle cx="924.75" cy="1041" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>VFD1:AC1?</title></circle>
+<circle cx="951.75" cy="1041" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>VFD1:AC2?</title></circle>
+<circle cx="978.75" cy="1041" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>VFD1:PE?</title></circle>
+<circle cx="1005.75" cy="1041" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>VFD1:U</title></circle>
+<circle cx="1032.75" cy="1041" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>VFD1:V</title></circle>
+<circle cx="1059.75" cy="1041" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>VFD1:W</title></circle>
+<circle cx="1086.75" cy="1041" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>VFD1:FWD?</title></circle>
+<circle cx="1113.75" cy="1041" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>VFD1:GND?</title></circle>
+<circle cx="1140.75" cy="1041" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>VFD1:AVI?</title></circle>
+<text x="334.125" y="1007.75" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">FL1</text>
+<circle cx="334.125" cy="1045.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>FL1:PE?</title></circle>
+<circle cx="267.75" cy="988.5075" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>FL1:IN-L?</title></circle>
+<circle cx="267.75" cy="1016.9925" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>FL1:IN-N?</title></circle>
+<circle cx="400.5" cy="988.5075" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>FL1:OUT-L?</title></circle>
+<circle cx="400.5" cy="1016.9925" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>FL1:OUT-N?</title></circle>
+<text x="312.75" y="1347.5" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">DRV-X</text>
+<circle cx="279" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-X:PUL+</title></circle>
+<circle cx="292.5" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-X:PUL-</title></circle>
+<circle cx="306" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-X:DIR+</title></circle>
+<circle cx="319.5" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-X:DIR-</title></circle>
+<circle cx="333" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-X:ENA+</title></circle>
+<circle cx="346.5" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-X:ENA-</title></circle>
+<circle cx="279" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-X:V+</title></circle>
+<circle cx="292.5" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-X:V-</title></circle>
+<circle cx="306" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-X:A+</title></circle>
+<circle cx="319.5" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-X:A-</title></circle>
+<circle cx="333" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-X:B+</title></circle>
+<circle cx="346.5" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-X:B-</title></circle>
+<text x="418.5" y="1347.5" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">DRV-Y</text>
+<circle cx="384.75" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Y:PUL+</title></circle>
+<circle cx="398.25" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Y:PUL-</title></circle>
+<circle cx="411.75" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Y:DIR+</title></circle>
+<circle cx="425.25" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Y:DIR-</title></circle>
+<circle cx="438.75" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Y:ENA+</title></circle>
+<circle cx="452.25" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Y:ENA-</title></circle>
+<circle cx="384.75" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Y:V+</title></circle>
+<circle cx="398.25" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Y:V-</title></circle>
+<circle cx="411.75" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Y:A+</title></circle>
+<circle cx="425.25" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Y:A-</title></circle>
+<circle cx="438.75" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Y:B+</title></circle>
+<circle cx="452.25" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Y:B-</title></circle>
+<text x="524.25" y="1347.5" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">DRV-Z</text>
+<circle cx="490.5" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Z:PUL+</title></circle>
+<circle cx="504" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Z:PUL-</title></circle>
+<circle cx="517.5" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Z:DIR+</title></circle>
+<circle cx="531" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Z:DIR-</title></circle>
+<circle cx="544.5" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Z:ENA+</title></circle>
+<circle cx="558" cy="1198.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Z:ENA-</title></circle>
+<circle cx="490.5" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Z:V+</title></circle>
+<circle cx="504" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Z:V-</title></circle>
+<circle cx="517.5" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Z:A+</title></circle>
+<circle cx="531" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Z:A-</title></circle>
+<circle cx="544.5" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Z:B+</title></circle>
+<circle cx="558" cy="1486.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>DRV-Z:B-</title></circle>
+<text x="700.875" y="1331.75" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">CTRL1</text>
+<circle cx="667.5075" cy="1196.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:USB</title></circle>
+<circle cx="734.2425" cy="1196.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:UART</title></circle>
+<circle cx="667.5075" cy="1457.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:VIN</title></circle>
+<circle cx="734.2425" cy="1457.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:GND</title></circle>
+<circle cx="600.75" cy="1239.7424999999998" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:Xlim</title></circle>
+<circle cx="600.75" cy="1283.2575000000002" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:Ylim</title></circle>
+<circle cx="600.75" cy="1326.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:Zlim</title></circle>
+<circle cx="600.75" cy="1370.2424999999998" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:Probe</title></circle>
+<circle cx="600.75" cy="1413.7575" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:SIG-GND</title></circle>
+<circle cx="801" cy="1228.875" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:X.STEP</title></circle>
+<circle cx="801" cy="1261.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:X.DIR</title></circle>
+<circle cx="801" cy="1294.125" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:Y.STEP</title></circle>
+<circle cx="801" cy="1326.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:Y.DIR</title></circle>
+<circle cx="801" cy="1359.375" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:Z.STEP</title></circle>
+<circle cx="801" cy="1392" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:Z.DIR</title></circle>
+<circle cx="801" cy="1424.625" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>CTRL1:EN</title></circle>
+<text x="677.25" y="1307" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">MCU1</text>
+<circle cx="659.7" cy="1259.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>MCU1:5V?</title></circle>
+<circle cx="671.4000000000001" cy="1259.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>MCU1:GND</title></circle>
+<circle cx="683.0999999999999" cy="1259.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>MCU1:RX</title></circle>
+<circle cx="694.8" cy="1259.25" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>MCU1:TX</title></circle>
+<text x="1098" y="1501.625" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">FAN1</text>
+<circle cx="1072.5075000000002" cy="1423.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>FAN1:+?</title></circle>
+<circle cx="1123.4924999999998" cy="1423.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>FAN1:-?</title></circle>
+<text x="252" y="1536.5" font-size="11.25" fill="#172b42" text-anchor="middle" font-weight="bold">PE-CAB</text>
+<circle cx="252" cy="1531.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE-CAB:PE</title></circle>
+<text x="243" y="535.25" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">PE1</text>
+<circle cx="231.75" cy="460.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE1:IN</title></circle>
+<circle cx="243" cy="460.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE1:DOOR</title></circle>
+<circle cx="254.25" cy="460.5" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE1:CHASSIS</title></circle>
+<circle cx="231.75" cy="600" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE1:PSU-M</title></circle>
+<circle cx="243" cy="600" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE1:PSU-C</title></circle>
+<circle cx="254.25" cy="600" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE1:VFD</title></circle>
+<text x="48" y="1672" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Overview wire markers shown where space permits. All included connections and terminal IDs are listed below.</text>
+<text x="48" y="1715" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">02 / Connection schedule — exact endpoints and evidence status</text>
+<rect x="48" y="1742" width="1344" height="34" rx="4" fill="#17344b" stroke="none" />
+<text x="60" y="1765" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">Marker / kind</text>
+<text x="193" y="1765" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">From component:terminal</text>
+<text x="608" y="1765" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">To component:terminal</text>
+<text x="1023" y="1765" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">State / condition</text>
+<rect x="48" y="1776" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="1776" width="5" height="58" rx="4" fill="#15803d" stroke="none" />
+<text x="60" y="1798" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W117</text>
+<text x="193" y="1798" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">PE-DOOR:PE [Door · inside]</text>
+<text x="608" y="1798" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">PE-CAB:PE [Cabinet backplate]</text>
+<text x="1023" y="1798" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">wired</text>
+<text x="60" y="1824" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1824" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: green/yellow / observed</text>
+<text x="608" y="1824" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<text x="48" y="1879" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">03 / Terminal locator — component ID, local terminal and attached markers</text>
+<rect x="48" y="1903" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="1926" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">S0 · Rotary disconnect  |  installed  |  X 27 / Y 28 mm</text>
+<rect x="48" y="1939" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1959" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">S0:LINE?</text>
+<text x="458" y="1959" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 33 / Y 0 mm</text>
+<text x="788" y="1959" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1959" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1968" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="1988" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">S0:LOAD?</text>
+<text x="458" y="1988" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 33 / Y 74 mm</text>
+<text x="788" y="1988" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1988" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2005" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="2028" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">Q0 · Input breaker  |  installed  |  X 107 / Y 29 mm</text>
+<rect x="48" y="2041" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2061" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Q0:LINE?</text>
+<text x="458" y="2061" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 19.5 / Y 0 mm</text>
+<text x="788" y="2061" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2061" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2070" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2090" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Q0:LOAD?</text>
+<text x="458" y="2090" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 19.5 / Y 86 mm</text>
+<text x="788" y="2090" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2090" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2107" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="2130" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">TBAC-L1 · AC terminal  |  installed  |  X 151 / Y 49 mm</text>
+<rect x="48" y="2143" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2163" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TBAC-L1:L1?</text>
+<text x="458" y="2163" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.5 / Y 0 mm</text>
+<text x="788" y="2163" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2163" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2172" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2192" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TBAC-L1:L2?</text>
+<text x="458" y="2192" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.5 / Y 65 mm</text>
+<text x="788" y="2192" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2192" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2209" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="2232" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">TBAC-L2 · AC terminal  |  installed  |  X 161 / Y 49 mm</text>
+<rect x="48" y="2245" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2265" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TBAC-L2:L1?</text>
+<text x="458" y="2265" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.5 / Y 0 mm</text>
+<text x="788" y="2265" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2265" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2274" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2294" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TBAC-L2:L2?</text>
+<text x="458" y="2294" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.5 / Y 65 mm</text>
+<text x="788" y="2294" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2294" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2311" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="2334" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">K1 · CJX2-1810  |  installed  |  X 179 / Y 27 mm</text>
+<rect x="48" y="2347" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2367" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1:1L1</text>
+<text x="458" y="2367" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 13 / Y 0 mm</text>
+<text x="788" y="2367" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2367" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2376" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2396" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1:3L2</text>
+<text x="458" y="2396" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 26 / Y 0 mm</text>
+<text x="788" y="2396" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2396" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2405" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2425" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1:5L3</text>
+<text x="458" y="2425" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 39 / Y 0 mm</text>
+<text x="788" y="2425" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2425" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2434" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2454" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1:13NO</text>
+<text x="458" y="2454" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 52 / Y 0 mm</text>
+<text x="788" y="2454" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2454" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2463" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2483" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1:2T1</text>
+<text x="458" y="2483" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 13 / Y 91 mm</text>
+<text x="788" y="2483" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2483" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2492" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2512" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1:4T2</text>
+<text x="458" y="2512" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 26 / Y 91 mm</text>
+<text x="788" y="2512" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2512" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2521" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2541" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1:6T3</text>
+<text x="458" y="2541" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 39 / Y 91 mm</text>
+<text x="788" y="2541" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2541" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2550" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2570" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1:14NO</text>
+<text x="458" y="2570" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 52 / Y 91 mm</text>
+<text x="788" y="2570" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2570" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2579" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2599" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1:A1</text>
+<text x="458" y="2599" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 0 / Y 30.33 mm</text>
+<text x="788" y="2599" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2599" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2608" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2628" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1:A2</text>
+<text x="458" y="2628" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 0 / Y 60.67 mm</text>
+<text x="788" y="2628" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2628" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2645" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="2668" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">K1-AUX · F8-11  |  installed  |  X 247 / Y 30 mm</text>
+<rect x="48" y="2681" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2701" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1-AUX:NO?1</text>
+<text x="458" y="2701" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 5.67 / Y 0 mm</text>
+<text x="788" y="2701" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2701" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2710" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2730" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1-AUX:NC?1</text>
+<text x="458" y="2730" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11.33 / Y 0 mm</text>
+<text x="788" y="2730" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2730" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2739" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2759" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1-AUX:NO?2</text>
+<text x="458" y="2759" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 5.67 / Y 85 mm</text>
+<text x="788" y="2759" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2759" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2768" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2788" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1-AUX:NC?2</text>
+<text x="458" y="2788" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11.33 / Y 85 mm</text>
+<text x="788" y="2788" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2788" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2805" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="2828" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">TBAC-R1 · AC terminal  |  installed  |  X 277 / Y 49 mm</text>
+<rect x="48" y="2841" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2861" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TBAC-R1:T1?</text>
+<text x="458" y="2861" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.5 / Y 0 mm</text>
+<text x="788" y="2861" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2861" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2870" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2890" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TBAC-R1:T2?</text>
+<text x="458" y="2890" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.5 / Y 65 mm</text>
+<text x="788" y="2890" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2890" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2907" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="2930" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">TBAC-R2 · AC terminal  |  installed  |  X 287 / Y 49 mm</text>
+<rect x="48" y="2943" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2963" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TBAC-R2:T1?</text>
+<text x="458" y="2963" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.5 / Y 0 mm</text>
+<text x="788" y="2963" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2963" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="2972" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="2992" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TBAC-R2:T2?</text>
+<text x="458" y="2992" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.5 / Y 65 mm</text>
+<text x="788" y="2992" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2992" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3009" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="3032" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">TBAC-R3 · AC terminal  |  installed  |  X 297 / Y 49 mm</text>
+<rect x="48" y="3045" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3065" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TBAC-R3:T1?</text>
+<text x="458" y="3065" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.5 / Y 0 mm</text>
+<text x="788" y="3065" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3065" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3074" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3094" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TBAC-R3:T2?</text>
+<text x="458" y="3094" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.5 / Y 65 mm</text>
+<text x="788" y="3094" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3094" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3111" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="3134" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">QF1 · Kerwinn KWB8Z-63-H  |  installed  |  X 309 / Y 27 mm</text>
+<rect x="48" y="3147" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3167" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">QF1:IN1?</text>
+<text x="458" y="3167" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 14.33 / Y 0 mm</text>
+<text x="788" y="3167" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3167" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3176" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3196" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">QF1:IN2?</text>
+<text x="458" y="3196" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 28.67 / Y 0 mm</text>
+<text x="788" y="3196" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3196" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3205" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3225" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">QF1:OUT1?</text>
+<text x="458" y="3225" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 14.33 / Y 91 mm</text>
+<text x="788" y="3225" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3225" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3234" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3254" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">QF1:OUT2?</text>
+<text x="458" y="3254" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 28.67 / Y 91 mm</text>
+<text x="788" y="3254" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3254" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3271" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="3294" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">QF2 · CNYH DZ47-63 C3  |  installed  |  X 355 / Y 27 mm</text>
+<rect x="48" y="3307" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3327" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">QF2:IN?</text>
+<text x="458" y="3327" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 0 mm</text>
+<text x="788" y="3327" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3327" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3336" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3356" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">QF2:OUT?</text>
+<text x="458" y="3356" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 91 mm</text>
+<text x="788" y="3356" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3356" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3373" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="3396" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">QF3 · CNYH DZ47-63 C3  |  installed  |  X 379 / Y 27 mm</text>
+<rect x="48" y="3409" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3429" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">QF3:IN?</text>
+<text x="458" y="3429" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 0 mm</text>
+<text x="788" y="3429" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3429" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3438" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3458" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">QF3:OUT?</text>
+<text x="458" y="3458" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 91 mm</text>
+<text x="788" y="3458" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3458" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3475" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="3498" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">F01 · Fuse 01 · X driver  |  installed  |  X 25 / Y 184 mm</text>
+<rect x="48" y="3511" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3531" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F01:IN</text>
+<text x="458" y="3531" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4 / Y 0 mm</text>
+<text x="788" y="3531" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3531" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3540" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3560" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F01:OUT</text>
+<text x="458" y="3560" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4 / Y 70 mm</text>
+<text x="788" y="3560" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3560" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3577" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="3600" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">F02 · Fuse 02 · Y driver  |  installed  |  X 34 / Y 184 mm</text>
+<rect x="48" y="3613" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3633" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F02:IN</text>
+<text x="458" y="3633" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4 / Y 0 mm</text>
+<text x="788" y="3633" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3633" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3642" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3662" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F02:OUT</text>
+<text x="458" y="3662" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4 / Y 70 mm</text>
+<text x="788" y="3662" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3662" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3679" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="3702" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">F03 · Fuse 03 · Z driver  |  installed  |  X 43 / Y 184 mm</text>
+<rect x="48" y="3715" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3735" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F03:IN</text>
+<text x="458" y="3735" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4 / Y 0 mm</text>
+<text x="788" y="3735" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3735" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3744" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3764" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F03:OUT</text>
+<text x="458" y="3764" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4 / Y 70 mm</text>
+<text x="788" y="3764" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3764" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3781" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="3804" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">F04 · Fuse 04 · Doesbot GRBL  |  installed  |  X 52 / Y 184 mm</text>
+<rect x="48" y="3817" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3837" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F04:IN</text>
+<text x="458" y="3837" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 3 / Y 0 mm</text>
+<text x="788" y="3837" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3837" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3846" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3866" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F04:OUT</text>
+<text x="458" y="3866" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 3 / Y 70 mm</text>
+<text x="788" y="3866" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3866" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3883" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="3906" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">F05 · Fuse 05 · 5 V converter  |  installed  |  X 59 / Y 184 mm</text>
+<rect x="48" y="3919" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3939" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F05:IN</text>
+<text x="458" y="3939" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 3 / Y 0 mm</text>
+<text x="788" y="3939" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3939" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3948" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3968" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F05:OUT</text>
+<text x="458" y="3968" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 3 / Y 70 mm</text>
+<text x="788" y="3968" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3968" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3985" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="4008" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">F06 · Fuse 06 · Contactor seal-in  |  installed  |  X 66 / Y 184 mm</text>
+<rect x="48" y="4021" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4041" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F06:IN</text>
+<text x="458" y="4041" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 3 / Y 0 mm</text>
+<text x="788" y="4041" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4041" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4050" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4070" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F06:OUT</text>
+<text x="458" y="4070" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 3 / Y 70 mm</text>
+<text x="788" y="4070" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4070" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4087" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="4110" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">F07 · Fuse 07 · SPARE — unassigned  |  installed  |  X 73 / Y 184 mm</text>
+<rect x="48" y="4123" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4143" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F07:IN</text>
+<text x="458" y="4143" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 3 / Y 0 mm</text>
+<text x="788" y="4143" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4143" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4152" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4172" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F07:OUT</text>
+<text x="458" y="4172" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 3 / Y 70 mm</text>
+<text x="788" y="4172" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4172" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4189" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="4212" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">TB01 · Double-level 1  |  installed  |  X 86 / Y 184 mm</text>
+<rect x="48" y="4225" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4245" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB01:U.in</text>
+<text x="458" y="4245" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 2.33 / Y 0 mm</text>
+<text x="788" y="4245" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4245" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4254" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4274" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB01:L.in</text>
+<text x="458" y="4274" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.67 / Y 0 mm</text>
+<text x="788" y="4274" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4274" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4283" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4303" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB01:U.out</text>
+<text x="458" y="4303" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 2.33 / Y 70 mm</text>
+<text x="788" y="4303" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4303" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4312" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4332" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB01:L.out</text>
+<text x="458" y="4332" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.67 / Y 70 mm</text>
+<text x="788" y="4332" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4332" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4349" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="4372" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">TB02 · Double-level 2  |  installed  |  X 94 / Y 184 mm</text>
+<rect x="48" y="4385" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4405" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB02:U.in</text>
+<text x="458" y="4405" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 2.33 / Y 0 mm</text>
+<text x="788" y="4405" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4405" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4414" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4434" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB02:L.in</text>
+<text x="458" y="4434" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.67 / Y 0 mm</text>
+<text x="788" y="4434" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4434" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4443" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4463" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB02:U.out</text>
+<text x="458" y="4463" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 2.33 / Y 70 mm</text>
+<text x="788" y="4463" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4463" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4472" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4492" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB02:L.out</text>
+<text x="458" y="4492" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.67 / Y 70 mm</text>
+<text x="788" y="4492" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4492" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4509" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="4532" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">TB03 · Double-level 3  |  installed  |  X 102 / Y 184 mm</text>
+<rect x="48" y="4545" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4565" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB03:U.in</text>
+<text x="458" y="4565" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 2.33 / Y 0 mm</text>
+<text x="788" y="4565" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4565" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4574" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4594" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB03:L.in</text>
+<text x="458" y="4594" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.67 / Y 0 mm</text>
+<text x="788" y="4594" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4594" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4603" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4623" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB03:U.out</text>
+<text x="458" y="4623" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 2.33 / Y 70 mm</text>
+<text x="788" y="4623" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4623" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4632" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4652" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB03:L.out</text>
+<text x="458" y="4652" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.67 / Y 70 mm</text>
+<text x="788" y="4652" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4652" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4669" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="4692" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">TB04 · Double-level 4  |  installed  |  X 110 / Y 184 mm</text>
+<rect x="48" y="4705" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4725" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB04:U.in</text>
+<text x="458" y="4725" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 2.33 / Y 0 mm</text>
+<text x="788" y="4725" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4725" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4734" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4754" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB04:L.in</text>
+<text x="458" y="4754" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.67 / Y 0 mm</text>
+<text x="788" y="4754" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4754" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4763" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4783" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB04:U.out</text>
+<text x="458" y="4783" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 2.33 / Y 70 mm</text>
+<text x="788" y="4783" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4783" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4792" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4812" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB04:L.out</text>
+<text x="458" y="4812" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.67 / Y 70 mm</text>
+<text x="788" y="4812" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4812" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4829" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="4852" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">TB05 · Double-level 5  |  installed  |  X 118 / Y 184 mm</text>
+<rect x="48" y="4865" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4885" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB05:U.in</text>
+<text x="458" y="4885" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 2.33 / Y 0 mm</text>
+<text x="788" y="4885" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4885" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4894" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4914" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB05:L.in</text>
+<text x="458" y="4914" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.67 / Y 0 mm</text>
+<text x="788" y="4914" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4914" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4923" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4943" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB05:U.out</text>
+<text x="458" y="4943" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 2.33 / Y 70 mm</text>
+<text x="788" y="4943" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4943" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4952" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4972" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">TB05:L.out</text>
+<text x="458" y="4972" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.67 / Y 70 mm</text>
+<text x="788" y="4972" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4972" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4989" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="5012" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">PSU-02 · Mornsun LI75-20B24R2S  |  installed  |  X 128 / Y 148 mm</text>
+<rect x="48" y="5025" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5045" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-02:+V1</text>
+<text x="458" y="5045" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 8.6 / Y 0 mm</text>
+<text x="788" y="5045" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5045" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5054" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="5074" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-02:+V2</text>
+<text x="458" y="5074" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17.2 / Y 0 mm</text>
+<text x="788" y="5074" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5074" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5083" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5103" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-02:-V1</text>
+<text x="458" y="5103" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 25.8 / Y 0 mm</text>
+<text x="788" y="5103" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5103" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5112" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="5132" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-02:-V2</text>
+<text x="458" y="5132" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 34.4 / Y 0 mm</text>
+<text x="788" y="5132" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5132" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5141" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5161" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-02:PE</text>
+<text x="458" y="5161" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 10.75 / Y 151 mm</text>
+<text x="788" y="5161" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5161" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5170" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="5190" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-02:N</text>
+<text x="458" y="5190" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 21.5 / Y 151 mm</text>
+<text x="788" y="5190" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5190" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5199" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5219" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-02:L</text>
+<text x="458" y="5219" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 32.25 / Y 151 mm</text>
+<text x="788" y="5219" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5219" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5236" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="5259" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">PSU-01 · NVVV NDR-480-24  |  installed  |  X 176 / Y 143 mm</text>
+<rect x="48" y="5272" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5292" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-01:+V1</text>
+<text x="458" y="5292" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 21.6 / Y 0 mm</text>
+<text x="788" y="5292" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5292" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5301" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="5321" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-01:+V2</text>
+<text x="458" y="5321" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 43.2 / Y 0 mm</text>
+<text x="788" y="5321" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5321" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5330" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5350" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-01:-V1</text>
+<text x="458" y="5350" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 64.8 / Y 0 mm</text>
+<text x="788" y="5350" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5350" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5359" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="5379" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-01:-V2</text>
+<text x="458" y="5379" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 86.4 / Y 0 mm</text>
+<text x="788" y="5379" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5379" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5388" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5408" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-01:PE</text>
+<text x="458" y="5408" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 27 / Y 159 mm</text>
+<text x="788" y="5408" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5408" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5417" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="5437" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-01:N</text>
+<text x="458" y="5437" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 54 / Y 159 mm</text>
+<text x="788" y="5437" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5437" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5446" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5466" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PSU-01:L</text>
+<text x="458" y="5466" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 81 / Y 159 mm</text>
+<text x="788" y="5466" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5466" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5483" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="5506" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">VFD1 · A2-4015M VFD  |  installed  |  X 304 / Y 143 mm</text>
+<rect x="48" y="5519" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5539" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">VFD1:AC1?</text>
+<text x="458" y="5539" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 12 / Y 164 mm</text>
+<text x="788" y="5539" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5539" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5548" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="5568" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">VFD1:AC2?</text>
+<text x="458" y="5568" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 24 / Y 164 mm</text>
+<text x="788" y="5568" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5568" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5577" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5597" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">VFD1:PE?</text>
+<text x="458" y="5597" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 36 / Y 164 mm</text>
+<text x="788" y="5597" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5597" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5606" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="5626" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">VFD1:U</text>
+<text x="458" y="5626" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 48 / Y 164 mm</text>
+<text x="788" y="5626" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5626" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5635" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5655" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">VFD1:V</text>
+<text x="458" y="5655" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 60 / Y 164 mm</text>
+<text x="788" y="5655" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5655" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5664" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="5684" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">VFD1:W</text>
+<text x="458" y="5684" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 72 / Y 164 mm</text>
+<text x="788" y="5684" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5684" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5693" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5713" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">VFD1:FWD?</text>
+<text x="458" y="5713" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 84 / Y 164 mm</text>
+<text x="788" y="5713" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5713" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5722" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="5742" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">VFD1:GND?</text>
+<text x="458" y="5742" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 96 / Y 164 mm</text>
+<text x="788" y="5742" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5742" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5751" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5771" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">VFD1:AVI?</text>
+<text x="458" y="5771" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 108 / Y 164 mm</text>
+<text x="788" y="5771" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5771" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5788" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="5811" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">FL1 · Aerodev PNF221-G-3A(SJ)  |  installed  |  X 24 / Y 271 mm</text>
+<rect x="48" y="5824" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5844" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">FL1:PE?</text>
+<text x="458" y="5844" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 29.5 / Y 38 mm</text>
+<text x="788" y="5844" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5844" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5853" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="5873" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">FL1:IN-L?</text>
+<text x="458" y="5873" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 0 / Y 12.67 mm</text>
+<text x="788" y="5873" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5873" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5882" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5902" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">FL1:IN-N?</text>
+<text x="458" y="5902" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 0 / Y 25.33 mm</text>
+<text x="788" y="5902" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5902" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5911" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="5931" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">FL1:OUT-L?</text>
+<text x="458" y="5931" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 59 / Y 12.67 mm</text>
+<text x="788" y="5931" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5931" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5940" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="5960" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">FL1:OUT-N?</text>
+<text x="458" y="5960" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 59 / Y 25.33 mm</text>
+<text x="788" y="5960" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="5960" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="5977" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="6000" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">DRV-X · DM542T X  |  installed  |  X 23 / Y 377 mm</text>
+<rect x="48" y="6013" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6033" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:PUL+</text>
+<text x="458" y="6033" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 6 / Y 0 mm</text>
+<text x="788" y="6033" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6033" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6042" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6062" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:PUL-</text>
+<text x="458" y="6062" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 12 / Y 0 mm</text>
+<text x="788" y="6062" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6062" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6071" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6091" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:DIR+</text>
+<text x="458" y="6091" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 18 / Y 0 mm</text>
+<text x="788" y="6091" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6091" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6100" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6120" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:DIR-</text>
+<text x="458" y="6120" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 24 / Y 0 mm</text>
+<text x="788" y="6120" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6120" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6129" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6149" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:ENA+</text>
+<text x="458" y="6149" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 30 / Y 0 mm</text>
+<text x="788" y="6149" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6149" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6158" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6178" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:ENA-</text>
+<text x="458" y="6178" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 36 / Y 0 mm</text>
+<text x="788" y="6178" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6178" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6187" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6207" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:V+</text>
+<text x="458" y="6207" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 6 / Y 128 mm</text>
+<text x="788" y="6207" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6207" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6216" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6236" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:V-</text>
+<text x="458" y="6236" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 12 / Y 128 mm</text>
+<text x="788" y="6236" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6236" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6245" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6265" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:A+</text>
+<text x="458" y="6265" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 18 / Y 128 mm</text>
+<text x="788" y="6265" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6265" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6274" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6294" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:A-</text>
+<text x="458" y="6294" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 24 / Y 128 mm</text>
+<text x="788" y="6294" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6294" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6303" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6323" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:B+</text>
+<text x="458" y="6323" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 30 / Y 128 mm</text>
+<text x="788" y="6323" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6323" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6332" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6352" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:B-</text>
+<text x="458" y="6352" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 36 / Y 128 mm</text>
+<text x="788" y="6352" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6352" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6369" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="6392" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">DRV-Y · DM542T Y  |  installed  |  X 70 / Y 377 mm</text>
+<rect x="48" y="6405" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6425" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:PUL+</text>
+<text x="458" y="6425" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 6 / Y 0 mm</text>
+<text x="788" y="6425" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6425" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6434" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6454" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:PUL-</text>
+<text x="458" y="6454" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 12 / Y 0 mm</text>
+<text x="788" y="6454" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6454" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6463" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6483" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:DIR+</text>
+<text x="458" y="6483" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 18 / Y 0 mm</text>
+<text x="788" y="6483" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6483" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6492" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6512" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:DIR-</text>
+<text x="458" y="6512" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 24 / Y 0 mm</text>
+<text x="788" y="6512" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6512" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6521" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6541" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:ENA+</text>
+<text x="458" y="6541" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 30 / Y 0 mm</text>
+<text x="788" y="6541" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6541" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6550" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6570" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:ENA-</text>
+<text x="458" y="6570" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 36 / Y 0 mm</text>
+<text x="788" y="6570" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6570" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6579" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6599" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:V+</text>
+<text x="458" y="6599" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 6 / Y 128 mm</text>
+<text x="788" y="6599" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6599" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6608" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6628" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:V-</text>
+<text x="458" y="6628" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 12 / Y 128 mm</text>
+<text x="788" y="6628" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6628" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6637" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:A+</text>
+<text x="458" y="6657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 18 / Y 128 mm</text>
+<text x="788" y="6657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6666" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6686" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:A-</text>
+<text x="458" y="6686" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 24 / Y 128 mm</text>
+<text x="788" y="6686" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6686" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6695" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6715" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:B+</text>
+<text x="458" y="6715" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 30 / Y 128 mm</text>
+<text x="788" y="6715" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6715" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6724" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6744" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:B-</text>
+<text x="458" y="6744" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 36 / Y 128 mm</text>
+<text x="788" y="6744" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6744" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6761" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="6784" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">DRV-Z · DM542T Z  |  installed  |  X 117 / Y 377 mm</text>
+<rect x="48" y="6797" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6817" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:PUL+</text>
+<text x="458" y="6817" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 6 / Y 0 mm</text>
+<text x="788" y="6817" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6817" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6826" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6846" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:PUL-</text>
+<text x="458" y="6846" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 12 / Y 0 mm</text>
+<text x="788" y="6846" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6846" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6855" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6875" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:DIR+</text>
+<text x="458" y="6875" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 18 / Y 0 mm</text>
+<text x="788" y="6875" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6875" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6884" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6904" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:DIR-</text>
+<text x="458" y="6904" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 24 / Y 0 mm</text>
+<text x="788" y="6904" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6904" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6913" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6933" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:ENA+</text>
+<text x="458" y="6933" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 30 / Y 0 mm</text>
+<text x="788" y="6933" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6933" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6942" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="6962" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:ENA-</text>
+<text x="458" y="6962" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 36 / Y 0 mm</text>
+<text x="788" y="6962" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6962" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="6971" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="6991" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:V+</text>
+<text x="458" y="6991" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 6 / Y 128 mm</text>
+<text x="788" y="6991" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="6991" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7000" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7020" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:V-</text>
+<text x="458" y="7020" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 12 / Y 128 mm</text>
+<text x="788" y="7020" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7020" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7029" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7049" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:A+</text>
+<text x="458" y="7049" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 18 / Y 128 mm</text>
+<text x="788" y="7049" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7049" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7058" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7078" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:A-</text>
+<text x="458" y="7078" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 24 / Y 128 mm</text>
+<text x="788" y="7078" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7078" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7087" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7107" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:B+</text>
+<text x="458" y="7107" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 30 / Y 128 mm</text>
+<text x="788" y="7107" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7107" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7116" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7136" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:B-</text>
+<text x="458" y="7136" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 36 / Y 128 mm</text>
+<text x="788" y="7136" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7136" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7153" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="7176" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">CTRL1 · Doesbot GRBL 1.1  |  installed  |  X 172 / Y 376 mm</text>
+<rect x="48" y="7189" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7209" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:USB</text>
+<text x="458" y="7209" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 29.67 / Y 0 mm</text>
+<text x="788" y="7209" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7209" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7218" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7238" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:UART</text>
+<text x="458" y="7238" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 59.33 / Y 0 mm</text>
+<text x="788" y="7238" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7238" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7247" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7267" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:VIN</text>
+<text x="458" y="7267" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 29.67 / Y 116 mm</text>
+<text x="788" y="7267" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7267" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7276" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7296" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:GND</text>
+<text x="458" y="7296" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 59.33 / Y 116 mm</text>
+<text x="788" y="7296" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7296" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7305" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7325" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:Xlim</text>
+<text x="458" y="7325" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 0 / Y 19.33 mm</text>
+<text x="788" y="7325" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7325" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7334" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7354" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:Ylim</text>
+<text x="458" y="7354" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 0 / Y 38.67 mm</text>
+<text x="788" y="7354" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7354" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7363" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7383" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:Zlim</text>
+<text x="458" y="7383" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 0 / Y 58 mm</text>
+<text x="788" y="7383" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7383" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7392" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7412" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:Probe</text>
+<text x="458" y="7412" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 0 / Y 77.33 mm</text>
+<text x="788" y="7412" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7412" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7421" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7441" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:SIG-GND</text>
+<text x="458" y="7441" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 0 / Y 96.67 mm</text>
+<text x="788" y="7441" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7441" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7450" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7470" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:X.STEP</text>
+<text x="458" y="7470" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 89 / Y 14.5 mm</text>
+<text x="788" y="7470" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7470" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7479" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7499" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:X.DIR</text>
+<text x="458" y="7499" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 89 / Y 29 mm</text>
+<text x="788" y="7499" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7499" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7508" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7528" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:Y.STEP</text>
+<text x="458" y="7528" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 89 / Y 43.5 mm</text>
+<text x="788" y="7528" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7528" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7537" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7557" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:Y.DIR</text>
+<text x="458" y="7557" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 89 / Y 58 mm</text>
+<text x="788" y="7557" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7557" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7566" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7586" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:Z.STEP</text>
+<text x="458" y="7586" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 89 / Y 72.5 mm</text>
+<text x="788" y="7586" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7586" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7595" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7615" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:Z.DIR</text>
+<text x="458" y="7615" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 89 / Y 87 mm</text>
+<text x="788" y="7615" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7615" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7624" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7644" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">CTRL1:EN</text>
+<text x="458" y="7644" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 89 / Y 101.5 mm</text>
+<text x="788" y="7644" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7644" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7661" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="7684" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">MCU1 · ESP32-C3 gateway (on controller)  |  installed  |  X 193 / Y 404 mm</text>
+<rect x="48" y="7697" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7717" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">MCU1:5V?</text>
+<text x="458" y="7717" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 5.2 / Y 0 mm</text>
+<text x="788" y="7717" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7717" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7726" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7746" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">MCU1:GND</text>
+<text x="458" y="7746" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 10.4 / Y 0 mm</text>
+<text x="788" y="7746" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7746" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7755" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7775" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">MCU1:RX</text>
+<text x="458" y="7775" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 15.6 / Y 0 mm</text>
+<text x="788" y="7775" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7775" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7784" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7804" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">MCU1:TX</text>
+<text x="458" y="7804" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 20.8 / Y 0 mm</text>
+<text x="788" y="7804" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7804" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7821" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="7844" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">FAN1 · Cabinet fan  |  installed  |  X 359 / Y 477 mm</text>
+<rect x="48" y="7857" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7877" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">FAN1:+?</text>
+<text x="458" y="7877" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 22.67 / Y 0 mm</text>
+<text x="788" y="7877" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7877" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7886" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="7906" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">FAN1:-?</text>
+<text x="458" y="7906" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 45.33 / Y 0 mm</text>
+<text x="788" y="7906" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7906" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="7923" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="7946" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">PE-CAB · Cabinet chassis stud  |  installed  |  X 7 / Y 515 mm</text>
+<rect x="48" y="7959" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="7979" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE-CAB:PE</text>
+<text x="458" y="7979" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 10 / Y 10 mm</text>
+<text x="788" y="7979" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="7979" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W117</text>
+<rect x="48" y="7996" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="8019" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">PE1 · Small protective-earth block  |  installed  |  X 3 / Y 49 mm</text>
+<rect x="48" y="8032" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="8052" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE1:IN</text>
+<text x="458" y="8052" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 5 / Y 0 mm</text>
+<text x="788" y="8052" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="8052" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="8061" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="8081" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE1:DOOR</text>
+<text x="458" y="8081" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 10 / Y 0 mm</text>
+<text x="788" y="8081" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="8081" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="8090" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="8110" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE1:CHASSIS</text>
+<text x="458" y="8110" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 15 / Y 0 mm</text>
+<text x="788" y="8110" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="8110" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="8119" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="8139" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE1:PSU-M</text>
+<text x="458" y="8139" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 5 / Y 62 mm</text>
+<text x="788" y="8139" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="8139" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="8148" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="8168" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE1:PSU-C</text>
+<text x="458" y="8168" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 10 / Y 62 mm</text>
+<text x="788" y="8168" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="8168" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="8177" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="8197" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE1:VFD</text>
+<text x="458" y="8197" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 15 / Y 62 mm</text>
+<text x="788" y="8197" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="8197" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<text x="48" y="8241" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Generated from project JSON · recorded / backplate · not a measured cable length or certified schematic.</text></svg>

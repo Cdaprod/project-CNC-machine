@@ -1,0 +1,118 @@
+/* Cabinet Studio static guide renderer. Shared by browser and Node; no DOM or dependencies. */
+(function(root){
+'use strict';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
+const key=e=>e.component+':'+e.pin;
+const surfaceOf=c=>c.surface||'backplate';
+const pos=(c,v)=>v==='planned'&&c.plannedPosition?c.plannedPosition:c;
+const color=(w)=>{
+ if(w.domain==='PE')return '#15803d';
+ if(w.domain==='AC')return '#334155';
+ if(w.domain==='return')return '#475569';
+ if(w.domain==='motion')return [w.from,w.to].some(e=>/^(J-MOT-|MOT-)/.test(e.component))?'#7c3aed':'#b91c1c';
+ if(w.domain==='control')return '#b45309';
+ if(w.domain==='signal')return '#0369a1';
+ return '#64748b';
+};
+const num=n=>Number.isFinite(Number(n))?Number(n):0;
+const file=(s,v)=>s+'-'+v+'.svg';
+function render(p,sid,view='planned'){
+ const surfaces=p.surfaces||[{id:'backplate',name:'Cabinet backplate'}],s=surfaces.find(a=>a.id===sid);
+ if(!s||!['planned','recorded'].includes(view))throw Error('Unknown guide surface or layout');
+ const bounds=sid==='backplate'?p.cabinet:s;
+ const by=new Map(p.components.map(c=>[c.id,c]));
+ const visible=c=>c&&c.status!=='removed'&&(view==='planned'||c.status!=='planned');
+ const parts=p.components.filter(c=>visible(c)&&surfaceOf(c)===sid);
+ const wires=p.connections.filter(w=>w.status!=='removed'&&(view==='planned'||w.status!=='planned')&&visible(by.get(w.from.component))&&visible(by.get(w.to.component))&&[w.from,w.to].some(e=>surfaceOf(by.get(e.component))===sid));
+ const W=1440,margin=48,body=[],font='Arial, Helvetica, sans-serif';
+ const text=(x,y,v,size=18,fill='#172b42',anchor='start',weight='normal')=>body.push('<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+fill+'" text-anchor="'+anchor+'" font-weight="'+weight+'">'+esc(v)+'</text>');
+ const rect=(x,y,w,h,fill,stroke='none',extra='')=>body.push('<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="4" fill="'+fill+'" stroke="'+stroke+'" '+extra+'/>');
+ const line=(x,y,x2,y2,c='#cbd5e1',sw=1)=>body.push('<path d="M'+x+' '+y+' L'+x2+' '+y2+'" stroke="'+c+'" stroke-width="'+sw+'" fill="none"/>');
+ const wrap=(str,n)=>{const a=[];let q=String(str??'');while(q.length>n){let k=q.lastIndexOf(' ',n);if(k<n/2)k=n;a.push(q.slice(0,k));q=q.slice(k).trimStart()}a.push(q);return a};
+ const block=(x,y,value,max,size=17,fill='#172b42')=>{const a=wrap(value,max);a.forEach((l,i)=>text(x,y+i*22,l,size,fill));return a.length};
+ text(margin,51,'CABINET STUDIO / WIRING GUIDE',19,'#075985','start','bold');
+ text(margin,92,s.name+' — '+(view==='planned'?'Proposed layout':'As recorded'),32,'#10243b','start','bold');
+ text(margin,121,p.name+'  |  '+parts.length+' components  |  '+wires.length+' connection records',18,'#475569');
+ rect(margin,139,W-2*margin,68,'#fff4db','#b45309');
+ text(margin+16,164,'REFERENCE ONLY — not an electrical safety or energization approval.',19,'#92400e','start','bold');
+ text(margin+16,189,'Geometry '+(bounds.verified?'marked measured':'provisional')+'; dashed = planned; dotted = conditional/internal. Function colors are not insulation colors.',17,'#92400e');
+ const legend=[['24V motion','#b91c1c'],['Control / latch','#b45309'],['Return','#475569'],['Signals','#0369a1'],['Motor phases','#7c3aed'],['PE','#15803d'],['AC','#334155']];
+ legend.forEach(([label,c],i)=>{const x=margin+i*191;line(x,232,x+24,232,c,5);text(x+31,238,label,16)});
+ text(margin,270,'01 / Physical overview — locate equipment and terminal dots; use indexed schedules below for exact endpoints.',19,'#172b42','start','bold');
+ const bw=Math.max(1,num(bounds.width)),bh=Math.max(1,num(bounds.height));
+ const allX=[0,bw],allY=[0,bh];
+ for(const c of parts){const o=pos(c,view);allX.push(o.x,o.x+c.w);allY.push(o.y,o.y+c.h)}
+ for(const w of wires)if(surfaceOf(by.get(w.from.component))===sid&&surfaceOf(by.get(w.to.component))===sid)for(const a of w.route||[]){allX.push(a[0]);allY.push(a[1])}
+ const minX=Math.min(...allX)-25,maxX=Math.max(...allX)+25,minY=Math.min(...allY)-25,maxY=Math.max(...allY)+25;
+ const scale=Math.min((W-2*margin)/(maxX-minX),1350/(maxY-minY));
+ const mapH=(maxY-minY)*scale, ox=(W-(maxX-minX)*scale)/2-minX*scale,oy=294-minY*scale;
+ const X=x=>ox+x*scale,Y=y=>oy+y*scale;
+ rect(margin,294,W-2*margin,mapH,'#f1f5f9','#cbd5e1');
+ rect(X(0),Y(0),bw*scale,bh*scale,'#e7edf3','#64748b');
+ for(let x=0;x<=bw;x+=50)text(X(x),Y(0)-9,x,12,'#475569','middle');
+ for(let y=0;y<=bh;y+=50)text(X(0)-7,Y(y)+4,y,12,'#475569','end');
+ const fill={rail:'#b7c4d0',duct:'#a6b6c4',driver:'#35465b',controller:'#2d6550',module:'#466a80',psu:'#dbe5ef',vfd:'#35465b',terminal:'#d4dce4',fuse:'#35465b',breaker:'#f8fafc',contactor:'#475569',aux:'#dbe5ef',switch:'#f1d5a0',connector:'#bac6d1',fan:'#475569',filter:'#d4dce4',converter:'#b8dbc9'};
+ const light=new Set(['driver','controller','module','vfd','fuse','contactor','fan']);
+ const order=[...parts].sort((a,b)=>Number(!['rail','duct'].includes(a.kind))-Number(!['rail','duct'].includes(b.kind)));
+ for(const c of order){const o=pos(c,view);rect(X(o.x),Y(o.y),c.w*scale,c.h*scale,fill[c.kind]||'#dbe5ef','#64748b',c.status==='planned'?'stroke-dasharray="6 4"':'');}
+ const ep=e=>{const c=by.get(e.component),t=c.pins.find(t=>t.id===e.pin),o=pos(c,view);return t?[o.x+t.x,o.y+t.y]:null};
+ const escape=(e,d=10)=>{const c=by.get(e.component),t=c.pins.find(t=>t.id===e.pin),a=ep(e);if(!a||!t)return null;const v=[[t.y,0,-1],[c.h-t.y,0,1],[t.x,-1,0],[c.w-t.x,1,0]].sort((a,b)=>a[0]-b[0])[0];return [a[0]+v[1]*d,a[1]+v[2]*d]};
+ const path=w=>{
+  const a=ep(w.from),b=ep(w.to);if(!a||!b)return [];
+  const f=by.get(w.from.component),g=by.get(w.to.component);
+  if(surfaceOf(f)!==surfaceOf(g)){const e=surfaceOf(f)===sid?w.from:w.to;return [ep(e),escape(e,18)]}
+  if(w.route?.length)return [a,...w.route,b];
+  if(w.kind!=='wire')return [a,b];
+  if(f.kind==='fuse'&&w.from.pin==='OUT'&&g.kind==='terminal'&&w.to.pin==='U.in'){
+    const fs=parts.filter(c=>c.kind==='fuse'),ts=parts.filter(c=>/^TB0[1-5]$/.test(c.id));
+    if(fs.length&&ts.length){const right=Math.max(...fs.map(c=>pos(c,view).x+c.w)),left=Math.min(...ts.map(c=>pos(c,view).x)),n=Number(f.id.slice(1))||1,spread=3+n*2.2,lo=Math.max(a[1],b[1])+spread,hi=Math.min(a[1],b[1])-spread,x=left>right?right+(left-right)*n/6:Math.min(pos(f,view).x,pos(g,view).x)-spread;return [a,[a[0],lo],[x,lo],[x,hi],[b[0],hi],b]}}
+  const u=escape(w.from),v=escape(w.to),mid=(u[1]+v[1])/2;return [a,u,[u[0],mid],[v[0],mid],v,b];
+ };
+ const labels=[],reserved=[];
+ for(const c of parts){const o=pos(c,view);if(['rail','duct'].includes(c.kind))continue;const size=Math.min(17,Math.max(10,c.w*scale/Math.max(3,c.id.length)*1.5)),xx=X(o.x+c.w/2),yy=Y(o.y+c.h/2);reserved.push([xx-c.id.length*size*.3-4,yy-14,xx+c.id.length*size*.3+4,yy+7]);}
+ for(const w of wires){const a=path(w);if(a.length<2)continue;const c=color(w),d=a.map((q,i)=>(i?'L':'M')+X(q[0])+' '+Y(q[1])).join(' '),dash=w.condition||w.kind==='internal'?'2 5':w.status==='planned'?'8 5':'none';body.push('<g><title>'+esc(w.id+' '+key(w.from)+' → '+key(w.to)+' | '+w.status)+'</title><path d="'+d+'" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+(w.kind==='internal'?1.5:2.8)+'" stroke-dasharray="'+dash+'" stroke-linejoin="round"/>'+(w.domain==='PE'?'<path d="'+d+'" fill="none" stroke="#eab308" stroke-width="1.2" stroke-dasharray="3 6"/>':'')+'</g>');
+  if(w.kind==='internal')continue;
+  const seg=a.slice(1).map((b,i)=>({a:a[i],b,len:Math.hypot(b[0]-a[i][0],b[1]-a[i][1])})).sort((a,b)=>b.len-a.len);
+  const marker=w.label||w.id,ww=Math.max(38,marker.length*8+12);
+  let found=false;for(const q of seg){if(q.len*scale<ww)continue;for(const frac of [.5,.27,.73]){const xx=X(q.a[0]+(q.b[0]-q.a[0])*frac),yy=Y(q.a[1]+(q.b[1]-q.a[1])*frac)-8,box=[xx-ww/2,yy-13,xx+ww/2,yy+5];if(box[0]<margin||box[2]>W-margin||box[1]<294||box[3]>294+mapH||reserved.some(r=>box[0]<r[2]&&box[2]>r[0]&&box[1]<r[3]&&box[3]>r[1]))continue;reserved.push(box);labels.push({xx,yy,ww,marker,c});found=true;break}if(found)break}
+ }
+ for(const c of parts){const o=pos(c,view);if(!['rail','duct'].includes(c.kind)){const xx=X(o.x+c.w/2),yy=Y(o.y+c.h/2),size=Math.min(17,Math.max(10,c.w*scale/Math.max(3,c.id.length)*1.5));const narrow=c.w*scale<36;if(narrow){body.push('<text transform="translate('+xx+' '+yy+') rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="'+(light.has(c.kind)?'#fff':'#172b42')+'" stroke="'+(light.has(c.kind)?'#26384c':'#e7edf3')+'" stroke-width="2" paint-order="stroke">'+esc(c.id)+'</text>')}else text(xx,yy+5,c.id,size,light.has(c.kind)?'#fff':'#172b42','middle','bold');}
+  for(const t of c.pins||[]){body.push('<circle cx="'+X(o.x+t.x)+'" cy="'+Y(o.y+t.y)+'" r="3.3" fill="'+(t.verified?'#15803d':'#f59e0b')+'" stroke="#172b42" stroke-width=".7"><title>'+esc(c.id+':'+t.id)+'</title></circle>')}
+ }
+ for(const l of labels){rect(l.xx-l.ww/2,l.yy-13,l.ww,18,'#ffffff',l.c);text(l.xx,l.yy,l.marker,13,l.c,'middle','bold')}
+ let y=294+mapH+28;
+ text(margin,y,'Overview wire markers shown where space permits. All included connections and terminal IDs are listed below.',17,'#475569');
+ y+=43;text(margin,y,'02 / Connection schedule — exact endpoints and evidence status',24,'#10243b','start','bold');y+=27;
+ const cols=[margin+12,margin+145,margin+560,margin+975];
+ rect(margin,y,W-2*margin,34,'#17344b');['Marker / kind','From component:terminal','To component:terminal','State / condition'].forEach((v,i)=>text(cols[i],y+23,v,17,'#ffffff','start','bold'));y+=34;
+ if(!wires.length){text(margin+12,y+25,'No non-proposed connection records on this surface. This is not evidence of an unwired cabinet.',17,'#92400e');y+=52}
+ for(const [i,w] of wires.entries()){
+   const a=key(w.from),b=key(w.to),cross=surfaceOf(by.get(w.from.component))!==surfaceOf(by.get(w.to.component)),sf=e=>surfaces.find(s=>s.id===surfaceOf(by.get(e.component)))?.name||surfaceOf(by.get(e.component));
+   const marker=w.label||w.id;
+   const values=[marker+(marker!==w.id?' / '+w.id:''),a+(cross?' ['+sf(w.from)+']':''),b+(cross?' ['+sf(w.to)+']':''),w.status+(w.condition?' / '+w.condition:'')];
+   const lengths=values.map((v,j)=>wrap(v,[14,37,37,32][j]).length);
+   const rh=Math.max(58,Math.max(...lengths)*22+30);
+   rect(margin,y,W-2*margin,rh,i%2?'#f1f5f9':'#ffffff','#e2e8f0');rect(margin,y,5,rh,color(w));
+   values.forEach((v,j)=>block(cols[j],y+22,v,[14,37,37,32][j],16,j===3&&w.status==='planned'?'#92400e':'#172b42'));
+   text(cols[0],y+rh-10,w.kind,13,'#475569');text(cols[1],y+rh-10,'Insulation: '+(w.conductorColor||'unknown')+' / '+(w.conductorColorStatus||'unknown'),13,'#475569');text(cols[2],y+rh-10,cross?'Cross-surface link':'Same surface',13,'#475569');y+=rh;
+ }
+ y+=45;text(margin,y,'03 / Terminal locator — component ID, local terminal and attached markers',24,'#10243b','start','bold');y+=24;
+ for(const c of parts.filter(c=>c.pins?.length)){
+   const o=pos(c,view),name=c.id+' · '+c.name+'  |  '+c.status+'  |  X '+o.x+' / Y '+o.y+' mm';
+   const lines=wrap(name,100),hh=lines.length*23+13;rect(margin,y,W-2*margin,hh,'#e0eaf1');lines.forEach((v,i)=>text(margin+10,y+23+i*23,v,17,'#17344b','start','bold'));y+=hh;
+   for(const [i,t] of c.pins.entries()){
+    const attached=wires.filter(w=>[w.from,w.to].some(e=>e.component===c.id&&e.pin===t.id)).map(w=>w.label||w.id).join(', ')||'—';
+    const vals=[c.id+':'+t.id,'Local X '+t.x+' / Y '+t.y+' mm',t.verified?'verified':'unverified',attached];
+    const ns=[35,31,16,51],rh=Math.max(29,...vals.map((v,j)=>wrap(v,ns[j]).length*22+7));
+    rect(margin,y,W-2*margin,rh,i%2?'#f8fafc':'#ffffff','#e2e8f0');
+    vals.forEach((v,j)=>block([margin+12,margin+410,margin+740,margin+920][j],y+20,v,ns[j],15));y+=rh;
+   }
+   y+=8;
+ }
+ y+=27;text(margin,y,'Generated from project JSON · '+view+' / '+sid+' · not a measured cable length or certified schematic.',17,'#475569');
+ const H=y+35;
+ return '<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" font-family="'+font+'"><title>'+esc(s.name+' '+view+' wiring guide')+'</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="'+W+'" height="'+H+'" fill="#ffffff"/>'+body.join('\n')+'</svg>\n';
+}
+function all(p){return (p.surfaces||[{id:'backplate'}]).flatMap(s=>['planned','recorded'].map(v=>({name:file(s.id,v),data:render(p,s.id,v)})))}
+const api={render,all,file};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetGuides=api;
+})(typeof globalThis!=='undefined'?globalThis:this);

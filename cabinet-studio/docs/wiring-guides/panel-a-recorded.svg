@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2086.6585365853657" viewBox="0 0 1440 2086.6585365853657" font-family="Arial, Helvetica, sans-serif"><title>Connector plate · inside recorded wiring guide</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="1440" height="2086.6585365853657" fill="#ffffff"/><text x="48" y="51" font-size="19" fill="#075985" text-anchor="start" font-weight="bold">CABINET STUDIO / WIRING GUIDE</text>
+<text x="48" y="92" font-size="32" fill="#10243b" text-anchor="start" font-weight="bold">Connector plate · inside — As recorded</text>
+<text x="48" y="121" font-size="18" fill="#475569" text-anchor="start" font-weight="normal">CNC-6040 / Main enclosure  |  5 components  |  0 connection records</text>
+<rect x="48" y="139" width="1344" height="68" rx="4" fill="#fff4db" stroke="#b45309" />
+<text x="64" y="164" font-size="19" fill="#92400e" text-anchor="start" font-weight="bold">REFERENCE ONLY — not an electrical safety or energization approval.</text>
+<text x="64" y="189" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">Geometry provisional; dashed = planned; dotted = conditional/internal. Function colors are not insulation colors.</text>
+<path d="M48 232 L72 232" stroke="#b91c1c" stroke-width="5" fill="none"/>
+<text x="79" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">24V motion</text>
+<path d="M239 232 L263 232" stroke="#b45309" stroke-width="5" fill="none"/>
+<text x="270" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Control / latch</text>
+<path d="M430 232 L454 232" stroke="#475569" stroke-width="5" fill="none"/>
+<text x="461" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Return</text>
+<path d="M621 232 L645 232" stroke="#0369a1" stroke-width="5" fill="none"/>
+<text x="652" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Signals</text>
+<path d="M812 232 L836 232" stroke="#7c3aed" stroke-width="5" fill="none"/>
+<text x="843" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Motor phases</text>
+<path d="M1003 232 L1027 232" stroke="#15803d" stroke-width="5" fill="none"/>
+<text x="1034" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">PE</text>
+<path d="M1194 232 L1218 232" stroke="#334155" stroke-width="5" fill="none"/>
+<text x="1225" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">AC</text>
+<text x="48" y="270" font-size="19" fill="#172b42" text-anchor="start" font-weight="bold">01 / Physical overview — locate equipment and terminal dots; use indexed schedules below for exact endpoints.</text>
+<rect x="48" y="294" width="1344" height="573.6585365853658" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="129.9512195121951" y="375.9512195121951" width="1180.0975609756097" height="409.7560975609756" rx="4" fill="#e7edf3" stroke="#64748b" />
+<text x="129.9512195121951" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">0</text>
+<text x="293.8536585365854" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">50</text>
+<text x="457.7560975609756" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">100</text>
+<text x="621.6585365853658" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">150</text>
+<text x="785.560975609756" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">200</text>
+<text x="949.4634146341464" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">250</text>
+<text x="1113.3658536585365" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">300</text>
+<text x="1277.2682926829268" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">350</text>
+<text x="122.95121951219511" y="379.9512195121951" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">0</text>
+<text x="122.95121951219511" y="543.8536585365854" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">50</text>
+<text x="122.95121951219511" y="707.7560975609756" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">100</text>
+<rect x="261.0731707317073" y="457.9024390243902" width="72.1170731707317" height="72.1170731707317" rx="4" fill="#bac6d1" stroke="#64748b" />
+<rect x="477.4243902439024" y="615.2487804878049" width="72.1170731707317" height="72.1170731707317" rx="4" fill="#bac6d1" stroke="#64748b" />
+<rect x="693.7756097560975" y="457.9024390243902" width="72.1170731707317" height="72.1170731707317" rx="4" fill="#bac6d1" stroke="#64748b" />
+<rect x="1195.3170731707316" y="654.5853658536585" width="72.1170731707317" height="72.1170731707317" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="965.8536585365853" y="487.40487804878046" width="81.95121951219512" height="81.95121951219512" rx="4" fill="#bac6d1" stroke="#64748b" />
+<text x="297.13170731707316" y="498.9609756097561" font-size="15.453658536585364" fill="#172b42" text-anchor="middle" font-weight="bold">J-MOT-X</text>
+<circle cx="297.13170731707316" cy="471.01463414634145" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-X:1</title></circle>
+<circle cx="318.9549748909873" cy="486.8701661388305" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-X:2</title></circle>
+<circle cx="310.6192284233356" cy="512.524955812389" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-X:3</title></circle>
+<circle cx="283.64418621081074" cy="512.524955812389" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-X:4</title></circle>
+<circle cx="275.308439743159" cy="486.8701661388305" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-X:5</title></circle>
+<text x="513.4829268292683" y="656.3073170731707" font-size="15.453658536585364" fill="#172b42" text-anchor="middle" font-weight="bold">J-MOT-Y</text>
+<circle cx="513.4829268292683" cy="628.3609756097561" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Y:1</title></circle>
+<circle cx="535.3061944031824" cy="644.2165076022451" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Y:2</title></circle>
+<circle cx="526.9704479355307" cy="669.8712972758036" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Y:3</title></circle>
+<circle cx="499.99540572300583" cy="669.8712972758036" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Y:4</title></circle>
+<circle cx="491.6596592553541" cy="644.2165076022451" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Y:5</title></circle>
+<text x="729.8341463414633" y="498.9609756097561" font-size="15.453658536585364" fill="#172b42" text-anchor="middle" font-weight="bold">J-MOT-Z</text>
+<circle cx="729.8341463414633" cy="471.01463414634145" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Z:1</title></circle>
+<circle cx="751.6574139153774" cy="486.8701661388305" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Z:2</title></circle>
+<circle cx="743.3216674477258" cy="512.524955812389" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Z:3</title></circle>
+<circle cx="716.3466252352009" cy="512.524955812389" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Z:4</title></circle>
+<circle cx="708.0108787675492" cy="486.8701661388305" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Z:5</title></circle>
+<text x="1231.3756097560974" y="695.6439024390244" font-size="10.817560975609755" fill="#172b42" text-anchor="middle" font-weight="bold">PE-PLATE-A</text>
+<circle cx="1231.3756097560974" cy="690.6439024390244" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE-PLATE-A:PE</title></circle>
+<text x="1006.8292682926829" y="533.380487804878" font-size="13.658536585365853" fill="#172b42" text-anchor="middle" font-weight="bold">J-AUX-OBS</text>
+<text x="48" y="895.6585365853658" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Overview wire markers shown where space permits. All included connections and terminal IDs are listed below.</text>
+<text x="48" y="938.6585365853658" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">02 / Connection schedule — exact endpoints and evidence status</text>
+<rect x="48" y="965.6585365853658" width="1344" height="34" rx="4" fill="#17344b" stroke="none" />
+<text x="60" y="988.6585365853658" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">Marker / kind</text>
+<text x="193" y="988.6585365853658" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">From component:terminal</text>
+<text x="608" y="988.6585365853658" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">To component:terminal</text>
+<text x="1023" y="988.6585365853658" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">State / condition</text>
+<text x="60" y="1024.6585365853657" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">No non-proposed connection records on this surface. This is not evidence of an unwired cabinet.</text>
+<text x="48" y="1096.6585365853657" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">03 / Terminal locator — component ID, local terminal and attached markers</text>
+<rect x="48" y="1120.6585365853657" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="1143.6585365853657" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">J-MOT-X · GX5 motor X  |  installed  |  X 40 / Y 25 mm</text>
+<rect x="48" y="1156.6585365853657" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1176.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:1</text>
+<text x="458" y="1176.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 4 mm</text>
+<text x="788" y="1176.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1176.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1185.6585365853657" width="1344" height="51" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="1205.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:2</text>
+<text x="458" y="1205.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17.657395614066075 / Y</text>
+<text x="458" y="1227.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">8.836881039375369 mm</text>
+<text x="788" y="1205.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1205.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1236.6585365853657" width="1344" height="51" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1256.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:3</text>
+<text x="458" y="1256.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 15.114496766047312 / Y</text>
+<text x="458" y="1278.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">16.663118960624633 mm</text>
+<text x="788" y="1256.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1256.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1287.6585365853657" width="1344" height="51" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="1307.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:4</text>
+<text x="458" y="1307.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 6.885503233952689 / Y</text>
+<text x="458" y="1329.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">16.663118960624633 mm</text>
+<text x="788" y="1307.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1307.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1338.6585365853657" width="1344" height="51" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1358.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:5</text>
+<text x="458" y="1358.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.3426043859339245 / Y</text>
+<text x="458" y="1380.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">8.836881039375369 mm</text>
+<text x="788" y="1358.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1358.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1397.6585365853657" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="1420.6585365853657" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">J-MOT-Y · GX5 motor Y  |  installed  |  X 106 / Y 73 mm</text>
+<rect x="48" y="1433.6585365853657" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1453.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:1</text>
+<text x="458" y="1453.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 4 mm</text>
+<text x="788" y="1453.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1453.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1462.6585365853657" width="1344" height="51" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="1482.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:2</text>
+<text x="458" y="1482.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17.657395614066075 / Y</text>
+<text x="458" y="1504.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">8.836881039375369 mm</text>
+<text x="788" y="1482.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1482.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1513.6585365853657" width="1344" height="51" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1533.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:3</text>
+<text x="458" y="1533.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 15.114496766047312 / Y</text>
+<text x="458" y="1555.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">16.663118960624633 mm</text>
+<text x="788" y="1533.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1533.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1564.6585365853657" width="1344" height="51" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="1584.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:4</text>
+<text x="458" y="1584.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 6.885503233952689 / Y</text>
+<text x="458" y="1606.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">16.663118960624633 mm</text>
+<text x="788" y="1584.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1584.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1615.6585365853657" width="1344" height="51" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1635.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:5</text>
+<text x="458" y="1635.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.3426043859339245 / Y</text>
+<text x="458" y="1657.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">8.836881039375369 mm</text>
+<text x="788" y="1635.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1635.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1674.6585365853657" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="1697.6585365853657" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">J-MOT-Z · GX5 motor Z  |  installed  |  X 172 / Y 25 mm</text>
+<rect x="48" y="1710.6585365853657" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1730.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:1</text>
+<text x="458" y="1730.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 4 mm</text>
+<text x="788" y="1730.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1730.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1739.6585365853657" width="1344" height="51" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="1759.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:2</text>
+<text x="458" y="1759.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17.657395614066075 / Y</text>
+<text x="458" y="1781.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">8.836881039375369 mm</text>
+<text x="788" y="1759.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1759.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1790.6585365853657" width="1344" height="51" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1810.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:3</text>
+<text x="458" y="1810.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 15.114496766047312 / Y</text>
+<text x="458" y="1832.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">16.663118960624633 mm</text>
+<text x="788" y="1810.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1810.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1841.6585365853657" width="1344" height="51" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="1861.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:4</text>
+<text x="458" y="1861.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 6.885503233952689 / Y</text>
+<text x="458" y="1883.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">16.663118960624633 mm</text>
+<text x="788" y="1861.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1861.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1892.6585365853657" width="1344" height="51" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="1912.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:5</text>
+<text x="458" y="1912.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.3426043859339245 / Y</text>
+<text x="458" y="1934.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">8.836881039375369 mm</text>
+<text x="788" y="1912.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="1912.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="1951.6585365853657" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="1974.6585365853657" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">PE-PLATE-A · Connector plate A bond  |  unknown  |  X 325 / Y 85 mm</text>
+<rect x="48" y="1987.6585365853657" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="2007.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE-PLATE-A:PE</text>
+<text x="458" y="2007.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 11 mm</text>
+<text x="788" y="2007.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="2007.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<text x="48" y="2051.6585365853657" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Generated from project JSON · recorded / panel-a · not a measured cable length or certified schematic.</text></svg>

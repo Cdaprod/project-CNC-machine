@@ -1,0 +1,644 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="4589.658536585366" viewBox="0 0 1440 4589.658536585366" font-family="Arial, Helvetica, sans-serif"><title>Connector plate · inside planned wiring guide</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="1440" height="4589.658536585366" fill="#ffffff"/><text x="48" y="51" font-size="19" fill="#075985" text-anchor="start" font-weight="bold">CABINET STUDIO / WIRING GUIDE</text>
+<text x="48" y="92" font-size="32" fill="#10243b" text-anchor="start" font-weight="bold">Connector plate · inside — Proposed layout</text>
+<text x="48" y="121" font-size="18" fill="#475569" text-anchor="start" font-weight="normal">CNC-6040 / Main enclosure  |  8 components  |  37 connection records</text>
+<rect x="48" y="139" width="1344" height="68" rx="4" fill="#fff4db" stroke="#b45309" />
+<text x="64" y="164" font-size="19" fill="#92400e" text-anchor="start" font-weight="bold">REFERENCE ONLY — not an electrical safety or energization approval.</text>
+<text x="64" y="189" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">Geometry provisional; dashed = planned; dotted = conditional/internal. Function colors are not insulation colors.</text>
+<path d="M48 232 L72 232" stroke="#b91c1c" stroke-width="5" fill="none"/>
+<text x="79" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">24V motion</text>
+<path d="M239 232 L263 232" stroke="#b45309" stroke-width="5" fill="none"/>
+<text x="270" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Control / latch</text>
+<path d="M430 232 L454 232" stroke="#475569" stroke-width="5" fill="none"/>
+<text x="461" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Return</text>
+<path d="M621 232 L645 232" stroke="#0369a1" stroke-width="5" fill="none"/>
+<text x="652" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Signals</text>
+<path d="M812 232 L836 232" stroke="#7c3aed" stroke-width="5" fill="none"/>
+<text x="843" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Motor phases</text>
+<path d="M1003 232 L1027 232" stroke="#15803d" stroke-width="5" fill="none"/>
+<text x="1034" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">PE</text>
+<path d="M1194 232 L1218 232" stroke="#334155" stroke-width="5" fill="none"/>
+<text x="1225" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">AC</text>
+<text x="48" y="270" font-size="19" fill="#172b42" text-anchor="start" font-weight="bold">01 / Physical overview — locate equipment and terminal dots; use indexed schedules below for exact endpoints.</text>
+<rect x="48" y="294" width="1344" height="573.6585365853658" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
+<rect x="129.9512195121951" y="375.9512195121951" width="1180.0975609756097" height="409.7560975609756" rx="4" fill="#e7edf3" stroke="#64748b" />
+<text x="129.9512195121951" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">0</text>
+<text x="293.8536585365854" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">50</text>
+<text x="457.7560975609756" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">100</text>
+<text x="621.6585365853658" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">150</text>
+<text x="785.560975609756" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">200</text>
+<text x="949.4634146341464" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">250</text>
+<text x="1113.3658536585365" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">300</text>
+<text x="1277.2682926829268" y="366.9512195121951" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">350</text>
+<text x="122.95121951219511" y="379.9512195121951" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">0</text>
+<text x="122.95121951219511" y="543.8536585365854" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">50</text>
+<text x="122.95121951219511" y="707.7560975609756" font-size="12" fill="#475569" text-anchor="end" font-weight="normal">100</text>
+<rect x="261.0731707317073" y="457.9024390243902" width="72.1170731707317" height="72.1170731707317" rx="4" fill="#bac6d1" stroke="#64748b" />
+<rect x="477.4243902439024" y="615.2487804878049" width="72.1170731707317" height="72.1170731707317" rx="4" fill="#bac6d1" stroke="#64748b" />
+<rect x="693.7756097560975" y="457.9024390243902" width="72.1170731707317" height="72.1170731707317" rx="4" fill="#bac6d1" stroke="#64748b" />
+<rect x="261.0731707317073" y="615.2487804878049" width="65.5609756097561" height="65.5609756097561" rx="4" fill="#bac6d1" stroke="#64748b" stroke-dasharray="6 4"/>
+<rect x="477.4243902439024" y="457.9024390243902" width="65.5609756097561" height="65.5609756097561" rx="4" fill="#bac6d1" stroke="#64748b" stroke-dasharray="6 4"/>
+<rect x="693.7756097560975" y="615.2487804878049" width="65.5609756097561" height="65.5609756097561" rx="4" fill="#bac6d1" stroke="#64748b" stroke-dasharray="6 4"/>
+<rect x="1195.3170731707316" y="654.5853658536585" width="72.1170731707317" height="72.1170731707317" rx="4" fill="#d4dce4" stroke="#64748b" />
+<rect x="965.8536585365853" y="487.40487804878046" width="81.95121951219512" height="81.95121951219512" rx="4" fill="#bac6d1" stroke="#64748b" />
+<g><title>W045 SIG1:SIG.in → J-LIM-X:1 | planned</title><path d="M293.8536585365854 628.3609756097561 L293.8536585365854 569.3560975609756" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M293.8536585365854 628.3609756097561 L293.8536585365854 569.3560975609756" fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W046 J-LIM-X:1 → LS-X-MIN:COM | planned</title><path d="M293.8536585365854 628.3609756097561 L293.8536585365854 569.3560975609756" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M293.8536585365854 628.3609756097561 L293.8536585365854 569.3560975609756" fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W050 LS-X-MAX:NC → J-LIM-X:2 | planned</title><path d="M274.1853658536585 661.1414634146341 L215.18048780487803 661.1414634146341" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M274.1853658536585 661.1414634146341 L215.18048780487803 661.1414634146341" fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W051 J-LIM-X:2 → SIG1:0V.in | planned</title><path d="M274.1853658536585 661.1414634146341 L215.18048780487803 661.1414634146341" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M274.1853658536585 661.1414634146341 L215.18048780487803 661.1414634146341" fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W054 DRV-X:A+ → J-MOT-X:1 | planned</title><path d="M297.13170731707316 471.01463414634145 L297.13170731707316 412.00975609756097" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M297.13170731707316 471.01463414634145 L297.13170731707316 412.00975609756097" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W055 J-MOT-X:1 → MOT-X:A+ | planned</title><path d="M297.13170731707316 471.01463414634145 L297.13170731707316 412.00975609756097" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M297.13170731707316 471.01463414634145 L297.13170731707316 412.00975609756097" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W056 DRV-X:A- → J-MOT-X:2 | planned</title><path d="M318.9549748909873 486.8701661388305 L377.95985293976776 486.8701661388305" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M318.9549748909873 486.8701661388305 L377.95985293976776 486.8701661388305" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W057 J-MOT-X:2 → MOT-X:A- | planned</title><path d="M318.9549748909873 486.8701661388305 L377.95985293976776 486.8701661388305" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M318.9549748909873 486.8701661388305 L377.95985293976776 486.8701661388305" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W058 DRV-X:B+ → J-MOT-X:4 | planned</title><path d="M283.64418621081074 512.524955812389 L283.64418621081074 571.5298338611694" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M283.64418621081074 512.524955812389 L283.64418621081074 571.5298338611694" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W059 J-MOT-X:4 → MOT-X:B+ | planned</title><path d="M283.64418621081074 512.524955812389 L283.64418621081074 571.5298338611694" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M283.64418621081074 512.524955812389 L283.64418621081074 571.5298338611694" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W060 DRV-X:B- → J-MOT-X:5 | planned</title><path d="M275.308439743159 486.8701661388305 L216.30356169437852 486.8701661388305" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M275.308439743159 486.8701661388305 L216.30356169437852 486.8701661388305" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W061 J-MOT-X:5 → MOT-X:B- | planned</title><path d="M275.308439743159 486.8701661388305 L216.30356169437852 486.8701661388305" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M275.308439743159 486.8701661388305 L216.30356169437852 486.8701661388305" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W064 SIG2:SIG.in → J-LIM-Y:1 | planned</title><path d="M510.2048780487805 471.01463414634145 L510.2048780487805 412.00975609756097" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M510.2048780487805 471.01463414634145 L510.2048780487805 412.00975609756097" fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W065 J-LIM-Y:1 → LS-Y-MIN:COM | planned</title><path d="M510.2048780487805 471.01463414634145 L510.2048780487805 412.00975609756097" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M510.2048780487805 471.01463414634145 L510.2048780487805 412.00975609756097" fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W069 LS-Y-MAX:NC → J-LIM-Y:2 | planned</title><path d="M490.5365853658536 503.79512195121947 L431.53170731707314 503.79512195121947" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M490.5365853658536 503.79512195121947 L431.53170731707314 503.79512195121947" fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W070 J-LIM-Y:2 → SIG2:0V.in | planned</title><path d="M490.5365853658536 503.79512195121947 L431.53170731707314 503.79512195121947" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M490.5365853658536 503.79512195121947 L431.53170731707314 503.79512195121947" fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W073 DRV-Y:A+ → J-MOT-Y:1 | planned</title><path d="M513.4829268292683 628.3609756097561 L513.4829268292683 569.3560975609756" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M513.4829268292683 628.3609756097561 L513.4829268292683 569.3560975609756" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W074 J-MOT-Y:1 → MOT-Y:A+ | planned</title><path d="M513.4829268292683 628.3609756097561 L513.4829268292683 569.3560975609756" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M513.4829268292683 628.3609756097561 L513.4829268292683 569.3560975609756" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W075 DRV-Y:A- → J-MOT-Y:2 | planned</title><path d="M535.3061944031824 644.2165076022451 L594.3110724519629 644.2165076022451" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M535.3061944031824 644.2165076022451 L594.3110724519629 644.2165076022451" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W076 J-MOT-Y:2 → MOT-Y:A- | planned</title><path d="M535.3061944031824 644.2165076022451 L594.3110724519629 644.2165076022451" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M535.3061944031824 644.2165076022451 L594.3110724519629 644.2165076022451" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W077 DRV-Y:B+ → J-MOT-Y:4 | planned</title><path d="M499.99540572300583 669.8712972758036 L499.99540572300583 728.8761753245841" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M499.99540572300583 669.8712972758036 L499.99540572300583 728.8761753245841" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W078 J-MOT-Y:4 → MOT-Y:B+ | planned</title><path d="M499.99540572300583 669.8712972758036 L499.99540572300583 728.8761753245841" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M499.99540572300583 669.8712972758036 L499.99540572300583 728.8761753245841" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W079 DRV-Y:B- → J-MOT-Y:5 | planned</title><path d="M491.6596592553541 644.2165076022451 L432.6547812065736 644.2165076022451" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M491.6596592553541 644.2165076022451 L432.6547812065736 644.2165076022451" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W080 J-MOT-Y:5 → MOT-Y:B- | planned</title><path d="M491.6596592553541 644.2165076022451 L432.6547812065736 644.2165076022451" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M491.6596592553541 644.2165076022451 L432.6547812065736 644.2165076022451" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W083 SIG3:SIG.in → J-LIM-Z:1 | planned</title><path d="M726.5560975609756 628.3609756097561 L726.5560975609756 569.3560975609756" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M726.5560975609756 628.3609756097561 L726.5560975609756 569.3560975609756" fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W084 J-LIM-Z:1 → LS-Z-HOME:COM | planned</title><path d="M726.5560975609756 628.3609756097561 L726.5560975609756 569.3560975609756" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M726.5560975609756 628.3609756097561 L726.5560975609756 569.3560975609756" fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W086 LS-Z-HOME:NC → J-LIM-Z:2 | planned</title><path d="M706.8878048780487 661.1414634146341 L647.8829268292682 661.1414634146341" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M706.8878048780487 661.1414634146341 L647.8829268292682 661.1414634146341" fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W087 J-LIM-Z:2 → SIG3:0V.in | planned</title><path d="M706.8878048780487 661.1414634146341 L647.8829268292682 661.1414634146341" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M706.8878048780487 661.1414634146341 L647.8829268292682 661.1414634146341" fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W090 DRV-Z:A+ → J-MOT-Z:1 | planned</title><path d="M729.8341463414633 471.01463414634145 L729.8341463414633 412.00975609756097" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M729.8341463414633 471.01463414634145 L729.8341463414633 412.00975609756097" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W091 J-MOT-Z:1 → MOT-Z:A+ | planned</title><path d="M729.8341463414633 471.01463414634145 L729.8341463414633 412.00975609756097" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M729.8341463414633 471.01463414634145 L729.8341463414633 412.00975609756097" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W092 DRV-Z:A- → J-MOT-Z:2 | planned</title><path d="M751.6574139153774 486.8701661388305 L810.6622919641579 486.8701661388305" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M751.6574139153774 486.8701661388305 L810.6622919641579 486.8701661388305" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W093 J-MOT-Z:2 → MOT-Z:A- | planned</title><path d="M751.6574139153774 486.8701661388305 L810.6622919641579 486.8701661388305" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M751.6574139153774 486.8701661388305 L810.6622919641579 486.8701661388305" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W094 DRV-Z:B+ → J-MOT-Z:4 | planned</title><path d="M716.3466252352009 512.524955812389 L716.3466252352009 571.5298338611694" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M716.3466252352009 512.524955812389 L716.3466252352009 571.5298338611694" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W095 J-MOT-Z:4 → MOT-Z:B+ | planned</title><path d="M716.3466252352009 512.524955812389 L716.3466252352009 571.5298338611694" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M716.3466252352009 512.524955812389 L716.3466252352009 571.5298338611694" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W096 DRV-Z:B- → J-MOT-Z:5 | planned</title><path d="M708.0108787675492 486.8701661388305 L649.0060007187687 486.8701661388305" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M708.0108787675492 486.8701661388305 L649.0060007187687 486.8701661388305" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W097 J-MOT-Z:5 → MOT-Z:B- | planned</title><path d="M708.0108787675492 486.8701661388305 L649.0060007187687 486.8701661388305" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M708.0108787675492 486.8701661388305 L649.0060007187687 486.8701661388305" fill="none" stroke="#7c3aed" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W122 PE-CAB:PE → PE-PLATE-A:PE | planned</title><path d="M1231.3756097560974 690.6439024390244 L1231.3756097560974 631.6390243902439" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="M1231.3756097560974 690.6439024390244 L1231.3756097560974 631.6390243902439" fill="none" stroke="#15803d" stroke-width="2.8" stroke-dasharray="8 5" stroke-linejoin="round"/><path d="M1231.3756097560974 690.6439024390244 L1231.3756097560974 631.6390243902439" fill="none" stroke="#eab308" stroke-width="1.2" stroke-dasharray="3 6"/></g>
+<text x="297.13170731707316" y="498.9609756097561" font-size="15.453658536585364" fill="#172b42" text-anchor="middle" font-weight="bold">J-MOT-X</text>
+<circle cx="297.13170731707316" cy="471.01463414634145" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-X:1</title></circle>
+<circle cx="318.9549748909873" cy="486.8701661388305" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-X:2</title></circle>
+<circle cx="310.6192284233356" cy="512.524955812389" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-X:3</title></circle>
+<circle cx="283.64418621081074" cy="512.524955812389" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-X:4</title></circle>
+<circle cx="275.308439743159" cy="486.8701661388305" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-X:5</title></circle>
+<text x="513.4829268292683" y="656.3073170731707" font-size="15.453658536585364" fill="#172b42" text-anchor="middle" font-weight="bold">J-MOT-Y</text>
+<circle cx="513.4829268292683" cy="628.3609756097561" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Y:1</title></circle>
+<circle cx="535.3061944031824" cy="644.2165076022451" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Y:2</title></circle>
+<circle cx="526.9704479355307" cy="669.8712972758036" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Y:3</title></circle>
+<circle cx="499.99540572300583" cy="669.8712972758036" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Y:4</title></circle>
+<circle cx="491.6596592553541" cy="644.2165076022451" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Y:5</title></circle>
+<text x="729.8341463414633" y="498.9609756097561" font-size="15.453658536585364" fill="#172b42" text-anchor="middle" font-weight="bold">J-MOT-Z</text>
+<circle cx="729.8341463414633" cy="471.01463414634145" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Z:1</title></circle>
+<circle cx="751.6574139153774" cy="486.8701661388305" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Z:2</title></circle>
+<circle cx="743.3216674477258" cy="512.524955812389" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Z:3</title></circle>
+<circle cx="716.3466252352009" cy="512.524955812389" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Z:4</title></circle>
+<circle cx="708.0108787675492" cy="486.8701661388305" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-MOT-Z:5</title></circle>
+<text x="293.8536585365854" y="653.0292682926829" font-size="14.048780487804876" fill="#172b42" text-anchor="middle" font-weight="bold">J-LIM-X</text>
+<circle cx="293.8536585365854" cy="628.3609756097561" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-LIM-X:1</title></circle>
+<circle cx="274.1853658536585" cy="661.1414634146341" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-LIM-X:2</title></circle>
+<circle cx="313.5219512195122" cy="661.1414634146341" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-LIM-X:3</title></circle>
+<text x="510.2048780487805" y="495.68292682926824" font-size="14.048780487804876" fill="#172b42" text-anchor="middle" font-weight="bold">J-LIM-Y</text>
+<circle cx="510.2048780487805" cy="471.01463414634145" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-LIM-Y:1</title></circle>
+<circle cx="490.5365853658536" cy="503.79512195121947" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-LIM-Y:2</title></circle>
+<circle cx="529.8731707317072" cy="503.79512195121947" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-LIM-Y:3</title></circle>
+<text x="726.5560975609756" y="653.0292682926829" font-size="14.048780487804876" fill="#172b42" text-anchor="middle" font-weight="bold">J-LIM-Z</text>
+<circle cx="726.5560975609756" cy="628.3609756097561" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-LIM-Z:1</title></circle>
+<circle cx="706.8878048780487" cy="661.1414634146341" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-LIM-Z:2</title></circle>
+<circle cx="746.2243902439025" cy="661.1414634146341" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>J-LIM-Z:3</title></circle>
+<text x="1231.3756097560974" y="695.6439024390244" font-size="10.817560975609755" fill="#172b42" text-anchor="middle" font-weight="bold">PE-PLATE-A</text>
+<circle cx="1231.3756097560974" cy="690.6439024390244" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE-PLATE-A:PE</title></circle>
+<text x="1006.8292682926829" y="533.380487804878" font-size="13.658536585365853" fill="#172b42" text-anchor="middle" font-weight="bold">J-AUX-OBS</text>
+<rect x="271.8536585365854" y="577.8585365853659" width="44" height="18" rx="4" fill="#ffffff" stroke="#0369a1" />
+<text x="293.8536585365854" y="590.8585365853659" font-size="13" fill="#0369a1" text-anchor="middle" font-weight="bold">W045</text>
+<rect x="209.11180487804876" y="640.1414634146341" width="44" height="18" rx="4" fill="#ffffff" stroke="#0369a1" />
+<text x="231.11180487804876" y="653.1414634146341" font-size="13" fill="#0369a1" text-anchor="middle" font-weight="bold">W050</text>
+<rect x="275.13170731707316" y="420.5121951219512" width="44" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" />
+<text x="297.13170731707316" y="433.5121951219512" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">W054</text>
+<rect x="340.02853586659705" y="465.8701661388305" width="44" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" />
+<text x="362.02853586659705" y="478.8701661388305" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">W056</text>
+<rect x="261.64418621081074" y="521.0273948367792" width="44" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" />
+<text x="283.64418621081074" y="534.0273948367792" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">W058</text>
+<rect x="210.23487876754922" y="465.8701661388305" width="44" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" />
+<text x="232.23487876754922" y="478.8701661388305" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">W060</text>
+<rect x="488.2048780487805" y="420.5121951219512" width="44" height="18" rx="4" fill="#ffffff" stroke="#0369a1" />
+<text x="510.2048780487805" y="433.5121951219512" font-size="13" fill="#0369a1" text-anchor="middle" font-weight="bold">W064</text>
+<rect x="425.46302439024385" y="482.79512195121947" width="44" height="18" rx="4" fill="#ffffff" stroke="#0369a1" />
+<text x="447.46302439024385" y="495.79512195121947" font-size="13" fill="#0369a1" text-anchor="middle" font-weight="bold">W069</text>
+<rect x="491.4829268292683" y="577.8585365853659" width="44" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" />
+<text x="513.4829268292683" y="590.8585365853659" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">W073</text>
+<rect x="556.3797553787922" y="623.2165076022451" width="44" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" />
+<text x="578.3797553787922" y="636.2165076022451" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">W075</text>
+<rect x="477.99540572300583" y="678.3737363001939" width="44" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" />
+<text x="499.99540572300583" y="691.3737363001939" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">W077</text>
+<rect x="426.58609827974436" y="623.2165076022451" width="44" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" />
+<text x="448.58609827974436" y="636.2165076022451" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">W079</text>
+<rect x="704.5560975609756" y="577.8585365853659" width="44" height="18" rx="4" fill="#ffffff" stroke="#0369a1" />
+<text x="726.5560975609756" y="590.8585365853659" font-size="13" fill="#0369a1" text-anchor="middle" font-weight="bold">W083</text>
+<rect x="641.8142439024391" y="640.1414634146341" width="44" height="18" rx="4" fill="#ffffff" stroke="#0369a1" />
+<text x="663.8142439024391" y="653.1414634146341" font-size="13" fill="#0369a1" text-anchor="middle" font-weight="bold">W086</text>
+<rect x="707.8341463414633" y="420.5121951219512" width="44" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" />
+<text x="729.8341463414633" y="433.5121951219512" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">W090</text>
+<rect x="772.7309748909872" y="465.8701661388305" width="44" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" />
+<text x="794.7309748909872" y="478.8701661388305" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">W092</text>
+<rect x="694.3466252352009" y="521.0273948367792" width="44" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" />
+<text x="716.3466252352009" y="534.0273948367792" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">W094</text>
+<rect x="642.9373177919394" y="465.8701661388305" width="44" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" />
+<text x="664.9373177919394" y="478.8701661388305" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">W096</text>
+<rect x="1209.3756097560974" y="640.1414634146341" width="44" height="18" rx="4" fill="#ffffff" stroke="#15803d" />
+<text x="1231.3756097560974" y="653.1414634146341" font-size="13" fill="#15803d" text-anchor="middle" font-weight="bold">W122</text>
+<text x="48" y="895.6585365853658" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Overview wire markers shown where space permits. All included connections and terminal IDs are listed below.</text>
+<text x="48" y="938.6585365853658" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">02 / Connection schedule — exact endpoints and evidence status</text>
+<rect x="48" y="965.6585365853658" width="1344" height="34" rx="4" fill="#17344b" stroke="none" />
+<text x="60" y="988.6585365853658" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">Marker / kind</text>
+<text x="193" y="988.6585365853658" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">From component:terminal</text>
+<text x="608" y="988.6585365853658" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">To component:terminal</text>
+<text x="1023" y="988.6585365853658" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">State / condition</text>
+<rect x="48" y="999.6585365853658" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="999.6585365853658" width="5" height="58" rx="4" fill="#0369a1" stroke="none" />
+<text x="60" y="1021.6585365853658" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W045</text>
+<text x="193" y="1021.6585365853658" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">SIG1:SIG.in [Cabinet backplate]</text>
+<text x="608" y="1021.6585365853658" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-X:1 [Connector plate · inside]</text>
+<text x="1023" y="1021.6585365853658" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1047.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1047.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1047.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1057.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="1057.6585365853657" width="5" height="58" rx="4" fill="#0369a1" stroke="none" />
+<text x="60" y="1079.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W046</text>
+<text x="193" y="1079.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-X:1 [Connector plate · inside]</text>
+<text x="608" y="1079.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">LS-X-MIN:COM [Machine field devices]</text>
+<text x="1023" y="1079.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1105.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1105.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1105.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1115.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="1115.6585365853657" width="5" height="58" rx="4" fill="#0369a1" stroke="none" />
+<text x="60" y="1137.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W050</text>
+<text x="193" y="1137.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">LS-X-MAX:NC [Machine field devices]</text>
+<text x="608" y="1137.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-X:2 [Connector plate · inside]</text>
+<text x="1023" y="1137.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1163.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1163.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1163.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1173.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="1173.6585365853657" width="5" height="58" rx="4" fill="#0369a1" stroke="none" />
+<text x="60" y="1195.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W051</text>
+<text x="193" y="1195.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-X:2 [Connector plate · inside]</text>
+<text x="608" y="1195.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">SIG1:0V.in [Cabinet backplate]</text>
+<text x="1023" y="1195.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1221.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1221.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1221.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1231.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="1231.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="1253.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W054</text>
+<text x="193" y="1253.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:A+ [Cabinet backplate]</text>
+<text x="608" y="1253.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:1 [Connector plate · inside]</text>
+<text x="1023" y="1253.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1279.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1279.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1279.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1289.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="1289.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="1311.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W055</text>
+<text x="193" y="1311.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:1 [Connector plate · inside]</text>
+<text x="608" y="1311.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">MOT-X:A+ [Machine field devices]</text>
+<text x="1023" y="1311.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1337.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1337.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1337.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1347.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="1347.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="1369.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W056</text>
+<text x="193" y="1369.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:A- [Cabinet backplate]</text>
+<text x="608" y="1369.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:2 [Connector plate · inside]</text>
+<text x="1023" y="1369.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1395.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1395.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1395.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1405.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="1405.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="1427.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W057</text>
+<text x="193" y="1427.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:2 [Connector plate · inside]</text>
+<text x="608" y="1427.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">MOT-X:A- [Machine field devices]</text>
+<text x="1023" y="1427.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1453.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1453.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1453.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1463.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="1463.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="1485.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W058</text>
+<text x="193" y="1485.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:B+ [Cabinet backplate]</text>
+<text x="608" y="1485.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:4 [Connector plate · inside]</text>
+<text x="1023" y="1485.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1511.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1511.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1511.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1521.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="1521.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="1543.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W059</text>
+<text x="193" y="1543.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:4 [Connector plate · inside]</text>
+<text x="608" y="1543.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">MOT-X:B+ [Machine field devices]</text>
+<text x="1023" y="1543.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1569.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1569.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1569.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1579.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="1579.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="1601.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W060</text>
+<text x="193" y="1601.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">DRV-X:B- [Cabinet backplate]</text>
+<text x="608" y="1601.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:5 [Connector plate · inside]</text>
+<text x="1023" y="1601.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1627.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1627.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1627.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1637.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="1637.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="1659.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W061</text>
+<text x="193" y="1659.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:5 [Connector plate · inside]</text>
+<text x="608" y="1659.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">MOT-X:B- [Machine field devices]</text>
+<text x="1023" y="1659.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1685.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1685.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1685.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1695.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="1695.6585365853657" width="5" height="58" rx="4" fill="#0369a1" stroke="none" />
+<text x="60" y="1717.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W064</text>
+<text x="193" y="1717.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">SIG2:SIG.in [Cabinet backplate]</text>
+<text x="608" y="1717.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Y:1 [Connector plate · inside]</text>
+<text x="1023" y="1717.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1743.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1743.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1743.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1753.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="1753.6585365853657" width="5" height="58" rx="4" fill="#0369a1" stroke="none" />
+<text x="60" y="1775.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W065</text>
+<text x="193" y="1775.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Y:1 [Connector plate · inside]</text>
+<text x="608" y="1775.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">LS-Y-MIN:COM [Machine field devices]</text>
+<text x="1023" y="1775.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1801.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1801.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1801.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1811.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="1811.6585365853657" width="5" height="58" rx="4" fill="#0369a1" stroke="none" />
+<text x="60" y="1833.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W069</text>
+<text x="193" y="1833.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">LS-Y-MAX:NC [Machine field devices]</text>
+<text x="608" y="1833.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Y:2 [Connector plate · inside]</text>
+<text x="1023" y="1833.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1859.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1859.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1859.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1869.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="1869.6585365853657" width="5" height="58" rx="4" fill="#0369a1" stroke="none" />
+<text x="60" y="1891.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W070</text>
+<text x="193" y="1891.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Y:2 [Connector plate · inside]</text>
+<text x="608" y="1891.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">SIG2:0V.in [Cabinet backplate]</text>
+<text x="1023" y="1891.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1917.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1917.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1917.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1927.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="1927.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="1949.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W073</text>
+<text x="193" y="1949.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:A+ [Cabinet backplate]</text>
+<text x="608" y="1949.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:1 [Connector plate · inside]</text>
+<text x="1023" y="1949.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="1975.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="1975.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="1975.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="1985.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="1985.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2007.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W074</text>
+<text x="193" y="2007.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:1 [Connector plate · inside]</text>
+<text x="608" y="2007.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">MOT-Y:A+ [Machine field devices]</text>
+<text x="1023" y="2007.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2033.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2033.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2033.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2043.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="2043.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2065.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W075</text>
+<text x="193" y="2065.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:A- [Cabinet backplate]</text>
+<text x="608" y="2065.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:2 [Connector plate · inside]</text>
+<text x="1023" y="2065.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2091.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2091.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2091.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2101.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="2101.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2123.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W076</text>
+<text x="193" y="2123.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:2 [Connector plate · inside]</text>
+<text x="608" y="2123.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">MOT-Y:A- [Machine field devices]</text>
+<text x="1023" y="2123.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2149.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2149.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2149.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2159.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="2159.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2181.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W077</text>
+<text x="193" y="2181.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:B+ [Cabinet backplate]</text>
+<text x="608" y="2181.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:4 [Connector plate · inside]</text>
+<text x="1023" y="2181.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2207.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2207.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2207.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2217.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="2217.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2239.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W078</text>
+<text x="193" y="2239.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:4 [Connector plate · inside]</text>
+<text x="608" y="2239.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">MOT-Y:B+ [Machine field devices]</text>
+<text x="1023" y="2239.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2265.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2265.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2265.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2275.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="2275.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2297.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W079</text>
+<text x="193" y="2297.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Y:B- [Cabinet backplate]</text>
+<text x="608" y="2297.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:5 [Connector plate · inside]</text>
+<text x="1023" y="2297.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2323.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2323.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2323.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2333.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="2333.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2355.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W080</text>
+<text x="193" y="2355.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:5 [Connector plate · inside]</text>
+<text x="608" y="2355.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">MOT-Y:B- [Machine field devices]</text>
+<text x="1023" y="2355.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2381.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2381.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2381.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2391.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="2391.6585365853657" width="5" height="58" rx="4" fill="#0369a1" stroke="none" />
+<text x="60" y="2413.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W083</text>
+<text x="193" y="2413.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">SIG3:SIG.in [Cabinet backplate]</text>
+<text x="608" y="2413.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Z:1 [Connector plate · inside]</text>
+<text x="1023" y="2413.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2439.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2439.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2439.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2449.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="2449.6585365853657" width="5" height="58" rx="4" fill="#0369a1" stroke="none" />
+<text x="60" y="2471.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W084</text>
+<text x="193" y="2471.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Z:1 [Connector plate · inside]</text>
+<text x="608" y="2471.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">LS-Z-HOME:COM [Machine field devices]</text>
+<text x="1023" y="2471.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2497.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2497.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2497.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2507.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="2507.6585365853657" width="5" height="58" rx="4" fill="#0369a1" stroke="none" />
+<text x="60" y="2529.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W086</text>
+<text x="193" y="2529.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">LS-Z-HOME:NC [Machine field devices]</text>
+<text x="608" y="2529.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Z:2 [Connector plate · inside]</text>
+<text x="1023" y="2529.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2555.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2555.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2555.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2565.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="2565.6585365853657" width="5" height="58" rx="4" fill="#0369a1" stroke="none" />
+<text x="60" y="2587.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W087</text>
+<text x="193" y="2587.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Z:2 [Connector plate · inside]</text>
+<text x="608" y="2587.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">SIG3:0V.in [Cabinet backplate]</text>
+<text x="1023" y="2587.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2613.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2613.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2613.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2623.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="2623.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2645.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W090</text>
+<text x="193" y="2645.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:A+ [Cabinet backplate]</text>
+<text x="608" y="2645.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:1 [Connector plate · inside]</text>
+<text x="1023" y="2645.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2671.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2671.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2671.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2681.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="2681.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2703.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W091</text>
+<text x="193" y="2703.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:1 [Connector plate · inside]</text>
+<text x="608" y="2703.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">MOT-Z:A+ [Machine field devices]</text>
+<text x="1023" y="2703.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2729.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2729.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2729.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2739.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="2739.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2761.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W092</text>
+<text x="193" y="2761.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:A- [Cabinet backplate]</text>
+<text x="608" y="2761.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:2 [Connector plate · inside]</text>
+<text x="1023" y="2761.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2787.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2787.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2787.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2797.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="2797.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2819.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W093</text>
+<text x="193" y="2819.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:2 [Connector plate · inside]</text>
+<text x="608" y="2819.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">MOT-Z:A- [Machine field devices]</text>
+<text x="1023" y="2819.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2845.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2845.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2845.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2855.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="2855.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2877.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W094</text>
+<text x="193" y="2877.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:B+ [Cabinet backplate]</text>
+<text x="608" y="2877.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:4 [Connector plate · inside]</text>
+<text x="1023" y="2877.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2903.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2903.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2903.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2913.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="2913.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2935.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W095</text>
+<text x="193" y="2935.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:4 [Connector plate · inside]</text>
+<text x="608" y="2935.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">MOT-Z:B+ [Machine field devices]</text>
+<text x="1023" y="2935.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="2961.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="2961.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="2961.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="2971.6585365853657" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="2971.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="2993.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W096</text>
+<text x="193" y="2993.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">DRV-Z:B- [Cabinet backplate]</text>
+<text x="608" y="2993.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:5 [Connector plate · inside]</text>
+<text x="1023" y="2993.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="3019.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="3019.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="3019.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="3029.6585365853657" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
+<rect x="48" y="3029.6585365853657" width="5" height="58" rx="4" fill="#7c3aed" stroke="none" />
+<text x="60" y="3051.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W097</text>
+<text x="193" y="3051.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:5 [Connector plate · inside]</text>
+<text x="608" y="3051.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">MOT-Z:B- [Machine field devices]</text>
+<text x="1023" y="3051.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="3077.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="3077.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
+<text x="608" y="3077.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<rect x="48" y="3087.6585365853657" width="1344" height="74" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<rect x="48" y="3087.6585365853657" width="5" height="74" rx="4" fill="#15803d" stroke="none" />
+<text x="60" y="3109.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W122</text>
+<text x="193" y="3109.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">PE-CAB:PE [Cabinet backplate]</text>
+<text x="608" y="3109.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">PE-PLATE-A:PE [Connector plate ·</text>
+<text x="608" y="3131.6585365853657" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">inside]</text>
+<text x="1023" y="3109.6585365853657" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
+<text x="60" y="3151.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
+<text x="193" y="3151.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: green/yellow / proposed</text>
+<text x="608" y="3151.6585365853657" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<text x="48" y="3206.6585365853657" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">03 / Terminal locator — component ID, local terminal and attached markers</text>
+<rect x="48" y="3230.6585365853657" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="3253.6585365853657" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">J-MOT-X · GX5 motor X  |  installed  |  X 40 / Y 25 mm</text>
+<rect x="48" y="3266.6585365853657" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3286.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:1</text>
+<text x="458" y="3286.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 4 mm</text>
+<text x="788" y="3286.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3286.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W054, W055</text>
+<rect x="48" y="3295.6585365853657" width="1344" height="51" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3315.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:2</text>
+<text x="458" y="3315.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17.657395614066075 / Y</text>
+<text x="458" y="3337.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">8.836881039375369 mm</text>
+<text x="788" y="3315.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3315.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W056, W057</text>
+<rect x="48" y="3346.6585365853657" width="1344" height="51" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3366.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:3</text>
+<text x="458" y="3366.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 15.114496766047312 / Y</text>
+<text x="458" y="3388.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">16.663118960624633 mm</text>
+<text x="788" y="3366.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3366.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3397.6585365853657" width="1344" height="51" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3417.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:4</text>
+<text x="458" y="3417.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 6.885503233952689 / Y</text>
+<text x="458" y="3439.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">16.663118960624633 mm</text>
+<text x="788" y="3417.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3417.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W058, W059</text>
+<rect x="48" y="3448.6585365853657" width="1344" height="51" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3468.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-X:5</text>
+<text x="458" y="3468.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.3426043859339245 / Y</text>
+<text x="458" y="3490.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">8.836881039375369 mm</text>
+<text x="788" y="3468.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3468.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W060, W061</text>
+<rect x="48" y="3507.6585365853657" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="3530.6585365853657" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">J-MOT-Y · GX5 motor Y  |  installed  |  X 106 / Y 73 mm</text>
+<rect x="48" y="3543.6585365853657" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3563.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:1</text>
+<text x="458" y="3563.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 4 mm</text>
+<text x="788" y="3563.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3563.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W073, W074</text>
+<rect x="48" y="3572.6585365853657" width="1344" height="51" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3592.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:2</text>
+<text x="458" y="3592.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17.657395614066075 / Y</text>
+<text x="458" y="3614.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">8.836881039375369 mm</text>
+<text x="788" y="3592.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3592.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W075, W076</text>
+<rect x="48" y="3623.6585365853657" width="1344" height="51" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3643.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:3</text>
+<text x="458" y="3643.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 15.114496766047312 / Y</text>
+<text x="458" y="3665.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">16.663118960624633 mm</text>
+<text x="788" y="3643.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3643.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3674.6585365853657" width="1344" height="51" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3694.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:4</text>
+<text x="458" y="3694.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 6.885503233952689 / Y</text>
+<text x="458" y="3716.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">16.663118960624633 mm</text>
+<text x="788" y="3694.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3694.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W077, W078</text>
+<rect x="48" y="3725.6585365853657" width="1344" height="51" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3745.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Y:5</text>
+<text x="458" y="3745.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.3426043859339245 / Y</text>
+<text x="458" y="3767.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">8.836881039375369 mm</text>
+<text x="788" y="3745.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3745.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W079, W080</text>
+<rect x="48" y="3784.6585365853657" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="3807.6585365853657" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">J-MOT-Z · GX5 motor Z  |  installed  |  X 172 / Y 25 mm</text>
+<rect x="48" y="3820.6585365853657" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3840.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:1</text>
+<text x="458" y="3840.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 4 mm</text>
+<text x="788" y="3840.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3840.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W090, W091</text>
+<rect x="48" y="3849.6585365853657" width="1344" height="51" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3869.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:2</text>
+<text x="458" y="3869.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 17.657395614066075 / Y</text>
+<text x="458" y="3891.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">8.836881039375369 mm</text>
+<text x="788" y="3869.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3869.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W092, W093</text>
+<rect x="48" y="3900.6585365853657" width="1344" height="51" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="3920.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:3</text>
+<text x="458" y="3920.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 15.114496766047312 / Y</text>
+<text x="458" y="3942.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">16.663118960624633 mm</text>
+<text x="788" y="3920.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3920.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="3951.6585365853657" width="1344" height="51" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="3971.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:4</text>
+<text x="458" y="3971.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 6.885503233952689 / Y</text>
+<text x="458" y="3993.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">16.663118960624633 mm</text>
+<text x="788" y="3971.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="3971.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W094, W095</text>
+<rect x="48" y="4002.6585365853657" width="1344" height="51" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4022.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-MOT-Z:5</text>
+<text x="458" y="4022.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4.3426043859339245 / Y</text>
+<text x="458" y="4044.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">8.836881039375369 mm</text>
+<text x="788" y="4022.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4022.6585365853657" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W096, W097</text>
+<rect x="48" y="4061.6585365853657" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="4084.6585365853657" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">J-LIM-X · GX3 limit X  |  planned  |  X 40 / Y 73 mm</text>
+<rect x="48" y="4097.658536585366" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4117.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-X:1</text>
+<text x="458" y="4117.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 10 / Y 4 mm</text>
+<text x="788" y="4117.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4117.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W045, W046</text>
+<rect x="48" y="4126.658536585366" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4146.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-X:2</text>
+<text x="458" y="4146.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4 / Y 14 mm</text>
+<text x="788" y="4146.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4146.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W050, W051</text>
+<rect x="48" y="4155.658536585366" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4175.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-X:3</text>
+<text x="458" y="4175.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 16 / Y 14 mm</text>
+<text x="788" y="4175.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4175.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4192.658536585366" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="4215.658536585366" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">J-LIM-Y · GX3 limit Y  |  planned  |  X 106 / Y 25 mm</text>
+<rect x="48" y="4228.658536585366" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4248.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Y:1</text>
+<text x="458" y="4248.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 10 / Y 4 mm</text>
+<text x="788" y="4248.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4248.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W064, W065</text>
+<rect x="48" y="4257.658536585366" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4277.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Y:2</text>
+<text x="458" y="4277.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4 / Y 14 mm</text>
+<text x="788" y="4277.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4277.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W069, W070</text>
+<rect x="48" y="4286.658536585366" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4306.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Y:3</text>
+<text x="458" y="4306.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 16 / Y 14 mm</text>
+<text x="788" y="4306.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4306.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4323.658536585366" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="4346.658536585366" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">J-LIM-Z · GX3 limit Z  |  planned  |  X 172 / Y 73 mm</text>
+<rect x="48" y="4359.658536585366" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4379.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Z:1</text>
+<text x="458" y="4379.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 10 / Y 4 mm</text>
+<text x="788" y="4379.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4379.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W083, W084</text>
+<rect x="48" y="4388.658536585366" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
+<text x="60" y="4408.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Z:2</text>
+<text x="458" y="4408.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 4 / Y 14 mm</text>
+<text x="788" y="4408.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4408.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W086, W087</text>
+<rect x="48" y="4417.658536585366" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4437.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">J-LIM-Z:3</text>
+<text x="458" y="4437.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 16 / Y 14 mm</text>
+<text x="788" y="4437.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4437.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
+<rect x="48" y="4454.658536585366" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
+<text x="58" y="4477.658536585366" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">PE-PLATE-A · Connector plate A bond  |  unknown  |  X 325 / Y 85 mm</text>
+<rect x="48" y="4490.658536585366" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
+<text x="60" y="4510.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">PE-PLATE-A:PE</text>
+<text x="458" y="4510.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 11 / Y 11 mm</text>
+<text x="788" y="4510.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
+<text x="968" y="4510.658536585366" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W122</text>
+<text x="48" y="4554.658536585366" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Generated from project JSON · planned / panel-a · not a measured cable length or certified schematic.</text></svg>
