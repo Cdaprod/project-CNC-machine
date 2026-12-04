@@ -6545,5 +6545,78 @@
       "notes": ""
     }
   ],
-  "wiringModelRevision": 1
+  "wiringModelRevision": 1,
+  "harnessPorts": {
+    "backplate": {
+      "door": {
+        "x": 444,
+        "y": 127,
+        "label": "Door hinge",
+        "verified": false
+      },
+      "panel-a": {
+        "x": 6,
+        "y": 365,
+        "label": "Panel A · motors / limits",
+        "verified": false
+      },
+      "panel-b": {
+        "x": 444,
+        "y": 339,
+        "label": "Panel B · auxiliary / probe",
+        "verified": false
+      }
+    },
+    "door": {
+      "backplate": {
+        "x": 444,
+        "y": 170,
+        "label": "Cabinet hinge",
+        "verified": false
+      }
+    },
+    "panel-a": {
+      "backplate": {
+        "x": 354,
+        "y": 16,
+        "label": "Cabinet entry",
+        "verified": false
+      },
+      "machine": {
+        "x": 8,
+        "y": 115,
+        "label": "Machine field cables",
+        "verified": false
+      }
+    },
+    "panel-b": {
+      "backplate": {
+        "x": 244,
+        "y": 16,
+        "label": "Cabinet entry",
+        "verified": false
+      },
+      "machine": {
+        "x": 8,
+        "y": 115,
+        "label": "Machine field cables",
+        "verified": false
+      }
+    },
+    "machine": {
+      "panel-a": {
+        "x": 6,
+        "y": 110,
+        "label": "Panel A field cables",
+        "verified": false
+      },
+      "panel-b": {
+        "x": 474,
+        "y": 290,
+        "label": "Panel B field cables",
+        "verified": false
+      }
+    }
+  },
+  "harnessRevision": 1
 }

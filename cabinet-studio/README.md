@@ -127,3 +127,7 @@ The starter opens in Proposed layout / Wiring, with dashed proposed connections 
 The toolbar now includes **01 → Incoming wiring**, an 11-stage observation workflow starting at mains entry; **Record visible conductor** draws a physically observed partial conductor without inventing remote connectivity; **↔ Page / harness port** allows editing the page transition used by cross-surface wires. In Wiring mode, select a terminal on the cabinet page, switch to Door · inside, and select its destination. A single wire ID exists on both surfaces, with independent route waypoints per page. Clicking the cross-page badge navigates to the opposite surface. Observations and proposed graph edges are separate; no new mains connectivity is asserted.
 
 This version retains the existing saved project import/export flow and unverified terminal IDs. The standalone `index.html` is built from the authoritative `index.template.html` and `projects/cnc-6040.json` with `scripts/build.py`. Tests: `node --test tests/*.cjs` from `cabinet-studio`.
+
+### v0.3.1 — readable destination harnesses
+
+As recorded is the default. Cabinet-to-door, panel A and panel B have independent provisional page ports. Grouped cross-page paths expand on demand; select a wire to focus its endpoints and inspect its function and status. Tap amber waypoint handles to reposition existing manual route points. [Workflow and limitations](docs/AS-BUILT-MAINS-TO-DOOR.md).
