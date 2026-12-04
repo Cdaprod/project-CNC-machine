@@ -82,10 +82,7 @@ function render(p,sid,view='planned'){
  const z=drawn[drawn.length-1],xx=X(z[0]),yy=Y(z[1]);body.push('<circle cx="'+xx+'" cy="'+yy+'" r="5.2" fill="#fff" stroke="#0369a1" stroke-width="2"><title>'+esc(o.id+' observed physical end, remote endpoint unknown')+'</title></circle>');
  text(xx+6,yy-9,o.id+' · OPEN',12,'#075985','start','bold');
  }
- const port=p.crossSurfacePorts?.[sid];if(port&&Number.isFinite(port.x)&&Number.isFinite(port.y)){
- const xx=X(port.x),yy=Y(port.y);body.push('<circle cx="'+xx+'" cy="'+yy+'" r="8" fill="#dbeafe" stroke="#0369a1" stroke-width="2" stroke-dasharray="3 3"><title>'+esc('Page transition · '+(port.label||'unmeasured'))+'</title></circle>');
- text(Math.min(W-margin-15,xx-10),yy-12,'↔ PAGE / HARNESS PORT',13,'#075985','end','bold');
- }
+ for(const group of R.harnessGroups(p,sid,wires)){const port=group.port;if(!port)continue;const xx=X(port.x),yy=Y(port.y);body.push('<circle cx="'+xx+'" cy="'+yy+'" r="8" fill="#dbeafe" stroke="#0369a1" stroke-width="2"><title>'+esc('Destination '+group.remote+' · '+group.wires.length+' records; not an electrical junction')+'</title></circle>');text(xx+(port.x>bw/2?-12:12),yy-12,port.label+' · '+group.wires.length,13,'#075985',port.x>bw/2?'end':'start','bold');}
  let y=294+mapH+28;
  text(margin,y,'Physical wires and bridges shown; internal links listed below. Orange rings = unresolved paths.',17,'#475569');
  y+=43;text(margin,y,'02 / Connection schedule — exact endpoints and evidence status',24,'#10243b','start','bold');y+=27;
