@@ -74,7 +74,7 @@ function render(p,sid,view='planned'){
  let a=null;if(c&&o.pin){const t=c.pins.find(t=>t.id===o.pin);if(t){const q=pos(p,c,view);a=[q.x+t.x,q.y+t.y]}}
  if(!a&&c&&o.localAnchor){const q=pos(p,c,view);a=[q.x+o.localAnchor[0],q.y+o.localAnchor[1]]}
  if(!a&&Array.isArray(o.start))a=o.start;
- if(!a)continue;
+ if(!a){if(c){const q=pos(p,c,view);text(X(q.x+c.w/2),Y(q.y)-11,o.id+' · UNTRACED',11,'#b45309','middle','bold')}continue}
  const pts=[a,...(o.drawnPath||[])],drawn=pts.length===1?[a,[a[0],a[1]-5]]:pts;
  const d=drawn.map((q,i)=>(i?'L':'M')+X(q[0])+' '+Y(q[1])).join(' ');
  const physical={red:'#dc2626',black:'#111827',white:'#fafafa',green:'#16a34a','green/yellow':'#16a34a',blue:'#2563eb',unknown:'#64748b'}[o.conductorColor]||'#64748b';
