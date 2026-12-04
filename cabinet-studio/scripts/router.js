@@ -64,9 +64,11 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  let best=null;const laneIndex=Math.abs([...w.id].reduce((n,c)=>n+c.charCodeAt(0),0))%7;
  const perimeter=[Math.max(2,Math.min(16,4+laneIndex*1.5)),Math.max(2,H-4-laneIndex*1.5)];
  for(const u of ex(local)){
+  const candidateX=[...new Set([2,W-2,...obs.flatMap(r=>[r.x-2,r.r+2])].filter(x=>x>=2&&x<=W-2))].sort((x,y)=>Math.abs(x-u[0])-Math.abs(y-u[0])).slice(0,18);
   const options=manual.length?[[u,...manual,goal]]:[
    [u,[goal[0],u[1]],goal],[u,[u[0],goal[1]],goal],
    ...perimeter.map(y=>[u,[u[0],y],[goal[0],y],goal]),
+   ...candidateX.flatMap(x=>perimeter.map(y=>[u,[x,u[1]],[x,y],[goal[0],y],goal])),
    [u,[W-2,u[1]],[W-2,goal[1]],goal],
    [u,[2,u[1]],[2,goal[1]],[goal[0],goal[1]]]
   ];
