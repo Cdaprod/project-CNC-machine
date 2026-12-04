@@ -21,3 +21,5 @@ V0.2.5: Shared obstacle-aware routing and mirrored S0 operator; orange rings and
 V0.2.6: physical wire/bridge overview uses dedicated fuse lanes and shared obstacle routing; internal graph links remain in schedules.
 
 [Control / AC functional reference](control-ac-reference.svg) (not physical wire guide).
+
+V0.2.8: AC candidate links shown in proposed guides only; blocked for installation. See [AC branch plan](../AC-BRANCH-PLAN.md).

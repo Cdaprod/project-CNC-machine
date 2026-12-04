@@ -111,3 +111,7 @@ The starter opens in Proposed layout / Wiring, with dashed proposed connections 
 ## V0.2.7 — control and AC reference
 
 [Control and AC functional reference](docs/CONTROL-AC.md) · [SVG](docs/wiring-guides/control-ac-reference.svg). K1 auxiliary mechanically attached; seal-in graph revised to owner reference. Mains breaker assignments remain unverified.
+
+## V0.2.8 — AC planning overlay and control routing
+
+[AC branch planning and limitations](docs/AC-BRANCH-PLAN.md). Candidate QF paths are blocked for installation and excluded from continuity trace. All guides regenerated.

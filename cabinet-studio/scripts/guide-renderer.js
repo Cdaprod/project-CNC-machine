@@ -8,7 +8,7 @@ const R=typeof module==='object'&&module.exports?require('./router.js'):root.Cab
 const pos=(p,c,v)=>R.pos(p,c,v);
 const color=(w)=>{
  if(w.domain==='PE')return '#15803d';
- if(w.domain==='AC')return '#334155';
+ if(w.domain==='AC')return w.acCandidate&&w.acRole==='L'?'#be185d':'#475569';
  if(w.domain==='return')return '#475569';
  if(w.domain==='motion')return [w.from,w.to].some(e=>/^(J-MOT-|MOT-)/.test(e.component))?'#7c3aed':'#b91c1c';
  if(w.domain==='control')return '#b45309';
@@ -36,7 +36,7 @@ function render(p,sid,view='planned'){
  text(margin,121,p.name+'  |  '+parts.length+' components  |  '+wires.length+' connection records',18,'#475569');
  rect(margin,139,W-2*margin,68,'#fff4db','#b45309');
  text(margin+16,164,'REFERENCE ONLY — not an electrical safety or energization approval.',19,'#92400e','start','bold');
- text(margin+16,189,'Geometry '+(bounds.verified?'marked measured':'provisional')+'; dashed = planned; dotted = conditional/internal. Function colors are not insulation colors.',17,'#92400e');
+ text(margin+16,189,'Geometry '+(bounds.verified?'marked measured':'provisional')+'; dashed = planned. AC candidates are BLOCKED for installation. Colors are not insulation.',17,'#92400e');
  const legend=[['24V motion','#b91c1c'],['Control / latch','#b45309'],['Return','#475569'],['Signals','#0369a1'],['Motor phases','#7c3aed'],['PE','#15803d'],['AC','#334155']];
  legend.forEach(([label,c],i)=>{const x=margin+i*191;line(x,232,x+24,232,c,5);text(x+31,238,label,16)});
  text(margin,270,'01 / Physical overview — locate equipment and terminal dots; use indexed schedules below for exact endpoints.',19,'#172b42','start','bold');
@@ -78,7 +78,7 @@ function render(p,sid,view='planned'){
  for(const [i,w] of wires.entries()){
    const a=key(w.from),b=key(w.to),cross=surfaceOf(by.get(w.from.component))!==surfaceOf(by.get(w.to.component)),sf=e=>surfaces.find(s=>s.id===surfaceOf(by.get(e.component)))?.name||surfaceOf(by.get(e.component));
    const marker=w.label||w.id;
-   const values=[marker+(marker!==w.id?' / '+w.id:''),a+(cross?' ['+sf(w.from)+']':''),b+(cross?' ['+sf(w.to)+']':''),w.status+(w.condition?' / '+w.condition:'')+(routing[w.id]?.unrouted?' / ROUTE UNRESOLVED':'')];
+   const values=[marker+(marker!==w.id?' / '+w.id:''),a+(cross?' ['+sf(w.from)+']':''),b+(cross?' ['+sf(w.to)+']':''),(w.acCandidate?'BLOCKED AC CANDIDATE':w.status)+(w.condition?' / '+w.condition:'')+(routing[w.id]?.unrouted?' / ROUTE UNRESOLVED':'')];
    const lengths=values.map((v,j)=>wrap(v,[14,37,37,32][j]).length);
    const rh=Math.max(58,Math.max(...lengths)*22+30);
    rect(margin,y,W-2*margin,rh,i%2?'#f1f5f9':'#ffffff','#e2e8f0');rect(margin,y,5,rh,color(w));
