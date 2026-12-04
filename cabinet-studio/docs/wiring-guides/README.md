@@ -15,3 +15,5 @@ Regenerate after editing or importing a project:
 `node cabinet-studio/scripts/generate-guides.cjs`
 
 Optional arguments: input JSON path, output directory. `python3 cabinet-studio/scripts/build.py` rebuilds the standalone HTML with the same renderer. Browser: Exports → Readable wiring guide SVG, or All guide sheets ZIP (includes current project JSON). Export project JSON offers Open, Download, Share and Copy source. Browsers cannot directly write to the repository; save/import exported files manually. Do not substitute old localStorage for a current JSON export. Reconcile exported changes before overwriting the repository project. These guides are not an authorization to energize equipment.
+
+V0.2.5: Shared obstacle-aware routing and mirrored S0 operator; orange rings and ROUTE UNRESOLVED flag blocked connections. See [door alignment notes](../DOOR-ROUTING.md).

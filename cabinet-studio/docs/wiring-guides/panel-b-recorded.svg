@@ -42,7 +42,7 @@
 <circle cx="280.9599999999999" cy="518" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE-IN:PE</title></circle>
 <text x="1150.08" y="841.08" font-size="14.783999999999999" fill="#172b42" text-anchor="middle" font-weight="bold">PE-PLATE-B</text>
 <circle cx="1150.08" cy="836.08" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE-PLATE-B:PE</title></circle>
-<text x="48" y="1106" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Overview wire markers shown where space permits. All included connections and terminal IDs are listed below.</text>
+<text x="48" y="1106" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Wire markers shown where space permits. Orange rings = unresolved paths. All endpoints are listed below.</text>
 <text x="48" y="1149" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">02 / Connection schedule — exact endpoints and evidence status</text>
 <rect x="48" y="1176" width="1344" height="34" rx="4" fill="#17344b" stroke="none" />
 <text x="60" y="1199" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">Marker / kind</text>

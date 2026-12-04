@@ -58,7 +58,7 @@
 <text x="1231.3756097560974" y="695.6439024390244" font-size="10.817560975609755" fill="#172b42" text-anchor="middle" font-weight="bold">PE-PLATE-A</text>
 <circle cx="1231.3756097560974" cy="690.6439024390244" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>PE-PLATE-A:PE</title></circle>
 <text x="1006.8292682926829" y="533.380487804878" font-size="13.658536585365853" fill="#172b42" text-anchor="middle" font-weight="bold">J-AUX-OBS</text>
-<text x="48" y="895.6585365853658" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Overview wire markers shown where space permits. All included connections and terminal IDs are listed below.</text>
+<text x="48" y="895.6585365853658" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Wire markers shown where space permits. Orange rings = unresolved paths. All endpoints are listed below.</text>
 <text x="48" y="938.6585365853658" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">02 / Connection schedule — exact endpoints and evidence status</text>
 <rect x="48" y="965.6585365853658" width="1344" height="34" rx="4" fill="#17344b" stroke="none" />
 <text x="60" y="988.6585365853658" font-size="17" fill="#ffffff" text-anchor="start" font-weight="bold">Marker / kind</text>

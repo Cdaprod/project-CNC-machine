@@ -99,3 +99,7 @@ The starter opens in Proposed layout / Wiring, with dashed proposed connections 
 ## V0.2.4 — static wiring guides
 
 [Open the committed wiring guide index](docs/wiring-guides/README.md). Ten SVGs cover the five mounting surfaces in both layouts. They are independent of editor settings, with clear endpoint and terminal schedules. Exports → Readable wiring guide SVG or All guide sheets ZIP. The latter includes your current JSON. Export project JSON now also offers preview, share and copy-source fallbacks for embedded browsers. Working Copy's preview cannot write directly into the Git repository. Regenerate committed guides with `node cabinet-studio/scripts/generate-guides.cjs` from repository root after updating project JSON. Browser export does not mutate the model. Geometry and wiring remain provisional.
+
+## V0.2.5
+
+[Door alignment, obstacle routing and compact export](docs/DOOR-ROUTING.md). All 10 static guides regenerated. Export → Copy surface positions for a small placement-only handoff.

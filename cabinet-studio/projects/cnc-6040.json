@@ -2275,9 +2275,9 @@
     },
     {
       "id": "ESTOP",
-      "name": "E-stop NC (location TBD)",
-      "x": 340,
-      "y": 95,
+      "name": "Emergency stop mushroom",
+      "x": 153,
+      "y": 59,
       "w": 34,
       "h": 28,
       "depth": null,
@@ -2300,15 +2300,15 @@
           "verified": false
         }
       ],
-      "notes": "Physical safety circuit not validated; placeholder only. Door-mounted mushroom observed IMG_0116/0120; contact NC identity and wire endpoints unverified.",
+      "notes": "Physical safety circuit not validated; placeholder only. Door-mounted mushroom observed IMG_0116/0120; contact NC identity and wire endpoints unverified. Owner-corrected placement reconstructed from IMG_0164.png; approximate coordinates, not physical measurement.",
       "evidence": "E05",
       "surface": "door"
     },
     {
       "id": "START",
-      "name": "Start / Stop station",
-      "x": 340,
-      "y": 230,
+      "name": "Combined green START / red STOP station (single cutout)",
+      "x": 220,
+      "y": 59,
       "w": 34,
       "h": 28,
       "depth": null,
@@ -2343,16 +2343,16 @@
           "verified": false
         }
       ],
-      "notes": "Placeholder, actual hardware and location unknown. Combined green I/red O station observed; actual contact positions unknown.",
+      "notes": "Placeholder, actual hardware and location unknown. Combined green I/red O station observed; actual contact positions unknown. Owner-corrected placement reconstructed from IMG_0164.png; approximate coordinates, not physical measurement.",
       "evidence": "E05",
       "surface": "door"
     },
     {
       "id": "DOOR-HANDLE",
-      "name": "Rotary disconnect handle",
+      "name": "Door key / latch mechanism",
       "surface": "door",
-      "x": 305,
-      "y": 360,
+      "x": 11,
+      "y": 234,
       "w": 60,
       "h": 65,
       "depth": null,
@@ -2362,15 +2362,15 @@
       "dimensionsVerified": false,
       "placementVerified": false,
       "pins": [],
-      "notes": "External red/yellow rotary handle observed; mechanical linkage to S0, not electrical terminal.",
+      "notes": "External red/yellow rotary handle observed; mechanical linkage to S0, not electrical terminal. Owner-corrected placement reconstructed from IMG_0164.png; approximate coordinates, not physical measurement.",
       "evidence": "E05"
     },
     {
       "id": "METER1",
       "name": "AC volt/amp panel meter",
       "surface": "door",
-      "x": 285,
-      "y": 305,
+      "x": 319,
+      "y": 119,
       "w": 55,
       "h": 32,
       "depth": null,
@@ -2399,15 +2399,15 @@
           "verified": false
         }
       ],
-      "notes": "Door meter observed. Exact model, supply and current sensing topology unknown; no guessed mains connections.",
+      "notes": "Door meter observed. Exact model, supply and current sensing topology unknown; no guessed mains connections. Owner-corrected placement reconstructed from IMG_0164.png; approximate coordinates, not physical measurement.",
       "evidence": "E05"
     },
     {
       "id": "PE-DOOR",
       "name": "Door bonding stud",
       "surface": "door",
-      "x": 32,
-      "y": 500,
+      "x": 402,
+      "y": 516,
       "w": 22,
       "h": 22,
       "depth": null,
@@ -2424,7 +2424,7 @@
           "verified": false
         }
       ],
-      "notes": "Green/yellow ring lug visible IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; continuity untested.",
+      "notes": "Green/yellow ring lug visible IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; continuity untested. Owner-corrected placement reconstructed from IMG_0164.png; approximate coordinates, not physical measurement.",
       "evidence": "E10"
     },
     {
@@ -3006,6 +3006,24 @@
       ],
       "notes": "Probe wiring and type unverified.",
       "evidence": ""
+    },
+    {
+      "id": "S0-DOOR",
+      "name": "S0 rotary disconnect operating handle (mirrored)",
+      "surface": "door",
+      "x": 357,
+      "y": 28,
+      "w": 66,
+      "h": 74,
+      "depth": null,
+      "kind": "switch",
+      "domain": "mechanical",
+      "status": "installed",
+      "pins": [],
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "mirrorOf": "S0",
+      "notes": "Mechanical projection, not another electrical switch. Door X = door width − backplate X − footprint width; same Y. Aligned origins assumed; shaft clearance unverified."
     }
   ],
   "connections": [
@@ -5749,7 +5767,7 @@
       "conductorColorStatus": "unknown"
     }
   ],
-  "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.",
+  "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.",
   "evidence": [
     {
       "id": "E01",
@@ -6016,7 +6034,7 @@
       "text": "F01–F06 proposed branch paths are shown explicitly. F07 remains spare and unbridged. F05 converter output to MCU1 is conditional on confirming the existing supply arrangement and preventing backfeed; no physical wire is asserted installed."
     }
   ],
-  "layoutRevision": 2,
+  "layoutRevision": 3,
   "surfaces": [
     {
       "id": "backplate",

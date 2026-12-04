@@ -4,7 +4,8 @@
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 const key=e=>e.component+':'+e.pin;
 const surfaceOf=c=>c.surface||'backplate';
-const pos=(c,v)=>v==='planned'&&c.plannedPosition?c.plannedPosition:c;
+const R=typeof module==='object'&&module.exports?require('./router.js'):root.CabinetRouting;
+const pos=(p,c,v)=>R.pos(p,c,v);
 const color=(w)=>{
  if(w.domain==='PE')return '#15803d';
  if(w.domain==='AC')return '#334155';
@@ -41,7 +42,7 @@ function render(p,sid,view='planned'){
  text(margin,270,'01 / Physical overview — locate equipment and terminal dots; use indexed schedules below for exact endpoints.',19,'#172b42','start','bold');
  const bw=Math.max(1,num(bounds.width)),bh=Math.max(1,num(bounds.height));
  const allX=[0,bw],allY=[0,bh];
- for(const c of parts){const o=pos(c,view);allX.push(o.x,o.x+c.w);allY.push(o.y,o.y+c.h)}
+ for(const c of parts){const o=pos(p,c,view);allX.push(o.x,o.x+c.w);allY.push(o.y,o.y+c.h)}
  for(const w of wires)if(surfaceOf(by.get(w.from.component))===sid&&surfaceOf(by.get(w.to.component))===sid)for(const a of w.route||[]){allX.push(a[0]);allY.push(a[1])}
  const minX=Math.min(...allX)-25,maxX=Math.max(...allX)+25,minY=Math.min(...allY)-25,maxY=Math.max(...allY)+25;
  const scale=Math.min((W-2*margin)/(maxX-minX),1350/(maxY-minY));
@@ -54,34 +55,22 @@ function render(p,sid,view='planned'){
  const fill={rail:'#b7c4d0',duct:'#a6b6c4',driver:'#35465b',controller:'#2d6550',module:'#466a80',psu:'#dbe5ef',vfd:'#35465b',terminal:'#d4dce4',fuse:'#35465b',breaker:'#f8fafc',contactor:'#475569',aux:'#dbe5ef',switch:'#f1d5a0',connector:'#bac6d1',fan:'#475569',filter:'#d4dce4',converter:'#b8dbc9'};
  const light=new Set(['driver','controller','module','vfd','fuse','contactor','fan']);
  const order=[...parts].sort((a,b)=>Number(!['rail','duct'].includes(a.kind))-Number(!['rail','duct'].includes(b.kind)));
- for(const c of order){const o=pos(c,view);rect(X(o.x),Y(o.y),c.w*scale,c.h*scale,fill[c.kind]||'#dbe5ef','#64748b',c.status==='planned'?'stroke-dasharray="6 4"':'');}
- const ep=e=>{const c=by.get(e.component),t=c.pins.find(t=>t.id===e.pin),o=pos(c,view);return t?[o.x+t.x,o.y+t.y]:null};
- const escape=(e,d=10)=>{const c=by.get(e.component),t=c.pins.find(t=>t.id===e.pin),a=ep(e);if(!a||!t)return null;const v=[[t.y,0,-1],[c.h-t.y,0,1],[t.x,-1,0],[c.w-t.x,1,0]].sort((a,b)=>a[0]-b[0])[0];return [a[0]+v[1]*d,a[1]+v[2]*d]};
- const path=w=>{
-  const a=ep(w.from),b=ep(w.to);if(!a||!b)return [];
-  const f=by.get(w.from.component),g=by.get(w.to.component);
-  if(surfaceOf(f)!==surfaceOf(g)){const e=surfaceOf(f)===sid?w.from:w.to;return [ep(e),escape(e,18)]}
-  if(w.route?.length)return [a,...w.route,b];
-  if(w.kind!=='wire')return [a,b];
-  if(f.kind==='fuse'&&w.from.pin==='OUT'&&g.kind==='terminal'&&w.to.pin==='U.in'){
-    const fs=parts.filter(c=>c.kind==='fuse'),ts=parts.filter(c=>/^TB0[1-5]$/.test(c.id));
-    if(fs.length&&ts.length){const right=Math.max(...fs.map(c=>pos(c,view).x+c.w)),left=Math.min(...ts.map(c=>pos(c,view).x)),n=Number(f.id.slice(1))||1,spread=3+n*2.2,lo=Math.max(a[1],b[1])+spread,hi=Math.min(a[1],b[1])-spread,x=left>right?right+(left-right)*n/6:Math.min(pos(f,view).x,pos(g,view).x)-spread;return [a,[a[0],lo],[x,lo],[x,hi],[b[0],hi],b]}}
-  const u=escape(w.from),v=escape(w.to),mid=(u[1]+v[1])/2;return [a,u,[u[0],mid],[v[0],mid],v,b];
- };
+ for(const c of order){const o=pos(p,c,view);rect(X(o.x),Y(o.y),c.w*scale,c.h*scale,fill[c.kind]||'#dbe5ef','#64748b',c.status==='planned'?'stroke-dasharray="6 4"':'');}
+ const routing=R.batch(p,sid,view,view==='planned');
  const labels=[],reserved=[];
- for(const c of parts){const o=pos(c,view);if(['rail','duct'].includes(c.kind))continue;const size=Math.min(17,Math.max(10,c.w*scale/Math.max(3,c.id.length)*1.5)),xx=X(o.x+c.w/2),yy=Y(o.y+c.h/2);reserved.push([xx-c.id.length*size*.3-4,yy-14,xx+c.id.length*size*.3+4,yy+7]);}
- for(const w of wires){const a=path(w);if(a.length<2)continue;const c=color(w),d=a.map((q,i)=>(i?'L':'M')+X(q[0])+' '+Y(q[1])).join(' '),dash=w.condition||w.kind==='internal'?'2 5':w.status==='planned'?'8 5':'none';body.push('<g><title>'+esc(w.id+' '+key(w.from)+' → '+key(w.to)+' | '+w.status)+'</title><path d="'+d+'" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+(w.kind==='internal'?1.5:2.8)+'" stroke-dasharray="'+dash+'" stroke-linejoin="round"/>'+(w.domain==='PE'?'<path d="'+d+'" fill="none" stroke="#eab308" stroke-width="1.2" stroke-dasharray="3 6"/>':'')+'</g>');
+ for(const c of parts){const o=pos(p,c,view);if(['rail','duct'].includes(c.kind))continue;const size=Math.min(17,Math.max(10,c.w*scale/Math.max(3,c.id.length)*1.5)),xx=X(o.x+c.w/2),yy=Y(o.y+c.h/2);reserved.push([xx-c.id.length*size*.3-4,yy-14,xx+c.id.length*size*.3+4,yy+7]);}
+ for(const w of wires){const r=routing[w.id];if(!r)continue;if(r.unrouted){for(const q of r.paths){if(!q[0])continue;body.push('<circle cx="'+X(q[0][0])+'" cy="'+Y(q[0][1])+'" r="6" fill="none" stroke="#b45309" stroke-width="2"><title>'+esc(w.id+' unresolved route')+'</title></circle>')}if(!r.cross)continue;}const a=r.paths[0];if(a.length<2)continue;const c=color(w),d=a.map((q,i)=>(i?'L':'M')+X(q[0])+' '+Y(q[1])).join(' '),dash=w.condition||w.kind==='internal'?'2 5':w.status==='planned'?'8 5':'none';body.push('<g><title>'+esc(w.id+' '+key(w.from)+' → '+key(w.to)+' | '+w.status)+'</title><path d="'+d+'" fill="none" stroke="#ffffff" stroke-width="5" stroke-opacity=".8"/><path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+(w.kind==='internal'?1.5:2.8)+'" stroke-dasharray="'+dash+'" stroke-linejoin="round"/>'+(w.domain==='PE'?'<path d="'+d+'" fill="none" stroke="#eab308" stroke-width="1.2" stroke-dasharray="3 6"/>':'')+'</g>');
   if(w.kind==='internal')continue;
   const seg=a.slice(1).map((b,i)=>({a:a[i],b,len:Math.hypot(b[0]-a[i][0],b[1]-a[i][1])})).sort((a,b)=>b.len-a.len);
   const marker=w.label||w.id,ww=Math.max(38,marker.length*8+12);
   let found=false;for(const q of seg){if(q.len*scale<ww)continue;for(const frac of [.5,.27,.73]){const xx=X(q.a[0]+(q.b[0]-q.a[0])*frac),yy=Y(q.a[1]+(q.b[1]-q.a[1])*frac)-8,box=[xx-ww/2,yy-13,xx+ww/2,yy+5];if(box[0]<margin||box[2]>W-margin||box[1]<294||box[3]>294+mapH||reserved.some(r=>box[0]<r[2]&&box[2]>r[0]&&box[1]<r[3]&&box[3]>r[1]))continue;reserved.push(box);labels.push({xx,yy,ww,marker,c});found=true;break}if(found)break}
  }
- for(const c of parts){const o=pos(c,view);if(!['rail','duct'].includes(c.kind)){const xx=X(o.x+c.w/2),yy=Y(o.y+c.h/2),size=Math.min(17,Math.max(10,c.w*scale/Math.max(3,c.id.length)*1.5));const narrow=c.w*scale<36;if(narrow){body.push('<text transform="translate('+xx+' '+yy+') rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="'+(light.has(c.kind)?'#fff':'#172b42')+'" stroke="'+(light.has(c.kind)?'#26384c':'#e7edf3')+'" stroke-width="2" paint-order="stroke">'+esc(c.id)+'</text>')}else text(xx,yy+5,c.id,size,light.has(c.kind)?'#fff':'#172b42','middle','bold');}
+ for(const c of parts){const o=pos(p,c,view);if(!['rail','duct'].includes(c.kind)){const xx=X(o.x+c.w/2),yy=Y(o.y+c.h/2),size=Math.min(17,Math.max(10,c.w*scale/Math.max(3,c.id.length)*1.5));const narrow=c.w*scale<36;if(narrow){body.push('<text transform="translate('+xx+' '+yy+') rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="'+(light.has(c.kind)?'#fff':'#172b42')+'" stroke="'+(light.has(c.kind)?'#26384c':'#e7edf3')+'" stroke-width="2" paint-order="stroke">'+esc(c.id)+'</text>')}else text(xx,yy+5,c.id,size,light.has(c.kind)?'#fff':'#172b42','middle','bold');if(c.mirrorOf){body.push('<circle cx="'+xx+'" cy="'+yy+'" r="'+Math.min(c.w,c.h)*scale*.22+'" fill="none" stroke="#475569" stroke-width="2"/>');text(xx,yy+Math.min(c.h*scale*.35,45),'Mirrored S0',14,'#172b42','middle','bold');}}
   for(const t of c.pins||[]){body.push('<circle cx="'+X(o.x+t.x)+'" cy="'+Y(o.y+t.y)+'" r="3.3" fill="'+(t.verified?'#15803d':'#f59e0b')+'" stroke="#172b42" stroke-width=".7"><title>'+esc(c.id+':'+t.id)+'</title></circle>')}
  }
  for(const l of labels){rect(l.xx-l.ww/2,l.yy-13,l.ww,18,'#ffffff',l.c);text(l.xx,l.yy,l.marker,13,l.c,'middle','bold')}
  let y=294+mapH+28;
- text(margin,y,'Overview wire markers shown where space permits. All included connections and terminal IDs are listed below.',17,'#475569');
+ text(margin,y,'Wire markers shown where space permits. Orange rings = unresolved paths. All endpoints are listed below.',17,'#475569');
  y+=43;text(margin,y,'02 / Connection schedule — exact endpoints and evidence status',24,'#10243b','start','bold');y+=27;
  const cols=[margin+12,margin+145,margin+560,margin+975];
  rect(margin,y,W-2*margin,34,'#17344b');['Marker / kind','From component:terminal','To component:terminal','State / condition'].forEach((v,i)=>text(cols[i],y+23,v,17,'#ffffff','start','bold'));y+=34;
@@ -89,7 +78,7 @@ function render(p,sid,view='planned'){
  for(const [i,w] of wires.entries()){
    const a=key(w.from),b=key(w.to),cross=surfaceOf(by.get(w.from.component))!==surfaceOf(by.get(w.to.component)),sf=e=>surfaces.find(s=>s.id===surfaceOf(by.get(e.component)))?.name||surfaceOf(by.get(e.component));
    const marker=w.label||w.id;
-   const values=[marker+(marker!==w.id?' / '+w.id:''),a+(cross?' ['+sf(w.from)+']':''),b+(cross?' ['+sf(w.to)+']':''),w.status+(w.condition?' / '+w.condition:'')];
+   const values=[marker+(marker!==w.id?' / '+w.id:''),a+(cross?' ['+sf(w.from)+']':''),b+(cross?' ['+sf(w.to)+']':''),w.status+(w.condition?' / '+w.condition:'')+(routing[w.id]?.unrouted?' / ROUTE UNRESOLVED':'')];
    const lengths=values.map((v,j)=>wrap(v,[14,37,37,32][j]).length);
    const rh=Math.max(58,Math.max(...lengths)*22+30);
    rect(margin,y,W-2*margin,rh,i%2?'#f1f5f9':'#ffffff','#e2e8f0');rect(margin,y,5,rh,color(w));
@@ -98,7 +87,7 @@ function render(p,sid,view='planned'){
  }
  y+=45;text(margin,y,'03 / Terminal locator — component ID, local terminal and attached markers',24,'#10243b','start','bold');y+=24;
  for(const c of parts.filter(c=>c.pins?.length)){
-   const o=pos(c,view),name=c.id+' · '+c.name+'  |  '+c.status+'  |  X '+o.x+' / Y '+o.y+' mm';
+   const o=pos(p,c,view),name=c.id+' · '+c.name+'  |  '+c.status+'  |  X '+o.x+' / Y '+o.y+' mm';
    const lines=wrap(name,100),hh=lines.length*23+13;rect(margin,y,W-2*margin,hh,'#e0eaf1');lines.forEach((v,i)=>text(margin+10,y+23+i*23,v,17,'#17344b','start','bold'));y+=hh;
    for(const [i,t] of c.pins.entries()){
     const attached=wires.filter(w=>[w.from,w.to].some(e=>e.component===c.id&&e.pin===t.id)).map(w=>w.label||w.id).join(', ')||'—';

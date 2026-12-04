@@ -1,0 +1,7 @@
+# Door alignment and route revision — 2026-12-04
+
+Owner screenshot IMG_0164.png, approximate grid coordinates: ESTOP (153,59), START (220,59), METER1 (319,119), DOOR-HANDLE (11,234), PE-DOOR (402,516). Both starter layouts reflect these positions. DOOR-HANDLE is the key/latch; START is one combined station. S0-DOOR is a mechanical projection without terminals, mirrored across the door width: nominal (357,28), above meter and right of START. It follows S0 in both layouts. Origins assumed aligned; actual shaft clearance unverified. Existing local saves migrate unchanged old coordinates only, preserving edited positions. Electrical endpoints and statuses unchanged.
+
+Shared orthogonal routing uses obstacle rectangles, terminal exits, bend costs, duct preference and overlap penalties. Rail and duct bodies are passable, unrelated device faces are not. Internal and bridge edges remain diagram relationships. Unresolved routes show orange rings and appear in Review and SVG schedules. Cross-surface wires are local stubs only. No cable segregation, bend radius, duct capacity or physical routing is verified. Two proposed connections, W012 and W014, have blocked terminal exits in the starter; inspect actual clearance before routing.
+
+Export JSON is compact; copy fallback exposes bounded 1400-character chunks. Export → Copy surface positions provides a small placement-only snapshot; full JSON or all chunks needed for electrical changes. Actual browser downloads and sharing depend on Working Copy. No direct repo writes from browser. Screenshot not published.

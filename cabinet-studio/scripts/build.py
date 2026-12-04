@@ -17,4 +17,4 @@ for e in p['evidence']:
     photos[e['id']] = 'data:'+mime+';base64,'+base64.b64encode(f.read_bytes()).decode()
 def embed(o):
     return json.dumps(o, separators=(',', ':'), ensure_ascii=False).replace('<', '\\u003c')
-(r/'index.html').write_text((r/'index.template.html').read_text().replace('__GUIDE_RENDERER__', (r/'scripts/guide-renderer.js').read_text()).replace('__SEED__',embed(p)).replace('__PHOTOS__',embed(photos)))
+(r/'index.html').write_text((r/'index.template.html').read_text().replace('__ROUTER__', (r/'scripts/router.js').read_text()).replace('__GUIDE_RENDERER__', (r/'scripts/guide-renderer.js').read_text()).replace('__SEED__',embed(p)).replace('__PHOTOS__',embed(photos)))
