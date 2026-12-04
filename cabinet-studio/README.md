@@ -119,3 +119,11 @@ The starter opens in Proposed layout / Wiring, with dashed proposed connections 
 ## V0.2.9 — as-built evidence correction
 
 [Existing AC wiring evidence](docs/AC-BRANCH-PLAN.md). Speculative AC branch assignments withdrawn. Observed conductor ends and owner-reported relationships are documented separately from complete graph edges.
+
+## v0.3.0 — as-built conductor routing and cross-page wiring
+
+[**Mains-to-door walkthrough, evidence protocol, and cross-page operation**](docs/AS-BUILT-MAINS-TO-DOOR.md)
+
+The toolbar now includes **01 → Incoming wiring**, an 11-stage observation workflow starting at mains entry; **Record visible conductor** draws a physically observed partial conductor without inventing remote connectivity; **↔ Page / harness port** allows editing the page transition used by cross-surface wires. In Wiring mode, select a terminal on the cabinet page, switch to Door · inside, and select its destination. A single wire ID exists on both surfaces, with independent route waypoints per page. Clicking the cross-page badge navigates to the opposite surface. Observations and proposed graph edges are separate; no new mains connectivity is asserted.
+
+This version retains the existing saved project import/export flow and unverified terminal IDs. The standalone `index.html` is built from the authoritative `index.template.html` and `projects/cnc-6040.json` with `scripts/build.py`. Tests: `node --test tests/*.cjs` from `cabinet-studio`.
