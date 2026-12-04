@@ -108,6 +108,8 @@
 <circle cx="616.5" cy="479.2425" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:A1</title></circle>
 <circle cx="616.5" cy="547.5074999999999" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:A2</title></circle>
 <text x="788.625" y="518.375" font-size="10" fill="#172b42" text-anchor="middle" font-weight="bold">K1-AUX</text>
+<path d="M766.5 484.6875 L772.5 484.6875" stroke="#64748b" stroke-width="2" fill="none"/>
+<path d="M766.5 542.0625 L772.5 542.0625" stroke="#64748b" stroke-width="2" fill="none"/>
 <circle cx="782.2574999999999" cy="417.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1-AUX:NO?1</title></circle>
 <circle cx="794.9925" cy="417.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1-AUX:NC?1</title></circle>
 <circle cx="782.2574999999999" cy="609" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1-AUX:NO?2</title></circle>
@@ -403,7 +405,7 @@
 <text x="788" y="2628" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
 <text x="968" y="2628" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">—</text>
 <rect x="48" y="2645" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
-<text x="58" y="2668" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">K1-AUX · F8-11  |  installed  |  X 247 / Y 30 mm</text>
+<text x="58" y="2668" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">K1-AUX · F8-11 · K1 snap-on auxiliary contact  |  installed  |  X 247 / Y 30 mm</text>
 <rect x="48" y="2681" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
 <text x="60" y="2701" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1-AUX:NO?1</text>
 <text x="458" y="2701" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 5.67 / Y 0 mm</text>

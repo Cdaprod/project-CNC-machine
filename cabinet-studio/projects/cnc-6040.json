@@ -108,7 +108,7 @@
           "verified": false
         }
       ],
-      "notes": "Exact switch model and poles unknown.",
+      "notes": "Exact switch model and poles unknown. Owner reports METER1 loses supply when S0 is open; actual switched poles and terminal mapping not established.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -280,13 +280,13 @@
           "verified": false
         }
       ],
-      "notes": "Coil voltage, duty and load/inrush suitability unverified; A1/A2 locations illustrative.",
+      "notes": "Coil voltage, duty and load/inrush suitability unverified; A1/A2 locations illustrative. Owner confirms F8-11 is mechanically attached; main power contact functions are conditional on coil state.",
       "evidence": "E02",
       "surface": "backplate"
     },
     {
       "id": "K1-AUX",
-      "name": "F8-11",
+      "name": "F8-11 · K1 snap-on auxiliary contact",
       "x": 247,
       "y": 30,
       "w": 17,
@@ -323,9 +323,14 @@
           "verified": false
         }
       ],
-      "notes": "User reports auxiliary used for E-stop seal-in; exact contact numbers/endpoint wiring unverified.",
+      "notes": "Owner confirms physical snap-on attachment to K1; mechanically follows K1. NO seal-in contact reported; exact terminal designations and continuity unverified. Not an independent relay or safety-rated contact.",
       "evidence": "E02",
-      "surface": "backplate"
+      "surface": "backplate",
+      "attachedTo": "K1",
+      "attachmentOffset": {
+        "x": 68,
+        "y": 3
+      }
     },
     {
       "id": "TBAC-R1",
@@ -459,7 +464,7 @@
           "verified": false
         }
       ],
-      "notes": "Visible 1000 V DC marking; verify AC rating/approval before use.",
+      "notes": "Visible 1000 V DC marking; verify AC rating/approval before use. Photo label Power Supply Breaker; DC marking visible. AC suitability, load assignment, and upstream/downstream wiring not verified. Do not assign to AC feed until confirmed.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -490,7 +495,7 @@
           "verified": false
         }
       ],
-      "notes": "Actual load assignment, rating and approval unverified.",
+      "notes": "Actual load assignment, rating and approval unverified. C3 shown in photo; not a confirmed VFD or NVVV branch device. No inferred assignment.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -521,7 +526,7 @@
           "verified": false
         }
       ],
-      "notes": "Actual load assignment, rating and approval unverified.",
+      "notes": "Actual load assignment, rating and approval unverified. C3 shown in photo; not a confirmed VFD or NVVV branch device. No inferred assignment.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -2300,7 +2305,7 @@
           "verified": false
         }
       ],
-      "notes": "Physical safety circuit not validated; placeholder only. Door-mounted mushroom observed IMG_0116/0120; contact NC identity and wire endpoints unverified. Owner-corrected placement reconstructed from IMG_0164.png; approximate coordinates, not physical measurement.",
+      "notes": "Physical safety circuit not validated; placeholder only. Door-mounted mushroom observed IMG_0116/0120; contact NC identity and wire endpoints unverified. Owner-corrected placement reconstructed from IMG_0164.png; approximate coordinates, not physical measurement. Owner reference depicts two series NC devices; only one physical mushroom identified here. Additional NC device not invented.",
       "evidence": "E05",
       "surface": "door"
     },
@@ -2343,7 +2348,7 @@
           "verified": false
         }
       ],
-      "notes": "Placeholder, actual hardware and location unknown. Combined green I/red O station observed; actual contact positions unknown. Owner-corrected placement reconstructed from IMG_0164.png; approximate coordinates, not physical measurement.",
+      "notes": "Placeholder, actual hardware and location unknown. Combined green I/red O station observed; actual contact positions unknown. Owner-corrected placement reconstructed from IMG_0164.png; approximate coordinates, not physical measurement. Owner schematic shows NO start and NC stop in one station; indicator presence and terminal numbers not verified on actual hardware.",
       "evidence": "E05",
       "surface": "door"
     },
@@ -2399,7 +2404,7 @@
           "verified": false
         }
       ],
-      "notes": "Door meter observed. Exact model, supply and current sensing topology unknown; no guessed mains connections. Owner-corrected placement reconstructed from IMG_0164.png; approximate coordinates, not physical measurement.",
+      "notes": "Owner reports meter is powered from load side of S0 and monitors incoming cabinet current on AC neutral (not DC negative). Meter loses supply when S0 opens. Actual model, terminals, current sensor type and routing unverified; do not connect sensing input in series with mains by inference.",
       "evidence": "E05"
     },
     {
@@ -5244,6 +5249,27 @@
         "pin": "OUT"
       },
       "to": {
+        "component": "START",
+        "pin": "NO1"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#f59e0b",
+      "gauge": "",
+      "label": "W106",
+      "notes": "Proposed functional seal-in topology based on owner reference schematic, not traced point-to-point. START NO and attached K1 auxiliary NO in parallel, STOP and installed ESTOP NC in series. A1 switched/A2 return retained as provisional model convention; reference drawing reverses these coil designations. Verify actual coil voltage, polarity, contact markings, second NC device requirement and safety architecture.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W107",
+      "from": {
+        "component": "START",
+        "pin": "STOP.NC2"
+      },
+      "to": {
         "component": "ESTOP",
         "pin": "NC1"
       },
@@ -5252,17 +5278,17 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "W106",
-      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "label": "W107",
+      "notes": "Proposed functional seal-in topology based on owner reference schematic, not traced point-to-point. START NO and attached K1 auxiliary NO in parallel, STOP and installed ESTOP NC in series. A1 switched/A2 return retained as provisional model convention; reference drawing reverses these coil designations. Verify actual coil voltage, polarity, contact markings, second NC device requirement and safety architecture.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
     },
     {
-      "id": "W107",
+      "id": "W108",
       "from": {
-        "component": "ESTOP",
-        "pin": "NC2"
+        "component": "START",
+        "pin": "NO2"
       },
       "to": {
         "component": "START",
@@ -5273,29 +5299,8 @@
       "status": "planned",
       "color": "#f59e0b",
       "gauge": "",
-      "label": "W107",
-      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W108",
-      "from": {
-        "component": "START",
-        "pin": "STOP.NC2"
-      },
-      "to": {
-        "component": "START",
-        "pin": "NO1"
-      },
-      "domain": "control",
-      "kind": "wire",
-      "status": "planned",
-      "color": "#f59e0b",
-      "gauge": "",
       "label": "W108",
-      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "notes": "Proposed functional seal-in topology based on owner reference schematic, not traced point-to-point. START NO and attached K1 auxiliary NO in parallel, STOP and installed ESTOP NC in series. A1 switched/A2 return retained as provisional model convention; reference drawing reverses these coil designations. Verify actual coil voltage, polarity, contact markings, second NC device requirement and safety architecture.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -5303,8 +5308,8 @@
     {
       "id": "W109",
       "from": {
-        "component": "START",
-        "pin": "STOP.NC2"
+        "component": "F06",
+        "pin": "OUT"
       },
       "to": {
         "component": "K1-AUX",
@@ -5316,7 +5321,7 @@
       "color": "#f59e0b",
       "gauge": "",
       "label": "W109",
-      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "notes": "Proposed functional seal-in topology based on owner reference schematic, not traced point-to-point. START NO and attached K1 auxiliary NO in parallel, STOP and installed ESTOP NC in series. A1 switched/A2 return retained as provisional model convention; reference drawing reverses these coil designations. Verify actual coil voltage, polarity, contact markings, second NC device requirement and safety architecture.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -5324,8 +5329,8 @@
     {
       "id": "W110",
       "from": {
-        "component": "START",
-        "pin": "NO2"
+        "component": "ESTOP",
+        "pin": "NC2"
       },
       "to": {
         "component": "K1",
@@ -5337,7 +5342,7 @@
       "color": "#f59e0b",
       "gauge": "",
       "label": "W110",
-      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "notes": "Proposed functional seal-in topology based on owner reference schematic, not traced point-to-point. START NO and attached K1 auxiliary NO in parallel, STOP and installed ESTOP NC in series. A1 switched/A2 return retained as provisional model convention; reference drawing reverses these coil designations. Verify actual coil voltage, polarity, contact markings, second NC device requirement and safety architecture.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -5349,8 +5354,8 @@
         "pin": "NO?2"
       },
       "to": {
-        "component": "K1",
-        "pin": "A1"
+        "component": "START",
+        "pin": "STOP.NC1"
       },
       "domain": "control",
       "kind": "wire",
@@ -5358,7 +5363,7 @@
       "color": "#f59e0b",
       "gauge": "",
       "label": "W111",
-      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "notes": "Proposed functional seal-in topology based on owner reference schematic, not traced point-to-point. START NO and attached K1 auxiliary NO in parallel, STOP and installed ESTOP NC in series. A1 switched/A2 return retained as provisional model convention; reference drawing reverses these coil designations. Verify actual coil voltage, polarity, contact markings, second NC device requirement and safety architecture.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -5379,7 +5384,7 @@
       "color": "#f59e0b",
       "gauge": "",
       "label": "W112",
-      "notes": "Conceptual seal-in circuit only; verify coil, button and auxiliary contact markings and safety design.",
+      "notes": "Proposed functional seal-in topology based on owner reference schematic, not traced point-to-point. START NO and attached K1 auxiliary NO in parallel, STOP and installed ESTOP NC in series. A1 switched/A2 return retained as provisional model convention; reference drawing reverses these coil designations. Verify actual coil voltage, polarity, contact markings, second NC device requirement and safety architecture.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -5400,7 +5405,7 @@
       "color": "#f59e0b",
       "gauge": "",
       "label": "W113",
-      "notes": "Conditional contact; not a permanent continuity bridge.",
+      "notes": "Proposed functional seal-in topology based on owner reference schematic, not traced point-to-point. START NO and attached K1 auxiliary NO in parallel, STOP and installed ESTOP NC in series. A1 switched/A2 return retained as provisional model convention; reference drawing reverses these coil designations. Verify actual coil voltage, polarity, contact markings, second NC device requirement and safety architecture.",
       "route": [],
       "condition": "NC closed",
       "conductorColor": "unknown",
@@ -5422,7 +5427,7 @@
       "color": "#f59e0b",
       "gauge": "",
       "label": "W114",
-      "notes": "Conditional contact; not a permanent continuity bridge.",
+      "notes": "Proposed functional seal-in topology based on owner reference schematic, not traced point-to-point. START NO and attached K1 auxiliary NO in parallel, STOP and installed ESTOP NC in series. A1 switched/A2 return retained as provisional model convention; reference drawing reverses these coil designations. Verify actual coil voltage, polarity, contact markings, second NC device requirement and safety architecture.",
       "route": [],
       "condition": "NC closed",
       "conductorColor": "unknown",
@@ -5444,7 +5449,7 @@
       "color": "#f59e0b",
       "gauge": "",
       "label": "W115",
-      "notes": "Conditional contact; not a permanent continuity bridge.",
+      "notes": "Proposed functional seal-in topology based on owner reference schematic, not traced point-to-point. START NO and attached K1 auxiliary NO in parallel, STOP and installed ESTOP NC in series. A1 switched/A2 return retained as provisional model convention; reference drawing reverses these coil designations. Verify actual coil voltage, polarity, contact markings, second NC device requirement and safety architecture.",
       "route": [],
       "condition": "START pressed",
       "conductorColor": "unknown",
@@ -5466,7 +5471,7 @@
       "color": "#f59e0b",
       "gauge": "",
       "label": "W116",
-      "notes": "Conditional contact; not a permanent continuity bridge.",
+      "notes": "Proposed functional seal-in topology based on owner reference schematic, not traced point-to-point. START NO and attached K1 auxiliary NO in parallel, STOP and installed ESTOP NC in series. A1 switched/A2 return retained as provisional model convention; reference drawing reverses these coil designations. Verify actual coil voltage, polarity, contact markings, second NC device requirement and safety architecture.",
       "route": [],
       "condition": "K1 energized",
       "conductorColor": "unknown",
@@ -5767,7 +5772,7 @@
       "conductorColorStatus": "unknown"
     }
   ],
-  "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.",
+  "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.",
   "evidence": [
     {
       "id": "E01",
@@ -6032,6 +6037,16 @@
       "id": "D10",
       "status": "planned",
       "text": "F01–F06 proposed branch paths are shown explicitly. F07 remains spare and unbridged. F05 converter output to MCU1 is conditional on confirming the existing supply arrangement and preventing backfeed; no physical wire is asserted installed."
+    },
+    {
+      "id": "D11",
+      "status": "reported",
+      "text": "Owner confirms S0 downstream meter supply, neutral current sensing, and F8-11 mechanical attachment. Owner schematic establishes functional seal-in topology; exact physical endpoints and second NC device remain unresolved."
+    },
+    {
+      "id": "D12",
+      "status": "planned",
+      "text": "AC architecture recorded separately from physical wire graph: independent control supply, K1-switched motion and VFD branches with suitable branch protection pending rating/terminal assignment. No guessed AC wires."
     }
   ],
   "layoutRevision": 3,
@@ -6067,5 +6082,64 @@
   ],
   "retiredEvidenceFiles": [
     "evidence/originals/IMG_0115.png"
-  ]
+  ],
+  "controlRevision": 1,
+  "powerArchitecture": {
+    "status": "proposed functional relationships; terminal mapping not verified",
+    "meter": {
+      "supply": "S0 downstream L/N; before K1",
+      "currentSensing": "incoming AC neutral downstream of S0 (owner report); sensor type and terminals unresolved",
+      "deenergizedWhen": "S0 open"
+    },
+    "branches": [
+      {
+        "id": "AC-CONTROL",
+        "source": "S0 load-side distribution",
+        "protection": "AC-rated branch protection TBD",
+        "load": "PSU-02",
+        "switching": "independent of K1"
+      },
+      {
+        "id": "AC-MOTION",
+        "source": "S0 load-side distribution",
+        "protection": "AC-rated branch protection TBD",
+        "switching": "K1 main contacts",
+        "load": "PSU-01"
+      },
+      {
+        "id": "AC-SPINDLE",
+        "source": "S0 load-side distribution",
+        "protection": "AC-rated branch protection TBD",
+        "switching": "K1 main contacts (reported design intent; VFD manufacturer and stop design review required)",
+        "load": "VFD1"
+      }
+    ],
+    "breakerInventory": [
+      {
+        "id": "Q0",
+        "assignment": "input breaker role provisional; terminals and rating unknown"
+      },
+      {
+        "id": "QF1",
+        "assignment": "Power Supply Breaker label; DC marking; AC rating and load assignment unresolved"
+      },
+      {
+        "id": "QF2",
+        "assignment": "C3; load assignment unresolved"
+      },
+      {
+        "id": "QF3",
+        "assignment": "C3; load assignment unresolved"
+      }
+    ],
+    "unresolved": [
+      "S0 pole map and mains entry",
+      "AC terminal block jumpers",
+      "breaker AC ratings and assignments",
+      "K1 main pole routing and ratings",
+      "meter supply terminals and current sensor type",
+      "coil voltage/polarity and auxiliary terminal numbers",
+      "second NC device in reference drawing"
+    ]
+  }
 }

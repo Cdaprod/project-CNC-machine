@@ -19,3 +19,5 @@ Optional arguments: input JSON path, output directory. `python3 cabinet-studio/s
 V0.2.5: Shared obstacle-aware routing and mirrored S0 operator; orange rings and ROUTE UNRESOLVED flag blocked connections. See [door alignment notes](../DOOR-ROUTING.md).
 
 V0.2.6: physical wire/bridge overview uses dedicated fuse lanes and shared obstacle routing; internal graph links remain in schedules.
+
+[Control / AC functional reference](control-ac-reference.svg) (not physical wire guide).

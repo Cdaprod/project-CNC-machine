@@ -146,11 +146,11 @@
 <g><title>W099 SIG4:SIG.in → J-PROBE:1 | planned</title><path d="M744.75 1243.5 L744.75 1214.9250000000002" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M744.75 1243.5 L744.75 1214.9250000000002" fill="none" stroke="#0369a1" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
 <g><title>W102 J-PROBE:2 → SIG4:0V.in | planned</title><path d="M756 1243.5 L756 1214.9250000000002" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M756 1243.5 L756 1214.9250000000002" fill="none" stroke="#0369a1" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
 <g><title>W103 SIG4:0V.out → CTRL1:SIG-GND | planned</title><path d="M756 1360.5 L756 1458.7124999999999 L887.1750000000001 1458.7124999999999 L887.1750000000001 1413.7575 L888.75 1413.7575" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M756 1360.5 L756 1458.7124999999999 L887.1750000000001 1458.7124999999999 L887.1750000000001 1413.7575 L888.75 1413.7575" fill="none" stroke="#0369a1" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
-<g><title>W106 F06:OUT → ESTOP:NC1 | planned</title><path d="M369 921.75 L369 950.325" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M369 921.75 L369 950.325" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
-<g><title>W109 START:STOP.NC2 → K1-AUX:NO?1 | planned</title><path d="M782.2574999999999 417.75 L782.2574999999999 389.175" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M782.2574999999999 417.75 L782.2574999999999 389.175" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
-<g><title>W110 START:NO2 → K1:A1 | planned</title><path d="M616.5 479.2425 L601.425 479.2425" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M616.5 479.2425 L601.425 479.2425" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
-<g><title>W111 K1-AUX:NO?2 → K1:A1 | planned</title><path d="M782.2574999999999 609 L782.2574999999999 617.2125000000001 L614.925 617.2125000000001 L614.925 479.2425 L616.5 479.2425" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M782.2574999999999 609 L782.2574999999999 617.2125000000001 L614.925 617.2125000000001 L614.925 479.2425 L616.5 479.2425" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
-<g><title>W112 K1:A2 → PSU-02:-V2 | planned</title><path d="M616.5 547.5074999999999 L597.7125000000001 547.5074999999999 L597.7125000000001 681.675 L579.1500000000001 681.675 L579.1500000000001 683.25" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M616.5 547.5074999999999 L597.7125000000001 547.5074999999999 L597.7125000000001 681.675 L579.1500000000001 681.675 L579.1500000000001 683.25" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W106 F06:OUT → START:NO1 | planned</title><path d="M369 921.75 L369 950.325" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M369 921.75 L369 950.325" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W109 F06:OUT → K1-AUX:NO?1 | planned</title><path d="M369 921.75 L369 923.325 L500.28749999999997 923.325 L500.28749999999997 617.2125000000001 L768.0375 617.2125000000001 L768.0375 416.175 L782.2574999999999 416.175 L782.2574999999999 417.75" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M369 921.75 L369 923.325 L500.28749999999997 923.325 L500.28749999999997 617.2125000000001 L768.0375 617.2125000000001 L768.0375 416.175 L782.2574999999999 416.175 L782.2574999999999 417.75" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W110 ESTOP:NC2 → K1:A1 | planned</title><path d="M616.5 479.2425 L601.425 479.2425" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M616.5 479.2425 L601.425 479.2425" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W111 K1-AUX:NO?2 → START:STOP.NC1 | planned</title><path d="M782.2574999999999 609 L782.2574999999999 637.575" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M782.2574999999999 609 L782.2574999999999 637.575" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W112 K1:A2 → PSU-02:-V2 | planned</title><path d="M616.5 547.5074999999999 L614.925 547.5074999999999 L614.925 670.5374999999999 L579.1500000000001 670.5374999999999 L579.1500000000001 683.25" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M616.5 547.5074999999999 L614.925 547.5074999999999 L614.925 670.5374999999999 L579.1500000000001 670.5374999999999 L579.1500000000001 683.25" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
 <g><title>W117 PE-DOOR:PE → PE-CAB:PE | wired</title><path d="M252 1531.5 L252 1480.4250000000002" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M252 1531.5 L252 1480.4250000000002" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="none" stroke-linejoin="round"/><path d="M252 1531.5 L252 1480.4250000000002" fill="none" stroke="#eab308" stroke-width=".85" stroke-dasharray="3 6"/></g>
 <g><title>W118 PE-IN:PE → PE1:IN | planned</title><path d="M231.75 460.5 L231.75 431.925" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M231.75 460.5 L231.75 431.925" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/><path d="M231.75 460.5 L231.75 431.925" fill="none" stroke="#eab308" stroke-width=".85" stroke-dasharray="3 6"/></g>
 <g><title>W119 PE1:CHASSIS → PE-CAB:PE | planned</title><path d="M254.25 460.5 L254.25 458.925 L266.9625 458.925 L266.9625 958.5375 L252 958.5375 L252 1531.5" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M254.25 460.5 L254.25 458.925 L266.9625 458.925 L266.9625 958.5375 L252 958.5375 L252 1531.5" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/><path d="M254.25 460.5 L254.25 458.925 L266.9625 458.925 L266.9625 958.5375 L252 958.5375 L252 1531.5" fill="none" stroke="#eab308" stroke-width=".85" stroke-dasharray="3 6"/></g>
@@ -184,6 +184,8 @@
 <circle cx="616.5" cy="479.2425" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:A1</title></circle>
 <circle cx="616.5" cy="547.5074999999999" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1:A2</title></circle>
 <text x="788.625" y="518.375" font-size="10" fill="#172b42" text-anchor="middle" font-weight="bold">K1-AUX</text>
+<path d="M766.5 484.6875 L772.5 484.6875" stroke="#64748b" stroke-width="2" fill="none"/>
+<path d="M766.5 542.0625 L772.5 542.0625" stroke="#64748b" stroke-width="2" fill="none"/>
 <circle cx="782.2574999999999" cy="417.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1-AUX:NO?1</title></circle>
 <circle cx="794.9925" cy="417.75" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1-AUX:NC?1</title></circle>
 <circle cx="782.2574999999999" cy="609" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>K1-AUX:NO?2</title></circle>
@@ -442,10 +444,10 @@
 <text x="744.75" y="1383.26875" font-size="13" fill="#0369a1" text-anchor="middle" font-weight="bold">W098</text>
 <rect x="799.5875" y="1437.7124999999999" width="44" height="18" rx="4" fill="#ffffff" stroke="#0369a1" />
 <text x="821.5875" y="1450.7124999999999" font-size="13" fill="#0369a1" text-anchor="middle" font-weight="bold">W103</text>
-<rect x="676.59125" y="596.2125000000001" width="44" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
-<text x="698.59125" y="609.2125000000001" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W111</text>
-<rect x="575.7125000000001" y="593.59125" width="44" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
-<text x="597.7125000000001" y="606.59125" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W112</text>
+<rect x="478.28749999999997" y="749.26875" width="44" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
+<text x="500.28749999999997" y="762.26875" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W109</text>
+<rect x="592.925" y="588.0225" width="44" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
+<text x="614.925" y="601.0225" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W112</text>
 <rect x="230" y="1484.9625" width="44" height="18" rx="4" fill="#ffffff" stroke="#15803d" />
 <text x="252" y="1497.9625" font-size="13" fill="#15803d" text-anchor="middle" font-weight="bold">W117</text>
 <rect x="230" y="1224.0187500000002" width="44" height="18" rx="4" fill="#ffffff" stroke="#15803d" />
@@ -1171,7 +1173,7 @@
 <rect x="48" y="6300" width="5" height="58" rx="4" fill="#b45309" stroke="none" />
 <text x="60" y="6322" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W106</text>
 <text x="193" y="6322" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">F06:OUT [Cabinet backplate]</text>
-<text x="608" y="6322" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">ESTOP:NC1 [Door · inside]</text>
+<text x="608" y="6322" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">START:NO1 [Door · inside]</text>
 <text x="1023" y="6322" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
 <text x="60" y="6348" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
 <text x="193" y="6348" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
@@ -1179,16 +1181,16 @@
 <rect x="48" y="6358" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
 <rect x="48" y="6358" width="5" height="58" rx="4" fill="#b45309" stroke="none" />
 <text x="60" y="6380" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W109</text>
-<text x="193" y="6380" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">START:STOP.NC2 [Door · inside]</text>
-<text x="608" y="6380" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">K1-AUX:NO?1 [Cabinet backplate]</text>
+<text x="193" y="6380" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">F06:OUT</text>
+<text x="608" y="6380" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">K1-AUX:NO?1</text>
 <text x="1023" y="6380" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
 <text x="60" y="6406" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
 <text x="193" y="6406" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
-<text x="608" y="6406" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
+<text x="608" y="6406" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Same surface</text>
 <rect x="48" y="6416" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
 <rect x="48" y="6416" width="5" height="58" rx="4" fill="#b45309" stroke="none" />
 <text x="60" y="6438" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W110</text>
-<text x="193" y="6438" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">START:NO2 [Door · inside]</text>
+<text x="193" y="6438" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">ESTOP:NC2 [Door · inside]</text>
 <text x="608" y="6438" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">K1:A1 [Cabinet backplate]</text>
 <text x="1023" y="6438" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
 <text x="60" y="6464" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
@@ -1197,12 +1199,12 @@
 <rect x="48" y="6474" width="1344" height="58" rx="4" fill="#f1f5f9" stroke="#e2e8f0" />
 <rect x="48" y="6474" width="5" height="58" rx="4" fill="#b45309" stroke="none" />
 <text x="60" y="6496" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W111</text>
-<text x="193" y="6496" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">K1-AUX:NO?2</text>
-<text x="608" y="6496" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">K1:A1</text>
+<text x="193" y="6496" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">K1-AUX:NO?2 [Cabinet backplate]</text>
+<text x="608" y="6496" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">START:STOP.NC1 [Door · inside]</text>
 <text x="1023" y="6496" font-size="16" fill="#92400e" text-anchor="start" font-weight="normal">planned</text>
 <text x="60" y="6522" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">wire</text>
 <text x="193" y="6522" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Insulation: unknown / unknown</text>
-<text x="608" y="6522" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Same surface</text>
+<text x="608" y="6522" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Cross-surface link</text>
 <rect x="48" y="6532" width="1344" height="58" rx="4" fill="#ffffff" stroke="#e2e8f0" />
 <rect x="48" y="6532" width="5" height="58" rx="4" fill="#b45309" stroke="none" />
 <text x="60" y="6554" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">W112</text>
@@ -1444,14 +1446,14 @@
 <text x="60" y="8257" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1:A1</text>
 <text x="458" y="8257" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 0 / Y 30.33 mm</text>
 <text x="788" y="8257" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
-<text x="968" y="8257" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W110, W111</text>
+<text x="968" y="8257" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W110</text>
 <rect x="48" y="8266" width="1344" height="29" rx="4" fill="#f8fafc" stroke="#e2e8f0" />
 <text x="60" y="8286" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1:A2</text>
 <text x="458" y="8286" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 0 / Y 60.67 mm</text>
 <text x="788" y="8286" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
 <text x="968" y="8286" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W112</text>
 <rect x="48" y="8303" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
-<text x="58" y="8326" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">K1-AUX · F8-11  |  installed  |  X 247 / Y 30 mm</text>
+<text x="58" y="8326" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">K1-AUX · F8-11 · K1 snap-on auxiliary contact  |  installed  |  X 247 / Y 30 mm</text>
 <rect x="48" y="8339" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />
 <text x="60" y="8359" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">K1-AUX:NO?1</text>
 <text x="458" y="8359" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 5.67 / Y 0 mm</text>
@@ -1625,7 +1627,7 @@
 <text x="60" y="9728" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">F06:OUT</text>
 <text x="458" y="9728" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">Local X 3 / Y 70 mm</text>
 <text x="788" y="9728" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">unverified</text>
-<text x="968" y="9728" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W042, W106</text>
+<text x="968" y="9728" font-size="15" fill="#172b42" text-anchor="start" font-weight="normal">W042, W106, W109</text>
 <rect x="48" y="9745" width="1344" height="36" rx="4" fill="#e0eaf1" stroke="none" />
 <text x="58" y="9768" font-size="17" fill="#17344b" text-anchor="start" font-weight="bold">F07 · Fuse 07 · SPARE — unassigned  |  installed  |  X 73 / Y 184 mm</text>
 <rect x="48" y="9781" width="1344" height="29" rx="4" fill="#ffffff" stroke="#e2e8f0" />

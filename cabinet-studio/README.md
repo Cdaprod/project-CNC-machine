@@ -107,3 +107,7 @@ The starter opens in Proposed layout / Wiring, with dashed proposed connections 
 ## V0.2.6 — conductor lane regression fix
 
 [Routing and trace changes](docs/CONDUCTOR-LANES.md). Dedicated fuse lanes, thinner wires, circuit isolation and physical/internal display layers. All guides regenerated.
+
+## V0.2.7 — control and AC reference
+
+[Control and AC functional reference](docs/CONTROL-AC.md) · [SVG](docs/wiring-guides/control-ac-reference.svg). K1 auxiliary mechanically attached; seal-in graph revised to owner reference. Mains breaker assignments remain unverified.

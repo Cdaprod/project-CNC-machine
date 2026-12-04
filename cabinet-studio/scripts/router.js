@@ -2,7 +2,7 @@
 (function(root){
 'use strict';
 const sf=c=>c.surface||'backplate';
-function pos(p,c,v){const a=v==='planned'&&c.plannedPosition?c.plannedPosition:c;if(!c.mirrorOf)return a;const src=p.components.find(x=>x.id===c.mirrorOf),door=p.surfaces?.find(s=>s.id===sf(c));if(!src)return a;const q=v==='planned'&&src.plannedPosition?src.plannedPosition:src;return {x:(door?.width||p.cabinet.width)-q.x-(src.w+c.w)/2,y:q.y+(src.h-c.h)/2}}
+function pos(p,c,v){const a=v==='planned'&&c.plannedPosition?c.plannedPosition:c;if(c.attachedTo){const parent=p.components.find(x=>x.id===c.attachedTo);if(parent&&parent!==c){const q=v==='planned'&&parent.plannedPosition?parent.plannedPosition:parent;return {x:q.x+c.attachmentOffset.x,y:q.y+c.attachmentOffset.y}}}if(!c.mirrorOf)return a;const src=p.components.find(x=>x.id===c.mirrorOf),door=p.surfaces?.find(s=>s.id===sf(c));if(!src)return a;const q=v==='planned'&&src.plannedPosition?src.plannedPosition:src;return {x:(door?.width||p.cabinet.width)-q.x-(src.w+c.w)/2,y:q.y+(src.h-c.h)/2}}
 const same=(a,b)=>a&&b&&a[0]===b[0]&&a[1]===b[1];
 const inside=(a,r)=>a[0]>r.x+1e-7&&a[0]<r.r-1e-7&&a[1]>r.y+1e-7&&a[1]<r.b-1e-7;
 function hits(a,b,r){if(same(a,b))return false;if(a[0]===b[0])return a[0]>r.x+1e-7&&a[0]<r.r-1e-7&&Math.max(a[1],b[1])>r.y+1e-7&&Math.min(a[1],b[1])<r.b-1e-7;if(a[1]===b[1])return a[1]>r.y+1e-7&&a[1]<r.b-1e-7&&Math.max(a[0],b[0])>r.x+1e-7&&Math.min(a[0],b[0])<r.r-1e-7;return true}
