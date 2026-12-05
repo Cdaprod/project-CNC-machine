@@ -131,3 +131,8 @@ This version retains the existing saved project import/export flow and unverifie
 ### v0.3.1 — readable destination harnesses
 
 As recorded is the default. Cabinet-to-door, panel A and panel B have independent provisional page ports. Grouped cross-page paths expand on demand; select a wire to focus its endpoints and inspect its function and status. Tap amber waypoint handles to reposition existing manual route points. [Workflow and limitations](docs/AS-BUILT-MAINS-TO-DOOR.md).
+
+
+## V0.3.2 — persistent SVG exports
+
+Current view and readable guide SVGs can now be saved directly into [evidence/outputs](evidence/outputs/README.md) with deterministic names and overwrite behavior. Run `python3 scripts/serve.py` from `cabinet-studio`, or use a supported directory picker. Full-file clipboard fallback replaces chunking. The optional server is separate from the standalone editor and does not write project JSON or push Git. For iPhone Safari on a trusted LAN, see the output-folder instructions. Tests: `python3 -m unittest discover -s tests -p 'test_*.py'`.
