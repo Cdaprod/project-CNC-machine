@@ -9,6 +9,7 @@ const pos=(p,c,v)=>R.pos(p,c,v);
 const color=(w)=>{
  if(w.domain==='signal'&&[w.from,w.to].some(e=>e.component==='VFD1'||e.component==='K2')){if([w.from,w.to].some(e=>e.pin==='10V IN'))return '#0f766e';if([w.from,w.to].some(e=>e.component==='CTRL1'))return '#475569';return '#b45309';}
  if(w.domain==='PE')return '#15803d';
+ if(w.domain==='AC'&&[w.from,w.to].some(e=>e.component==='J-SPINDLE'||e.component==='M-SPINDLE'))return ({U:'#b45309',V:'#be185d',W:'#7c3aed'})[[w.from,w.to].find(e=>['U','V','W'].includes(e.pin))?.pin]||'#b45309';
  if(w.domain==='AC')return w.acCandidate&&w.acRole==='L'?'#be185d':'#475569';
  if(w.domain==='return')return '#475569';
  if(w.domain==='motion')return [w.from,w.to].some(e=>/^(J-MOT-|MOT-)/.test(e.component))?'#7c3aed':'#b91c1c';
@@ -84,7 +85,7 @@ function render(p,sid,view='planned'){
  const z=drawn[drawn.length-1],xx=X(z[0]),yy=Y(z[1]);body.push('<circle cx="'+xx+'" cy="'+yy+'" r="5.2" fill="#fff" stroke="#0369a1" stroke-width="2"><title>'+esc(o.id+' observed physical end, remote endpoint unknown')+'</title></circle>');
  text(xx+6,yy-9,o.id+' · OPEN',12,'#075985','start','bold');
  }
- for(const group of R.harnessGroups(p,sid,wires)){const port=group.port;if(!port)continue;const xx=X(port.x),yy=Y(port.y);body.push('<circle cx="'+xx+'" cy="'+yy+'" r="8" fill="#dbeafe" stroke="#0369a1" stroke-width="2"><title>'+esc('Destination '+group.remote+' · '+group.wires.length+' records; not an electrical junction')+'</title></circle>');text(xx+(port.x>bw/2?-12:12),yy-12,port.label+' · '+group.wires.length,13,'#075985',port.x>bw/2?'end':'start','bold');}
+ for(const group of R.harnessGroups(p,sid,wires)){const port=group.port;if(!port)continue;const xx=X(port.x),yy=Y(port.y);body.push('<circle cx="'+xx+'" cy="'+yy+'" r="8" fill="#dbeafe" stroke="#0369a1" stroke-width="2"><title>'+esc('Destination '+group.remote+' · '+group.wires.length+' records; not an electrical junction')+'</title></circle>');if(sid==='backplate'&&p.bottomConnectorPorts?.[group.key])text(xx,yy+18,port.label,11,'#075985','middle','bold');else text(xx+(port.x>bw/2?-12:12),yy-12,port.label+' · '+group.wires.length,13,'#075985',port.x>bw/2?'end':'start','bold');}
  let y=294+mapH+28;
  text(margin,y,'Physical wires and bridges shown; internal links listed below. Orange rings = unresolved paths.',17,'#475569');
  y+=43;text(margin,y,'02 / Connection schedule — exact endpoints and evidence status',24,'#10243b','start','bold');y+=27;

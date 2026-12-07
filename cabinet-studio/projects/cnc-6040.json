@@ -2597,9 +2597,15 @@
           "x": 15,
           "y": 62,
           "verified": false
+        },
+        {
+          "id": "SPINDLE?",
+          "x": 20,
+          "y": 31,
+          "verified": false
         }
       ],
-      "notes": "Owner reports small ground block left of rotary disconnect on AC DIN rail. Terminal count, assignments and bonding method provisional; verify rated PE block.",
+      "notes": "Owner reports small ground block left of rotary disconnect on AC DIN rail. Terminal count, assignments and bonding method provisional; verify rated PE block. Proposed separate spindle protective-earth termination; confirm block has a suitable independently rated terminal. Do not double-land wires without approval.",
       "evidence": ""
     },
     {
@@ -3149,6 +3155,49 @@
       ],
       "notes": "Illustrative footprint only; select a suitable isolated normally-open dry-contact interface. Coil/driver and supply deliberately unassigned until independent GRBL spindle-enable output is verified. Not a safety relay or emergency stop.",
       "surface": "backplate"
+    },
+    {
+      "id": "M-SPINDLE",
+      "name": "1.5 kW water-cooled spindle",
+      "surface": "machine",
+      "x": 340,
+      "y": 276,
+      "w": 95,
+      "h": 36,
+      "depth": null,
+      "kind": "other",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "U",
+          "x": 15,
+          "y": 36,
+          "verified": false
+        },
+        {
+          "id": "V",
+          "x": 35,
+          "y": 36,
+          "verified": false
+        },
+        {
+          "id": "W",
+          "x": 55,
+          "y": 36,
+          "verified": false
+        },
+        {
+          "id": "PE",
+          "x": 75,
+          "y": 36,
+          "verified": false
+        }
+      ],
+      "notes": "Owner reports spindle exists; U/V/W are logical phase endpoints, not connector pin identification. PE must be confirmed continuous to metal spindle body before operation; previous pin-4 continuity was unresolved.",
+      "evidence": ""
     }
   ],
   "connections": [
@@ -5996,6 +6045,195 @@
       "condition": "K2 closed",
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-SP-1A",
+      "from": {
+        "component": "VFD1",
+        "pin": "U"
+      },
+      "to": {
+        "component": "J-SPINDLE",
+        "pin": "1"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#d97706",
+      "gauge": "",
+      "label": "W-SP-1A",
+      "notes": "Conceptual phase assignment only; connector pin numbers, rear-view orientation, current/voltage rating and cable conductor identity require verification before wiring. Never connect/disconnect VFD output energized.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-SP-1B",
+      "from": {
+        "component": "J-SPINDLE",
+        "pin": "1"
+      },
+      "to": {
+        "component": "M-SPINDLE",
+        "pin": "U"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#d97706",
+      "gauge": "",
+      "label": "W-SP-1B",
+      "notes": "Proposed field cable phase; actual mating pin and spindle winding terminal must be established by inspection/continuity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-SP-2A",
+      "from": {
+        "component": "VFD1",
+        "pin": "V"
+      },
+      "to": {
+        "component": "J-SPINDLE",
+        "pin": "2"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#d97706",
+      "gauge": "",
+      "label": "W-SP-2A",
+      "notes": "Conceptual phase assignment only; connector pin numbers, rear-view orientation, current/voltage rating and cable conductor identity require verification before wiring. Never connect/disconnect VFD output energized.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-SP-2B",
+      "from": {
+        "component": "J-SPINDLE",
+        "pin": "2"
+      },
+      "to": {
+        "component": "M-SPINDLE",
+        "pin": "V"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#d97706",
+      "gauge": "",
+      "label": "W-SP-2B",
+      "notes": "Proposed field cable phase; actual mating pin and spindle winding terminal must be established by inspection/continuity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-SP-3A",
+      "from": {
+        "component": "VFD1",
+        "pin": "W"
+      },
+      "to": {
+        "component": "J-SPINDLE",
+        "pin": "3"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#d97706",
+      "gauge": "",
+      "label": "W-SP-3A",
+      "notes": "Conceptual phase assignment only; connector pin numbers, rear-view orientation, current/voltage rating and cable conductor identity require verification before wiring. Never connect/disconnect VFD output energized.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-SP-3B",
+      "from": {
+        "component": "J-SPINDLE",
+        "pin": "3"
+      },
+      "to": {
+        "component": "M-SPINDLE",
+        "pin": "W"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#d97706",
+      "gauge": "",
+      "label": "W-SP-3B",
+      "notes": "Proposed field cable phase; actual mating pin and spindle winding terminal must be established by inspection/continuity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-SP-4A",
+      "from": {
+        "component": "PE1",
+        "pin": "SPINDLE?"
+      },
+      "to": {
+        "component": "J-SPINDLE",
+        "pin": "4"
+      },
+      "domain": "PE",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W-SP-4A",
+      "notes": "Proposed separate protective earth, not neutral, not a phase, not a shield-only termination. Pin 4 NOT verified; confirm rated PE connection and continuous bond before wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-SP-4B",
+      "from": {
+        "component": "J-SPINDLE",
+        "pin": "4"
+      },
+      "to": {
+        "component": "M-SPINDLE",
+        "pin": "PE"
+      },
+      "domain": "PE",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W-SP-4B",
+      "notes": "Provisional pin 4 assignment; prior spindle body continuity unresolved. Do not energize until qualified verification of dedicated protective-earth continuity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-SP-PE",
+      "from": {
+        "component": "PE1",
+        "pin": "IN"
+      },
+      "to": {
+        "component": "PE1",
+        "pin": "SPINDLE?"
+      },
+      "domain": "PE",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#67d998",
+      "gauge": "",
+      "label": "W-SP-PE",
+      "notes": "Proposed common protective-earth block topology only, verify rated terminal and continuity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     }
   ],
   "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.",
@@ -6278,6 +6516,11 @@
       "id": "D13-VFD",
       "status": "planned",
       "text": "GRBL spindle control proposal: A2 10V IN and GND accept speed reference; FWD closes to GND through K2 dry NO contact. Pn03=4, Pn04=2, Pn07=1 per A2 v1.78 manual; confirm exact firmware and motor ratings before changing parameters. K2 drive/source unresolved; no direct 5/24 V injection, no inferred PSU-return bond, no automatic restart, no safety claim. Physical conductor colors, geometry and routes remain unverified. Isolate and verify discharge before wiring; independent E-stop remains outside GRBL."
+    },
+    {
+      "id": "D14-BOTTOM",
+      "status": "reported",
+      "text": "Owner confirms aviator panels are at cabinet bottom. E06/E07/E17/E18/E21 show staggered motor GX5 connectors and vacant limit cutouts. Panel projections and harness exits are diagram-only; exact dimensions, inside/exterior handedness and axis order remain unverified. Motor and limit assignments retained; spindle U/V/W and PE paths are proposed only (pin 4 continuity unresolved). Keep VFD output/PE cable physically segregated from low-voltage limit wiring; no commissioning approval."
     }
   ],
   "layoutRevision": 3,
@@ -6294,13 +6537,13 @@
     },
     {
       "id": "panel-a",
-      "name": "Connector plate · inside",
+      "name": "Bottom panel A · motors / limits (inside)",
       "width": 360,
       "height": 125
     },
     {
       "id": "panel-b",
-      "name": "Spindle / auxiliary panel",
+      "name": "Bottom panel B · spindle / auxiliary (inside)",
       "width": 250,
       "height": 125
     },
@@ -6850,5 +7093,48 @@
     }
   },
   "harnessRevision": 1,
-  "spindleControlRevision": 1
+  "spindleControlRevision": 1,
+  "bottomConnectorPorts": {
+    "J-MOT-X": {
+      "fraction": 0.10222222222222223,
+      "label": "X motor",
+      "verified": false
+    },
+    "J-MOT-Y": {
+      "fraction": 0.20666666666666667,
+      "label": "Y motor",
+      "verified": false
+    },
+    "J-MOT-Z": {
+      "fraction": 0.3111111111111111,
+      "label": "Z motor",
+      "verified": false
+    },
+    "J-LIM-X": {
+      "fraction": 0.41555555555555557,
+      "label": "X limit",
+      "verified": false
+    },
+    "J-LIM-Y": {
+      "fraction": 0.5111111111111111,
+      "label": "Y limit",
+      "verified": false
+    },
+    "J-LIM-Z": {
+      "fraction": 0.6066666666666667,
+      "label": "Z limit",
+      "verified": false
+    },
+    "J-PROBE": {
+      "fraction": 0.6777777777777778,
+      "label": "Probe",
+      "verified": false
+    },
+    "J-SPINDLE": {
+      "fraction": 0.7555555555555555,
+      "label": "Spindle",
+      "verified": false
+    }
+  },
+  "bottomPanelRevision": 1
 }
