@@ -38,3 +38,7 @@ Preserve active evidence IDs E01–E27 (E09 retired) and `evidence/manifest.json
 
 ### V0.2.2 identification
 Wire markers default to stable connection IDs. Physical insulation color and its evidence status are distinct from function colors. Terminal markers use component ID and pin ID. Marker CSV lists both ends of each physical wire and terminal CSV lists all addressable pins. E09 Working Copy screenshot is retired; preserve all other evidence IDs. Browser regression and measured wiring verification remain pending.
+
+## 2026-12-07 spindle control proposal
+
+VFD1 now exposes the sixteen photographed control-row labels, preserving existing power pin IDs. K2 is a proposed normally-open dry-contact interface; its placement and all pin offsets are illustrative. W-VFD-01 through 05 are planned-only (05 is a conditional internal contact), with no recorded conductor hue or gauge. Choose Proposed layout and Spindle / VFD filter; Trace can optionally assume K2 closed, never live state. The analog common is not PE or a PSU-return bond. No coil/driver/enable wire is asserted; Doesbot axis EN is not spindle enable. The owner photograph is not published. Reference: https://en.cs-lab.eu/wp-content/uploads/2022/02/a2-vfd-manual.pdf pp. 5, 11–12; board output pin order and behavior require physical verification. Existing browser/import state is migrated additively, skipping occupied terminals and user K2 IDs; fresh user export was not supplied. This is not commissioning authorization.

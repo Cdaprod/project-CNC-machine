@@ -1135,25 +1135,103 @@
           "verified": false
         },
         {
-          "id": "FWD?",
+          "id": "12V OUT",
+          "x": 7,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "5V OUT",
+          "x": 14,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "5V IN",
+          "x": 21,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "10V IN",
+          "x": 28,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "20mA IN",
+          "x": 35,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "5V Fout",
+          "x": 42,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "GND",
+          "x": 49,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "FWD",
+          "x": 56,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "REV",
+          "x": 63,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "RST",
+          "x": 70,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "D0/+",
+          "x": 77,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "D1/-",
           "x": 84,
-          "y": 164,
+          "y": 145,
           "verified": false
         },
         {
-          "id": "GND?",
-          "x": 96,
-          "y": 164,
+          "id": "D2/JOG",
+          "x": 91,
+          "y": 145,
           "verified": false
         },
         {
-          "id": "AVI?",
-          "x": 108,
-          "y": 164,
+          "id": "Lk",
+          "x": 98,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "Lb",
+          "x": 105,
+          "y": 145,
+          "verified": false
+        },
+        {
+          "id": "Lz",
+          "x": 112,
+          "y": 145,
           "verified": false
         }
       ],
-      "notes": "1.5 kW; reported input 95–135 VAC 14 A. Exact terminal layout and disconnect method need manufacturer verification.",
+      "notes": "1.5 kW; reported input 95–135 VAC 14 A. Exact terminal layout and disconnect method need manufacturer verification. Control row labels transcribed from owner photograph, left to right; offsets approximate, not measured. Control GND is not PE. See A2-series v1.78 manual pp. 5, 11–12. No control wire is installed or verified.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -1588,9 +1666,21 @@
           "x": 89,
           "y": 101.5,
           "verified": false
+        },
+        {
+          "id": "VFD-10V?",
+          "x": 72,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "VFD-GND?",
+          "x": 79,
+          "y": 0,
+          "verified": false
         }
       ],
-      "notes": "Board on raised acrylic plate. Planned move right without rotation; connector positions illustrative. Verify inputs/outputs before wiring.",
+      "notes": "Board on raised acrylic plate. Planned move right without rotation; connector positions illustrative. Verify inputs/outputs before wiring. Dedicated analog VFD output pair modeled provisionally; verify pin order, voltage range, isolation and M5 response. Independent spindle-enable output not identified; existing EN is axis enable, not spindle enable.",
       "evidence": "E04",
       "plannedPosition": {
         "x": 300,
@@ -3029,6 +3119,36 @@
       "placementVerified": false,
       "mirrorOf": "S0",
       "notes": "Mechanical projection, not another electrical switch. Door X = door width − backplate X − footprint width; same Y. Aligned origins assumed; shaft clearance unverified."
+    },
+    {
+      "id": "K2",
+      "name": "Spindle run relay (proposed, dry NO contact)",
+      "x": 402,
+      "y": 376,
+      "w": 24,
+      "h": 58,
+      "depth": null,
+      "kind": "aux",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "COM",
+          "x": 7,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "NO",
+          "x": 17,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "notes": "Illustrative footprint only; select a suitable isolated normally-open dry-contact interface. Coil/driver and supply deliberately unassigned until independent GRBL spindle-enable output is verified. Not a safety relay or emergency stop.",
+      "surface": "backplate"
     }
   ],
   "connections": [
@@ -5770,6 +5890,112 @@
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-VFD-01",
+      "from": {
+        "component": "CTRL1",
+        "pin": "VFD-10V?"
+      },
+      "to": {
+        "component": "VFD1",
+        "pin": "10V IN"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#2dd4bf",
+      "gauge": "",
+      "label": "W-VFD-01",
+      "notes": "Analog speed reference; Verify Doesbot analog terminal polarity, isolation/reference compatibility and voltage range with equipment safely isolated before connection. Proposed only; not recorded wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-VFD-02",
+      "from": {
+        "component": "CTRL1",
+        "pin": "VFD-GND?"
+      },
+      "to": {
+        "component": "VFD1",
+        "pin": "GND"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#94a3b8",
+      "gauge": "",
+      "label": "W-VFD-02",
+      "notes": "Dedicated analog signal common, not protective earth or an inferred PSU return. Verify Doesbot analog terminal polarity, isolation/reference compatibility and voltage range with equipment safely isolated before connection. Proposed only; not recorded wiring.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-VFD-03",
+      "from": {
+        "component": "VFD1",
+        "pin": "GND"
+      },
+      "to": {
+        "component": "K2",
+        "pin": "COM"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "W-VFD-03",
+      "notes": "Proposed dry contact common; no external voltage on FWD.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-VFD-04",
+      "from": {
+        "component": "K2",
+        "pin": "NO"
+      },
+      "to": {
+        "component": "VFD1",
+        "pin": "FWD"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "W-VFD-04",
+      "notes": "Proposed normally-open forward run contact; no permanent FWD jumper; verify VFD settings and stop behavior.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-VFD-05",
+      "from": {
+        "component": "K2",
+        "pin": "COM"
+      },
+      "to": {
+        "component": "K2",
+        "pin": "NO"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "W-VFD-05",
+      "notes": "Hypothetical contact closure for trace only. No coil circuit specified; not safety-rated.",
+      "route": [],
+      "condition": "K2 closed",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     }
   ],
   "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.",
@@ -6047,6 +6273,11 @@
       "id": "D12",
       "status": "recorded",
       "text": "Owner corrected scope to as-built documentation. Withdraw hypothetical AC candidate links; observations are not electrical graph edges. Unknown destinations must remain untraced rather than invented."
+    },
+    {
+      "id": "D13-VFD",
+      "status": "planned",
+      "text": "GRBL spindle control proposal: A2 10V IN and GND accept speed reference; FWD closes to GND through K2 dry NO contact. Pn03=4, Pn04=2, Pn07=1 per A2 v1.78 manual; confirm exact firmware and motor ratings before changing parameters. K2 drive/source unresolved; no direct 5/24 V injection, no inferred PSU-return bond, no automatic restart, no safety claim. Physical conductor colors, geometry and routes remain unverified. Isolate and verify discharge before wiring; independent E-stop remains outside GRBL."
     }
   ],
   "layoutRevision": 3,
@@ -6618,5 +6849,6 @@
       }
     }
   },
-  "harnessRevision": 1
+  "harnessRevision": 1,
+  "spindleControlRevision": 1
 }
