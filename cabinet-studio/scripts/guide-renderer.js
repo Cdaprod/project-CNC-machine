@@ -40,6 +40,7 @@ function render(p,sid,view='planned'){
  text(margin+16,189,'Geometry '+(bounds.verified?'marked measured':'provisional')+'; dashed = planned. Open blue rings = partial observed wires with unknown ends. Function colors ≠ insulation.',17,'#92400e');
  const legend=[['24V motion','#b91c1c'],['Control / latch','#b45309'],['Return','#475569'],['Signals','#0369a1'],['Motor phases','#7c3aed'],['PE','#15803d'],['AC','#334155']];
  legend.forEach(([label,c],i)=>{const x=margin+i*191;line(x,232,x+24,232,c,5);text(x+31,238,label,16)});
+ if(view==='planned'&&wires.some(w=>w.id.startsWith('W-VFD-')))text(margin,255,'VFD: teal = speed; slate = signal common; amber = dry-contact run (proposed).',14,'#475569');
  text(margin,270,'01 / Physical overview — locate equipment and terminal dots; use indexed schedules below for exact endpoints.',19,'#172b42','start','bold');
  const bw=Math.max(1,num(bounds.width)),bh=Math.max(1,num(bounds.height));
  const allX=[0,bw],allY=[0,bh];

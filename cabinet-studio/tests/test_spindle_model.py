@@ -17,6 +17,9 @@ class SpindleModelTests(unittest.TestCase):
             for e in (w['from'], w['to']):
                 self.assertIn(e['pin'], [t['id'] for t in parts[e['component']]['pins']])
         self.assertEqual([w['condition'] for w in wires if w['kind'] == 'internal'], ['K2 closed'])
+        template = (ROOT / 'index.template.html').read_text()
+        self.assertIn("['nc','traceStart','traceK1','traceK2'])$(id).onchange", template)
+        self.assertIn("traceK2:'K2 closed (assumed)'", template)
         self.assertNotIn('RUN-EN', [x['id'] for x in parts['CTRL1']['pins']])
 if __name__ == '__main__':
     unittest.main()
