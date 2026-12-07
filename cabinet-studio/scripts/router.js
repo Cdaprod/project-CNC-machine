@@ -4,7 +4,7 @@
 const sf=c=>c?.surface||'backplate';
 function remoteSurface(p,w,sid){const a=sf(p.components.find(c=>c.id===w.from.component)),b=sf(p.components.find(c=>c.id===w.to.component));return a===b?null:a===sid?b:b===sid?a:null}
 function harnessPort(p,sid,remote){return p.harnessPorts?.[sid]?.[remote]||null}
-function bottomPort(p,sid,w){if(sid!=='backplate'||w.surfaceRoutes?.[sid]?.length)return null;const e=[w.from,w.to].find(e=>p.bottomConnectorPorts?.[e.component]);const a=e&&p.bottomConnectorPorts[e.component];if(!a||!Number.isFinite(a.fraction)||a.fraction<0||a.fraction>1)return null;return {key:e.component,x:p.cabinet.width*a.fraction,y:p.cabinet.height-2,label:a.label,verified:false}}
+function bottomPort(p,sid,w){if(sid!=='backplate'||w.surfaceRoutes?.[sid]?.length&&!w.bottomRoutePortal)return null;const e=[w.from,w.to].find(e=>p.bottomConnectorPorts?.[e.component]);const a=e&&p.bottomConnectorPorts[e.component];if(!a||!Number.isFinite(a.fraction)||a.fraction<0||a.fraction>1)return null;return {key:e.component,x:p.cabinet.width*a.fraction,y:p.cabinet.height-2,label:a.label,verified:false}}
 function wirePortal(p,sid,w){return bottomPort(p,sid,w)||harnessPort(p,sid,remoteSurface(p,w,sid))}
 function harnessKey(p,sid,w){return bottomPort(p,sid,w)?.key||remoteSurface(p,w,sid)}
 function harnessGroups(p,sid,wires){const groups=new Map();for(const w of wires){const remote=remoteSurface(p,w,sid);if(!remote)continue;const key=harnessKey(p,sid,w);if(!groups.has(key))groups.set(key,{key,remote,port:wirePortal(p,sid,w),wires:[]});groups.get(key).wires.push(w)}return [...groups.values()]}
