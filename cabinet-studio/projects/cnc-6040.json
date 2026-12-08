@@ -464,7 +464,7 @@
           "verified": false
         }
       ],
-      "notes": "Existing two-pole breaker, photographed label Power Supply Breaker (E02). Owner reports installed wiring. Exact pole endpoints untraced. DC marking visible; electrical suitability is a separate review, not a proposed replacement in this record.",
+      "notes": "Existing two-pole breaker, photographed label Power Supply Breaker (E02). Owner reports installed wiring. Exact pole endpoints untraced. DC marking visible; electrical suitability is a separate review, not a proposed replacement in this record. Owner assigns PSU branch; AC-rated replacement required before commissioning.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -495,7 +495,7 @@
           "verified": false
         }
       ],
-      "notes": "Existing CNYH DZ47-63 C3 breaker. White conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown.",
+      "notes": "Existing CNYH DZ47-63 C3 breaker. White conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown. Owner assigns proposed VFD L pole; installed 3 A unit unsuitable. Replace with coordinated listed protection; 20 A candidate only, sizing unverified.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -526,7 +526,7 @@
           "verified": false
         }
       ],
-      "notes": "Existing CNYH DZ47-63 C3 breaker. Black conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown.",
+      "notes": "Existing CNYH DZ47-63 C3 breaker. Black conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown. Owner assigns proposed VFD N pole; installed 3 A unit unsuitable. Replace with coordinated listed protection; 20 A candidate only, sizing unverified.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -1251,8 +1251,8 @@
       "pins": [
         {
           "id": "PE?",
-          "x": 29.5,
-          "y": 38,
+          "x": 0,
+          "y": 19,
           "verified": false
         },
         {
@@ -1280,7 +1280,7 @@
           "verified": false
         }
       ],
-      "notes": "3 A filter; not sized for full cabinet or large PSU/VFD. Actual connection unknown.",
+      "notes": "3 A filter; not sized for full cabinet or large PSU/VFD. Actual connection unknown. Proposed replacement: owner-supplied 115/250 VAC 20 A filter, same assumed 3-input/2-output layout; actual nameplate, dimensions, VFD compatibility and pinout unverified. Installed 3 A filter must not be used on VFD branch.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -2603,9 +2603,15 @@
           "x": 20,
           "y": 31,
           "verified": false
+        },
+        {
+          "id": "FILTER?",
+          "x": 20,
+          "y": 45,
+          "verified": false
         }
       ],
-      "notes": "Owner reports small ground block left of rotary disconnect on AC DIN rail. Terminal count, assignments and bonding method provisional; verify rated PE block. Proposed separate spindle protective-earth termination; confirm block has a suitable independently rated terminal. Do not double-land wires without approval.",
+      "notes": "Owner reports small ground block left of rotary disconnect on AC DIN rail. Terminal count, assignments and bonding method provisional; verify rated PE block. Proposed separate spindle protective-earth termination; confirm block has a suitable independently rated terminal. Do not double-land wires without approval. Proposed filter bonding requires an additional rated termination; availability unverified.",
       "evidence": ""
     },
     {
@@ -6231,6 +6237,132 @@
       "gauge": "",
       "label": "W-SP-PE",
       "notes": "Proposed common protective-earth block topology only, verify rated terminal and continuity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-FL-1",
+      "from": {
+        "component": "QF2",
+        "pin": "OUT?"
+      },
+      "to": {
+        "component": "FL1",
+        "pin": "IN-L?"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#a16232",
+      "gauge": "",
+      "label": "W-FL-1",
+      "notes": "PROPOSED ONLY — commissioning blocked pending rated replacement protection/filter, terminal verification and electrician review.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-FL-2",
+      "from": {
+        "component": "QF3",
+        "pin": "OUT?"
+      },
+      "to": {
+        "component": "FL1",
+        "pin": "IN-N?"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#4388d6",
+      "gauge": "",
+      "label": "W-FL-2",
+      "notes": "PROPOSED ONLY — commissioning blocked pending rated replacement protection/filter, terminal verification and electrician review.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-FL-3",
+      "from": {
+        "component": "FL1",
+        "pin": "OUT-L?"
+      },
+      "to": {
+        "component": "VFD1",
+        "pin": "AC1?"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#a16232",
+      "gauge": "",
+      "label": "W-FL-3",
+      "notes": "PROPOSED ONLY — commissioning blocked pending rated replacement protection/filter, terminal verification and electrician review.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-FL-4",
+      "from": {
+        "component": "FL1",
+        "pin": "OUT-N?"
+      },
+      "to": {
+        "component": "VFD1",
+        "pin": "AC2?"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#4388d6",
+      "gauge": "",
+      "label": "W-FL-4",
+      "notes": "PROPOSED ONLY — commissioning blocked pending rated replacement protection/filter, terminal verification and electrician review.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-FL-5",
+      "from": {
+        "component": "PE1",
+        "pin": "FILTER?"
+      },
+      "to": {
+        "component": "FL1",
+        "pin": "PE?"
+      },
+      "domain": "PE",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#22c55e",
+      "gauge": "",
+      "label": "W-FL-5",
+      "notes": "PROPOSED ONLY — commissioning blocked pending rated replacement protection/filter, terminal verification and electrician review.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-FL-6",
+      "from": {
+        "component": "PE1",
+        "pin": "VFD"
+      },
+      "to": {
+        "component": "VFD1",
+        "pin": "PE?"
+      },
+      "domain": "PE",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#22c55e",
+      "gauge": "",
+      "label": "W-FL-6",
+      "notes": "PROPOSED ONLY — commissioning blocked pending rated replacement protection/filter, terminal verification and electrician review.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
