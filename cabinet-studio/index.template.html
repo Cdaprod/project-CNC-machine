@@ -68,7 +68,7 @@ function migratePhysical(q){CabinetRouting.migrateHarness(q,seed);if((q.wiringMo
  q.decisions=q.decisions||[];const d=seed.decisions.find(x=>x.id==='D13-VFD');if(d&&!q.decisions.some(x=>x.id===d.id))q.decisions.push(copy(d));
  q.spindleControlRevision=1;return q;
 }
-function migrateSig(q){for(const c of q.components.filter(c=>/^SIG\d+$/.test(c.id)))for(const pin of c.pins){if(/^(SIG|0V)\.out$/.test(pin.id))pin.y=0;else if(/^(SIG|0V)\.in$/.test(pin.id))pin.y=c.h;}q.sigOrientationRevision=2;return q}
+function migrateSig(q){const tb=q.components.find(c=>c.id==="TB01");for(const c of q.components.filter(c=>/^SIG\d+$/.test(c.id))){if(tb&&(q.sigGeometryRevision||0)<1){c.w=tb.w;c.h=tb.h;c.kind=tb.kind;c.depth=tb.depth;c.dimensionsVerified=false;c.notes+=" Same double-level physical geometry as TB01; dimensions provisional.";}for(const pin of c.pins){if(/^(SIG|0V)\.(in|out)$/.test(pin.id)){pin.x=pin.id.startsWith("SIG")?Math.round(c.w/3*100)/100:Math.round(c.w*2/3*100)/100;pin.y=pin.id.endsWith(".out")?0:c.h;}}}q.sigGeometryRevision=1;q.sigOrientationRevision=2;return q}
 function migrateBottom(q){
  if((q.bottomPanelRevision||0)>=1)return q;
  q.bottomConnectorPorts={...copy(seed.bottomConnectorPorts),...(q.bottomConnectorPorts||{})};

@@ -2072,8 +2072,8 @@
       "name": "Field X",
       "x": 180,
       "y": 397,
-      "w": 15,
-      "h": 52,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "signal",
@@ -2083,30 +2083,30 @@
       "pins": [
         {
           "id": "SIG.in",
-          "x": 5,
-          "y": 52,
+          "x": 2.33,
+          "y": 70,
           "verified": false
         },
         {
           "id": "0V.in",
-          "x": 10,
-          "y": 52,
+          "x": 4.67,
+          "y": 70,
           "verified": false
         },
         {
           "id": "SIG.out",
-          "x": 5,
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
           "id": "0V.out",
-          "x": 10,
+          "x": 4.67,
           "y": 0,
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -2115,8 +2115,8 @@
       "name": "Field Y",
       "x": 197,
       "y": 397,
-      "w": 15,
-      "h": 52,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "signal",
@@ -2126,30 +2126,30 @@
       "pins": [
         {
           "id": "SIG.in",
-          "x": 5,
-          "y": 52,
+          "x": 2.33,
+          "y": 70,
           "verified": false
         },
         {
           "id": "0V.in",
-          "x": 10,
-          "y": 52,
+          "x": 4.67,
+          "y": 70,
           "verified": false
         },
         {
           "id": "SIG.out",
-          "x": 5,
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
           "id": "0V.out",
-          "x": 10,
+          "x": 4.67,
           "y": 0,
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -2158,8 +2158,8 @@
       "name": "Field Z",
       "x": 214,
       "y": 397,
-      "w": 15,
-      "h": 52,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "signal",
@@ -2169,30 +2169,30 @@
       "pins": [
         {
           "id": "SIG.in",
-          "x": 5,
-          "y": 52,
+          "x": 2.33,
+          "y": 70,
           "verified": false
         },
         {
           "id": "0V.in",
-          "x": 10,
-          "y": 52,
+          "x": 4.67,
+          "y": 70,
           "verified": false
         },
         {
           "id": "SIG.out",
-          "x": 5,
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
           "id": "0V.out",
-          "x": 10,
+          "x": 4.67,
           "y": 0,
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -2201,8 +2201,8 @@
       "name": "Field PROBE",
       "x": 231,
       "y": 397,
-      "w": 15,
-      "h": 52,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "signal",
@@ -2212,30 +2212,30 @@
       "pins": [
         {
           "id": "SIG.in",
-          "x": 5,
-          "y": 52,
+          "x": 2.33,
+          "y": 70,
           "verified": false
         },
         {
           "id": "0V.in",
-          "x": 10,
-          "y": 52,
+          "x": 4.67,
+          "y": 70,
           "verified": false
         },
         {
           "id": "SIG.out",
-          "x": 5,
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
           "id": "0V.out",
-          "x": 10,
+          "x": 4.67,
           "y": 0,
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -2244,8 +2244,8 @@
       "name": "Field SPARE1",
       "x": 248,
       "y": 397,
-      "w": 15,
-      "h": 52,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "signal",
@@ -2255,30 +2255,30 @@
       "pins": [
         {
           "id": "SIG.in",
-          "x": 5,
-          "y": 52,
+          "x": 2.33,
+          "y": 70,
           "verified": false
         },
         {
           "id": "0V.in",
-          "x": 10,
-          "y": 52,
+          "x": 4.67,
+          "y": 70,
           "verified": false
         },
         {
           "id": "SIG.out",
-          "x": 5,
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
           "id": "0V.out",
-          "x": 10,
+          "x": 4.67,
           "y": 0,
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -2287,8 +2287,8 @@
       "name": "Field SPARE2",
       "x": 265,
       "y": 397,
-      "w": 15,
-      "h": 52,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "signal",
@@ -2298,30 +2298,30 @@
       "pins": [
         {
           "id": "SIG.in",
-          "x": 5,
-          "y": 52,
+          "x": 2.33,
+          "y": 70,
           "verified": false
         },
         {
           "id": "0V.in",
-          "x": 10,
-          "y": 52,
+          "x": 4.67,
+          "y": 70,
           "verified": false
         },
         {
           "id": "SIG.out",
-          "x": 5,
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
           "id": "0V.out",
-          "x": 10,
+          "x": 4.67,
           "y": 0,
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -7269,5 +7269,6 @@
     }
   },
   "bottomPanelRevision": 1,
-  "sigOrientationRevision": 2
+  "sigOrientationRevision": 2,
+  "sigGeometryRevision": 1
 }
