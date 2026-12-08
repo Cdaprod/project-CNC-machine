@@ -68,7 +68,7 @@ function migratePhysical(q){CabinetRouting.migrateHarness(q,seed);if((q.wiringMo
  q.decisions=q.decisions||[];const d=seed.decisions.find(x=>x.id==='D13-VFD');if(d&&!q.decisions.some(x=>x.id===d.id))q.decisions.push(copy(d));
  q.spindleControlRevision=1;return q;
 }
-function migrateSig(q){if(q.sigOrientationRevision)return q;for(const c of q.components.filter(c=>/^SIG\d+$/.test(c.id)))for(const pin of c.pins)if(/^(SIG|0V)\.(in|out)$/.test(pin.id))pin.y=c.h-pin.y;q.sigOrientationRevision=1;return q}
+function migrateSig(q){for(const c of q.components.filter(c=>/^SIG\d+$/.test(c.id)))for(const pin of c.pins){if(/^(SIG|0V)\.out$/.test(pin.id))pin.y=0;else if(/^(SIG|0V)\.in$/.test(pin.id))pin.y=c.h;}q.sigOrientationRevision=2;return q}
 function migrateBottom(q){
  if((q.bottomPanelRevision||0)>=1)return q;
  q.bottomConnectorPorts={...copy(seed.bottomConnectorPorts),...(q.bottomConnectorPorts||{})};
