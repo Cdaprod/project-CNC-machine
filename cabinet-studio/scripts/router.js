@@ -21,7 +21,7 @@ function clean(a){const q=simplify(a);for(let i=1;i<q.length;i++)for(let j=1;j<i
 function batch(p,sid,v='planned',showPlanned=v==='planned'){
  const by=new Map(p.components.map(c=>[c.id,c])),visible=c=>c&&c.status!=='removed'&&(v==='planned'||c.status!=='planned');
  const parts=p.components.filter(c=>visible(c)&&sf(c)===sid),b=sid==='backplate'?p.cabinet:p.surfaces.find(s=>s.id===sid),W=b.width,H=b.height;
- const gap=.65,obs=parts.filter(c=>!['rail','duct','label'].includes(c.kind)).map(c=>{const o=pos(p,c,v);return {id:c.id,x:o.x-gap,y:o.y-gap,r:o.x+c.w+gap,b:o.y+c.h+gap}});
+ const gap=1.05,obs=parts.filter(c=>!['rail','duct','label'].includes(c.kind)).map(c=>{const o=pos(p,c,v);return {id:c.id,x:o.x-gap,y:o.y-gap,r:o.x+c.w+gap,b:o.y+c.h+gap}});
  const ducts=parts.filter(c=>c.kind==='duct').map(c=>{const o=pos(p,c,v);return {x:o.x,y:o.y,r:o.x+c.w,b:o.y+c.h}});
  const ep=e=>{const c=by.get(e.component),t=c?.pins.find(t=>t.id===e.pin);if(!t)return null;const o=pos(p,c,v);return [o.x+t.x,o.y+t.y]};
  const bound=q=>q[0]>=0&&q[0]<=W&&q[1]>=0&&q[1]<=H,clear=(a,b,ignore=[])=>bound(a)&&bound(b)&&!obs.some(r=>!ignore.includes(r.id)&&hits(a,b,r));
@@ -81,12 +81,12 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
    [u,[2,u[1]],[2,goal[1]],[goal[0],goal[1]]]
   ];
   for(const points of options){if(!points.slice(1).every((point,i)=>clear(points[i],point)))continue;const path=clean([q,...points]);if(!path)continue;
-   const cost=path.slice(1).reduce((n,z,i)=>n+Math.abs(z[0]-path[i][0])+Math.abs(z[1]-path[i][1]),0);
+   const cost=path.slice(1).reduce((n,z,i)=>n+Math.abs(z[0]-path[i][0])+Math.abs(z[1]-path[i][1])+reserve.reduce((s,q)=>s+overlap(path[i],z,q[0],q[1])*12,0),0)+path.length*8;
    if(!best||cost<best.cost)best={paths:[path],cost};
   }
  }
  if(!best&&!manual.length){for(const u of ex(local)){const qpath=search(u,goal,w.domain,q,goal);if(!qpath)continue;const path=clean([q,...qpath.points]);if(path&&(!best||qpath.cost<best.cost))best={paths:[path],cost:qpath.cost};}}
- if(best){result[w.id]={paths:best.paths,cross:true,unrouted:false,portal:goal,remote,routeAuthority:manual.length?'manual':'diagram-only bounded corridor'};continue}
+ if(best){reserve.push(...best.paths[0].slice(1).map((b,i)=>[best.paths[0][i],b]));result[w.id]={paths:best.paths,cross:true,unrouted:false,portal:goal,remote,routeAuthority:manual.length?'manual':'diagram-only bounded corridor'};continue}
  result[w.id]={paths:[[q],[goal]],cross:true,unrouted:true,portal:goal,remote,reason:manual.length?'Cross-surface waypoints obstructed or non-orthogonal':'No clear route to transition port'};continue
 }if(w.kind!=='wire'){result[w.id]={paths:[[a,z]],internal:true,unrouted:false};continue}
  if(preferred.has(w.id)){result[w.id]={paths:[preferred.get(w.id)],lane:true};continue}
