@@ -8,3 +8,5 @@ function legacy(){const q=clone(p);delete q.sigGroundRevision;q.connections=q.co
 test('untouched legacy return migrates once',()=>{const q=legacy();R.migrateSigGround(q);assert.equal(q.sigGroundRevision,1);assert.equal(q.connections.filter(w=>w.id.startsWith('B-SIG-0V-')).length,3);const snapshot=clone(q);R.migrateSigGround(q);assert.deepEqual(q,snapshot);});
 test('local edits are not overwritten',()=>{const q=legacy();q.connections.find(w=>w.id==='W053').status='wired';const before=clone(q.connections);R.migrateSigGround(q);assert.deepEqual(q.connections,before);assert.ok(q.sigGroundMigrationConflict);});
 test('generated HTML embeds exact project',()=>{const h=fs.readFileSync(path.join(root,'index.html'),'utf8');assert.deepEqual(JSON.parse(h.split('<script id="seed" type="application/json">')[1].split('</script>')[0]),p);});
+
+test('SIG bridges render below the signal terminal row, not across its pins',()=>{const r=R.batch(p,'backplate','planned',true);for(const id of ["B-SIG-0V-1","B-SIG-0V-2","B-SIG-0V-3"]){const v=r[id];assert.equal(v.unrouted,false);assert.equal(v.paths[0].length,4);assert.equal(v.paths[0][1][1],v.paths[0][0][1]+3);}});

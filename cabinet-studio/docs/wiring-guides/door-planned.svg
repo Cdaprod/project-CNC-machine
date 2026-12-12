@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3117" viewBox="0 0 1440 3117" font-family="Arial, Helvetica, sans-serif"><title>Door · inside planned wiring guide</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="1440" height="3117" fill="#ffffff"/><text x="48" y="51" font-size="19" fill="#075985" text-anchor="start" font-weight="bold">CABINET STUDIO / WIRING GUIDE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3467" viewBox="0 0 1440 3467" font-family="Arial, Helvetica, sans-serif"><title>Door · inside planned wiring guide</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="1440" height="3467" fill="#ffffff"/><text x="48" y="51" font-size="19" fill="#075985" text-anchor="start" font-weight="bold">CABINET STUDIO / WIRING GUIDE</text>
 <text x="48" y="92" font-size="32" fill="#10243b" text-anchor="start" font-weight="bold">Door · inside — Proposed layout</text>
 <text x="48" y="121" font-size="18" fill="#475569" text-anchor="start" font-weight="normal">CNC-6040 / Main enclosure  |  6 components  |  9 connection records</text>
 <rect x="48" y="139" width="1344" height="68" rx="4" fill="#fff4db" stroke="#b45309" />
 <text x="64" y="164" font-size="19" fill="#92400e" text-anchor="start" font-weight="bold">REFERENCE ONLY — not an electrical safety or energization approval.</text>
-<text x="64" y="189" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">Geometry provisional; dashed = planned. Unknown observed ends are not graph links. Colors are not insulation.</text>
+<text x="64" y="189" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">Geometry provisional; dashed = planned. Open blue rings = partial observed wires with unknown ends. Function colors ≠ insulation.</text>
 <path d="M48 232 L72 232" stroke="#b91c1c" stroke-width="5" fill="none"/>
 <text x="79" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">24V motion</text>
 <path d="M239 232 L263 232" stroke="#b45309" stroke-width="5" fill="none"/>
@@ -49,12 +49,12 @@
 <rect x="931.5" y="618" width="123.75" height="72" rx="4" fill="#dbe5ef" stroke="#64748b" />
 <rect x="1118.25" y="1511.25" width="49.5" height="49.5" rx="4" fill="#d4dce4" stroke="#64748b" />
 <rect x="1017" y="413.25" width="148.5" height="166.5" rx="4" fill="#f1d5a0" stroke="#64748b" />
-<g><title>W106 F06:OUT → START:NO1 | planned</title><path d="M747 483 L747 454.425" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M747 483 L747 454.425" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W106 F06:OUT → START:NO1 | planned</title><path d="M747 483 L747 480.525 L792.1125000000001 480.525 L792.1125000000001 732.75 L1212.75 732.75" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M747 483 L747 480.525 L792.1125000000001 480.525 L792.1125000000001 732.75 L1212.75 732.75" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
 <g><title>W107 START:STOP.NC2 → ESTOP:NC1 | planned</title><path d="M724.5 546 L724.5 568.5 L671.625 568.5 L671.625 460.5 L596.25 460.5 L596.25 483" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-opacity=".95"/><path d="M724.5 546 L724.5 568.5 L671.625 568.5 L671.625 460.5 L596.25 460.5 L596.25 483" fill="none" stroke="#b45309" stroke-width="1.65" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
 <g><title>W108 START:NO2 → START:STOP.NC1 | planned</title><path d="M747 546 L747 568.5 L805.5 568.5 L805.5 460.5 L724.5 460.5 L724.5 483" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-opacity=".95"/><path d="M747 546 L747 568.5 L805.5 568.5 L805.5 460.5 L724.5 460.5 L724.5 483" fill="none" stroke="#b45309" stroke-width="1.65" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
-<g><title>W110 ESTOP:NC2 → K1:A1 | planned</title><path d="M596.25 546 L596.25 574.575" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M596.25 546 L596.25 574.575" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
-<g><title>W111 K1-AUX:NO?2 → START:STOP.NC1 | planned</title><path d="M724.5 483 L724.5 454.425" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M724.5 483 L724.5 454.425" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
-<g><title>W117 PE-DOOR:PE → PE-CAB:PE | wired</title><path d="M1143 1536 L1143 1482.6750000000002" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M1143 1536 L1143 1482.6750000000002" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="none" stroke-linejoin="round"/><path d="M1143 1536 L1143 1482.6750000000002" fill="none" stroke="#eab308" stroke-width=".85" stroke-dasharray="3 6"/></g>
+<g><title>W110 ESTOP:NC2 → K1:A1 | planned</title><path d="M596.25 546 L596.25 548.475 L641.3625 548.475 L641.3625 366 L1212.75 366 L1212.75 732.75" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M596.25 546 L596.25 548.475 L641.3625 548.475 L641.3625 366 L1212.75 366 L1212.75 732.75" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W111 K1-AUX:NO?2 → START:STOP.NC1 | planned</title><path d="M724.5 483 L724.5 480.525 L701.8875 480.525 L701.8875 1568.625 L1212.75 1568.625 L1212.75 732.75" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M724.5 483 L724.5 480.525 L701.8875 480.525 L701.8875 1568.625 L1212.75 1568.625 L1212.75 732.75" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="8 5" stroke-linejoin="round"/></g>
+<g><title>W117 PE-DOOR:PE → PE-CAB:PE | wired</title><path d="M1143 1536 L1221.75 1536 L1221.75 732.75 L1212.75 732.75" fill="none" stroke="#ffffff" stroke-width="3.1" stroke-opacity=".95"/><path d="M1143 1536 L1221.75 1536 L1221.75 732.75 L1212.75 732.75" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="none" stroke-linejoin="round"/><path d="M1143 1536 L1221.75 1536 L1221.75 732.75 L1212.75 732.75" fill="none" stroke="#eab308" stroke-width=".85" stroke-dasharray="3 6"/></g>
 <text x="596.25" y="519.5" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">ESTOP</text>
 <circle cx="596.25" cy="483" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>ESTOP:NC1</title></circle>
 <circle cx="596.25" cy="546" r="3.3" fill="#f59e0b" stroke="#172b42" stroke-width=".7"><title>ESTOP:NC2</title></circle>
@@ -73,12 +73,37 @@
 <text x="1091.25" y="501.5" font-size="17" fill="#172b42" text-anchor="middle" font-weight="bold">S0-DOOR</text>
 <circle cx="1091.25" cy="496.5" r="32.67" fill="none" stroke="#475569" stroke-width="2"/>
 <text x="1091.25" y="541.5" font-size="14" fill="#172b42" text-anchor="middle" font-weight="bold">Mirrored S0</text>
+<rect x="980.43125" y="711.75" width="44" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
+<text x="1002.43125" y="724.75" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W106</text>
 <rect x="649.625" y="493.5" width="44" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
 <text x="671.625" y="506.5" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W107</text>
 <rect x="783.5" y="493.5" width="44" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
 <text x="805.5" y="506.5" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W108</text>
-<rect x="1121" y="1488.3375" width="44" height="18" rx="4" fill="#ffffff" stroke="#15803d" />
-<text x="1143" y="1501.3375" font-size="13" fill="#15803d" text-anchor="middle" font-weight="bold">W117</text>
+<rect x="905.05625" y="345" width="44" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
+<text x="927.05625" y="358" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W110</text>
+<rect x="679.8875" y="1003.575" width="44" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
+<text x="701.8875" y="1016.575" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W111</text>
+<rect x="1199.75" y="1113.375" width="44" height="18" rx="4" fill="#ffffff" stroke="#15803d" />
+<text x="1221.75" y="1126.375" font-size="13" fill="#15803d" text-anchor="middle" font-weight="bold">W117</text>
+<text x="993.375" y="607" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold">O-AC05 · UNTRACED</text>
+<text x="747" y="472" font-size="11" fill="#b45309" text-anchor="middle" font-weight="bold">O-AC07 · UNTRACED</text>
+<path d="M596.25 483 L596.25 449.25 L625.5 435.75" fill="none" stroke="#94a3b8" stroke-width="6"/><path d="M596.25 483 L596.25 449.25 L625.5 435.75" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="625.5" cy="435.75" r="5.2" fill="#fff" stroke="#0369a1" stroke-width="2"><title>O-DOOR01 observed physical end, remote endpoint unknown</title></circle>
+<text x="631.5" y="426.75" font-size="12" fill="#075985" text-anchor="start" font-weight="bold">O-DOOR01 · OPEN</text>
+<path d="M724.5 483 L724.5 447 L769.5 420" fill="none" stroke="#94a3b8" stroke-width="6"/><path d="M724.5 483 L724.5 447 L769.5 420" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="769.5" cy="420" r="5.2" fill="#fff" stroke="#0369a1" stroke-width="2"><title>O-DOOR02 observed physical end, remote endpoint unknown</title></circle>
+<text x="775.5" y="411" font-size="12" fill="#075985" text-anchor="start" font-weight="bold">O-DOOR02 · OPEN</text>
+<path d="M762.75 546 L801 597.75 L864 636" fill="none" stroke="#94a3b8" stroke-width="6"/><path d="M762.75 546 L801 597.75 L864 636" fill="none" stroke="#111827" stroke-width="3"/>
+<circle cx="864" cy="636" r="5.2" fill="#fff" stroke="#0369a1" stroke-width="2"><title>O-DOOR03 observed physical end, remote endpoint unknown</title></circle>
+<text x="870" y="627" font-size="12" fill="#075985" text-anchor="start" font-weight="bold">O-DOOR03 · OPEN</text>
+<path d="M1048.5 647.25 L1089 647.25 L1156.5 663" fill="none" stroke="#94a3b8" stroke-width="6"/><path d="M1048.5 647.25 L1089 647.25 L1156.5 663" fill="none" stroke="#111827" stroke-width="3"/>
+<circle cx="1156.5" cy="663" r="5.2" fill="#fff" stroke="#0369a1" stroke-width="2"><title>O-DOOR04 observed physical end, remote endpoint unknown</title></circle>
+<text x="1162.5" y="654" font-size="12" fill="#075985" text-anchor="start" font-weight="bold">O-DOOR04 · OPEN</text>
+<path d="M1154.25 744 L1201.5 744 L1208.25 789" fill="none" stroke="#94a3b8" stroke-width="6"/><path d="M1154.25 744 L1201.5 744 L1208.25 789" fill="none" stroke="#64748b" stroke-width="3"/>
+<circle cx="1208.25" cy="789" r="5.2" fill="#fff" stroke="#0369a1" stroke-width="2"><title>O-DOOR05 observed physical end, remote endpoint unknown</title></circle>
+<text x="1214.25" y="780" font-size="12" fill="#075985" text-anchor="start" font-weight="bold">O-DOOR05 · OPEN</text>
+<circle cx="1212.75" cy="732.75" r="8" fill="#dbeafe" stroke="#0369a1" stroke-width="2"><title>Destination backplate · 4 records; not an electrical junction</title></circle>
+<text x="1200.75" y="720.75" font-size="13" fill="#075985" text-anchor="end" font-weight="bold">Cabinet hinge · 4</text>
 <text x="48" y="1672" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Physical wires and bridges shown; internal links listed below. Orange rings = unresolved paths.</text>
 <text x="48" y="1715" font-size="24" fill="#10243b" text-anchor="start" font-weight="bold">02 / Connection schedule — exact endpoints and evidence status</text>
 <rect x="48" y="1742" width="1344" height="34" rx="4" fill="#17344b" stroke="none" />
@@ -234,4 +259,19 @@
 <text x="60" y="2984" font-size="17" fill="#075985" text-anchor="start" font-weight="bold">O-AC07 · START · reference topology · Owner-supplied circuit and E05</text>
 <text x="60" y="3007" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">START NO and K1 auxiliary NO in parallel with NC STOP/E-stop chain; reference topology, exact installed terminals and</text>
 <text x="60" y="3029" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">polarity not established.</text>
-<text x="48" y="3082" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Generated from project JSON · planned / door · not a measured cable length or certified schematic.</text></svg>
+<rect x="48" y="3055" width="1344" height="88" rx="4" fill="#eff6ff" stroke="#bfdbfe" />
+<text x="60" y="3077" font-size="17" fill="#075985" text-anchor="start" font-weight="bold">O-DOOR01 · ESTOP · photo-visible local harness · 2026-12-04 door photograph</text>
+<text x="60" y="3100" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Red conductor near door-mounted emergency-stop contact block. Anchor and path are schematic approximations, not a</text>
+<text x="60" y="3122" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">verified NC terminal designation.</text>
+<rect x="48" y="3148" width="1344" height="88" rx="4" fill="#eff6ff" stroke="#bfdbfe" />
+<text x="60" y="3170" font-size="17" fill="#075985" text-anchor="start" font-weight="bold">O-DOOR02 · START · photo-visible local harness · 2026-12-04 door photograph</text>
+<text x="60" y="3193" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Red conductor near the NO/NC START station, looping above door hardware. Exact contact designation and remote</text>
+<text x="60" y="3215" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">termination unknown.</text>
+<rect x="48" y="3241" width="1344" height="66" rx="4" fill="#eff6ff" stroke="#bfdbfe" />
+<text x="60" y="3263" font-size="17" fill="#075985" text-anchor="start" font-weight="bold">O-DOOR03 · START · photo-visible local harness · 2026-12-04 door photograph</text>
+<text x="60" y="3286" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Dark control conductor routed from door control area into harness; paths illustrative, terminal assignment unverified.</text>
+<rect x="48" y="3312" width="1344" height="88" rx="4" fill="#eff6ff" stroke="#bfdbfe" />
+<text x="60" y="3334" font-size="17" fill="#075985" text-anchor="start" font-weight="bold">O-DOOR04 · METER1 · photo-visible local harness · 2026-12-04 door photograph</text>
+<text x="60" y="3357" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">Dark meter-side cable visible toward hinge wiring. This annotation does not assert power, sensing, or neutral</text>
+<text x="60" y="3379" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">connectivity.</text>
+<text x="48" y="3432" font-size="17" fill="#475569" text-anchor="start" font-weight="normal">Generated from project JSON · planned / door · not a measured cable length or certified schematic.</text></svg>

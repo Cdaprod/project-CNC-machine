@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1699" viewBox="0 0 1440 1699" font-family="Arial, Helvetica, sans-serif"><title>Spindle / auxiliary panel recorded wiring guide</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="1440" height="1699" fill="#ffffff"/><text x="48" y="51" font-size="19" fill="#075985" text-anchor="start" font-weight="bold">CABINET STUDIO / WIRING GUIDE</text>
-<text x="48" y="92" font-size="32" fill="#10243b" text-anchor="start" font-weight="bold">Spindle / auxiliary panel — As recorded</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1699" viewBox="0 0 1440 1699" font-family="Arial, Helvetica, sans-serif"><title>Bottom panel B · spindle / auxiliary (inside) recorded wiring guide</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="1440" height="1699" fill="#ffffff"/><text x="48" y="51" font-size="19" fill="#075985" text-anchor="start" font-weight="bold">CABINET STUDIO / WIRING GUIDE</text>
+<text x="48" y="92" font-size="32" fill="#10243b" text-anchor="start" font-weight="bold">Bottom panel B · spindle / auxiliary (inside) — As recorded</text>
 <text x="48" y="121" font-size="18" fill="#475569" text-anchor="start" font-weight="normal">CNC-6040 / Main enclosure  |  3 components  |  0 connection records</text>
 <rect x="48" y="139" width="1344" height="68" rx="4" fill="#fff4db" stroke="#b45309" />
 <text x="64" y="164" font-size="19" fill="#92400e" text-anchor="start" font-weight="bold">REFERENCE ONLY — not an electrical safety or energization approval.</text>
-<text x="64" y="189" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">Geometry provisional; dashed = planned. Unknown observed ends are not graph links. Colors are not insulation.</text>
+<text x="64" y="189" font-size="17" fill="#92400e" text-anchor="start" font-weight="normal">Geometry provisional; dashed = planned. Open blue rings = partial observed wires with unknown ends. Function colors ≠ insulation.</text>
 <path d="M48 232 L72 232" stroke="#b91c1c" stroke-width="5" fill="none"/>
 <text x="79" y="238" font-size="16" fill="#172b42" text-anchor="start" font-weight="normal">24V motion</text>
 <path d="M239 232 L263 232" stroke="#b45309" stroke-width="5" fill="none"/>
