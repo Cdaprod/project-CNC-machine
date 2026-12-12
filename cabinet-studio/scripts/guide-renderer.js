@@ -7,6 +7,7 @@ const surfaceOf=c=>c.surface||'backplate';
 const R=typeof module==='object'&&module.exports?require('./router.js'):root.CabinetRouting;
 const pos=(p,c,v)=>R.pos(p,c,v);
 const color=(w)=>{
+ if(w.harnessId==='H-VFD-HMI-01')return '#7c3aed';
  if(w.domain==='signal'&&[w.from,w.to].some(e=>e.component==='CTRL1'&&e.pin==='SIG-GND'||/^SIG\d+$/.test(e.component)&&/^0V\./.test(e.pin)))return '#475569';
  if(w.domain==='signal'&&[w.from,w.to].some(e=>e.component==='VFD1'||e.component==='K2')){if([w.from,w.to].some(e=>e.pin==='10V IN'))return '#0f766e';if([w.from,w.to].some(e=>e.component==='CTRL1'))return '#475569';return '#b45309';}
  if(w.domain==='PE')return '#15803d';
@@ -56,7 +57,7 @@ function render(p,sid,view='planned'){
  rect(X(0),Y(0),bw*scale,bh*scale,'#e7edf3','#64748b');
  for(let x=0;x<=bw;x+=50)text(X(x),Y(0)-9,x,12,'#475569','middle');
  for(let y=0;y<=bh;y+=50)text(X(0)-7,Y(y)+4,y,12,'#475569','end');
- const fill={rail:'#b7c4d0',duct:'#a6b6c4',driver:'#35465b',controller:'#2d6550',module:'#466a80',psu:'#dbe5ef',vfd:'#35465b',terminal:'#d4dce4',fuse:'#35465b',breaker:'#f8fafc',contactor:'#475569',aux:'#dbe5ef',switch:'#f1d5a0',connector:'#bac6d1',fan:'#475569',filter:'#d4dce4',converter:'#b8dbc9'};
+ const fill={rail:'#b7c4d0',duct:'#a6b6c4',driver:'#35465b',controller:'#2d6550',module:'#466a80',psu:'#dbe5ef',vfd:'#35465b',hmi:'#475569',terminal:'#d4dce4',fuse:'#35465b',breaker:'#f8fafc',contactor:'#475569',aux:'#dbe5ef',switch:'#f1d5a0',connector:'#bac6d1',fan:'#475569',filter:'#d4dce4',converter:'#b8dbc9'};
  const light=new Set(['driver','controller','module','vfd','fuse','contactor','fan']);
  const order=[...parts].sort((a,b)=>Number(!['rail','duct'].includes(a.kind))-Number(!['rail','duct'].includes(b.kind)));
  for(const c of order){const o=pos(p,c,view);rect(X(o.x),Y(o.y),c.w*scale,c.h*scale,fill[c.kind]||'#dbe5ef','#64748b',c.status==='planned'?'stroke-dasharray="6 4"':'');}
@@ -70,7 +71,7 @@ function render(p,sid,view='planned'){
   let found=false;for(const q of seg){if(q.len*scale<ww)continue;for(const frac of [.5,.27,.73]){const xx=X(q.a[0]+(q.b[0]-q.a[0])*frac),yy=Y(q.a[1]+(q.b[1]-q.a[1])*frac)-8,box=[xx-ww/2,yy-13,xx+ww/2,yy+5];if(box[0]<margin||box[2]>W-margin||box[1]<294||box[3]>294+mapH||reserved.some(r=>box[0]<r[2]&&box[2]>r[0]&&box[1]<r[3]&&box[3]>r[1]))continue;reserved.push(box);labels.push({xx,yy,ww,marker,c});found=true;break}if(found)break}
  }
  for(const c of parts){const o=pos(p,c,view);if(!['rail','duct'].includes(c.kind)){const xx=X(o.x+c.w/2),yy=Y(o.y+c.h/2),size=Math.min(17,Math.max(10,c.w*scale/Math.max(3,c.id.length)*1.5));const narrow=c.w*scale<36;if(narrow){body.push('<text transform="translate('+xx+' '+yy+') rotate(-90)" text-anchor="middle" font-size="12" font-weight="bold" fill="'+(light.has(c.kind)?'#fff':'#172b42')+'" stroke="'+(light.has(c.kind)?'#26384c':'#e7edf3')+'" stroke-width="2" paint-order="stroke">'+esc(c.id)+'</text>')}else text(xx,yy+5,c.id,size,light.has(c.kind)?'#fff':'#172b42','middle','bold');if(c.attachedTo){line(X(o.x)-3,Y(o.y+c.h*.35),X(o.x)+3,Y(o.y+c.h*.35),'#64748b',2);line(X(o.x)-3,Y(o.y+c.h*.65),X(o.x)+3,Y(o.y+c.h*.65),'#64748b',2);}if(c.mirrorOf){body.push('<circle cx="'+xx+'" cy="'+yy+'" r="'+Math.min(c.w,c.h)*scale*.22+'" fill="none" stroke="#475569" stroke-width="2"/>');text(xx,yy+Math.min(c.h*scale*.35,45),'Mirrored S0',14,'#172b42','middle','bold');}}
-  for(const t of c.pins||[]){body.push('<circle cx="'+X(o.x+t.x)+'" cy="'+Y(o.y+t.y)+'" r="3.3" fill="'+(t.verified?'#15803d':'#f59e0b')+'" stroke="#172b42" stroke-width=".7"><title>'+esc(c.id+':'+t.id)+'</title></circle>')}
+  if((c.id==='HMI1'||c.id==='VFD1'&&view==='planned')){const pp=c.pins.filter(t=>t.id.startsWith(c.id==='HMI1'?'J1.':'HMI.'));if(pp.length){const x=Math.min(...pp.map(t=>t.x)),y=Math.min(...pp.map(t=>t.y)),w=Math.max(...pp.map(t=>t.x))-x,h=Math.max(...pp.map(t=>t.y))-y;rect(X(o.x+x-3),Y(o.y+y-3),(w+6)*scale,(h+6)*scale,'#17212b','#7c3aed');}}for(const t of c.pins||[]){if(view==='recorded'&&c.id==='VFD1'&&t.id.startsWith('HMI.'))continue;body.push('<circle cx="'+X(o.x+t.x)+'" cy="'+Y(o.y+t.y)+'" r="3.3" fill="'+(t.verified?'#15803d':'#f59e0b')+'" stroke="#172b42" stroke-width=".7"><title>'+esc(c.id+':'+t.id)+'</title></circle>')}
  }
  for(const l of labels){rect(l.xx-l.ww/2,l.yy-13,l.ww,18,'#ffffff',l.c);text(l.xx,l.yy,l.marker,13,l.c,'middle','bold')}
  for(const o of p.asBuiltObservations||[]){
@@ -107,7 +108,7 @@ function render(p,sid,view='planned'){
  for(const c of parts.filter(c=>c.pins?.length)){
    const o=pos(p,c,view),name=c.id+' · '+c.name+'  |  '+c.status+'  |  X '+o.x+' / Y '+o.y+' mm';
    const lines=wrap(name,100),hh=lines.length*23+13;rect(margin,y,W-2*margin,hh,'#e0eaf1');lines.forEach((v,i)=>text(margin+10,y+23+i*23,v,17,'#17344b','start','bold'));y+=hh;
-   for(const [i,t] of c.pins.entries()){
+   for(const [i,t] of c.pins.filter(t=>!(view==='recorded'&&c.id==='VFD1'&&t.id.startsWith('HMI.'))).entries()){
     const attached=wires.filter(w=>[w.from,w.to].some(e=>e.component===c.id&&e.pin===t.id)).map(w=>w.label||w.id).join(', ')||'—';
     const vals=[c.id+':'+t.id,'Local X '+t.x+' / Y '+t.y+' mm',t.verified?'verified':'unverified',attached];
     const ns=[35,31,16,51],rh=Math.max(29,...vals.map((v,j)=>wrap(v,ns[j]).length*22+7));

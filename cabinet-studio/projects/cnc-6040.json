@@ -1229,9 +1229,69 @@
           "x": 112,
           "y": 145,
           "verified": false
+        },
+        {
+          "id": "HMI.01",
+          "x": 52,
+          "y": 58,
+          "verified": false
+        },
+        {
+          "id": "HMI.02",
+          "x": 56,
+          "y": 58,
+          "verified": false
+        },
+        {
+          "id": "HMI.03",
+          "x": 60,
+          "y": 58,
+          "verified": false
+        },
+        {
+          "id": "HMI.04",
+          "x": 64,
+          "y": 58,
+          "verified": false
+        },
+        {
+          "id": "HMI.05",
+          "x": 68,
+          "y": 58,
+          "verified": false
+        },
+        {
+          "id": "HMI.06",
+          "x": 52,
+          "y": 62,
+          "verified": false
+        },
+        {
+          "id": "HMI.07",
+          "x": 56,
+          "y": 62,
+          "verified": false
+        },
+        {
+          "id": "HMI.08",
+          "x": 60,
+          "y": 62,
+          "verified": false
+        },
+        {
+          "id": "HMI.09",
+          "x": 64,
+          "y": 62,
+          "verified": false
+        },
+        {
+          "id": "HMI.10",
+          "x": 68,
+          "y": 62,
+          "verified": false
         }
       ],
-      "notes": "1.5 kW; reported input 95–135 VAC 14 A. Exact terminal layout and disconnect method need manufacturer verification. Control row labels transcribed from owner photograph, left to right; offsets approximate, not measured. Control GND is not PE. See A2-series v1.78 manual pp. 5, 11–12. No control wire is installed or verified.",
+      "notes": "1.5 kW; reported input 95–135 VAC 14 A. Exact terminal layout and disconnect method need manufacturer verification. Control row labels transcribed from owner photograph, left to right; offsets approximate, not measured. Control GND is not PE. See A2-series v1.78 manual pp. 5, 11–12. No control wire is installed or verified. Proposed keypad connector modeled separately from power and control row; no contact functions verified.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -3204,6 +3264,91 @@
       ],
       "notes": "Owner reports spindle exists; U/V/W are logical phase endpoints, not connector pin identification. PE must be confirmed continuous to metal spindle body before operation; previous pin-4 continuity was unresolved.",
       "evidence": ""
+    },
+    {
+      "id": "HMI1",
+      "name": "K8001UX · removable VFD operator keypad",
+      "surface": "door",
+      "x": 82,
+      "y": 202,
+      "w": 65,
+      "h": 100,
+      "depth": null,
+      "kind": "hmi",
+      "domain": "signal",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "J1.01",
+          "x": 24.5,
+          "y": 43,
+          "verified": false
+        },
+        {
+          "id": "J1.02",
+          "x": 28.5,
+          "y": 43,
+          "verified": false
+        },
+        {
+          "id": "J1.03",
+          "x": 32.5,
+          "y": 43,
+          "verified": false
+        },
+        {
+          "id": "J1.04",
+          "x": 36.5,
+          "y": 43,
+          "verified": false
+        },
+        {
+          "id": "J1.05",
+          "x": 40.5,
+          "y": 43,
+          "verified": false
+        },
+        {
+          "id": "J1.06",
+          "x": 24.5,
+          "y": 47,
+          "verified": false
+        },
+        {
+          "id": "J1.07",
+          "x": 28.5,
+          "y": 47,
+          "verified": false
+        },
+        {
+          "id": "J1.08",
+          "x": 32.5,
+          "y": 47,
+          "verified": false
+        },
+        {
+          "id": "J1.09",
+          "x": 36.5,
+          "y": 47,
+          "verified": false
+        },
+        {
+          "id": "J1.10",
+          "x": 40.5,
+          "y": 47,
+          "verified": false
+        }
+      ],
+      "notes": "Owner proposes door interior to right of key latch; exterior yellow face. Approximate footprint and location, not cutout dimensions. Confirm rear connector and door-closed clearance against VFD, latch swing, gasket and mounting method. Owner-proposed removable keypad extension; ten logical contact positions only, not manufacturer pin numbers. Verify actual mating mapping, approved cable, insulation/isolation and length before installation. Do not connect to SIG ground, PE or VFD control terminals.",
+      "doorMount": {
+        "cutoutVerified": false,
+        "cutout": null,
+        "mountingHoles": null,
+        "rearClearanceVerified": false,
+        "face": "yellow-keypad"
+      }
     }
   ],
   "connections": [
@@ -6366,6 +6511,226 @@
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-HMI-01",
+      "from": {
+        "component": "VFD1",
+        "pin": "HMI.01"
+      },
+      "to": {
+        "component": "HMI1",
+        "pin": "J1.01"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#a78bfa",
+      "gauge": "",
+      "label": "W-HMI-01",
+      "notes": "Owner-proposed removable keypad extension; ten logical contact positions only, not manufacturer pin numbers. Verify actual mating mapping, approved cable, insulation/isolation and length before installation. Do not connect to SIG ground, PE or VFD control terminals.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "harnessId": "H-VFD-HMI-01"
+    },
+    {
+      "id": "W-HMI-02",
+      "from": {
+        "component": "VFD1",
+        "pin": "HMI.02"
+      },
+      "to": {
+        "component": "HMI1",
+        "pin": "J1.02"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#a78bfa",
+      "gauge": "",
+      "label": "W-HMI-02",
+      "notes": "Owner-proposed removable keypad extension; ten logical contact positions only, not manufacturer pin numbers. Verify actual mating mapping, approved cable, insulation/isolation and length before installation. Do not connect to SIG ground, PE or VFD control terminals.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "harnessId": "H-VFD-HMI-01"
+    },
+    {
+      "id": "W-HMI-03",
+      "from": {
+        "component": "VFD1",
+        "pin": "HMI.03"
+      },
+      "to": {
+        "component": "HMI1",
+        "pin": "J1.03"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#a78bfa",
+      "gauge": "",
+      "label": "W-HMI-03",
+      "notes": "Owner-proposed removable keypad extension; ten logical contact positions only, not manufacturer pin numbers. Verify actual mating mapping, approved cable, insulation/isolation and length before installation. Do not connect to SIG ground, PE or VFD control terminals.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "harnessId": "H-VFD-HMI-01"
+    },
+    {
+      "id": "W-HMI-04",
+      "from": {
+        "component": "VFD1",
+        "pin": "HMI.04"
+      },
+      "to": {
+        "component": "HMI1",
+        "pin": "J1.04"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#a78bfa",
+      "gauge": "",
+      "label": "W-HMI-04",
+      "notes": "Owner-proposed removable keypad extension; ten logical contact positions only, not manufacturer pin numbers. Verify actual mating mapping, approved cable, insulation/isolation and length before installation. Do not connect to SIG ground, PE or VFD control terminals.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "harnessId": "H-VFD-HMI-01"
+    },
+    {
+      "id": "W-HMI-05",
+      "from": {
+        "component": "VFD1",
+        "pin": "HMI.05"
+      },
+      "to": {
+        "component": "HMI1",
+        "pin": "J1.05"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#a78bfa",
+      "gauge": "",
+      "label": "W-HMI-05",
+      "notes": "Owner-proposed removable keypad extension; ten logical contact positions only, not manufacturer pin numbers. Verify actual mating mapping, approved cable, insulation/isolation and length before installation. Do not connect to SIG ground, PE or VFD control terminals.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "harnessId": "H-VFD-HMI-01"
+    },
+    {
+      "id": "W-HMI-06",
+      "from": {
+        "component": "VFD1",
+        "pin": "HMI.06"
+      },
+      "to": {
+        "component": "HMI1",
+        "pin": "J1.06"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#a78bfa",
+      "gauge": "",
+      "label": "W-HMI-06",
+      "notes": "Owner-proposed removable keypad extension; ten logical contact positions only, not manufacturer pin numbers. Verify actual mating mapping, approved cable, insulation/isolation and length before installation. Do not connect to SIG ground, PE or VFD control terminals.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "harnessId": "H-VFD-HMI-01"
+    },
+    {
+      "id": "W-HMI-07",
+      "from": {
+        "component": "VFD1",
+        "pin": "HMI.07"
+      },
+      "to": {
+        "component": "HMI1",
+        "pin": "J1.07"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#a78bfa",
+      "gauge": "",
+      "label": "W-HMI-07",
+      "notes": "Owner-proposed removable keypad extension; ten logical contact positions only, not manufacturer pin numbers. Verify actual mating mapping, approved cable, insulation/isolation and length before installation. Do not connect to SIG ground, PE or VFD control terminals.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "harnessId": "H-VFD-HMI-01"
+    },
+    {
+      "id": "W-HMI-08",
+      "from": {
+        "component": "VFD1",
+        "pin": "HMI.08"
+      },
+      "to": {
+        "component": "HMI1",
+        "pin": "J1.08"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#a78bfa",
+      "gauge": "",
+      "label": "W-HMI-08",
+      "notes": "Owner-proposed removable keypad extension; ten logical contact positions only, not manufacturer pin numbers. Verify actual mating mapping, approved cable, insulation/isolation and length before installation. Do not connect to SIG ground, PE or VFD control terminals.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "harnessId": "H-VFD-HMI-01"
+    },
+    {
+      "id": "W-HMI-09",
+      "from": {
+        "component": "VFD1",
+        "pin": "HMI.09"
+      },
+      "to": {
+        "component": "HMI1",
+        "pin": "J1.09"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#a78bfa",
+      "gauge": "",
+      "label": "W-HMI-09",
+      "notes": "Owner-proposed removable keypad extension; ten logical contact positions only, not manufacturer pin numbers. Verify actual mating mapping, approved cable, insulation/isolation and length before installation. Do not connect to SIG ground, PE or VFD control terminals.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "harnessId": "H-VFD-HMI-01"
+    },
+    {
+      "id": "W-HMI-10",
+      "from": {
+        "component": "VFD1",
+        "pin": "HMI.10"
+      },
+      "to": {
+        "component": "HMI1",
+        "pin": "J1.10"
+      },
+      "domain": "signal",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#a78bfa",
+      "gauge": "",
+      "label": "W-HMI-10",
+      "notes": "Owner-proposed removable keypad extension; ten logical contact positions only, not manufacturer pin numbers. Verify actual mating mapping, approved cable, insulation/isolation and length before installation. Do not connect to SIG ground, PE or VFD control terminals.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "harnessId": "H-VFD-HMI-01"
     }
   ],
   "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.",
@@ -6658,6 +7023,11 @@
       "id": "D15-SIG-GND",
       "status": "planned",
       "text": "SIG1–SIG4 X/Y/Z/probe: three proposed 0V.out bridges and one SIG4-to-CTRL1 SIG-GND feed (W103). Four individual signal wires; SIG5/SIG6 remain unassigned. Proposed common passive-input signal ground only; verify controller SIG-GND continuity, probe return compatibility, jumper fit and ratings before installation. Not PE, PSU return, isolated/differential return or VFD common."
+    },
+    {
+      "id": "D16-HMI",
+      "status": "planned",
+      "text": "Relocate removable K8001UX keypad to door beside key latch. Separate H-VFD-HMI-01 ten-contact proposed harness via hinge with service loop, no pin functions inferred. Verify fit, cable, isolation and command-source settings; keypad STOP is not E-stop. No cutout or installation approved."
     }
   ],
   "layoutRevision": 3,
@@ -7276,5 +7646,20 @@
   "bottomPanelRevision": 1,
   "sigOrientationRevision": 2,
   "sigGeometryRevision": 1,
-  "sigGroundRevision": 1
+  "sigGroundRevision": 1,
+  "hmiRevision": 1,
+  "hmiHarnessPorts": {
+    "backplate": {
+      "x": 444,
+      "y": 220,
+      "label": "H-VFD-HMI-01 · keypad hinge",
+      "verified": false
+    },
+    "door": {
+      "x": 444,
+      "y": 240,
+      "label": "H-VFD-HMI-01 · keypad hinge",
+      "verified": false
+    }
+  }
 }

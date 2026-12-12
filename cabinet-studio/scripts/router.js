@@ -5,8 +5,9 @@ const sf=c=>c?.surface||'backplate';
 function remoteSurface(p,w,sid){const a=sf(p.components.find(c=>c.id===w.from.component)),b=sf(p.components.find(c=>c.id===w.to.component));return a===b?null:a===sid?b:b===sid?a:null}
 function harnessPort(p,sid,remote){return p.harnessPorts?.[sid]?.[remote]||null}
 function bottomPort(p,sid,w){if(sid!=='backplate'||w.surfaceRoutes?.[sid]?.length&&!w.bottomRoutePortal)return null;const e=[w.from,w.to].find(e=>p.bottomConnectorPorts?.[e.component]);const a=e&&p.bottomConnectorPorts[e.component];if(!a||!Number.isFinite(a.fraction)||a.fraction<0||a.fraction>1)return null;return {key:e.component,x:p.cabinet.width*a.fraction,y:p.cabinet.height-2,label:a.label,verified:false}}
-function wirePortal(p,sid,w){return bottomPort(p,sid,w)||harnessPort(p,sid,remoteSurface(p,w,sid))}
-function harnessKey(p,sid,w){return bottomPort(p,sid,w)?.key||remoteSurface(p,w,sid)}
+function hmiPort(p,sid,w){if(w.harnessId!=='H-VFD-HMI-01'||!remoteSurface(p,w,sid))return null;const a=p.hmiHarnessPorts?.[sid];return a?{...a,key:w.harnessId}:null}
+function wirePortal(p,sid,w){return hmiPort(p,sid,w)||bottomPort(p,sid,w)||harnessPort(p,sid,remoteSurface(p,w,sid))}
+function harnessKey(p,sid,w){return hmiPort(p,sid,w)?.key||bottomPort(p,sid,w)?.key||remoteSurface(p,w,sid)}
 function harnessGroups(p,sid,wires){const groups=new Map();for(const w of wires){const remote=remoteSurface(p,w,sid);if(!remote)continue;const key=harnessKey(p,sid,w);if(!groups.has(key))groups.set(key,{key,remote,port:wirePortal(p,sid,w),wires:[]});groups.get(key).wires.push(w)}return [...groups.values()]}
 function migrateHarness(p,seed){if((p.harnessRevision||0)>=1)return p;p.harnessPorts=JSON.parse(JSON.stringify(seed.harnessPorts||{}));p.harnessRevision=1;return p}
 
@@ -25,7 +26,7 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  const ducts=parts.filter(c=>c.kind==='duct').map(c=>{const o=pos(p,c,v);return {x:o.x,y:o.y,r:o.x+c.w,b:o.y+c.h}});
  const ep=e=>{const c=by.get(e.component),t=c?.pins.find(t=>t.id===e.pin);if(!t)return null;const o=pos(p,c,v);return [o.x+t.x,o.y+t.y]};
  const bound=q=>q[0]>=0&&q[0]<=W&&q[1]>=0&&q[1]<=H,clear=(a,b,ignore=[])=>bound(a)&&bound(b)&&!obs.some(r=>!ignore.includes(r.id)&&hits(a,b,r));
- function exits(e){const c=by.get(e.component),t=c.pins.find(t=>t.id===e.pin),a=ep(e),o=pos(p,c,v);if(!a)return [];const own=obs.filter(r=>r.id===c.id||(inside(a,r)&&o.x>=r.x&&o.y>=r.y&&o.x+c.w<=r.r&&o.y+c.h<=r.b));const ids=own.map(r=>r.id),r={x:Math.min(o.x,...own.map(r=>r.x)),y:Math.min(o.y,...own.map(r=>r.y)),r:Math.max(o.x+c.w,...own.map(r=>r.r)),b:Math.max(o.y+c.h,...own.map(r=>r.b))};const opts=[[t.y,[a[0],r.y-.05]],[c.h-t.y,[a[0],r.b+.05]],[t.x,[r.x-.05,a[1]]],[c.w-t.x,[r.r+.05,a[1]]]].sort((x,y)=>x[0]-y[0]);return opts.filter(z=>z[0]<=opts[0][0]+1e-6).map(z=>z[1]).filter(q=>clear(a,q,ids)&&!obs.some(r=>inside(q,r)))}
+ function exits(e){const c=by.get(e.component),t=c.pins.find(t=>t.id===e.pin),a=ep(e),o=pos(p,c,v);if(!a)return [];const own=obs.filter(r=>r.id===c.id||(inside(a,r)&&o.x>=r.x&&o.y>=r.y&&o.x+c.w<=r.r&&o.y+c.h<=r.b));const ids=own.map(r=>r.id),r={x:Math.min(o.x,...own.map(r=>r.x)),y:Math.min(o.y,...own.map(r=>r.y)),r:Math.max(o.x+c.w,...own.map(r=>r.r)),b:Math.max(o.y+c.h,...own.map(r=>r.b))};const opts=[[t.y,[a[0],r.y-.05]],[c.h-t.y,[a[0],r.b+.05]],[t.x,[r.x-.05,a[1]]],[c.w-t.x,[r.r+.05,a[1]]]].sort((x,y)=>x[0]-y[0]);return opts.filter(z=>t.id.startsWith('HMI.')&&c.id==='VFD1'||t.id.startsWith('J1.')&&c.id==='HMI1'||z[0]<=opts[0][0]+1e-6).map(z=>z[1]).filter(q=>clear(a,q,ids)&&!obs.some(r=>inside(q,r)))}
  const ws=p.connections.filter(w=>!w.acCandidate&&w.status!=='removed'&&(showPlanned||w.status!=='planned')&&visible(by.get(w.from.component))&&visible(by.get(w.to.component))&&[w.from,w.to].some(e=>sf(by.get(e.component))===sid));
  const exCache=new Map(),ex=e=>{const k=e.component+':'+e.pin;if(!exCache.has(k))exCache.set(k,exits(e));return exCache.get(k)};
  // Layout-relative, separated lanes. These are drawing preferences, not verified physical routing.
@@ -51,7 +52,7 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&w.id==='W109')){const a=ep(w.from),z=ep(w.to),fs=parts.filter(c=>/^F0[1-7]$/.test(c.id)),ts=parts.filter(c=>/^TB0[1-5]$/.test(c.id)),k=by.get('K1'),ko=pos(p,k,v),x=(Math.max(...fs.map(c=>pos(p,c,v).x+c.w))+Math.min(...ts.map(c=>pos(p,c,v).x)))/2;register(w,[[a[0],a[1]+8],[x,a[1]+8],[x,ko.y+k.h+9],[ko.x+k.w+1.4,ko.y+k.h+9],[ko.x+k.w+1.4,z[1]-8],[z[0],z[1]-8]]);}
  for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&w.id==='W112')){const a=ep(w.from),z=ep(w.to),k=by.get('K1'),ko=pos(p,k,v),x=ko.x-4,y=z[1]-10;register(w,[[x,a[1]],[x,y],[z[0],y]]);}
  }
- const xs=new Set([0,W,2,W-2]),ys=new Set([0,H,2,H-2]);for(const portal of [...Object.values(p.harnessPorts?.[sid]||{}),...ws.map(w=>bottomPort(p,sid,w)).filter(Boolean)]){if(Number.isFinite(portal.x)&&Number.isFinite(portal.y)){xs.add(portal.x);ys.add(portal.y);}}for(const r of obs){for(const x of [r.x,r.r,r.x-2,r.r+2])if(x>=0&&x<=W)xs.add(x);for(const y of [r.y,r.b,r.y-2,r.b+2])if(y>=0&&y<=H)ys.add(y)}
+ const xs=new Set([0,W,2,W-2]),ys=new Set([0,H,2,H-2]);for(const portal of [...Object.values(p.harnessPorts?.[sid]||{}),...ws.map(w=>wirePortal(p,sid,w)).filter(Boolean)]){if(Number.isFinite(portal.x)&&Number.isFinite(portal.y)){xs.add(portal.x);ys.add(portal.y);}}for(const r of obs){for(const x of [r.x,r.r,r.x-2,r.r+2])if(x>=0&&x<=W)xs.add(x);for(const y of [r.y,r.b,r.y-2,r.b+2])if(y>=0&&y<=H)ys.add(y)}
  for(const path of preferred.values())for(const q of path){xs.add(q[0]);ys.add(q[1]);}
  for(const d of ducts){ys.add((d.y+d.b)/2);xs.add(d.x);xs.add(d.r)}
  for(const w of ws.filter(w=>w.kind==='wire'))for(const e of [w.from,w.to])if(sf(by.get(e.component))===sid)for(const q of ex(e)){xs.add(q[0]);ys.add(q[1])}
@@ -69,6 +70,7 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  for(const w of [...ws].sort((a,b)=>Number(!!a.acCandidate)-Number(!!b.acCandidate))){const a=ep(w.from),z=ep(w.to),cross=sf(by.get(w.from.component))!==sf(by.get(w.to.component)),local=sf(by.get(w.from.component))===sid?w.from:w.to;if(!a||!z){result[w.id]={paths:[],unrouted:true};continue}if(cross){
  const remote=remoteSurface(p,w,sid),portal=wirePortal(p,sid,w),q=ep(local),goal=portal&&Number.isFinite(portal.x)&&Number.isFinite(portal.y)?[portal.x,portal.y]:null,manual=w.surfaceRoutes?.[sid]||[];
  if(!goal||!bound(goal)){result[w.id]={paths:[[q]],cross:true,unrouted:true,reason:'Cross-surface transition port is missing or outside surface bounds'};continue}
+ if(w.harnessId==='H-VFD-HMI-01'&&!manual.length){const u=ex(local).filter(a=>a[0]>q[0]&&a[1]===q[1])[0];if(u){const points=[u,[goal[0],u[1]],goal];const path=points.slice(1).every((z,i)=>clear(points[i],z))&&clean([q,...points]);if(path){result[w.id]={paths:[path],cross:true,unrouted:false,portal:goal,remote,routeAuthority:'diagram-only shared keypad cable corridor'};continue;}}}
  let best=null;const laneIndex=Math.abs([...w.id].reduce((n,c)=>n+c.charCodeAt(0),0))%7;
  const perimeter=[goal[1],...ducts.map(d=>(d.y+d.b)/2+laneIndex-3),Math.max(2,Math.min(16,4+laneIndex*1.5)),Math.max(2,H-4-laneIndex*1.5)];
  for(const u of ex(local)){
@@ -117,5 +119,16 @@ function migrateSigGround(q){
  delete q.sigGroundMigrationConflict;q.sigGroundRevision=1;return q;
 }
 
-const api={migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
+function migrateHmi(q,seed){
+ if((q.hmiRevision||0)>=1)return q;
+ const v=q.components.find(c=>c.id==='VFD1'),sv=seed.components.find(c=>c.id==='VFD1'),h=seed.components.find(c=>c.id==='HMI1');
+ const pins=sv.pins.filter(t=>t.id.startsWith('HMI.')),wires=seed.connections.filter(w=>w.harnessId==='H-VFD-HMI-01');
+ if(!v||v.status==='removed'||v.pins.some(t=>t.id.startsWith('HMI.'))||q.components.some(c=>c.id==='HMI1')||q.connections.some(w=>w.id.startsWith('W-HMI-')||w.harnessId==='H-VFD-HMI-01')||q.hmiHarnessPorts||!q.surfaces?.some(s=>s.id==='door')){
+  q.hmiMigrationConflict='Existing keypad components/ports or missing VFD/door; local configuration retained. Compare proposed HMI1 against the repository.';return q;
+ }
+ const clone=x=>JSON.parse(JSON.stringify(x));
+ v.pins.push(...clone(pins));q.components.push(clone(h));q.connections.push(...clone(wires));q.hmiHarnessPorts=clone(seed.hmiHarnessPorts);q.decisions=q.decisions||[];if(!q.decisions.some(d=>d.id==='D16-HMI'))q.decisions.push(clone(seed.decisions.find(d=>d.id==='D16-HMI')));
+ q.hmiRevision=1;delete q.hmiMigrationConflict;return q;
+}
+const api={migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
