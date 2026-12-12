@@ -4107,8 +4107,8 @@
       "label": "W043",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
       "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
+      "conductorColor": "blue",
+      "conductorColorStatus": "proposed"
     },
     {
       "id": "W044",
@@ -4302,27 +4302,6 @@
       "conductorColorStatus": "unknown"
     },
     {
-      "id": "W053",
-      "from": {
-        "component": "SIG1",
-        "pin": "0V.out"
-      },
-      "to": {
-        "component": "CTRL1",
-        "pin": "SIG-GND"
-      },
-      "domain": "signal",
-      "kind": "wire",
-      "status": "planned",
-      "color": "#60a5fa",
-      "gauge": "",
-      "label": "W053",
-      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
       "id": "W054",
       "from": {
         "component": "DRV-X",
@@ -4508,8 +4487,8 @@
       "label": "W062",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
       "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
+      "conductorColor": "blue",
+      "conductorColorStatus": "proposed"
     },
     {
       "id": "W063",
@@ -4703,27 +4682,6 @@
       "conductorColorStatus": "unknown"
     },
     {
-      "id": "W072",
-      "from": {
-        "component": "SIG2",
-        "pin": "0V.out"
-      },
-      "to": {
-        "component": "CTRL1",
-        "pin": "SIG-GND"
-      },
-      "domain": "signal",
-      "kind": "wire",
-      "status": "planned",
-      "color": "#60a5fa",
-      "gauge": "",
-      "label": "W072",
-      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
       "id": "W073",
       "from": {
         "component": "DRV-Y",
@@ -4909,8 +4867,8 @@
       "label": "W081",
       "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
       "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
+      "conductorColor": "blue",
+      "conductorColorStatus": "proposed"
     },
     {
       "id": "W082",
@@ -5056,27 +5014,6 @@
       "gauge": "",
       "label": "W088",
       "notes": "Expected through terminal; verify.",
-      "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
-    },
-    {
-      "id": "W089",
-      "from": {
-        "component": "SIG3",
-        "pin": "0V.out"
-      },
-      "to": {
-        "component": "CTRL1",
-        "pin": "SIG-GND"
-      },
-      "domain": "signal",
-      "kind": "wire",
-      "status": "planned",
-      "color": "#60a5fa",
-      "gauge": "",
-      "label": "W089",
-      "notes": "Proposed passive dry-contact NC topology; connector numbering, GRBL input configuration and wiring unverified.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -5267,8 +5204,8 @@
       "label": "W098",
       "notes": "Proposed probe path; verify actual interface.",
       "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
+      "conductorColor": "blue",
+      "conductorColorStatus": "proposed"
     },
     {
       "id": "W099",
@@ -5367,13 +5304,13 @@
       "domain": "signal",
       "kind": "wire",
       "status": "planned",
-      "color": "#60a5fa",
+      "color": "#94a3b8",
       "gauge": "",
       "label": "W103",
-      "notes": "Proposed probe path; verify actual interface.",
+      "notes": "Proposed common passive-input signal ground only; verify controller SIG-GND continuity, probe return compatibility, jumper fit and ratings before installation. Not PE, PSU return, isolated/differential return or VFD common. Single controller feed at SIG4; retain service slack.",
       "route": [],
-      "conductorColor": "unknown",
-      "conductorColorStatus": "unknown"
+      "conductorColor": "black",
+      "conductorColorStatus": "proposed"
     },
     {
       "id": "W104",
@@ -6366,6 +6303,69 @@
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "B-SIG-0V-1",
+      "from": {
+        "component": "SIG1",
+        "pin": "0V.out"
+      },
+      "to": {
+        "component": "SIG2",
+        "pin": "0V.out"
+      },
+      "domain": "signal",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#94a3b8",
+      "gauge": "",
+      "label": "B-SIG-0V-1",
+      "notes": "Proposed common passive-input signal ground only; verify controller SIG-GND continuity, probe return compatibility, jumper fit and ratings before installation. Not PE, PSU return, isolated/differential return or VFD common.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "B-SIG-0V-2",
+      "from": {
+        "component": "SIG2",
+        "pin": "0V.out"
+      },
+      "to": {
+        "component": "SIG3",
+        "pin": "0V.out"
+      },
+      "domain": "signal",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#94a3b8",
+      "gauge": "",
+      "label": "B-SIG-0V-2",
+      "notes": "Proposed common passive-input signal ground only; verify controller SIG-GND continuity, probe return compatibility, jumper fit and ratings before installation. Not PE, PSU return, isolated/differential return or VFD common.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "B-SIG-0V-3",
+      "from": {
+        "component": "SIG3",
+        "pin": "0V.out"
+      },
+      "to": {
+        "component": "SIG4",
+        "pin": "0V.out"
+      },
+      "domain": "signal",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#94a3b8",
+      "gauge": "",
+      "label": "B-SIG-0V-3",
+      "notes": "Proposed common passive-input signal ground only; verify controller SIG-GND continuity, probe return compatibility, jumper fit and ratings before installation. Not PE, PSU return, isolated/differential return or VFD common.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     }
   ],
   "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.",
@@ -6653,6 +6653,11 @@
       "id": "D14-BOTTOM",
       "status": "reported",
       "text": "Owner confirms aviator panels are at cabinet bottom. E06/E07/E17/E18/E21 show staggered motor GX5 connectors and vacant limit cutouts. Panel projections and harness exits are diagram-only; exact dimensions, inside/exterior handedness and axis order remain unverified. Motor and limit assignments retained; spindle U/V/W and PE paths are proposed only (pin 4 continuity unresolved). Keep VFD output/PE cable physically segregated from low-voltage limit wiring; no commissioning approval."
+    },
+    {
+      "id": "D15-SIG-GND",
+      "status": "planned",
+      "text": "SIG1–SIG4 X/Y/Z/probe: three proposed 0V.out bridges and one SIG4-to-CTRL1 SIG-GND feed (W103). Four individual signal wires; SIG5/SIG6 remain unassigned. Proposed common passive-input signal ground only; verify controller SIG-GND continuity, probe return compatibility, jumper fit and ratings before installation. Not PE, PSU return, isolated/differential return or VFD common."
     }
   ],
   "layoutRevision": 3,
@@ -7270,5 +7275,6 @@
   },
   "bottomPanelRevision": 1,
   "sigOrientationRevision": 2,
-  "sigGeometryRevision": 1
+  "sigGeometryRevision": 1,
+  "sigGroundRevision": 1
 }

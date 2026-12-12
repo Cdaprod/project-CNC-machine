@@ -7,6 +7,7 @@ const surfaceOf=c=>c.surface||'backplate';
 const R=typeof module==='object'&&module.exports?require('./router.js'):root.CabinetRouting;
 const pos=(p,c,v)=>R.pos(p,c,v);
 const color=(w)=>{
+ if(w.domain==='signal'&&[w.from,w.to].some(e=>e.component==='CTRL1'&&e.pin==='SIG-GND'||/^SIG\d+$/.test(e.component)&&/^0V\./.test(e.pin)))return '#475569';
  if(w.domain==='signal'&&[w.from,w.to].some(e=>e.component==='VFD1'||e.component==='K2')){if([w.from,w.to].some(e=>e.pin==='10V IN'))return '#0f766e';if([w.from,w.to].some(e=>e.component==='CTRL1'))return '#475569';return '#b45309';}
  if(w.domain==='PE')return '#15803d';
  if(w.domain==='AC'&&[w.from,w.to].some(e=>e.component==='J-SPINDLE'||e.component==='M-SPINDLE'))return ({U:'#b45309',V:'#be185d',W:'#7c3aed'})[[w.from,w.to].find(e=>['U','V','W'].includes(e.pin))?.pin]||'#b45309';
