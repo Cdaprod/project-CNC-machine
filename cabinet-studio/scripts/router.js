@@ -100,6 +100,7 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  // Only the proposed backplate profile is eligible. The original batch is a frozen
  // baseline: manual waypoints, other surfaces and unrelated wires cannot be rerouted.
  if(p.diagramRouting?.surface===sid&&p.diagramRouting.view===v&&showPlanned){
+  const originalResults={...result};
   for(const w of ws){
    const q=p.diagramRouting.routes?.[w.id],old=result[w.id];
    if(![w.from,w.to].every((e,i)=>e.component===p.diagramRouting.endpoints?.[w.id]?.[i]?.component&&e.pin===p.diagramRouting.endpoints?.[w.id]?.[i]?.pin)||w.kind!=='wire'||w.route?.length||w.surfaceRoutes?.[sid]?.length||!old||old.unrouted||!Array.isArray(q)||q.length<2||!q.every(a=>Array.isArray(a)&&a.length===2&&a.every(Number.isFinite)&&bound(a)))continue;
@@ -113,6 +114,22 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
    if(!start.some(u=>end.some(t=>on(a,q[1],u)&&on(q[q.length-2],z,t)&&[u,...q.slice(1,-1),t].every((b,i,pts)=>!i||clear(pts[i-1],b)))))continue;
    result[w.id]={...old,paths:[q],selective:true,routeAuthority:'diagram-only reviewed staircase'};
   }
+  // A later manual edit or fallback may occupy a reviewed lane. Reject only
+  // the affected override; never displace the locked route. Tiny co-terminal
+  // exit/portal stubs are tolerated within the existing endpoint marker.
+  let changed=true;while(changed){changed=false;for(const [id,r] of Object.entries(result)){
+   if(!r.selective)continue;const q=r.paths[0];
+   const conflict=Object.entries(result).some(([key,other])=>{
+    if(key===id||other.internal||other.unrouted)return false;
+    return other.paths.some(path=>q.slice(1).some((b,i)=>path.slice(1).some((d,j)=>{
+     const a=q[i],c=path[j],n=overlap(a,b,c,d);if(n<1e-7)return false;
+     const common=[q[0],q.at(-1)].find(e=>same(e,path[0])||same(e,path.at(-1)));
+     const near=e=>Math.abs(e[0]-common[0])+Math.abs(e[1]-common[1])<=3;
+     return !common||n>3||!([a,b].some(near)&&[c,d].some(near));
+    })));
+   });
+   if(conflict){result[id]=originalResults[id];changed=true;}
+  }}
  }return result;
 }
 

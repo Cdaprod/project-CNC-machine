@@ -8,6 +8,12 @@ for(const [id,r] of Object.entries(before)){
  const a=after[id];assert.equal(a.selective,true,id);assert(!a.unrouted,id);assert.deepEqual(a.paths[0][0],r.paths[0][0]);assert.deepEqual(a.paths[0].at(-1),r.paths[0].at(-1));assert(R.clean(a.paths[0]),id);
  for(let i=1;i<a.paths[0].length;i++){const x=a.paths[0][i-1],y=a.paths[0][i];assert(x[0]===y[0]||x[1]===y[1],id);}
 }
+for(const id of ids)for(const [key,r] of Object.entries(after)){
+ if(key===id||r.internal||r.unrouted)continue;const q=after[id].paths[0];
+ for(const path of r.paths)for(let i=1;i<q.length;i++)for(let j=1;j<path.length;j++){
+  const n=R.overlap(q[i-1],q[i],path[j-1],path[j]);if(n>1e-7){assert(n<=3,id+' overlaps '+key);assert([q[0],q.at(-1)].some(e=>[path[0],path.at(-1)].some(f=>e[0]===f[0]&&e[1]===f[1])),id+' non-endpoint overlap '+key);}
+ }
+}
 assert.deepEqual(after,R.batch(p,'backplate'));
 for(const s of p.surfaces)for(const v of ['recorded','planned'])if(s.id!=='backplate'||v==='recorded')assert.deepEqual(R.batch(p,s.id,v),R.batch(old,s.id,v),s.id+' '+v);
 const manual=JSON.parse(JSON.stringify(p));manual.connections.find(w=>w.id==='W043').route=[[1,1]];assert(!R.batch(manual,'backplate').W043.selective);

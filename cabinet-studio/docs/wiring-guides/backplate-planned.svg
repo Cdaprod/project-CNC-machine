@@ -525,10 +525,10 @@
 <text x="1050.75" y="1133.125" font-size="13" fill="#0f766e" text-anchor="middle" font-weight="bold">W-VFD-01</text>
 <rect x="1028.5" y="1147.3049999999998" width="76" height="18" rx="4" fill="#ffffff" stroke="#475569" />
 <text x="1066.5" y="1160.3049999999998" font-size="13" fill="#475569" text-anchor="middle" font-weight="bold">W-VFD-02</text>
-<rect x="970.1125000000001" y="1067.3625000000002" width="76" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
-<text x="1008.1125000000001" y="1080.3625000000002" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W-VFD-03</text>
-<rect x="1052.125" y="1092" width="76" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
-<text x="1090.125" y="1105" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W-VFD-04</text>
+<rect x="970.1125000000001" y="1046.71425" width="76" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
+<text x="1008.1125000000001" y="1059.71425" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W-VFD-03</text>
+<rect x="985.75" y="1008.2325000000001" width="76" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
+<text x="1023.75" y="1021.2325000000001" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W-VFD-04</text>
 <rect x="1145.1125000000002" y="1292.3625000000002" width="68" height="18" rx="4" fill="#ffffff" stroke="#b45309" />
 <text x="1179.1125000000002" y="1305.3625000000002" font-size="13" fill="#b45309" text-anchor="middle" font-weight="bold">W-SP-1A</text>
 <rect x="1147.3625000000002" y="1166.99925" width="68" height="18" rx="4" fill="#ffffff" stroke="#be185d" />

@@ -64,6 +64,11 @@ function render(p,sid,view='planned'){
  const routing=R.batch(p,sid,view,view==='planned');
  const labels=[],reserved=[],selectiveLabels=[];
  for(const c of parts){const o=pos(p,c,view);if(['rail','duct'].includes(c.kind))continue;const size=Math.min(17,Math.max(10,c.w*scale/Math.max(3,c.id.length)*1.5)),xx=X(o.x+c.w/2),yy=Y(o.y+c.h/2);reserved.push([xx-c.id.length*size*.3-4,yy-14,xx+c.id.length*size*.3+4,yy+7]);}
+ // On the reviewed surface, reserve destination labels before any marker placement.
+ if(Object.values(routing).some(r=>r.selective))for(const group of R.harnessGroups(p,sid,wires)){
+  const q=group.port;if(!q)continue;const x=X(q.x),y=Y(q.y),bottom=sid==='backplate'&&p.bottomConnectorPorts?.[group.key],width=(bottom?q.label:q.label+' · '+group.wires.length).length*7;
+  reserved.push(bottom?[x-width/2,y+5,x+width/2,y+22]:q.x>bw/2?[x-12-width,y-28,x-12,y-8]:[x+12,y-28,x+12+width,y-8]);
+ }
  for(const w of wires){if(w.kind==='internal')continue;const r=routing[w.id];if(!r)continue;if(r.unrouted){for(const q of r.paths){if(!q[0])continue;body.push('<circle cx="'+X(q[0][0])+'" cy="'+Y(q[0][1])+'" r="6" fill="none" stroke="#b45309" stroke-width="2"><title>'+esc(w.id+' unresolved route')+'</title></circle>')}if(!r.cross)continue;}const a=r.paths[0];if(a.length<2)continue;const c=color(w),d=R.displayPath(w.id,routing,X,Y),dash=w.condition||w.kind==='internal'?'2 5':w.status==='planned'?'8 5':'none';body.push('<g><title>'+esc(w.id+' '+key(w.from)+' → '+key(w.to)+' | '+w.status)+'</title><path d="'+d+'" fill="none" stroke="#ffffff" stroke-width="'+(r.lane?2.4:3.1)+'" stroke-opacity=".95"/><path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+(w.kind==='bridge'?2.2:r.lane?1.65:2.0)+'" stroke-dasharray="'+dash+'" stroke-linejoin="round"/>'+(w.domain==='PE'?'<path d="'+d+'" fill="none" stroke="#eab308" stroke-width=".85" stroke-dasharray="3 6"/>':'')+'</g>');
   if(w.kind==='internal')continue;
   const seg=a.slice(1).map((b,i)=>({a:a[i],b,len:Math.hypot(b[0]-a[i][0],b[1]-a[i][1])})).sort((a,b)=>b.len-a.len);
