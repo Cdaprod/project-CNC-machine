@@ -96,7 +96,78 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  let best=null;for(const u of aa)for(const v of bb){const r=search(u,v,w.domain,a,z);if(!r)continue;const cost=r.cost+Math.abs(a[0]-u[0])+Math.abs(a[1]-u[1])+Math.abs(z[0]-v[0])+Math.abs(z[1]-v[1]);if(!best||cost<best.cost)best={...r,cost}}
  if(best){for(let i=1;i<best.chain.length;i++){const k=ek(best.chain[i-1],best.chain[i]);if(!used.has(k))used.set(k,[]);used.get(k).push(w.domain)}const pts=clean([a,...best.points,z]);if(pts&&new Set(pts.map(q=>q.join(','))).size===pts.length){result[w.id]={paths:[pts]};continue}}
  result[w.id]={paths:[[a],[z]],unrouted:true,reason:'No unobstructed route from terminal exits'};
+ }
+ // Only the proposed backplate profile is eligible. The original batch is a frozen
+ // baseline: manual waypoints, other surfaces and unrelated wires cannot be rerouted.
+ if(p.diagramRouting?.surface===sid&&p.diagramRouting.view===v&&showPlanned){
+  const originalResults={...result};
+  for(const w of ws){
+   const q=p.diagramRouting.routes?.[w.id],old=result[w.id];
+   if(![w.from,w.to].every((e,i)=>e.component===p.diagramRouting.endpoints?.[w.id]?.[i]?.component&&e.pin===p.diagramRouting.endpoints?.[w.id]?.[i]?.pin)||w.kind!=='wire'||w.route?.length||w.surfaceRoutes?.[sid]?.length||!old||old.unrouted||!Array.isArray(q)||q.length<2||!q.every(a=>Array.isArray(a)&&a.length===2&&a.every(Number.isFinite)&&bound(a)))continue;
+   const original=old.paths[0],a=q[0],z=q[q.length-1],cross=old.cross;
+   if(!same(a,original[0])||!same(z,original[original.length-1])||!clean(q)||q.some((b,i)=>i&&b[0]!==q[i-1][0]&&b[1]!==q[i-1][1]))continue;
+   // Split endpoint stubs at valid exits; only the endpoint's own enclosure may
+   // be traversed. Nested modules (e.g. MCU on controller) share that allowance.
+   const local=sf(by.get(w.from.component))===sid?w.from:w.to;
+   const start=ex(local),end=cross?[z]:ex(w.to);
+   const on=(a,b,c)=> (a[0]===b[0]&&c[0]===a[0]&&c[1]>=Math.min(a[1],b[1])&&c[1]<=Math.max(a[1],b[1]))||(a[1]===b[1]&&c[1]===a[1]&&c[0]>=Math.min(a[0],b[0])&&c[0]<=Math.max(a[0],b[0]));
+   if(!start.some(u=>end.some(t=>on(a,q[1],u)&&on(q[q.length-2],z,t)&&[u,...q.slice(1,-1),t].every((b,i,pts)=>!i||clear(pts[i-1],b)))))continue;
+   result[w.id]={...old,paths:[q],selective:true,routeAuthority:'diagram-only reviewed staircase'};
+  }
+  // A later manual edit or fallback may occupy a reviewed lane. Reject only
+  // the affected override; never displace the locked route. Tiny co-terminal
+  // exit/portal stubs are tolerated within the existing endpoint marker.
+  let changed=true;while(changed){changed=false;for(const [id,r] of Object.entries(result)){
+   if(!r.selective)continue;const q=r.paths[0];
+   const conflict=Object.entries(result).some(([key,other])=>{
+    if(key===id||other.internal||other.unrouted)return false;
+    return other.paths.some(path=>q.slice(1).some((b,i)=>path.slice(1).some((d,j)=>{
+     const a=q[i],c=path[j],n=overlap(a,b,c,d);if(n<1e-7)return false;
+     const common=[q[0],q.at(-1)].find(e=>same(e,path[0])||same(e,path.at(-1)));
+     const near=e=>Math.abs(e[0]-common[0])+Math.abs(e[1]-common[1])<=3;
+     return !common||n>3||!([a,b].some(near)&&[c,d].some(near));
+    })));
+   });
+   if(conflict){result[id]=originalResults[id];changed=true;}
+  }}
  }return result;
+}
+
+// Independent intersections are displayed as gaps in the selected conductor,
+ // never as added electrical junctions. The underlying route and length stay intact.
+function displayPath(id,routing,X=x=>x,Y=y=>y){
+ const r=routing[id],q=r?.paths[0]||[],out=[];
+ if(!q.length)return '';
+ const M=a=>'M'+X(a[0])+' '+Y(a[1]),L=a=>'L'+X(a[0])+' '+Y(a[1]);
+ out.push(M(q[0]));
+ for(let i=1;i<q.length;i++){
+  const a=q[i-1],b=q[i],h=a[1]===b[1],axis=h?0:1,other=1-axis,dir=Math.sign(b[axis]-a[axis]),len=Math.abs(b[axis]-a[axis]),cuts=[];
+  if(r.selective&&len>4)for(const [key,v] of Object.entries(routing)){
+   if(key===id||v.internal||v.unrouted||(v.selective&&key<id))continue;
+   for(const p of v.paths)for(let j=1;j<p.length;j++){
+    const c=p[j-1],d=p[j];if(c[axis]!==d[axis]||c[other]===d[other])continue;
+    const t=(c[axis]-a[axis])*dir;
+    if(t>2&&t<len-2&&a[other]>Math.min(c[other],d[other])+0.1&&a[other]<Math.max(c[other],d[other])-0.1)cuts.push(t);
+   }
+  }
+  const at=t=>h?[a[0]+dir*t,a[1]]:[a[0],a[1]+dir*t];
+  let last=0;for(const t of [...new Set(cuts)].sort((a,b)=>a-b)){const lo=Math.max(last,t-1.4),hi=Math.min(len,t+1.4);if(hi<=last)continue;if(lo>last)out.push(L(at(lo)));out.push(M(at(hi)));last=hi;}
+  out.push(L(b));
+ }return out.join(' ');
+}
+// Place a marker next to (not on) its route, with conservative rectangular
+// collision tests against device footprints, terminal texts and visible paths.
+function labelBox(routing,id,marker,reserved,limits,unit=1){
+ const r=routing[id],q=r?.paths[0]||[],w=Math.max(38,marker.length*8+12)*unit,h=18*unit;
+ const lines=Object.values(routing).filter(v=>!v.internal&&!v.unrouted).flatMap(v=>v.paths.flatMap(p=>p.slice(1).map((b,i)=>[p[i],b])));
+ const seg=q.slice(1).map((b,i)=>({a:q[i],b,len:Math.hypot(b[0]-q[i][0],b[1]-q[i][1])})).sort((a,b)=>b.len-a.len);
+ const intersects=(a,b)=>a.x<b.r&&a.r>b.x&&a.y<b.b&&a.b>b.y;
+ for(const offset of [1.5,3,5,8,12,18,25,35,48])for(const s of seg)for(const t of [.5,.25,.75,.15,.85,.35,.65,.05,.95])for(const side of [-1,1]){
+  const hseg=s.a[1]===s.b[1],cx=s.a[0]+(s.b[0]-s.a[0])*t+(hseg?0:side*(w/2+offset)),cy=s.a[1]+(s.b[1]-s.a[1])*t+(hseg?side*(h/2+offset):0);
+  const box={x:cx-w/2,y:cy-h/2,r:cx+w/2,b:cy+h/2};
+  if(box.x<limits.x||box.r>limits.r||box.y<limits.y||box.b>limits.b||reserved.some(a=>intersects(a,box))||lines.some(([a,b])=>hits(a,b,{x:box.x-.4,y:box.y-.4,r:box.r+.4,b:box.b+.4})))continue;
+  reserved.push(box);return {x:cx,y:cy,w,h,anchor:[s.a[0]+(s.b[0]-s.a[0])*t,s.a[1]+(s.b[1]-s.a[1])*t],leader:offset>3};
+ }return null;
 }
 
 // Migrate only the untouched baseline. Never silently replace a user-edited return network.
@@ -130,5 +201,5 @@ function migrateHmi(q,seed){
  v.pins.push(...clone(pins));q.components.push(clone(h));q.connections.push(...clone(wires));q.hmiHarnessPorts=clone(seed.hmiHarnessPorts);q.decisions=q.decisions||[];if(!q.decisions.some(d=>d.id==='D16-HMI'))q.decisions.push(clone(seed.decisions.find(d=>d.id==='D16-HMI')));
  q.hmiRevision=1;delete q.hmiMigrationConflict;return q;
 }
-const api={migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
+const api={displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
