@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 # CdaProd/project-CNC-machine
 
 Welcome to the **CdaProd/project-CNC-machine** repository! This guide documents the build process of a CNC machine from the ground up, detailing every component and step needed for assembly, wiring, and programming. Designed for enthusiasts and makers, this project aims to provide a comprehensive resource for building a high-performance CNC machine.
