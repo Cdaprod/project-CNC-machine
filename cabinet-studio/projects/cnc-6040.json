@@ -1743,7 +1743,7 @@
       "notes": "Board on raised acrylic plate. Planned move right without rotation; connector positions illustrative. Verify inputs/outputs before wiring. Dedicated analog VFD output pair modeled provisionally; verify pin order, voltage range, isolation and M5 response. Independent spindle-enable output not identified; existing EN is axis enable, not spindle enable.",
       "evidence": "E04",
       "plannedPosition": {
-        "x": 300,
+        "x": 245,
         "y": 376
       },
       "surface": "backplate"
@@ -1790,7 +1790,7 @@
       "notes": "Mounted on controller, deliberate footprint overlap. Voltage/backfeed verification required.",
       "evidence": "E04",
       "plannedPosition": {
-        "x": 321,
+        "x": 266,
         "y": 404
       },
       "surface": "backplate"
@@ -2168,7 +2168,11 @@
       ],
       "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 180,
+        "y": 397
+      }
     },
     {
       "id": "SIG2",
@@ -2211,7 +2215,11 @@
       ],
       "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 190,
+        "y": 397
+      }
     },
     {
       "id": "SIG3",
@@ -2254,7 +2262,11 @@
       ],
       "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 200,
+        "y": 397
+      }
     },
     {
       "id": "SIG4",
@@ -2297,7 +2309,11 @@
       ],
       "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 210,
+        "y": 397
+      }
     },
     {
       "id": "SIG5",
@@ -2340,7 +2356,11 @@
       ],
       "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 220,
+        "y": 397
+      }
     },
     {
       "id": "SIG6",
@@ -2383,7 +2403,11 @@
       ],
       "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 230,
+        "y": 397
+      }
     },
     {
       "id": "DC1",
@@ -3354,9 +3378,9 @@
       "id": "PE-SIG",
       "name": "Double-row ground terminal left of SIG bank",
       "kind": "terminal",
-      "domain": "PE",
+      "domain": "unknown",
       "status": "installed",
-      "x": 165,
+      "x": 162,
       "y": 397,
       "w": 9,
       "h": 70,
@@ -3391,7 +3415,7 @@
       "dimensionsVerified": false,
       "placementVerified": false,
       "plannedPosition": {
-        "x": 165,
+        "x": 162,
         "y": 397
       }
     },
@@ -3401,7 +3425,7 @@
       "kind": "aux",
       "domain": "control",
       "status": "planned",
-      "x": 281,
+      "x": 342,
       "y": 378,
       "w": 14,
       "h": 64,
@@ -3440,7 +3464,7 @@
       ],
       "dimensionsVerified": false,
       "placementVerified": false,
-      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Initial proposed position on RAIL3 immediately right of SIG6, but may overlap the planned CTRL1 at x=300 and is NOT an approved physical fit. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Existing K2 VFD dry-contact interface remains authoritative and unchanged; this is a physical relay inventory proposal, not an electrically connected replacement."
+      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Existing K2 VFD dry-contact interface remains authoritative and unchanged; this is a physical relay inventory proposal, not an electrically connected replacement."
     },
     {
       "id": "KR02",
@@ -3448,7 +3472,7 @@
       "kind": "aux",
       "domain": "control",
       "status": "planned",
-      "x": 297,
+      "x": 358,
       "y": 378,
       "w": 14,
       "h": 64,
@@ -3487,7 +3511,7 @@
       ],
       "dimensionsVerified": false,
       "placementVerified": false,
-      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Initial proposed position on RAIL3 immediately right of SIG6, but may overlap the planned CTRL1 at x=300 and is NOT an approved physical fit. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Cooling pump motor rating, coil supply, switching device suitability and cooling interlock unknown. No circuit wired in model."
+      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Cooling pump motor rating, coil supply, switching device suitability and cooling interlock unknown. No circuit wired in model."
     },
     {
       "id": "KR03",
@@ -3495,7 +3519,7 @@
       "kind": "aux",
       "domain": "control",
       "status": "planned",
-      "x": 313,
+      "x": 374,
       "y": 378,
       "w": 14,
       "h": 64,
@@ -3534,7 +3558,7 @@
       ],
       "dimensionsVerified": false,
       "placementVerified": false,
-      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Initial proposed position on RAIL3 immediately right of SIG6, but may overlap the planned CTRL1 at x=300 and is NOT an approved physical fit. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Use only for an appropriately rated control input or contactor coil, not unverified direct motor switching. No circuit wired in model."
+      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Use only for an appropriately rated control input or contactor coil, not unverified direct motor switching. No circuit wired in model."
     }
   ],
   "connections": [
@@ -7223,7 +7247,12 @@
     {
       "id": "D18-HF41F",
       "status": "reported",
-      "text": "Owner reports three HF41F 24-ZS SPDT DIN socket relays (41F-1Z-C4-N-1), jumpers removable and not permanently bridged. Propose KR01 spindle-run interface, KR02 cooling pump control, KR03 dust extraction enable; no relay wired or commissioned. Existing K2 virtual spindle dry-contact interface is preserved rather than silently remapped. Proposed rail 3 proximity to SIG6; actual fit conflicts with planned controller clearance until dimensions/placement are reconciled. Check socket/coil ratings and pump load before use."
+      "text": "Owner reports three HF41F 24-ZS SPDT DIN socket relays (41F-1Z-C4-N-1), jumpers removable and not permanently bridged. Propose KR01 spindle-run interface, KR02 cooling pump control, KR03 dust extraction enable; no relay wired or commissioned. Existing K2 virtual spindle dry-contact interface is preserved rather than silently remapped. Owner-approved RAIL3 order: drivers, ground, SIG bank, CTRL1, KR01–03, then segregated far-right spindle cable corridor. Existing K2 remains a logical proposal; no measured cable corridor or clearance asserted. Check socket/coil ratings and pump load before use."
+    },
+    {
+      "id": "D19-RAIL3-ORDER",
+      "status": "reported",
+      "text": "Owner approves proposed left-to-right RAIL3 order DRV-X/Y/Z → PE-SIG → SIG1–6 → CTRL1 (MCU1 remains mounted on CTRL1) → KR01–03 → separate far-right VFD spindle cable corridor. Compact SIG spacing and controller shift are illustrative, not measured. K2 legacy proposal remains separate from physical relay inventory. No new wires or ground bonds. If relay contacts carry mains, reassess segregation and placement."
     }
   ],
   "layoutRevision": 3,
