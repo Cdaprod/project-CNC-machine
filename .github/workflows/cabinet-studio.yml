@@ -1,0 +1,36 @@
+name: Cabinet Studio regression
+
+on:
+  pull_request:
+    paths:
+      - "cabinet-studio/**"
+      - ".github/workflows/cabinet-studio.yml"
+  push:
+    paths:
+      - "cabinet-studio/**"
+      - ".github/workflows/cabinet-studio.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  offline-model:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check generated offline HTML is current
+        run: |
+          cd cabinet-studio
+          python3 scripts/build.py
+          git diff --exit-code -- index.html
+
+      - name: Run Python regression suite
+        run: |
+          cd cabinet-studio
+          python3 -m unittest discover -s tests -p "test_*.py"
+
+      - name: Run Node.js routing and trace tests
+        run: |
+          cd cabinet-studio
+          node --test tests/*.cjs
