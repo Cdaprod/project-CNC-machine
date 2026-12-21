@@ -2166,7 +2166,7 @@
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -2209,7 +2209,7 @@
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -2252,13 +2252,13 @@
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.",
       "evidence": "E01",
       "surface": "backplate"
     },
     {
       "id": "SIG4",
-      "name": "Field PROBE",
+      "name": "Field PROBE (legacy proposed; physically spare)",
       "x": 231,
       "y": 397,
       "w": 7,
@@ -2295,13 +2295,13 @@
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.",
       "evidence": "E01",
       "surface": "backplate"
     },
     {
       "id": "SIG5",
-      "name": "Field SPARE1",
+      "name": "Field SPARE1 (empty reported)",
       "x": 248,
       "y": 397,
       "w": 7,
@@ -2338,13 +2338,13 @@
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.",
       "evidence": "E01",
       "surface": "backplate"
     },
     {
       "id": "SIG6",
-      "name": "Field SPARE2",
+      "name": "Field SPARE2 (empty reported)",
       "x": 265,
       "y": 397,
       "w": 7,
@@ -2381,7 +2381,7 @@
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -3349,6 +3349,192 @@
         "rearClearanceVerified": false,
         "face": "yellow-keypad"
       }
+    },
+    {
+      "id": "PE-SIG",
+      "name": "Double-row ground terminal left of SIG bank",
+      "kind": "terminal",
+      "domain": "PE",
+      "status": "installed",
+      "x": 165,
+      "y": 397,
+      "w": 9,
+      "h": 70,
+      "surface": "backplate",
+      "pins": [
+        {
+          "id": "TOP.1",
+          "x": 3,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "TOP.2",
+          "x": 6,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "BOTTOM.1",
+          "x": 3,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "BOTTOM.2",
+          "x": 6,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Owner reports a double-row ground terminal immediately left of SIG01–SIG06. PE versus FE versus 0V function, DIN rail bonding, internal continuity, terminal count and dimensions unverified. Do not tie to signal returns or PE1 by proximity; no connections assigned.",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "plannedPosition": {
+        "x": 165,
+        "y": 397
+      }
+    },
+    {
+      "id": "KR01",
+      "name": "HF41F 24-ZS · spindle-run interface (candidate for existing K2)",
+      "kind": "aux",
+      "domain": "control",
+      "status": "planned",
+      "x": 281,
+      "y": 378,
+      "w": 14,
+      "h": 64,
+      "surface": "backplate",
+      "pins": [
+        {
+          "id": "A1",
+          "x": 3.5,
+          "y": 64,
+          "verified": false
+        },
+        {
+          "id": "A2",
+          "x": 10.5,
+          "y": 64,
+          "verified": false
+        },
+        {
+          "id": "11",
+          "x": 3.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "12",
+          "x": 7,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "14",
+          "x": 10.5,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Initial proposed position on RAIL3 immediately right of SIG6, but may overlap the planned CTRL1 at x=300 and is NOT an approved physical fit. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Existing K2 VFD dry-contact interface remains authoritative and unchanged; this is a physical relay inventory proposal, not an electrically connected replacement."
+    },
+    {
+      "id": "KR02",
+      "name": "HF41F 24-ZS · spindle cooling pump control (candidate)",
+      "kind": "aux",
+      "domain": "control",
+      "status": "planned",
+      "x": 297,
+      "y": 378,
+      "w": 14,
+      "h": 64,
+      "surface": "backplate",
+      "pins": [
+        {
+          "id": "A1",
+          "x": 3.5,
+          "y": 64,
+          "verified": false
+        },
+        {
+          "id": "A2",
+          "x": 10.5,
+          "y": 64,
+          "verified": false
+        },
+        {
+          "id": "11",
+          "x": 3.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "12",
+          "x": 7,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "14",
+          "x": 10.5,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Initial proposed position on RAIL3 immediately right of SIG6, but may overlap the planned CTRL1 at x=300 and is NOT an approved physical fit. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Cooling pump motor rating, coil supply, switching device suitability and cooling interlock unknown. No circuit wired in model."
+    },
+    {
+      "id": "KR03",
+      "name": "HF41F 24-ZS · dust extraction control (candidate)",
+      "kind": "aux",
+      "domain": "control",
+      "status": "planned",
+      "x": 313,
+      "y": 378,
+      "w": 14,
+      "h": 64,
+      "surface": "backplate",
+      "pins": [
+        {
+          "id": "A1",
+          "x": 3.5,
+          "y": 64,
+          "verified": false
+        },
+        {
+          "id": "A2",
+          "x": 10.5,
+          "y": 64,
+          "verified": false
+        },
+        {
+          "id": "11",
+          "x": 3.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "12",
+          "x": 7,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "14",
+          "x": 10.5,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Initial proposed position on RAIL3 immediately right of SIG6, but may overlap the planned CTRL1 at x=300 and is NOT an approved physical fit. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Use only for an appropriately rated control input or contactor coil, not unverified direct motor switching. No circuit wired in model."
     }
   ],
   "connections": [
@@ -6733,7 +6919,7 @@
       "harnessId": "H-VFD-HMI-01"
     }
   ],
-  "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.",
+  "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.\n2026-12-21: New owner-reported SIG ground block and three HF41F relay modules added as unverified physical inventory proposals. Earlier SIG4 probe and K2 wiring proposals preserved; conflict documented; no energized connections created.",
   "evidence": [
     {
       "id": "E01",
@@ -7028,6 +7214,16 @@
       "id": "D16-HMI",
       "status": "planned",
       "text": "Relocate removable K8001UX keypad to door beside key latch. Separate H-VFD-HMI-01 ten-contact proposed harness via hinge with service loop, no pin functions inferred. Verify fit, cable, isolation and command-source settings; keypad STOP is not E-stop. No cutout or installation approved."
+    },
+    {
+      "id": "D17-SIG-HARDWARE",
+      "status": "reported",
+      "text": "Owner reports SIG01–SIG03 are limit-switch double-level blocks, SIG04–SIG06 physically empty double-row terminal blocks. Owner reports a double-row ground terminal directly to their left. Existing SIG1–SIG4 proposed X/Y/Z/probe netlist and proposed jumper edges retained, not claimed installed; SIG04 probe proposal conflicts with newly reported spare state and needs separate reconciliation. Ground block electrical classification and internal continuity unverified."
+    },
+    {
+      "id": "D18-HF41F",
+      "status": "reported",
+      "text": "Owner reports three HF41F 24-ZS SPDT DIN socket relays (41F-1Z-C4-N-1), jumpers removable and not permanently bridged. Propose KR01 spindle-run interface, KR02 cooling pump control, KR03 dust extraction enable; no relay wired or commissioned. Existing K2 virtual spindle dry-contact interface is preserved rather than silently remapped. Proposed rail 3 proximity to SIG6; actual fit conflicts with planned controller clearance until dimensions/placement are reconciled. Check socket/coil ratings and pump load before use."
     }
   ],
   "layoutRevision": 3,
