@@ -201,5 +201,12 @@ function migrateHmi(q,seed){
  v.pins.push(...clone(pins));q.components.push(clone(h));q.connections.push(...clone(wires));q.hmiHarnessPorts=clone(seed.hmiHarnessPorts);q.decisions=q.decisions||[];if(!q.decisions.some(d=>d.id==='D16-HMI'))q.decisions.push(clone(seed.decisions.find(d=>d.id==='D16-HMI')));
  q.hmiRevision=1;delete q.hmiMigrationConflict;return q;
 }
-const api={displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
+// Trace-only SPDT contact selection. This is not an electrical circuit solver.
+function relayContactCondition(w,energized={}){
+ const m=/^(KR0[1-3]) (energized|de-energized)$/.exec(w.condition||'');
+ if(!m)return null;
+ const on=!!energized[m[1]];
+ return m[2]==='energized'?on:!on;
+}
+const api={displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
