@@ -1,0 +1,47 @@
+[
+  {
+    "file": "evidence/owner/IMG_1606(2).jpeg",
+    "sha256": "175c70e48b1c3d4c0fc35d6a646aa42d1fee5a4be6db1e664ea14371367a17b1",
+    "bytes": 325987
+  },
+  {
+    "file": "evidence/owner/IMG_1607(1).jpeg",
+    "sha256": "d77e03d422c1eca386cd69fb1831563f4892e3bfc5286de564f73990d5a84495",
+    "bytes": 348289
+  },
+  {
+    "file": "evidence/owner/IMG_1608(1).jpeg",
+    "sha256": "0cb7bb8ee02c5bf564e8c9282c498720a9ce3fa23e220c55b419916501a68370",
+    "bytes": 302718
+  },
+  {
+    "file": "evidence/owner/IMG_1621.jpeg",
+    "sha256": "7854d0ccdbb7b921b0674173ae64164e8a33dff43d750b3a954673698d160799",
+    "bytes": 442215
+  },
+  {
+    "file": "evidence/owner/IMG_1625.jpeg",
+    "sha256": "5fcf118cf05c4f4ca48446dd08ac3de6a0ac147316f62e4f5750b1fb2560b985",
+    "bytes": 650357
+  },
+  {
+    "file": "evidence/owner/IMG_1626.png",
+    "sha256": "a1f60180b33f328b25d86b60816387a4aefb0d8439d008ce5f74192f1b095323",
+    "bytes": 945128
+  },
+  {
+    "file": "evidence/owner/IMG_1627.png",
+    "sha256": "0d2093b9753ac5e1668ab123ca83730d8b140e940cf3fbcd2c43561cac1ea9d4",
+    "bytes": 719976
+  },
+  {
+    "file": "evidence/owner/IMG_1628.webp",
+    "sha256": "495d904d16d5a0aed78a4da470aeb58a117f309c09143c199e7836aee6d0e84f",
+    "bytes": 105858
+  },
+  {
+    "file": "docs/vfd-documentation.pdf",
+    "sha256": "137cdc4ee3a2d27eb3e2b065f8c4256dac735d6965eb2265138b2e12b1d01ccf",
+    "bytes": 1340476
+  }
+]

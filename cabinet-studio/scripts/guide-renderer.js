@@ -26,7 +26,7 @@ function render(p,sid,view='planned'){
  if(!s||!['planned','recorded'].includes(view))throw Error('Unknown guide surface or layout');
  const bounds=sid==='backplate'?p.cabinet:s;
  const by=new Map(p.components.map(c=>[c.id,c]));
- const visible=c=>c&&c.status!=='removed'&&(view==='planned'||c.status!=='planned');
+ const visible=c=>c&&c.status!=='removed'&&c.placementState!=='unplaced'&&(view==='planned'||c.status!=='planned');
  const parts=p.components.filter(c=>visible(c)&&surfaceOf(c)===sid);
  const wires=p.connections.filter(w=>!w.acCandidate&&w.status!=='removed'&&!(w.kind==='internal'&&/^KR0[1-3] (energized|de-energized)$/.test(w.condition||''))&&(view==='planned'||w.status!=='planned')&&visible(by.get(w.from.component))&&visible(by.get(w.to.component))&&[w.from,w.to].some(e=>surfaceOf(by.get(e.component))===sid));
  const W=1440,margin=48,body=[],font='Arial, Helvetica, sans-serif';

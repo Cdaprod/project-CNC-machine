@@ -20,7 +20,7 @@ function simplify(a){const out=[];for(const q of a){if(same(out[out.length-1],q)
 function overlap(a,b,c,d){if(a[0]===b[0]&&c[0]===d[0]&&Math.abs(a[0]-c[0])<1e-7)return Math.max(0,Math.min(Math.max(a[1],b[1]),Math.max(c[1],d[1]))-Math.max(Math.min(a[1],b[1]),Math.min(c[1],d[1])));if(a[1]===b[1]&&c[1]===d[1]&&Math.abs(a[1]-c[1])<1e-7)return Math.max(0,Math.min(Math.max(a[0],b[0]),Math.max(c[0],d[0]))-Math.max(Math.min(a[0],b[0]),Math.min(c[0],d[0])));return 0}
 function clean(a){const q=simplify(a);for(let i=1;i<q.length;i++)for(let j=1;j<i;j++)if(overlap(q[i-1],q[i],q[j-1],q[j])>1e-6)return null;return q}
 function batch(p,sid,v='planned',showPlanned=v==='planned'){
- const by=new Map(p.components.map(c=>[c.id,c])),visible=c=>c&&c.status!=='removed'&&(v==='planned'||c.status!=='planned');
+ const by=new Map(p.components.map(c=>[c.id,c])),visible=c=>c&&c.status!=='removed'&&c.placementState!=='unplaced'&&(v==='planned'||c.status!=='planned');
  const parts=p.components.filter(c=>visible(c)&&sf(c)===sid),b=sid==='backplate'?p.cabinet:p.surfaces.find(s=>s.id===sid),W=b.width,H=b.height;
  const gap=1.05,obs=parts.filter(c=>!['rail','duct','label'].includes(c.kind)).map(c=>{const o=pos(p,c,v);return {id:c.id,x:o.x-gap,y:o.y-gap,r:o.x+c.w+gap,b:o.y+c.h+gap}});
  const ducts=parts.filter(c=>c.kind==='duct').map(c=>{const o=pos(p,c,v);return {x:o.x,y:o.y,r:o.x+c.w,b:o.y+c.h}});
@@ -39,6 +39,22 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  const i=Number(w.from.component.slice(1))-1,a=ep(w.from),z=ep(w.to),x=left-1.3-i*(left-right-2.6)/4,lo=bottom+14-i*2.5,hi=top-3-i*2.5;
  if(left-right>=6)register(w,[[a[0],lo],[x,lo],[x,hi],[z[0],hi]]);
  }}
+ // Separate the three limit traces through the controller's left clearance.
+ // These preferences apply only to the matching layout and fall back when
+ // any corridor is obstructed or a user has supplied waypoints.
+ const ctrl=by.get('CTRL1'),co=ctrl&&pos(p,ctrl,v);
+ if(co&&sid==='backplate'&&v==='planned'&&co.x===245&&co.y===376){
+  for(const [id,pin,sig,lane,level] of [
+   ['W043','Xlim','SIG1',243.1,380],
+   ['W062','Ylim','SIG2',240.8,384],
+   ['W081','Zlim','SIG3',238.5,388]
+  ]){
+   const w=ws.find(w=>w.id===id&&w.kind==='wire'&&!w.route?.length&&!w.surfaceRoutes?.[sid]?.length);
+   if(!w||w.from.component!=='CTRL1'||w.from.pin!==pin||w.to.component!==sig||w.to.pin!=='SIG.out')continue;
+   const a=ep(w.from),z=ep(w.to);
+   if(a&&z&&a[0]===co.x&&z[1]===397)register(w,[[lane,a[1]],[lane,level],[z[0],level]]);
+  }
+ }
  const duct=parts.find(c=>c.id==='DUCT1');
  if(duct){const d=pos(p,duct,v);
  for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&/^TB0[1-3]$/.test(w.from.component)&&/^DRV-[XYZ]$/.test(w.to.component)&&/^V[+-]$/.test(w.to.pin))){
@@ -157,6 +173,36 @@ function displayPath(id,routing,X=x=>x,Y=y=>y){
 }
 // Place a marker next to (not on) its route, with conservative rectangular
 // collision tests against device footprints, terminal texts and visible paths.
+// Place readable terminal labels outside device bodies. Every terminal remains
+// selectable even when the current zoom cannot accommodate its text.
+function terminalLabels(parts, position, requested, bounds, unit=1) {
+ const boxes=parts.filter(c=>!['rail','duct','label'].includes(c.kind)).map(c=>{
+  const o=position(c);return {x:o.x-1,y:o.y-1,r:o.x+c.w+1,b:o.y+c.h+1};
+ });
+ const placed=[],occupied=boxes.slice(),gap=1.2*unit,h=6.8*unit;
+ const intersects=(a,b)=>a.x<b.r&&a.r>b.x&&a.y<b.b&&a.b>b.y;
+ for(const {c,t} of requested){
+  const o=position(c),x=o.x+t.x,y=o.y+t.y,w=Math.max(8,String(t.id).length*3.5+3)*unit;
+  const sides=[['left',-1,0],['right',1,0],['top',0,-1],['bottom',0,1]];
+  sides.sort((a,b)=>{
+   const distance=d=>d[0]==='left'?t.x:d[0]==='right'?c.w-t.x:d[0]==='top'?t.y:c.h-t.y;
+   return distance(a)-distance(b);
+  });
+  let found=null;
+  for(const offset of [0,4,8,14,22,32,46,64,90]){
+   placement: for(const [side,dx,dy] of sides)for(const shift of [0,-1,1,-2,2,-3,3]){
+    const cx=x+dx*(w/2+gap+offset*unit)+(dy?shift*(w+gap):0);
+    const cy=y+dy*(h/2+gap+offset*unit)+(dx?shift*(h+gap):0);
+    const box={x:cx-w/2,y:cy-h/2,r:cx+w/2,b:cy+h/2};
+    if(box.x<bounds.x||box.y<bounds.y||box.r>bounds.r||box.b>bounds.b||occupied.some(b=>intersects(b,box)))continue;
+    found={component:c.id,pin:t.id,x:cx,y:cy,box,anchor:[x,y],leader:offset>0||shift!==0||side==='top'||side==='bottom'};
+    occupied.push(box);placed.push(found);break placement;
+   }
+   if(found)break;
+  }
+ }
+ return placed;
+}
 function labelBox(routing,id,marker,reserved,limits,unit=1){
  const r=routing[id],q=r?.paths[0]||[],w=Math.max(38,marker.length*8+12)*unit,h=18*unit;
  const lines=Object.values(routing).filter(v=>!v.internal&&!v.unrouted).flatMap(v=>v.paths.flatMap(p=>p.slice(1).map((b,i)=>[p[i],b])));
@@ -208,5 +254,5 @@ function relayContactCondition(w,energized={}){
  const on=!!energized[m[1]];
  return m[2]==='energized'?on:!on;
 }
-const api={displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
+const api={terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

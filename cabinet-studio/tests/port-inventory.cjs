@@ -21,7 +21,9 @@ test('all native Doesbot logical ports exposed with unverified coordinates',()=>
  assert.equal(p.interfaceInventoryRevision,1);
 });
 test('new field components preserve original IDs and planned versus installed meanings',()=>{
- for(const id of ['J-CTRL','J-DUST','SIG7','SIG8','TB-VFD01','TB-VFD02','FAN01'])assert.equal(get(id).status,'planned',id);
+ for(const id of ['J-CTRL','J-DUST','SIG7','SIG8','TB-VFD01','TB-VFD02'])assert.equal(get(id).status,'planned',id);
+ assert.equal(get('FAN01').status,'planned');assert.equal(get('FAN01').possibleDuplicateOf,'FAN1');assert.equal(get('FAN01').placementState,'unplaced');
+ for(const id of ['SIG7','SIG8','TB-VFD01','TB-VFD02'])assert.equal(get(id).placementState,'unplaced');
  assert.equal(get('J-PROBE').status,'planned');
  assert.equal(get('J-PUMP').status,'planned');
  assert(get('J-PUMP').name.includes('J-COOL'));
@@ -53,7 +55,7 @@ test('offline template exposes clickable port inventory and separate CSV exports
  const t=fs.readFileSync(path.join(ROOT,'index.template.html'),'utf8');
  for(const id of ['id="portSchedule"','id="portCsv"','id="candidateCsv"','id="pendingCsv"','id="expCandidate"'])assert(t.includes(id),id);
  assert(t.includes('function migrateInterfaceInventory'));
- assert(t.includes('p=migrateInterfaceInventory(migrateCtrlRelay('));
+ assert(t.includes('p=migrateVisual(migrateInterfaceInventory(migrateCtrlRelay('));
  const html=fs.readFileSync(path.join(ROOT,'index.html'),'utf8');
  const seed=html.split('<script id="seed" type="application/json">')[1]?.split('</script>')[0];
  assert.deepEqual(JSON.parse(seed),p);

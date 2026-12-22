@@ -2900,9 +2900,13 @@
           "verified": false
         }
       ],
-      "notes": "User owns converter boards; exact model, size, mounted location and output verification unknown.",
+      "notes": "User owns converter boards; exact model, size, mounted location and output verification unknown. Proposed diagram position clears adjacent footprints; mounting and service clearance remain unmeasured.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 285,
+        "y": 500
+      }
     },
     {
       "id": "ESTOP",
@@ -4146,13 +4150,14 @@
           "verified": false
         }
       ],
-      "notes": "Not installed. Placement conflicts with adjacent controller envelope; dimensions and clearance unresolved. No electrical links proposed.",
+      "notes": "Not installed. Placement conflicts with adjacent controller envelope; dimensions and clearance unresolved. No electrical links proposed. Unplaced inventory; no mounting location assigned.",
       "dimensionsVerified": false,
       "placementVerified": false,
       "plannedPosition": {
         "x": 283,
         "y": 397
-      }
+      },
+      "placementState": "unplaced"
     },
     {
       "id": "SIG8",
@@ -4191,13 +4196,14 @@
           "verified": false
         }
       ],
-      "notes": "Not installed. Placement conflicts with adjacent controller envelope; reserve only.",
+      "notes": "Not installed. Placement conflicts with adjacent controller envelope; reserve only. Unplaced inventory; no mounting location assigned.",
       "dimensionsVerified": false,
       "placementVerified": false,
       "plannedPosition": {
         "x": 292,
         "y": 397
-      }
+      },
+      "placementState": "unplaced"
     },
     {
       "id": "TB-VFD01",
@@ -4224,9 +4230,10 @@
           "verified": false
         }
       ],
-      "notes": "No physical installation or electrical connections asserted.",
+      "notes": "No physical installation or electrical connections asserted. Unplaced inventory; no mounting location assigned.",
       "dimensionsVerified": false,
-      "placementVerified": false
+      "placementVerified": false,
+      "placementState": "unplaced"
     },
     {
       "id": "TB-VFD02",
@@ -4253,9 +4260,10 @@
           "verified": false
         }
       ],
-      "notes": "Analog reference is not PE/control supply return by assumption.",
+      "notes": "Analog reference is not PE/control supply return by assumption. Unplaced inventory; no mounting location assigned.",
       "dimensionsVerified": false,
-      "placementVerified": false
+      "placementVerified": false,
+      "placementState": "unplaced"
     },
     {
       "id": "FAN01",
@@ -4282,9 +4290,11 @@
           "verified": false
         }
       ],
-      "notes": "Not installed; no known fan power source, output mode or return.",
+      "notes": "Unplaced optional fan interface. May refer to installed FAN1; identity and supply remain unconfirmed.",
       "dimensionsVerified": false,
-      "placementVerified": false
+      "placementVerified": false,
+      "placementState": "unplaced",
+      "possibleDuplicateOf": "FAN1"
     }
   ],
   "connections": [
@@ -8737,32 +8747,6 @@
     "surface": "backplate",
     "view": "planned",
     "routes": {
-      "W015": [
-        [
-          122.67,
-          254
-        ],
-        [
-          122.67,
-          327
-        ],
-        [
-          300.95,
-          327
-        ],
-        [
-          300.95,
-          276.9
-        ],
-        [
-          286.67,
-          276.9
-        ],
-        [
-          286.67,
-          278
-        ]
-      ],
       "W117": [
         [
           17,
@@ -8946,6 +8930,46 @@
           340,
           548
         ]
+      ],
+      "W045": [
+        [
+          182.33,
+          467
+        ],
+        [
+          182.33,
+          505
+        ],
+        [
+          184,
+          505
+        ],
+        [
+          184,
+          548
+        ],
+        [
+          187,
+          548
+        ]
+      ],
+      "W051": [
+        [
+          184.67,
+          467
+        ],
+        [
+          184.67,
+          510
+        ],
+        [
+          187,
+          510
+        ],
+        [
+          187,
+          548
+        ]
       ]
     },
     "endpoints": {
@@ -8967,16 +8991,6 @@
         {
           "component": "DRV-Z",
           "pin": "V-"
-        }
-      ],
-      "W015": [
-        {
-          "component": "TB05",
-          "pin": "L.out"
-        },
-        {
-          "component": "DC1",
-          "pin": "IN-"
         }
       ],
       "W106": [
@@ -9017,6 +9031,26 @@
         {
           "component": "J-SPINDLE",
           "pin": "4"
+        }
+      ],
+      "W045": [
+        {
+          "component": "SIG1",
+          "pin": "SIG.in"
+        },
+        {
+          "component": "J-LIM-X",
+          "pin": "1"
+        }
+      ],
+      "W051": [
+        {
+          "component": "J-LIM-X",
+          "pin": "2"
+        },
+        {
+          "component": "SIG1",
+          "pin": "0V.in"
         }
       ]
     },
@@ -9091,72 +9125,6 @@
           {
             "component": "SIG1",
             "pin": "SIG.out"
-          }
-        ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W045": {
-        "route": [
-          [
-            182.33,
-            467
-          ],
-          [
-            182.33,
-            505
-          ],
-          [
-            184,
-            505
-          ],
-          [
-            184,
-            548
-          ],
-          [
-            187,
-            548
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "SIG1",
-            "pin": "SIG.in"
-          },
-          {
-            "component": "J-LIM-X",
-            "pin": "1"
-          }
-        ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W051": {
-        "route": [
-          [
-            184.67,
-            467
-          ],
-          [
-            184.67,
-            510
-          ],
-          [
-            187,
-            510
-          ],
-          [
-            187,
-            548
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "J-LIM-X",
-            "pin": "2"
-          },
-          {
-            "component": "SIG1",
-            "pin": "0V.in"
           }
         ],
         "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
@@ -9560,10 +9528,49 @@
           }
         ],
         "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
+      },
+      "W015": {
+        "route": [
+          [
+            122.67,
+            254
+          ],
+          [
+            122.67,
+            327
+          ],
+          [
+            300.95,
+            327
+          ],
+          [
+            300.95,
+            276.9
+          ],
+          [
+            286.67,
+            276.9
+          ],
+          [
+            286.67,
+            278
+          ]
+        ],
+        "endpoints": [
+          {
+            "component": "TB05",
+            "pin": "L.out"
+          },
+          {
+            "component": "DC1",
+            "pin": "IN-"
+          }
+        ],
+        "reason": "DC1 proposed position moved to clear PSU-01; requalify"
       }
     },
     "routeRevision": 2,
-    "notes": "Unchanged manual overrides remain active; affected prior routes archived in supersededRoutes and now use validated automatic fallback pending hands-on browser route review. No stale original endpoints are presented as reviewed."
+    "notes": "Reviewed main routes retained when endpoints and positions match. Router validates clearance and rejects conflicting overrides at display time."
   },
   "ctrlSpatialRevision": 1,
   "relayTraceRevision": 1,
@@ -10000,5 +10007,162 @@
       "notes": "Reserved"
     }
   ],
-  "terminationScheduleRevision": 1
+  "terminationScheduleRevision": 1,
+  "visualRevision": 1,
+  "vfdReference": {
+    "source": "docs/vfd-documentation.pdf",
+    "edition": "A2 series manual v1.80, printed pp. 6, 11–17",
+    "terminals": [
+      {
+        "id": "12V OUT",
+        "direction": "output",
+        "function": "12 V auxiliary supply",
+        "rating": "200 mA maximum"
+      },
+      {
+        "id": "5V OUT",
+        "direction": "output",
+        "function": "Supply for external potentiometer",
+        "rating": "50 mA maximum"
+      },
+      {
+        "id": "5V IN",
+        "direction": "input",
+        "function": "Analog frequency reference, 0–5 V",
+        "rating": "5 V effective, 6 V maximum"
+      },
+      {
+        "id": "10V IN",
+        "direction": "input",
+        "function": "Analog frequency reference, 0–10 V",
+        "rating": "10 V effective, 12 V maximum"
+      },
+      {
+        "id": "20mA IN",
+        "direction": "input",
+        "function": "Analog frequency reference, 0–20 mA",
+        "rating": "20 mA effective, 25 mA maximum"
+      },
+      {
+        "id": "5V Fout",
+        "direction": "output",
+        "function": "Frequency signal output",
+        "rating": "5 V maximum; waveform and scaling unconfirmed"
+      },
+      {
+        "id": "GND",
+        "direction": "reference",
+        "function": "Control circuit 0 V reference",
+        "rating": "Isolation from PE and other supplies unconfirmed"
+      },
+      {
+        "id": "FWD",
+        "direction": "input",
+        "function": "Forward rotation command",
+        "rating": "Contact circuit ratings unconfirmed"
+      },
+      {
+        "id": "REV",
+        "direction": "input",
+        "function": "Reverse rotation command",
+        "rating": "Contact circuit ratings unconfirmed"
+      },
+      {
+        "id": "RST",
+        "direction": "input",
+        "function": "External reset command",
+        "rating": "Contact circuit ratings unconfirmed"
+      },
+      {
+        "id": "D0/+",
+        "direction": "input",
+        "function": "Preset speed bit 0 or digital increase / forward jog",
+        "rating": "Mode dependent"
+      },
+      {
+        "id": "D1/-",
+        "direction": "input",
+        "function": "Preset speed bit 1 or digital decrease / reverse jog",
+        "rating": "Mode dependent"
+      },
+      {
+        "id": "D2/JOG",
+        "direction": "input",
+        "function": "Preset speed bit 2 or jog enable",
+        "rating": "Mode dependent"
+      },
+      {
+        "id": "Lk",
+        "direction": "relay output",
+        "function": "Normally open relay contact",
+        "rating": "Contact rating unconfirmed"
+      },
+      {
+        "id": "Lb",
+        "direction": "relay output",
+        "function": "Normally closed relay contact",
+        "rating": "Contact rating unconfirmed"
+      },
+      {
+        "id": "Lz",
+        "direction": "relay common",
+        "function": "Common of programmable relay",
+        "rating": "Contact rating unconfirmed"
+      }
+    ],
+    "parameters": [
+      {
+        "id": "Pn03",
+        "name": "Frequency source",
+        "values": "1 potentiometer; 2 panel buttons; 3 0–5 V; 4 0–10 V; 5 0–20 mA; 6 external digital; 7 multi-segment"
+      },
+      {
+        "id": "Pn04",
+        "name": "Command source",
+        "values": "1 panel; 2 external FWD/REV"
+      },
+      {
+        "id": "Pn05",
+        "name": "Direction enable",
+        "values": "1 forward only; 2 reverse only; 3 both"
+      },
+      {
+        "id": "Pn06",
+        "name": "Stop method",
+        "values": "1 coast; 2 decelerate"
+      },
+      {
+        "id": "Pn07",
+        "name": "External restart on power-up",
+        "values": "1 disabled; 2 enabled"
+      },
+      {
+        "id": "Pn08 / Pn09",
+        "name": "Acceleration / deceleration time",
+        "values": "0.01–650 s"
+      },
+      {
+        "id": "Pn10 / Pn11",
+        "name": "Maximum / minimum runtime frequency",
+        "values": "0.10–400 Hz"
+      },
+      {
+        "id": "Pn12",
+        "name": "Rated motor frequency",
+        "values": "10–400 Hz; use motor nameplate"
+      },
+      {
+        "id": "Pn28",
+        "name": "Relay output condition",
+        "values": "1 stopped; 2 running; 3 fault; 4 frequency increasing; 5 frequency decreasing; 6 frequency reached"
+      }
+    ],
+    "notes": [
+      "W-VFD-01/02 are proposed analog speed/reference only. Confirm controller output compatibility and polarity.",
+      "W-VFD-03/04 represent proposed KR01 dry-contact run path. W-VFD-05 is a hypothetical internal contact, not a conductor.",
+      "5V Fout is a possible feedback source. Verify waveform and scaling before any isolated interface.",
+      "Pn28 selects one relay condition at a time. Isolated ESP32 monitoring requires a suitable interface.",
+      "Cooling must be established before spindle operation. No cooling interlock or hardware safety approval is asserted."
+    ]
+  }
 }
