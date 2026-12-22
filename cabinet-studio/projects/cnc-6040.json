@@ -4087,7 +4087,7 @@
       "domain": "control",
       "status": "planned",
       "surface": "panel-b",
-      "x": 201,
+      "x": 155,
       "y": 85,
       "w": 20,
       "h": 20,
@@ -4105,7 +4105,7 @@
           "verified": false
         }
       ],
-      "notes": "Candidate low-voltage remote-enable only; no mains motor switching inferred.",
+      "notes": "Candidate low-voltage remote-enable only; no mains motor switching inferred.\nProvisional panel B position moved left to avoid obscuring existing PE-PLATE-B terminal and W123 route. Not a drilled/mounted position.",
       "dimensionsVerified": false,
       "placementVerified": false
     },
