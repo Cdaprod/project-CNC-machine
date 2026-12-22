@@ -9718,5 +9718,287 @@
       "verification": "not verified"
     }
   ],
-  "interfaceInventoryRevision": 1
+  "interfaceInventoryRevision": 1,
+  "terminationCandidates": [
+    {
+      "id": "TC-PROBE-SIG",
+      "marker": "PROBE-SIG",
+      "from": "CTRL1::PB",
+      "to": "SIG4::SIG.out",
+      "status": "candidate",
+      "verification": "PB role/reference to verify",
+      "notes": "Proposed controller-side probe input. Legacy CTRL1::Probe also exists; do not create a duplicate actual input."
+    },
+    {
+      "id": "TC-PROBE-TIP",
+      "marker": "PROBE-TIP",
+      "from": "SIG4::SIG.in",
+      "to": "J-PROBE::1",
+      "status": "candidate",
+      "verification": "jack tip and panel isolation to verify",
+      "notes": "Field exit to two-contact TS jack; schematic only."
+    },
+    {
+      "id": "TC-PROBE-RET",
+      "marker": "PROBE-RET",
+      "from": "SIG4::0V.in",
+      "to": "J-PROBE::2",
+      "status": "candidate",
+      "verification": "input reference not confirmed",
+      "notes": "Do not bridge with SIG1–3 common, PE, VFD common or 24V PSU negative by inference."
+    },
+    {
+      "id": "TC-RUN-CTRL",
+      "marker": "CTRL-RUN",
+      "from": "CTRL1::RN",
+      "to": "SIG5::SIG.out",
+      "status": "candidate",
+      "verification": "controller function unverified",
+      "notes": "Conditional pendant Run input."
+    },
+    {
+      "id": "TC-RUN-FIELD",
+      "marker": "CTRL-RUN-FIELD",
+      "from": "SIG5::SIG.in",
+      "to": "J-CTRL::RUN",
+      "status": "candidate",
+      "verification": "pendant contacts unknown",
+      "notes": "Optional connector; no operator pendant changes authorized."
+    },
+    {
+      "id": "TC-HOLD-CTRL",
+      "marker": "CTRL-HOLD",
+      "from": "CTRL1::HD",
+      "to": "SIG6::SIG.out",
+      "status": "candidate",
+      "verification": "controller function unverified",
+      "notes": "Conditional Hold input."
+    },
+    {
+      "id": "TC-HOLD-FIELD",
+      "marker": "CTRL-HOLD-FIELD",
+      "from": "SIG6::SIG.in",
+      "to": "J-CTRL::HOLD",
+      "status": "candidate",
+      "verification": "pendant contacts unknown",
+      "notes": "Optional field connector."
+    },
+    {
+      "id": "TC-RESET-CTRL",
+      "marker": "CTRL-RESET",
+      "from": "CTRL1::RS",
+      "to": "SIG7::SIG.out",
+      "status": "candidate",
+      "verification": "terminal uninstalled, RS role unverified",
+      "notes": "RS is not an E-stop; do not treat as a safety function."
+    },
+    {
+      "id": "TC-RESET-FIELD",
+      "marker": "CTRL-RESET-FIELD",
+      "from": "SIG7::SIG.in",
+      "to": "J-CTRL::RESET",
+      "status": "candidate",
+      "verification": "terminal uninstalled",
+      "notes": "Only if keypad/MPG architecture needs discrete reset."
+    },
+    {
+      "id": "TC-USB",
+      "marker": "MCU-SERVICE-USB",
+      "from": "MCU1::USB-C",
+      "to": "J-USB-MCU::USB-C",
+      "status": "candidate",
+      "verification": "USB data, supply/backfeed unverified",
+      "notes": "Whole-cable harness H-USB-MCU-01; does not identify USB conductors."
+    },
+    {
+      "id": "TC-SPN-SPEED",
+      "marker": "SPN-SPEED",
+      "from": "CTRL1::VFD-10V?",
+      "to": "VFD1::10V IN",
+      "status": "candidate",
+      "verification": "analog polarity and voltage range unresolved",
+      "notes": "Previously proposed W-VFD-01 exists; do not duplicate that conductor."
+    },
+    {
+      "id": "TC-SPN-REF",
+      "marker": "SPN-REF",
+      "from": "CTRL1::VFD-GND?",
+      "to": "VFD1::GND",
+      "status": "candidate",
+      "verification": "isolation and analog reference unresolved",
+      "notes": "Previously proposed W-VFD-02 exists; do not tie to PE/24V return."
+    },
+    {
+      "id": "TC-SPN-RUN-COM",
+      "marker": "SPN-RUN-COM",
+      "from": "VFD1::GND",
+      "to": "KR01::11",
+      "status": "candidate",
+      "verification": "VFD settings and dry contact behavior unverified",
+      "notes": "Existing W-VFD-03 retained."
+    },
+    {
+      "id": "TC-SPN-RUN-NO",
+      "marker": "SPN-RUN",
+      "from": "KR01::14",
+      "to": "VFD1::FWD",
+      "status": "candidate",
+      "verification": "VFD settings and safety permissives unverified",
+      "notes": "Existing W-VFD-04 retained."
+    },
+    {
+      "id": "TC-KR01-COIL-A1",
+      "marker": "KR01-A1",
+      "from": "KR01::A1",
+      "to": null,
+      "status": "candidate",
+      "verification": "output/driver not chosen",
+      "notes": "Do not connect SPN PWM directly to coil."
+    },
+    {
+      "id": "TC-KR01-COIL-A2",
+      "marker": "KR01-A2",
+      "from": "KR01::A2",
+      "to": null,
+      "status": "candidate",
+      "verification": "output/driver not chosen",
+      "notes": "Leave jumpers absent."
+    },
+    {
+      "id": "TC-KR02-COIL-A1",
+      "marker": "KR02-A1",
+      "from": "KR02::A1",
+      "to": null,
+      "status": "candidate",
+      "verification": "cooling control source unknown",
+      "notes": "24V FAN output is not proven independently controllable."
+    },
+    {
+      "id": "TC-KR02-COIL-A2",
+      "marker": "KR02-A2",
+      "from": "KR02::A2",
+      "to": null,
+      "status": "candidate",
+      "verification": "return topology unknown",
+      "notes": "Do not bridge until sourcing/sinking architecture verified."
+    },
+    {
+      "id": "TC-KR02-CONTACT",
+      "marker": "COOL-CMD",
+      "from": "KR02::14",
+      "to": "J-PUMP::1",
+      "status": "candidate",
+      "verification": "pump/remote load voltage unknown",
+      "notes": "Use a rated external contactor/interface when appropriate; candidate only."
+    },
+    {
+      "id": "TC-KR03-COIL-A1",
+      "marker": "KR03-A1",
+      "from": "KR03::A1",
+      "to": null,
+      "status": "candidate",
+      "verification": "extraction command source unknown",
+      "notes": "No proven controller output."
+    },
+    {
+      "id": "TC-KR03-COIL-A2",
+      "marker": "KR03-A2",
+      "from": "KR03::A2",
+      "to": null,
+      "status": "candidate",
+      "verification": "return topology unknown",
+      "notes": "Do not bridge."
+    },
+    {
+      "id": "TC-KR03-CONTACT",
+      "marker": "DUST-CMD",
+      "from": "KR03::14",
+      "to": "J-DUST::ENABLE.1",
+      "status": "candidate",
+      "verification": "extraction remote interface not identified",
+      "notes": "No direct mains switching authorized."
+    },
+    {
+      "id": "TC-FAN-PLUS",
+      "marker": "FAN+",
+      "from": "CTRL1::FAN+",
+      "to": null,
+      "status": "candidate",
+      "verification": "behavior and rating unknown",
+      "notes": "Reserved native DC fan output, no downstream wire."
+    },
+    {
+      "id": "TC-FAN-MINUS",
+      "marker": "FAN-",
+      "from": "CTRL1::FAN-",
+      "to": null,
+      "status": "candidate",
+      "verification": "could be low-side PWM",
+      "notes": "Not presumed common with PSU return or relay A2."
+    },
+    {
+      "id": "TC-SPN-PLUS",
+      "marker": "SPN+",
+      "from": "CTRL1::SPN+",
+      "to": null,
+      "status": "candidate",
+      "verification": "DC spindle mode unresolved",
+      "notes": "Not assigned to VFD FWD contact."
+    },
+    {
+      "id": "TC-SPN-MINUS",
+      "marker": "SPN-",
+      "from": "CTRL1::SPN-",
+      "to": null,
+      "status": "candidate",
+      "verification": "may be PWM switching",
+      "notes": "Not assigned to relay coil without validated interface."
+    },
+    {
+      "id": "TC-PWM",
+      "marker": "PWM",
+      "from": "CTRL1::PWM",
+      "to": null,
+      "status": "candidate",
+      "verification": "pinout and role unknown",
+      "notes": "Reserve; no laser/SPN co-use implied."
+    },
+    {
+      "id": "TC-FCES",
+      "marker": "FCES",
+      "from": "CTRL1::FCES",
+      "to": null,
+      "status": "candidate",
+      "verification": "purpose unverified",
+      "notes": "Photographed marking only."
+    },
+    {
+      "id": "TC-LSR2",
+      "marker": "LASER-2P",
+      "from": "CTRL1::LSR-2P",
+      "to": null,
+      "status": "candidate",
+      "verification": "pinout not known",
+      "notes": "Reserved"
+    },
+    {
+      "id": "TC-LSR3",
+      "marker": "LASER-3P",
+      "from": "CTRL1::LSR-3P",
+      "to": null,
+      "status": "candidate",
+      "verification": "pinout not known",
+      "notes": "Reserved"
+    },
+    {
+      "id": "TC-LSR4",
+      "marker": "LASER-4P",
+      "from": "CTRL1::LSR-4P",
+      "to": null,
+      "status": "candidate",
+      "verification": "pinout not known",
+      "notes": "Reserved"
+    }
+  ],
+  "terminationScheduleRevision": 1
 }
