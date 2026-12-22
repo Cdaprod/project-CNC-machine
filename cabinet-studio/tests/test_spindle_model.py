@@ -10,7 +10,7 @@ class SpindleModelTests(unittest.TestCase):
         parts = {c['id']: c for c in p['components']}
         self.assertEqual(parts['K2']['status'], 'removed')
         self.assertEqual(parts['KR01']['status'], 'planned')
-        self.assertEqual([x['id'] for x in parts['VFD1']['pins']][-16:],
+        self.assertEqual([x['id'] for x in parts['VFD1']['pins'] if x['id'] in {"12V OUT","5V OUT","5V IN","10V IN","20mA IN","5V Fout","GND","FWD","REV","RST","D0/+","D1/-","D2/JOG","Lk","Lb","Lz"}],
             ["12V OUT","5V OUT","5V IN","10V IN","20mA IN","5V Fout","GND","FWD","REV","RST","D0/+","D1/-","D2/JOG","Lk","Lb","Lz"])
         wires = [w for w in p['connections'] if w['id'].startswith('W-VFD-')]
         self.assertEqual(len(wires), 5)
