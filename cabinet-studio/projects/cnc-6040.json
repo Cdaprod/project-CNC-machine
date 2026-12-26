@@ -43,7 +43,11 @@
       "pins": [],
       "notes": "Rail position and length estimated; measure actual profile and usable length.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 18,
+        "y": 213.5
+      }
     },
     {
       "id": "RAIL3",
@@ -559,7 +563,11 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 25,
+        "y": 116
+      }
     },
     {
       "id": "F02",
@@ -590,7 +598,11 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 37,
+        "y": 116
+      }
     },
     {
       "id": "F03",
@@ -621,7 +633,11 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 49,
+        "y": 116
+      }
     },
     {
       "id": "F04",
@@ -652,7 +668,11 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 61,
+        "y": 116
+      }
     },
     {
       "id": "F05",
@@ -683,7 +703,11 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 73,
+        "y": 116
+      }
     },
     {
       "id": "F06",
@@ -714,7 +738,11 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 85,
+        "y": 116
+      }
     },
     {
       "id": "F07",
@@ -745,7 +773,11 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified. Intentionally unassigned; no input bridge or outgoing wire proposed.\nF07 proposed for 24V relay coil protection pending Mornsun PSU loading, fuse rating, distribution bridge, output-driver and machine permissive verification. No F07 wiring added.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 97,
+        "y": 116
+      }
     },
     {
       "id": "TB01",
@@ -788,7 +820,11 @@
       ],
       "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 26.67,
+        "y": 196
+      }
     },
     {
       "id": "TB02",
@@ -831,7 +867,11 @@
       ],
       "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 38.67,
+        "y": 196
+      }
     },
     {
       "id": "TB03",
@@ -874,7 +914,11 @@
       ],
       "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 50.67,
+        "y": 196
+      }
     },
     {
       "id": "TB04",
@@ -917,7 +961,11 @@
       ],
       "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 61.67,
+        "y": 196
+      }
     },
     {
       "id": "TB05",
@@ -960,7 +1008,11 @@
       ],
       "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 73.67,
+        "y": 196
+      }
     },
     {
       "id": "PSU-02",
@@ -1433,7 +1485,11 @@
       ],
       "notes": "Driver current settings and terminal ordering must be verified; pin positions illustrative.",
       "evidence": "E04",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 23,
+        "y": 377
+      }
     },
     {
       "id": "DRV-Y",
@@ -1524,7 +1580,11 @@
       ],
       "notes": "Driver current settings and terminal ordering must be verified; pin positions illustrative.",
       "evidence": "E04",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 72,
+        "y": 377
+      }
     },
     {
       "id": "DRV-Z",
@@ -1615,7 +1675,11 @@
       ],
       "notes": "Driver current settings and terminal ordering must be verified; pin positions illustrative.",
       "evidence": "E04",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 121,
+        "y": 377
+      }
     },
     {
       "id": "CTRL1",
@@ -2031,7 +2095,7 @@
       "notes": "Board on raised acrylic plate. Planned move right without rotation; connector positions illustrative. Verify inputs/outputs before wiring. Dedicated analog VFD output pair modeled provisionally; verify pin order, voltage range, isolation and M5 response. Independent spindle-enable output not identified; existing EN is axis enable, not spindle enable.\nUSB-up owner spatial reference in PR #5: R04 is UART connector region hosting MCU1. CTRL1 spatialRegions and pin offsets are illustrative, not CAD-calibrated; native FAN/SPN/LASER/VFD connector candidates are labeled but switching/physical contact order unresolved. FreeCAD/KiCad source remains geometry authority.\n2026-12-21: selectable port/group inventory for USB-B, RS/PB/RN/HD, X/Y/Z +/- header, FAN/SPN, PWM, FCES, laser, 48V and offline. Pins represent provisional logical ports, not verified precise connector contacts, polarity or manufacturer pin spacing. Preserve prior legacy pins and wire IDs.",
       "evidence": "E04",
       "plannedPosition": {
-        "x": 245,
+        "x": 253,
         "y": 376
       },
       "surface": "backplate",
@@ -2619,7 +2683,7 @@
       "evidence": "E01",
       "surface": "backplate",
       "plannedPosition": {
-        "x": 180,
+        "x": 184,
         "y": 397
       }
     },
@@ -2666,7 +2730,7 @@
       "evidence": "E01",
       "surface": "backplate",
       "plannedPosition": {
-        "x": 190,
+        "x": 195,
         "y": 397
       }
     },
@@ -2713,7 +2777,7 @@
       "evidence": "E01",
       "surface": "backplate",
       "plannedPosition": {
-        "x": 200,
+        "x": 206,
         "y": 397
       }
     },
@@ -2760,7 +2824,7 @@
       "evidence": "E01",
       "surface": "backplate",
       "plannedPosition": {
-        "x": 210,
+        "x": 217,
         "y": 397
       },
       "terminationCandidate": "Probe PB"
@@ -2808,7 +2872,7 @@
       "evidence": "E01",
       "surface": "backplate",
       "plannedPosition": {
-        "x": 220,
+        "x": 228,
         "y": 397
       },
       "terminationCandidate": "Run RN"
@@ -2856,7 +2920,7 @@
       "evidence": "E01",
       "surface": "backplate",
       "plannedPosition": {
-        "x": 230,
+        "x": 239,
         "y": 397
       },
       "terminationCandidate": "Hold HD"
@@ -3873,7 +3937,7 @@
       "dimensionsVerified": false,
       "placementVerified": false,
       "plannedPosition": {
-        "x": 162,
+        "x": 167,
         "y": 397
       }
     },
@@ -3922,7 +3986,11 @@
       ],
       "dimensionsVerified": false,
       "placementVerified": false,
-      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Existing K2 VFD dry-contact interface remains authoritative and unchanged; this is a physical relay inventory proposal, not an electrically connected replacement.\nW-VFD-03/W-VFD-04 connect proposed VFD GND/FWD to contact 11/14; W-VFD-05 is a conditional trace-only 11→14 contact, NEVER an external wire. Coil source unresolved."
+      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Existing K2 VFD dry-contact interface remains authoritative and unchanged; this is a physical relay inventory proposal, not an electrically connected replacement.\nW-VFD-03/W-VFD-04 connect proposed VFD GND/FWD to contact 11/14; W-VFD-05 is a conditional trace-only 11→14 contact, NEVER an external wire. Coil source unresolved.",
+      "plannedPosition": {
+        "x": 350,
+        "y": 378
+      }
     },
     {
       "id": "KR02",
@@ -3969,7 +4037,11 @@
       ],
       "dimensionsVerified": false,
       "placementVerified": false,
-      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Cooling pump motor rating, coil supply, switching device suitability and cooling interlock unknown. No circuit wired in model.\nNo supply, driver or switched load endpoints identified; do not assume FAN/SPN native output is an independent binary switch. Control and mains contact segregation to be checked."
+      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Cooling pump motor rating, coil supply, switching device suitability and cooling interlock unknown. No circuit wired in model.\nNo supply, driver or switched load endpoints identified; do not assume FAN/SPN native output is an independent binary switch. Control and mains contact segregation to be checked.",
+      "plannedPosition": {
+        "x": 369,
+        "y": 378
+      }
     },
     {
       "id": "KR03",
@@ -4016,7 +4088,11 @@
       ],
       "dimensionsVerified": false,
       "placementVerified": false,
-      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Use only for an appropriately rated control input or contactor coil, not unverified direct motor switching. No circuit wired in model.\nNo supply, driver or switched load endpoints identified; do not assume FAN/SPN native output is an independent binary switch. Control and mains contact segregation to be checked."
+      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Use only for an appropriately rated control input or contactor coil, not unverified direct motor switching. No circuit wired in model.\nNo supply, driver or switched load endpoints identified; do not assume FAN/SPN native output is an independent binary switch. Control and mains contact segregation to be checked.",
+      "plannedPosition": {
+        "x": 388,
+        "y": 378
+      }
     },
     {
       "id": "J-USB-MCU",
@@ -4295,6 +4371,65 @@
       "placementVerified": false,
       "placementState": "unplaced",
       "possibleDuplicateOf": "FAN1"
+    },
+    {
+      "id": "RAIL2A",
+      "name": "TH35 rail · proposed upper fuse row",
+      "x": 18,
+      "y": 133.5,
+      "w": 90,
+      "h": 35,
+      "depth": null,
+      "kind": "rail",
+      "domain": "mechanical",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [],
+      "notes": "Illustrative upper rail for stacked fuse bank. Verify available length, mounting and cable clearance.",
+      "surface": "backplate"
+    },
+    {
+      "id": "TB06",
+      "name": "Double-level 6 · spare",
+      "x": 85.67,
+      "y": 196,
+      "w": 7,
+      "h": 70,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "control",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "U.in",
+          "x": 2.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Additional block reported by owner. Proposed spare location; no electrical assignments. Verify dimensions and terminal continuity.",
+      "surface": "backplate"
     }
   ],
   "connections": [
@@ -8109,6 +8244,11 @@
       "id": "D21-FIELD-INTERFACES",
       "status": "reported",
       "text": "Owner reports a drilled 15 mm front-door USB-C service bulkhead intended for MCU1 (XIAO ESP32-C3), not Doesbot's native USB-B. Other controller ports and planned field connectors registered as provisional selectable logical endpoints; no new physical conductors, relay coil supply or bridges inferred. SIG4–6 physically empty. SIG7/8 optional planned and placement needs redesign."
+    },
+    {
+      "id": "D21-STACKED-RAILS",
+      "status": "planned",
+      "text": "Proposed rail 2 uses an upper F01–F07 row and lower TB01–TB06 row beside the PSUs. Rail 3 retains the approved order with small service gaps. Coordinates and clearances are illustrative; verify rail mounting, terminal access and wire bend radii. No electrical assignments or bridges changed."
     }
   ],
   "layoutRevision": 3,
@@ -10131,5 +10271,6 @@
       "Pn28 selects one relay condition at a time. Isolated ESP32 monitoring requires a suitable interface.",
       "Cooling must be established before spindle operation. No cooling interlock or hardware safety approval is asserted."
     ]
-  }
+  },
+  "stackedRailRevision": 1
 }

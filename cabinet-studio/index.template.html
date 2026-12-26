@@ -151,6 +151,7 @@ function migrateInterfaceInventory(q){
 }
 // Upgrade only untouched provisional placements. Preserve all user edits.
 function migrateVisual(q){
+ CabinetRouting.migrateStackedLayout(q,seed);
  CabinetRouting.migrateReviewedRoutes(q,seed);
  if(!q.vfdReference&&seed.vfdReference)q.vfdReference=copy(seed.vfdReference);
  if((q.visualRevision||0)>=1)return q;
