@@ -8970,6 +8970,240 @@
           187,
           548
         ]
+      ],
+      "W011": [
+        [
+          112.33,
+          254
+        ],
+        [
+          112.33,
+          330
+        ],
+        [
+          297.05,
+          330
+        ],
+        [
+          297.05,
+          493.1
+        ],
+        [
+          329.67,
+          493.1
+        ],
+        [
+          329.67,
+          492
+        ]
+      ],
+      "W043": [
+        [
+          300,
+          395.33
+        ],
+        [
+          294,
+          395.33
+        ],
+        [
+          294,
+          373
+        ],
+        [
+          182.33,
+          373
+        ],
+        [
+          182.33,
+          397
+        ]
+      ],
+      "W062": [
+        [
+          300,
+          414.67
+        ],
+        [
+          290,
+          414.67
+        ],
+        [
+          290,
+          379
+        ],
+        [
+          199.33,
+          379
+        ],
+        [
+          199.33,
+          397
+        ]
+      ],
+      "W064": [
+        [
+          199.33,
+          467
+        ],
+        [
+          199.33,
+          515
+        ],
+        [
+          226.99999999999997,
+          515
+        ],
+        [
+          226.99999999999997,
+          548
+        ],
+        [
+          229.99999999999997,
+          548
+        ]
+      ],
+      "W070": [
+        [
+          201.67,
+          467
+        ],
+        [
+          201.67,
+          520
+        ],
+        [
+          229.99999999999997,
+          520
+        ],
+        [
+          229.99999999999997,
+          548
+        ]
+      ],
+      "W081": [
+        [
+          300,
+          434
+        ],
+        [
+          286,
+          434
+        ],
+        [
+          286,
+          385
+        ],
+        [
+          216.33,
+          385
+        ],
+        [
+          216.33,
+          397
+        ]
+      ],
+      "W083": [
+        [
+          216.33,
+          467
+        ],
+        [
+          216.33,
+          525
+        ],
+        [
+          270,
+          525
+        ],
+        [
+          270,
+          548
+        ],
+        [
+          273,
+          548
+        ]
+      ],
+      "W087": [
+        [
+          218.67,
+          467
+        ],
+        [
+          218.67,
+          530
+        ],
+        [
+          273,
+          530
+        ],
+        [
+          273,
+          548
+        ]
+      ],
+      "W129": [
+        [
+          275.33,
+          308
+        ],
+        [
+          275.33,
+          348
+        ],
+        [
+          326.2,
+          348
+        ],
+        [
+          326.2,
+          404
+        ]
+      ],
+      "W130": [
+        [
+          286.67,
+          308
+        ],
+        [
+          286.67,
+          345
+        ],
+        [
+          331.4,
+          345
+        ],
+        [
+          331.4,
+          404
+        ]
+      ],
+      "W015": [
+        [
+          122.67,
+          254
+        ],
+        [
+          122.67,
+          327
+        ],
+        [
+          300.95,
+          327
+        ],
+        [
+          300.95,
+          276.9
+        ],
+        [
+          286.67,
+          276.9
+        ],
+        [
+          286.67,
+          278
+        ]
       ]
     },
     "endpoints": {
@@ -9052,281 +9286,150 @@
           "component": "SIG1",
           "pin": "0V.in"
         }
+      ],
+      "W011": [
+        {
+          "component": "TB04",
+          "pin": "U.out"
+        },
+        {
+          "component": "CTRL1",
+          "pin": "VIN"
+        }
+      ],
+      "W043": [
+        {
+          "component": "CTRL1",
+          "pin": "Xlim"
+        },
+        {
+          "component": "SIG1",
+          "pin": "SIG.out"
+        }
+      ],
+      "W062": [
+        {
+          "component": "CTRL1",
+          "pin": "Ylim"
+        },
+        {
+          "component": "SIG2",
+          "pin": "SIG.out"
+        }
+      ],
+      "W064": [
+        {
+          "component": "SIG2",
+          "pin": "SIG.in"
+        },
+        {
+          "component": "J-LIM-Y",
+          "pin": "1"
+        }
+      ],
+      "W070": [
+        {
+          "component": "J-LIM-Y",
+          "pin": "2"
+        },
+        {
+          "component": "SIG2",
+          "pin": "0V.in"
+        }
+      ],
+      "W081": [
+        {
+          "component": "CTRL1",
+          "pin": "Zlim"
+        },
+        {
+          "component": "SIG3",
+          "pin": "SIG.out"
+        }
+      ],
+      "W083": [
+        {
+          "component": "SIG3",
+          "pin": "SIG.in"
+        },
+        {
+          "component": "J-LIM-Z",
+          "pin": "1"
+        }
+      ],
+      "W087": [
+        {
+          "component": "J-LIM-Z",
+          "pin": "2"
+        },
+        {
+          "component": "SIG3",
+          "pin": "0V.in"
+        }
+      ],
+      "W129": [
+        {
+          "component": "DC1",
+          "pin": "OUT+"
+        },
+        {
+          "component": "MCU1",
+          "pin": "5V?"
+        }
+      ],
+      "W130": [
+        {
+          "component": "DC1",
+          "pin": "OUT-"
+        },
+        {
+          "component": "MCU1",
+          "pin": "GND"
+        }
+      ],
+      "W015": [
+        {
+          "component": "TB05",
+          "pin": "L.out"
+        },
+        {
+          "component": "DC1",
+          "pin": "IN-"
+        }
       ]
     },
     "supersededRoutes": {
-      "W011": {
+      "W103": {
         "route": [
           [
-            112.33,
-            254
+            235.67,
+            397
           ],
           [
-            112.33,
-            330
+            235.67,
+            395.9
           ],
           [
-            297.05,
-            330
+            241.05,
+            395.9
           ],
           [
-            297.05,
-            493.1
+            241.05,
+            472.67
           ],
-          [
-            329.67,
-            493.1
-          ],
-          [
-            329.67,
-            492
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "TB04",
-            "pin": "U.out"
-          },
-          {
-            "component": "CTRL1",
-            "pin": "VIN"
-          }
-        ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W043": {
-        "route": [
           [
             300,
-            395.33
-          ],
-          [
-            294,
-            395.33
-          ],
-          [
-            294,
-            373
-          ],
-          [
-            182.33,
-            373
-          ],
-          [
-            182.33,
-            397
+            472.67
           ]
         ],
         "endpoints": [
+          {
+            "component": "SIG4",
+            "pin": "0V.out"
+          },
           {
             "component": "CTRL1",
-            "pin": "Xlim"
-          },
-          {
-            "component": "SIG1",
-            "pin": "SIG.out"
-          }
-        ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W062": {
-        "route": [
-          [
-            300,
-            414.67
-          ],
-          [
-            290,
-            414.67
-          ],
-          [
-            290,
-            379
-          ],
-          [
-            199.33,
-            379
-          ],
-          [
-            199.33,
-            397
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "CTRL1",
-            "pin": "Ylim"
-          },
-          {
-            "component": "SIG2",
-            "pin": "SIG.out"
-          }
-        ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W064": {
-        "route": [
-          [
-            199.33,
-            467
-          ],
-          [
-            199.33,
-            515
-          ],
-          [
-            226.99999999999997,
-            515
-          ],
-          [
-            226.99999999999997,
-            548
-          ],
-          [
-            229.99999999999997,
-            548
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "SIG2",
-            "pin": "SIG.in"
-          },
-          {
-            "component": "J-LIM-Y",
-            "pin": "1"
-          }
-        ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W070": {
-        "route": [
-          [
-            201.67,
-            467
-          ],
-          [
-            201.67,
-            520
-          ],
-          [
-            229.99999999999997,
-            520
-          ],
-          [
-            229.99999999999997,
-            548
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "J-LIM-Y",
-            "pin": "2"
-          },
-          {
-            "component": "SIG2",
-            "pin": "0V.in"
-          }
-        ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W081": {
-        "route": [
-          [
-            300,
-            434
-          ],
-          [
-            286,
-            434
-          ],
-          [
-            286,
-            385
-          ],
-          [
-            216.33,
-            385
-          ],
-          [
-            216.33,
-            397
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "CTRL1",
-            "pin": "Zlim"
-          },
-          {
-            "component": "SIG3",
-            "pin": "SIG.out"
-          }
-        ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W083": {
-        "route": [
-          [
-            216.33,
-            467
-          ],
-          [
-            216.33,
-            525
-          ],
-          [
-            270,
-            525
-          ],
-          [
-            270,
-            548
-          ],
-          [
-            273,
-            548
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "SIG3",
-            "pin": "SIG.in"
-          },
-          {
-            "component": "J-LIM-Z",
-            "pin": "1"
-          }
-        ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W087": {
-        "route": [
-          [
-            218.67,
-            467
-          ],
-          [
-            218.67,
-            530
-          ],
-          [
-            273,
-            530
-          ],
-          [
-            273,
-            548
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "J-LIM-Z",
-            "pin": "2"
-          },
-          {
-            "component": "SIG3",
-            "pin": "0V.in"
+            "pin": "SIG-GND"
           }
         ],
         "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
@@ -9364,7 +9467,7 @@
             "pin": "SIG.out"
           }
         ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
+        "reason": "Historical optional probe remains removed; SIG04 is reserved."
       },
       "W099": {
         "route": [
@@ -9399,7 +9502,7 @@
             "pin": "1"
           }
         ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
+        "reason": "Historical optional probe remains removed; SIG04 is reserved."
       },
       "W102": {
         "route": [
@@ -9430,147 +9533,11 @@
             "pin": "0V.in"
           }
         ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W103": {
-        "route": [
-          [
-            235.67,
-            397
-          ],
-          [
-            235.67,
-            395.9
-          ],
-          [
-            241.05,
-            395.9
-          ],
-          [
-            241.05,
-            472.67
-          ],
-          [
-            300,
-            472.67
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "SIG4",
-            "pin": "0V.out"
-          },
-          {
-            "component": "CTRL1",
-            "pin": "SIG-GND"
-          }
-        ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W129": {
-        "route": [
-          [
-            275.33,
-            308
-          ],
-          [
-            275.33,
-            348
-          ],
-          [
-            326.2,
-            348
-          ],
-          [
-            326.2,
-            404
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "DC1",
-            "pin": "OUT+"
-          },
-          {
-            "component": "MCU1",
-            "pin": "5V?"
-          }
-        ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W130": {
-        "route": [
-          [
-            286.67,
-            308
-          ],
-          [
-            286.67,
-            345
-          ],
-          [
-            331.4,
-            345
-          ],
-          [
-            331.4,
-            404
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "DC1",
-            "pin": "OUT-"
-          },
-          {
-            "component": "MCU1",
-            "pin": "GND"
-          }
-        ],
-        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
-      },
-      "W015": {
-        "route": [
-          [
-            122.67,
-            254
-          ],
-          [
-            122.67,
-            327
-          ],
-          [
-            300.95,
-            327
-          ],
-          [
-            300.95,
-            276.9
-          ],
-          [
-            286.67,
-            276.9
-          ],
-          [
-            286.67,
-            278
-          ]
-        ],
-        "endpoints": [
-          {
-            "component": "TB05",
-            "pin": "L.out"
-          },
-          {
-            "component": "DC1",
-            "pin": "IN-"
-          }
-        ],
-        "reason": "DC1 proposed position moved to clear PSU-01; requalify"
+        "reason": "Historical optional probe remains removed; SIG04 is reserved."
       }
     },
-    "routeRevision": 2,
-    "notes": "Reviewed main routes retained when endpoints and positions match. Router validates clearance and rejects conflicting overrides at display time."
+    "routeRevision": 3,
+    "notes": "Reviewed main paths retained for unchanged circuit endpoints. Moved endpoints are reattached locally and checked against current geometry. Changed circuit identities remain archived for review."
   },
   "ctrlSpatialRevision": 1,
   "relayTraceRevision": 1,

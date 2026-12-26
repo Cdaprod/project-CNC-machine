@@ -52,9 +52,9 @@ test('spare field terminals and electrical segregation remain explicit',()=>{
  assert(!active.some(w=>[w.from,w.to].some(e=>e.component==='PE-SIG')),'ground not inferred');
  assert.equal(p.connections.filter(w=>w.id.startsWith('W-KR0')&&w.kind==='wire').length,0);
 });
-test('routing authority archives changed paths but keeps unrelated reviews',()=>{
- const route=p.diagramRouting;assert(route.supersededRoutes.W043&&route.supersededRoutes.W103&&route.supersededRoutes.W129);
- assert(!route.routes.W043&&!route.routes.W103&&!route.routes.W129);
+test('routing authority retains matching paths and archives changed circuits',()=>{
+ const route=p.diagramRouting;assert(route.routes.W043&&route.routes.W129&&route.supersededRoutes.W103);
+ assert(!route.supersededRoutes.W043&&!route.routes.W103&&!route.supersededRoutes.W129);
  for(const id of Object.keys(route.routes))assert(route.endpoints[id],'missing active endpoint '+id);
  const batch=R.batch(p,'backplate','planned',true);
  for(const id of ['W043','W062','W081','W103','W-VFD-03','W-VFD-04'])assert(batch[id]&&!batch[id].unrouted,id);

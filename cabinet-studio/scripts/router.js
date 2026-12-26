@@ -11,6 +11,23 @@ function harnessKey(p,sid,w){return hmiPort(p,sid,w)?.key||bottomPort(p,sid,w)?.
 function harnessGroups(p,sid,wires){const groups=new Map();for(const w of wires){const remote=remoteSurface(p,w,sid);if(!remote)continue;const key=harnessKey(p,sid,w);if(!groups.has(key))groups.set(key,{key,remote,port:wirePortal(p,sid,w),wires:[]});groups.get(key).wires.push(w)}return [...groups.values()]}
 function migrateHarness(p,seed){if((p.harnessRevision||0)>=1)return p;p.harnessPorts=JSON.parse(JSON.stringify(seed.harnessPorts||{}));p.harnessRevision=1;return p}
 
+// Restore only archived paths whose identity and geometry match the shipped
+// baseline. User-edited paths and changed electrical endpoints are retained.
+function migrateReviewedRoutes(q,seed){
+ const d=q.diagramRouting,src=seed.diagramRouting;
+ if(!d||!src||(d.routeRevision||0)>=3)return q;
+ d.routes=d.routes||{};d.endpoints=d.endpoints||{};
+ for(const [id,h] of Object.entries(d.supersededRoutes||{})){
+  const path=src.routes[id],ends=src.endpoints[id],w=q.connections.find(w=>w.id===id);
+  if(!path||!ends||!w||w.status==='removed'||d.routes[id]||
+     JSON.stringify(h.route)!==JSON.stringify(path)||JSON.stringify(h.endpoints)!==JSON.stringify(ends)||
+     JSON.stringify([w.from,w.to])!==JSON.stringify(ends))continue;
+  d.routes[id]=JSON.parse(JSON.stringify(path));d.endpoints[id]=JSON.parse(JSON.stringify(ends));
+  delete d.supersededRoutes[id];
+ }
+ d.routeRevision=3;return q;
+}
+
 function pos(p,c,v){const a=v==='planned'&&c.plannedPosition?c.plannedPosition:c;if(c.attachedTo){const parent=p.components.find(x=>x.id===c.attachedTo);if(parent&&parent!==c){const q=v==='planned'&&parent.plannedPosition?parent.plannedPosition:parent;return {x:q.x+c.attachmentOffset.x,y:q.y+c.attachmentOffset.y}}}if(!c.mirrorOf)return a;const src=p.components.find(x=>x.id===c.mirrorOf),door=p.surfaces?.find(s=>s.id===sf(c));if(!src)return a;const q=v==='planned'&&src.plannedPosition?src.plannedPosition:src;return {x:(door?.width||p.cabinet.width)-q.x-(src.w+c.w)/2,y:q.y+(src.h-c.h)/2}}
 const same=(a,b)=>a&&b&&a[0]===b[0]&&a[1]===b[1];
 const inside=(a,r)=>a[0]>r.x+1e-7&&a[0]<r.r-1e-7&&a[1]>r.y+1e-7&&a[1]<r.b-1e-7;
@@ -31,7 +48,66 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  const exCache=new Map(),ex=e=>{const k=e.component+':'+e.pin;if(!exCache.has(k))exCache.set(k,exits(e));return exCache.get(k)};
  // Layout-relative, separated lanes. These are drawing preferences, not verified physical routing.
  const preferred=new Map(),reserve=[];
- const register=(w,q)=>{const a=ep(w.from),z=ep(w.to),aa=ex(w.from),bb=ex(w.to);if(!aa.length||!bb.length)return;for(const u of aa)for(const v of bb){const path=[a,u,...q,v,z],mid=path.slice(1,-1),ok=mid.slice(1).every((x,i)=>clear(mid[i],x));const c=ok&&clean(path);if(c){preferred.set(w.id,c);reserve.push(...c.slice(1).map((b,i)=>[c[i],b]));return}}};
+ const register=(w,q)=>{if(preferred.has(w.id))return;const a=ep(w.from),z=ep(w.to),aa=ex(w.from),bb=ex(w.to);if(!aa.length||!bb.length)return;for(const u of aa)for(const v of bb){const path=[a,u,...q,v,z],mid=path.slice(1,-1),ok=mid.slice(1).every((x,i)=>clear(mid[i],x));const c=ok&&clean(path);if(c){preferred.set(w.id,c);reserve.push(...c.slice(1).map((b,i)=>[c[i],b]));return}}};
+ // Reviewed routes take priority over automatic and circuit-specific lanes.
+ // Reattach only the ends that moved, while keeping the reviewed middle.
+ const reviewed=new Set();
+ if(p.diagramRouting?.surface===sid&&p.diagramRouting.view===v&&showPlanned){
+  const sameEndpoint=(a,b)=>a&&b&&a.component===b.component&&a.pin===b.pin;
+  const on=(a,b,c)=>(a[0]===b[0]&&c[0]===a[0]&&c[1]>=Math.min(a[1],b[1])&&c[1]<=Math.max(a[1],b[1]))||(a[1]===b[1]&&c[1]===a[1]&&c[0]>=Math.min(a[0],b[0])&&c[0]<=Math.max(a[0],b[0]));
+  for(const w of ws){
+   const q=p.diagramRouting.routes?.[w.id],ids=p.diagramRouting.endpoints?.[w.id];
+   if(w.kind!=='wire'||w.route?.length||w.surfaceRoutes?.[sid]?.length||remoteSurface(p,w,sid)||!Array.isArray(q)||q.length<2||!Array.isArray(ids)||!sameEndpoint(w.from,ids[0])||!sameEndpoint(w.to,ids[1])||!q.every(a=>Array.isArray(a)&&a.length===2&&a.every(Number.isFinite)&&bound(a)))continue;
+   const a=ep(w.from),z=ep(w.to),start=ex(w.from),end=ex(w.to);
+   if(!a||!z||!start.length||!end.length)continue;
+   const laneClear=path=>!path.slice(1).some((b,i)=>reserve.some(([c,d])=>overlap(path[i],b,c,d)>1e-6));
+   const valid=path=>path&&laneClear(path)&&path.length>=2&&path.every(bound)&&path.every((b,i)=>!i||b[0]===path[i-1][0]||b[1]===path[i-1][1])&&start.some(u=>end.some(t=>on(a,path[1],u)&&on(path.at(-2),z,t)&&[u,...path.slice(1,-1),t].every((b,i,pts)=>!i||clear(pts[i-1],b))));
+   let chosen=null;
+   if(same(a,q[0])&&same(z,q.at(-1))&&valid(q))chosen=q;
+   if(!chosen&&q.length>=3){
+    const candidates=[],joins=(u,v)=>[[u,[u[0],v[1]],v],[u,[v[0],u[1]],v]];
+    for(let left=1;left<=Math.min(3,q.length-2);left++)
+     for(let right=q.length-2;right>=Math.max(left,q.length-4);right--)
+      for(const u of start)for(const t of end)
+       for(const first of joins(u,q[left]))for(const last of joins(q[right],t)){
+        const path=clean([a,...first,...q.slice(left+1,right+1),...last,z]);
+        if(!valid(path))continue;
+        const length=path.slice(1).reduce((n,b,i)=>n+Math.abs(b[0]-path[i][0])+Math.abs(b[1]-path[i][1]),0);
+        candidates.push({path,score:(left+q.length-1-right)*100+length+path.length*2});
+       }
+    candidates.sort((a,b)=>a.score-b.score);chosen=candidates[0]?.path||null;
+   }
+   // When a moved enclosure blocks the old lane, retain a reviewed bend
+   // and reconnect around the current obstacle boundaries.
+   if(!chosen&&q.length>=3){
+    const link=(u,t)=>{
+     const options=[[u,[u[0],t[1]],t],[u,[t[0],u[1]],t]];
+     for(const r of obs){
+      for(const x of [r.x-.05,r.x-2,r.x-4,r.r+.05,r.r+2,r.r+4])options.push([u,[x,u[1]],[x,t[1]],t]);
+      for(const y of [r.y-.05,r.y-2,r.y-4,r.b+.05,r.b+2,r.b+4])options.push([u,[u[0],y],[t[0],y],t]);
+     }
+     let best=null,cost=Infinity;
+     for(const raw of options){
+      const path=clean(raw);
+      if(!path||!laneClear(path)||!path.every(bound)||!path.slice(1).every((b,i)=>clear(path[i],b)))continue;
+      const n=path.slice(1).reduce((sum,b,i)=>sum+Math.abs(b[0]-path[i][0])+Math.abs(b[1]-path[i][1]),0)+path.length*4;
+      if(n<cost){best=path;cost=n;}
+     }
+     return best;
+    };
+    let score=Infinity;
+    for(let k=1;k<q.length-1;k++)for(const u of start)for(const t of end){
+     const first=link(u,q[k]),last=link(q[k],t);
+     if(!first||!last)continue;
+     const path=clean([a,...first,...last,z]);
+     if(!valid(path))continue;
+     const n=path.slice(1).reduce((sum,b,i)=>sum+Math.abs(b[0]-path[i][0])+Math.abs(b[1]-path[i][1]),0)+path.length*4;
+     if(n<score){chosen=path;score=n;}
+    }
+   }
+   if(chosen){preferred.set(w.id,chosen);reviewed.add(w.id);reserve.push(...chosen.slice(1).map((b,i)=>[chosen[i],b]));}
+  }
+ }
  if(sid==='backplate'){
  const fs=parts.filter(c=>/^F0[1-7]$/.test(c.id)),ts=parts.filter(c=>/^TB0[1-5]$/.test(c.id));
  if(fs.length===7&&ts.length===5){const right=Math.max(...fs.map(c=>pos(p,c,v).x+c.w)),left=Math.min(...ts.map(c=>pos(p,c,v).x)),bottom=Math.max(...[...fs,...ts].map(c=>pos(p,c,v).y+c.h)),top=Math.min(...[...fs,...ts].map(c=>pos(p,c,v).y));
@@ -107,7 +183,7 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  if(best){reserve.push(...best.paths[0].slice(1).map((b,i)=>[best.paths[0][i],b]));result[w.id]={paths:best.paths,cross:true,unrouted:false,portal:goal,remote,routeAuthority:manual.length?'manual':'diagram-only bounded corridor'};continue}
  result[w.id]={paths:[[q],[goal]],cross:true,unrouted:true,portal:goal,remote,reason:manual.length?'Cross-surface waypoints obstructed or non-orthogonal':'No clear route to transition port'};continue
 }if(w.kind!=='wire'){const sigBridge=w.kind==='bridge'&&w.id.startsWith('B-SIG-0V-')&&[w.from,w.to].every(e=>/^SIG[1-4]$/.test(e.component)&&e.pin==='0V.out');const pts=sigBridge&&a[1]===z[1]? [a,[a[0],a[1]+3],[z[0],z[1]+3],z]:[a,z];result[w.id]={paths:[pts],internal:true,unrouted:false};continue}
- if(preferred.has(w.id)){result[w.id]={paths:[preferred.get(w.id)],lane:true};continue}
+ if(preferred.has(w.id)){result[w.id]={paths:[preferred.get(w.id)],lane:true,...(reviewed.has(w.id)?{selective:true,routeAuthority:'diagram-only reviewed staircase'}:{})};continue}
  const aa=ex(w.from),bb=ex(w.to);if(w.route?.length){let best=null;for(const u of aa)for(const v of bb){const q=[u,...w.route,v];if(q.slice(1).every((x,i)=>clear(q[i],x)))best=clean([a,...q,z])}result[w.id]=best?{paths:[best]}:{paths:[[a],[z]],unrouted:true,reason:'Manual waypoints obstructed or non-orthogonal'};continue}
  let best=null;for(const u of aa)for(const v of bb){const r=search(u,v,w.domain,a,z);if(!r)continue;const cost=r.cost+Math.abs(a[0]-u[0])+Math.abs(a[1]-u[1])+Math.abs(z[0]-v[0])+Math.abs(z[1]-v[1]);if(!best||cost<best.cost)best={...r,cost}}
  if(best){for(let i=1;i<best.chain.length;i++){const k=ek(best.chain[i-1],best.chain[i]);if(!used.has(k))used.set(k,[]);used.get(k).push(w.domain)}const pts=clean([a,...best.points,z]);if(pts&&new Set(pts.map(q=>q.join(','))).size===pts.length){result[w.id]={paths:[pts]};continue}}
@@ -118,23 +194,44 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  if(p.diagramRouting?.surface===sid&&p.diagramRouting.view===v&&showPlanned){
   const originalResults={...result};
   for(const w of ws){
+   if(reviewed.has(w.id)||!remoteSurface(p,w,sid))continue;
    const q=p.diagramRouting.routes?.[w.id],old=result[w.id];
    if(![w.from,w.to].every((e,i)=>e.component===p.diagramRouting.endpoints?.[w.id]?.[i]?.component&&e.pin===p.diagramRouting.endpoints?.[w.id]?.[i]?.pin)||w.kind!=='wire'||w.route?.length||w.surfaceRoutes?.[sid]?.length||!old||old.unrouted||!Array.isArray(q)||q.length<2||!q.every(a=>Array.isArray(a)&&a.length===2&&a.every(Number.isFinite)&&bound(a)))continue;
-   const original=old.paths[0],a=q[0],z=q[q.length-1],cross=old.cross;
-   if(!same(a,original[0])||!same(z,original[original.length-1])||!clean(q)||q.some((b,i)=>i&&b[0]!==q[i-1][0]&&b[1]!==q[i-1][1]))continue;
-   // Split endpoint stubs at valid exits; only the endpoint's own enclosure may
-   // be traversed. Nested modules (e.g. MCU on controller) share that allowance.
+   const original=old.paths[0],a=original[0],z=original.at(-1),cross=old.cross;
    const local=sf(by.get(w.from.component))===sid?w.from:w.to;
    const start=ex(local),end=cross?[z]:ex(w.to);
    const on=(a,b,c)=> (a[0]===b[0]&&c[0]===a[0]&&c[1]>=Math.min(a[1],b[1])&&c[1]<=Math.max(a[1],b[1]))||(a[1]===b[1]&&c[1]===a[1]&&c[0]>=Math.min(a[0],b[0])&&c[0]<=Math.max(a[0],b[0]));
-   if(!start.some(u=>end.some(t=>on(a,q[1],u)&&on(q[q.length-2],z,t)&&[u,...q.slice(1,-1),t].every((b,i,pts)=>!i||clear(pts[i-1],b)))))continue;
-   result[w.id]={...old,paths:[q],selective:true,routeAuthority:'diagram-only reviewed staircase'};
+   const valid=path=>{
+    if(!path||path.length<2||!path.every(bound)||path.some((b,i)=>i&&b[0]!==path[i-1][0]&&b[1]!==path[i-1][1]))return false;
+    return start.some(u=>end.some(t=>on(a,path[1],u)&&on(path.at(-2),z,t)&&[u,...path.slice(1,-1),t].every((b,i,pts)=>!i||clear(pts[i-1],b))));
+   };
+   let chosen=null;
+   if(same(a,q[0])&&same(z,q.at(-1))&&valid(q))chosen=q;
+   // Retain the middle of the reviewed path and reconnect moved ends through
+   // their current terminal exits. Only short edits at either end are tried.
+   if(!chosen&&q.length>=3){
+    const candidates=[];
+    const joins=(u,v)=>[[u,[u[0],v[1]],v],[u,[v[0],u[1]],v]];
+    for(let left=1;left<=Math.min(3,q.length-2);left++)
+     for(let right=q.length-2;right>=Math.max(left,q.length-4);right--)
+      for(const u of start)for(const t of end)
+       for(const first of joins(u,q[left]))for(const last of joins(q[right],t)){
+        const path=clean([a,...first,...q.slice(left+1,right+1),...last,z]);
+        if(!valid(path))continue;
+        const length=path.slice(1).reduce((n,b,i)=>n+Math.abs(b[0]-path[i][0])+Math.abs(b[1]-path[i][1]),0);
+        candidates.push({path,score:(left+q.length-1-right)*100+length+path.length*2});
+       }
+    candidates.sort((a,b)=>a.score-b.score);
+    chosen=candidates[0]?.path||null;
+   }
+   if(!chosen)continue;
+   result[w.id]={...old,paths:[chosen],selective:true,routeAuthority:'diagram-only reviewed staircase'};
   }
   // A later manual edit or fallback may occupy a reviewed lane. Reject only
   // the affected override; never displace the locked route. Tiny co-terminal
   // exit/portal stubs are tolerated within the existing endpoint marker.
   let changed=true;while(changed){changed=false;for(const [id,r] of Object.entries(result)){
-   if(!r.selective)continue;const q=r.paths[0];
+   if(!r.selective||reviewed.has(id))continue;const q=r.paths[0];
    const conflict=Object.entries(result).some(([key,other])=>{
     if(key===id||other.internal||other.unrouted)return false;
     return other.paths.some(path=>q.slice(1).some((b,i)=>path.slice(1).some((d,j)=>{
@@ -254,5 +351,5 @@ function relayContactCondition(w,energized={}){
  const on=!!energized[m[1]];
  return m[2]==='energized'?on:!on;
 }
-const api={terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
+const api={migrateReviewedRoutes,terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
