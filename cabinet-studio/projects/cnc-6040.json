@@ -43,7 +43,11 @@
       "pins": [],
       "notes": "Rail position and length estimated; measure actual profile and usable length.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 18,
+        "y": 213.5
+      }
     },
     {
       "id": "RAIL3",
@@ -559,7 +563,11 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 25,
+        "y": 116
+      }
     },
     {
       "id": "F02",
@@ -590,7 +598,11 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 37,
+        "y": 116
+      }
     },
     {
       "id": "F03",
@@ -621,7 +633,11 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 49,
+        "y": 116
+      }
     },
     {
       "id": "F04",
@@ -652,7 +668,11 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 61,
+        "y": 116
+      }
     },
     {
       "id": "F05",
@@ -683,7 +703,11 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 73,
+        "y": 116
+      }
     },
     {
       "id": "F06",
@@ -714,11 +738,15 @@
       ],
       "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 85,
+        "y": 116
+      }
     },
     {
       "id": "F07",
-      "name": "Fuse 07 · SPARE — unassigned",
+      "name": "Fuse 07 · Auxiliary relay control (candidate)",
       "x": 73,
       "y": 184,
       "w": 6,
@@ -743,9 +771,13 @@
           "verified": false
         }
       ],
-      "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified. Intentionally unassigned; no input bridge or outgoing wire proposed.",
+      "notes": "Proposed assignment; holder ratings, fuse size and input/output orientation unverified. Intentionally unassigned; no input bridge or outgoing wire proposed.\nF07 proposed for 24V relay coil protection pending Mornsun PSU loading, fuse rating, distribution bridge, output-driver and machine permissive verification. No F07 wiring added.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 97,
+        "y": 116
+      }
     },
     {
       "id": "TB01",
@@ -788,7 +820,11 @@
       ],
       "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 26.67,
+        "y": 196
+      }
     },
     {
       "id": "TB02",
@@ -831,7 +867,11 @@
       ],
       "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 38.67,
+        "y": 196
+      }
     },
     {
       "id": "TB03",
@@ -874,7 +914,11 @@
       ],
       "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 50.67,
+        "y": 196
+      }
     },
     {
       "id": "TB04",
@@ -917,7 +961,11 @@
       ],
       "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 61.67,
+        "y": 196
+      }
     },
     {
       "id": "TB05",
@@ -960,7 +1008,11 @@
       ],
       "notes": "Upper/lower through connections and bridge slot positions provisional; verify exact model.",
       "evidence": "E03",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 73.67,
+        "y": 196
+      }
     },
     {
       "id": "PSU-02",
@@ -1433,7 +1485,11 @@
       ],
       "notes": "Driver current settings and terminal ordering must be verified; pin positions illustrative.",
       "evidence": "E04",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 23,
+        "y": 377
+      }
     },
     {
       "id": "DRV-Y",
@@ -1524,7 +1580,11 @@
       ],
       "notes": "Driver current settings and terminal ordering must be verified; pin positions illustrative.",
       "evidence": "E04",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 72,
+        "y": 377
+      }
     },
     {
       "id": "DRV-Z",
@@ -1615,7 +1675,11 @@
       ],
       "notes": "Driver current settings and terminal ordering must be verified; pin positions illustrative.",
       "evidence": "E04",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 121,
+        "y": 377
+      }
     },
     {
       "id": "CTRL1",
@@ -1633,120 +1697,558 @@
       "pins": [
         {
           "id": "USB",
-          "x": 29.67,
+          "x": 20,
           "y": 0,
-          "verified": false
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "UART",
-          "x": 59.33,
-          "y": 0,
-          "verified": false
+          "x": 36,
+          "y": 42,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "VIN",
-          "x": 29.67,
+          "x": 72,
           "y": 116,
-          "verified": false
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "GND",
-          "x": 59.33,
+          "x": 79,
           "y": 116,
-          "verified": false
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "Xlim",
           "x": 0,
-          "y": 19.33,
-          "verified": false
+          "y": 57,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "Ylim",
           "x": 0,
-          "y": 38.67,
-          "verified": false
+          "y": 63,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "Zlim",
           "x": 0,
-          "y": 58,
-          "verified": false
+          "y": 69,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "Probe",
           "x": 0,
-          "y": 77.33,
-          "verified": false
+          "y": 76,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "SIG-GND",
           "x": 0,
-          "y": 96.67,
-          "verified": false
+          "y": 83,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "X.STEP",
           "x": 89,
-          "y": 14.5,
-          "verified": false
+          "y": 23,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "X.DIR",
           "x": 89,
-          "y": 29,
-          "verified": false
+          "y": 28,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "Y.STEP",
           "x": 89,
-          "y": 43.5,
-          "verified": false
+          "y": 39,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "Y.DIR",
           "x": 89,
-          "y": 58,
-          "verified": false
+          "y": 44,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "Z.STEP",
           "x": 89,
-          "y": 72.5,
-          "verified": false
+          "y": 54,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "Z.DIR",
           "x": 89,
-          "y": 87,
-          "verified": false
+          "y": 59,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "EN",
           "x": 89,
-          "y": 101.5,
-          "verified": false
+          "y": 73,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "VFD-10V?",
-          "x": 72,
-          "y": 0,
-          "verified": false
+          "x": 0,
+          "y": 91,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
         },
         {
           "id": "VFD-GND?",
-          "x": 79,
+          "x": 0,
+          "y": 100,
+          "verified": false,
+          "coordinateSource": "USB-up owner illustration, schematic placement only"
+        },
+        {
+          "id": "USB-B",
+          "x": 22,
           "y": 0,
+          "verified": false,
+          "region": "R01",
+          "notes": "Native GRBL USB-B, not MCU USB-C",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "OFFLINE",
+          "x": 4,
+          "y": 41,
+          "verified": false,
+          "region": "R02",
+          "notes": "Offline controller header; contact pinout unverified",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "RS",
+          "x": 0,
+          "y": 49,
+          "verified": false,
+          "region": "R03",
+          "notes": "Reset, not safety-rated",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "PB",
+          "x": 0,
+          "y": 53,
+          "verified": false,
+          "region": "R03",
+          "notes": "Probe input candidate",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "RN",
+          "x": 0,
+          "y": 57,
+          "verified": false,
+          "region": "R03",
+          "notes": "Run/cycle start candidate",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "HD",
+          "x": 0,
+          "y": 61,
+          "verified": false,
+          "region": "R03",
+          "notes": "Hold input candidate",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "X+",
+          "x": 0,
+          "y": 66,
+          "verified": false,
+          "region": "R03",
+          "notes": "X+ printed port; exact signal role unknown",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "X-",
+          "x": 0,
+          "y": 68,
+          "verified": false,
+          "region": "R03",
+          "notes": "X- printed port; exact role unknown",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "Y+",
+          "x": 0,
+          "y": 70,
+          "verified": false,
+          "region": "R03",
+          "notes": "Y+ printed port; exact role unknown",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "Y-",
+          "x": 0,
+          "y": 72,
+          "verified": false,
+          "region": "R03",
+          "notes": "Y- printed port; exact role unknown",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "Z+",
+          "x": 0,
+          "y": 74,
+          "verified": false,
+          "region": "R03",
+          "notes": "Z+ printed port; exact role unknown",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "Z-",
+          "x": 0,
+          "y": 76,
+          "verified": false,
+          "region": "R03",
+          "notes": "Z- printed port; exact role unknown",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "FCES",
+          "x": 0,
+          "y": 84,
+          "verified": false,
+          "region": "R09",
+          "notes": "Unidentified interface; contact order unknown",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "PWM",
+          "x": 0,
+          "y": 87,
+          "verified": false,
+          "region": "R09",
+          "notes": "Digital PWM port, not analog VFD reference",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "LSR-2P",
+          "x": 0,
+          "y": 92,
+          "verified": false,
+          "region": "R09",
+          "notes": "2-pin laser physical connector group",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "LSR-3P",
+          "x": 0,
+          "y": 96,
+          "verified": false,
+          "region": "R09",
+          "notes": "3-pin laser connector group",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "LSR-4P",
+          "x": 0,
+          "y": 101,
+          "verified": false,
+          "region": "R09",
+          "notes": "4-pin laser connector group",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "FAN+",
+          "x": 89,
+          "y": 91,
+          "verified": false,
+          "region": "R08",
+          "notes": "24V FAN+ silkscreen; no verified switching",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "FAN-",
+          "x": 89,
+          "y": 95,
+          "verified": false,
+          "region": "R08",
+          "notes": "24V FAN- silkscreen; may be switched",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "SPN+",
+          "x": 89,
+          "y": 100,
+          "verified": false,
+          "region": "R08",
+          "notes": "24V spindle terminal not a VFD dry contact",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "SPN-",
+          "x": 89,
+          "y": 104,
+          "verified": false,
+          "region": "R08",
+          "notes": "24V spindle return may be PWM switched",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "48V-SPN+",
+          "x": 89,
+          "y": 108,
+          "verified": false,
+          "region": "R08",
+          "notes": "48V DC spindle candidate; contact mapping unverified",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "48V-SPN-",
+          "x": 89,
+          "y": 112,
+          "verified": false,
+          "region": "R08",
+          "notes": "48V DC spindle candidate",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "12V-FAN",
+          "x": 83,
+          "y": 116,
+          "verified": false,
+          "region": "R08",
+          "notes": "Board internal fan interface, contacts unverified",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "LASER-2P",
+          "x": 6,
+          "y": 106,
+          "verified": false,
+          "region": "R09",
+          "notes": "Connector-group endpoint, no assumed electrical contacts",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "LASER-3P",
+          "x": 12,
+          "y": 110,
+          "verified": false,
+          "region": "R09",
+          "notes": "Connector-group endpoint",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        },
+        {
+          "id": "LASER-4P",
+          "x": 18,
+          "y": 113,
+          "verified": false,
+          "region": "R09",
+          "notes": "Connector-group endpoint",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
+        }
+      ],
+      "notes": "Board on raised acrylic plate. Planned move right without rotation; connector positions illustrative. Verify inputs/outputs before wiring. Dedicated analog VFD output pair modeled provisionally; verify pin order, voltage range, isolation and M5 response. Independent spindle-enable output not identified; existing EN is axis enable, not spindle enable.\nUSB-up owner spatial reference in PR #5: R04 is UART connector region hosting MCU1. CTRL1 spatialRegions and pin offsets are illustrative, not CAD-calibrated; native FAN/SPN/LASER/VFD connector candidates are labeled but switching/physical contact order unresolved. FreeCAD/KiCad source remains geometry authority.\n2026-12-21: selectable port/group inventory for USB-B, RS/PB/RN/HD, X/Y/Z +/- header, FAN/SPN, PWM, FCES, laser, 48V and offline. Pins represent provisional logical ports, not verified precise connector contacts, polarity or manufacturer pin spacing. Preserve prior legacy pins and wire IDs.",
+      "evidence": "E04",
+      "plannedPosition": {
+        "x": 253,
+        "y": 376
+      },
+      "surface": "backplate",
+      "spatialOrientation": "USB-up",
+      "spatialRegions": [
+        {
+          "id": "R01",
+          "label": "USB",
+          "x": 0.14,
+          "y": 0,
+          "w": 0.14,
+          "h": 0.12,
+          "verified": false
+        },
+        {
+          "id": "R02",
+          "label": "Offline",
+          "x": 0.05,
+          "y": 0.31,
+          "w": 0.12,
+          "h": 0.18,
+          "verified": false
+        },
+        {
+          "id": "R03",
+          "label": "Limits",
+          "x": 0.055,
+          "y": 0.52,
+          "w": 0.07,
+          "h": 0.19,
+          "verified": false
+        },
+        {
+          "id": "R04",
+          "label": "UART HAT / MCU1",
+          "x": 0.225,
+          "y": 0.245,
+          "w": 0.305,
+          "h": 0.34,
+          "verified": false
+        },
+        {
+          "id": "R05",
+          "label": "Axes sockets",
+          "x": 0.61,
+          "y": 0.075,
+          "w": 0.2,
+          "h": 0.59,
+          "verified": false
+        },
+        {
+          "id": "R06",
+          "label": "Axes header",
+          "x": 0.84,
+          "y": 0.08,
+          "w": 0.06,
+          "h": 0.58,
+          "verified": false
+        },
+        {
+          "id": "R07",
+          "label": "Adjacent header",
+          "x": 0.61,
+          "y": 0.685,
+          "w": 0.2,
+          "h": 0.035,
+          "verified": false
+        },
+        {
+          "id": "R08",
+          "label": "Power / FAN / SPN",
+          "x": 0.835,
+          "y": 0.74,
+          "w": 0.095,
+          "h": 0.23,
+          "verified": false
+        },
+        {
+          "id": "R09",
+          "label": "VFD / Laser",
+          "x": 0.06,
+          "y": 0.75,
+          "w": 0.095,
+          "h": 0.21,
+          "verified": false
+        },
+        {
+          "id": "R10",
+          "label": "Accessory candidate",
+          "x": 0.18,
+          "y": 0.72,
+          "w": 0.07,
+          "h": 0.055,
+          "verified": false
+        },
+        {
+          "id": "R11",
+          "label": "Reset-area candidate",
+          "x": 0.06,
+          "y": 0.24,
+          "w": 0.06,
+          "h": 0.045,
           "verified": false
         }
       ],
-      "notes": "Board on raised acrylic plate. Planned move right without rotation; connector positions illustrative. Verify inputs/outputs before wiring. Dedicated analog VFD output pair modeled provisionally; verify pin order, voltage range, isolation and M5 response. Independent spindle-enable output not identified; existing EN is axis enable, not spindle enable.",
-      "evidence": "E04",
-      "plannedPosition": {
-        "x": 300,
-        "y": 376
-      },
-      "surface": "backplate"
+      "nativeInterfaces": [
+        {
+          "id": "24V FAN",
+          "region": "R08",
+          "maxCurrentA": 5,
+          "behavior": "unknown",
+          "status": "manual-reported",
+          "note": "Native output named in Doesbot 4-axis manual. M7/M8/M9 mapping, constant or switched operation, load limits and return reference require verification."
+        },
+        {
+          "id": "24V SPN",
+          "region": "R08",
+          "maxCurrentA": 15,
+          "behavior": "unknown",
+          "status": "manual-reported",
+          "note": "Spindle connector. PWM versus steady run behavior and GRBL M3/M5 response unverified; never drive relay directly from PWM."
+        },
+        {
+          "id": "48V SPN",
+          "region": "R08",
+          "maxCurrentA": 15,
+          "behavior": "unknown",
+          "status": "manual-reported",
+          "note": "Brushed spindle output; not a VFD dry contact."
+        },
+        {
+          "id": "1–10V VFD",
+          "region": "R09",
+          "behavior": "analog-candidate",
+          "status": "manual-reported",
+          "note": "Existing W-VFD-01/02 analog proposal retained; range, polarity and reference isolation unverified."
+        },
+        {
+          "id": "12V LASER",
+          "region": "R09",
+          "behavior": "unknown",
+          "status": "manual-reported",
+          "note": "2P, 3P and 4P laser connectors documented; may share spindle PWM signal; no independent auxiliary output assumed."
+        },
+        {
+          "id": "12V FAN",
+          "region": "R08",
+          "behavior": "unknown",
+          "status": "manual-reported",
+          "note": "Check whether fixed or controlled; do not assume independent GRBL coolant output."
+        }
+      ],
+      "portInventoryRevision": 1
     },
     {
       "id": "MCU1",
@@ -1785,15 +2287,26 @@
           "x": 20.8,
           "y": 0,
           "verified": false
+        },
+        {
+          "id": "USB-C",
+          "x": 13,
+          "y": 38,
+          "verified": false,
+          "region": "R04",
+          "notes": "Seeed XIAO ESP32-C3 USB-C service connector",
+          "logicalPort": true,
+          "pinoutStatus": "unverified"
         }
       ],
-      "notes": "Mounted on controller, deliberate footprint overlap. Voltage/backfeed verification required.",
+      "notes": "Mounted on controller, deliberate footprint overlap. Voltage/backfeed verification required.\nPhysically mounted UART HAT in CTRL1.R04; independent traceable MCU1 with relative attachment offset (21,28) in provisional model-mm. No cabinet duct UART harness asserted. When CTRL1 is moved, MCU1 moves with it.",
       "evidence": "E04",
-      "plannedPosition": {
-        "x": 321,
-        "y": 404
-      },
-      "surface": "backplate"
+      "surface": "backplate",
+      "attachedTo": "CTRL1",
+      "attachmentOffset": {
+        "x": 21,
+        "y": 28
+      }
     },
     {
       "id": "FAN1",
@@ -2137,7 +2650,7 @@
       "depth": null,
       "kind": "terminal",
       "domain": "signal",
-      "status": "planned",
+      "status": "installed",
       "dimensionsVerified": false,
       "placementVerified": false,
       "pins": [
@@ -2166,9 +2679,13 @@
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.\nOwner confirms physical terminal used for limit-switch field assignment; installed status does not establish wire continuity.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 184,
+        "y": 397
+      }
     },
     {
       "id": "SIG2",
@@ -2180,7 +2697,7 @@
       "depth": null,
       "kind": "terminal",
       "domain": "signal",
-      "status": "planned",
+      "status": "installed",
       "dimensionsVerified": false,
       "placementVerified": false,
       "pins": [
@@ -2209,9 +2726,13 @@
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.\nOwner confirms physical terminal used for limit-switch field assignment; installed status does not establish wire continuity.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 195,
+        "y": 397
+      }
     },
     {
       "id": "SIG3",
@@ -2223,7 +2744,7 @@
       "depth": null,
       "kind": "terminal",
       "domain": "signal",
-      "status": "planned",
+      "status": "installed",
       "dimensionsVerified": false,
       "placementVerified": false,
       "pins": [
@@ -2252,13 +2773,17 @@
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.\nOwner confirms physical terminal used for limit-switch field assignment; installed status does not establish wire continuity.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 206,
+        "y": 397
+      }
     },
     {
       "id": "SIG4",
-      "name": "Field PROBE",
+      "name": "Field SPARE1 (physically empty)",
       "x": 231,
       "y": 397,
       "w": 7,
@@ -2266,7 +2791,7 @@
       "depth": null,
       "kind": "terminal",
       "domain": "signal",
-      "status": "planned",
+      "status": "installed",
       "dimensionsVerified": false,
       "placementVerified": false,
       "pins": [
@@ -2295,13 +2820,18 @@
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.\nNo field conductors assigned. Historical probe candidate inactivated; terminal internal through-continuity remains provisional.\nCandidate Probe PB only; this physical block remains unwired.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 217,
+        "y": 397
+      },
+      "terminationCandidate": "Probe PB"
     },
     {
       "id": "SIG5",
-      "name": "Field SPARE1",
+      "name": "Field SPARE2 (physically empty)",
       "x": 248,
       "y": 397,
       "w": 7,
@@ -2309,7 +2839,7 @@
       "depth": null,
       "kind": "terminal",
       "domain": "signal",
-      "status": "planned",
+      "status": "installed",
       "dimensionsVerified": false,
       "placementVerified": false,
       "pins": [
@@ -2338,13 +2868,18 @@
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.\nNo field conductors assigned. Historical probe candidate inactivated; terminal internal through-continuity remains provisional.\nCandidate Run RN only; this physical block remains unwired.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 228,
+        "y": 397
+      },
+      "terminationCandidate": "Run RN"
     },
     {
       "id": "SIG6",
-      "name": "Field SPARE2",
+      "name": "Field SPARE3 (physically empty)",
       "x": 265,
       "y": 397,
       "w": 7,
@@ -2352,7 +2887,7 @@
       "depth": null,
       "kind": "terminal",
       "domain": "signal",
-      "status": "planned",
+      "status": "installed",
       "dimensionsVerified": false,
       "placementVerified": false,
       "pins": [
@@ -2381,9 +2916,14 @@
           "verified": false
         }
       ],
-      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional.",
+      "notes": "Proposed field terminal; X/Y may need separate terminals if individually wired. Same double-level physical geometry as TB01; dimensions provisional. Owner reports SIG01–SIG03 are limit switches; SIG04–SIG06 are physically empty double-row blocks. Previous SIG4 probe and proposed SIG common bridge graph remain preserved for review and are not evidence of installed connections.\nNo field conductors assigned. Historical probe candidate inactivated; terminal internal through-continuity remains provisional.\nCandidate Hold HD only; this physical block remains unwired.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 239,
+        "y": 397
+      },
+      "terminationCandidate": "Hold HD"
     },
     {
       "id": "DC1",
@@ -2424,9 +2964,13 @@
           "verified": false
         }
       ],
-      "notes": "User owns converter boards; exact model, size, mounted location and output verification unknown.",
+      "notes": "User owns converter boards; exact model, size, mounted location and output verification unknown. Proposed diagram position clears adjacent footprints; mounting and service clearance remain unmeasured.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 285,
+        "y": 500
+      }
     },
     {
       "id": "ESTOP",
@@ -2769,7 +3313,7 @@
     },
     {
       "id": "J-PROBE",
-      "name": "Probe interface",
+      "name": "Insulated 3.5mm TS probe jack — proposed",
       "surface": "panel-b",
       "x": 110,
       "y": 48,
@@ -2786,21 +3330,23 @@
           "id": "1",
           "x": 6,
           "y": 4,
-          "verified": false
+          "verified": false,
+          "designatedContact": "TIP"
         },
         {
           "id": "2",
           "x": 14,
           "y": 4,
-          "verified": false
+          "verified": false,
+          "designatedContact": "SLEEVE"
         }
       ],
-      "notes": "Connector style and panel position proposed; probe interface voltage/polarity unverified.",
+      "notes": "Connector style and panel position proposed; probe interface voltage/polarity unverified.\nInsulated TS jack candidate. No shell-to-PE, no return bridging, probe logic and plug insertion shorts must be checked.",
       "evidence": ""
     },
     {
       "id": "J-PUMP",
-      "name": "Coolant pump interface",
+      "name": "J-COOL cooling pump interface (stable J-PUMP ID)",
       "surface": "panel-b",
       "x": 155,
       "y": 48,
@@ -2826,7 +3372,7 @@
           "verified": false
         }
       ],
-      "notes": "Two-pin pump connector planned; voltage and allocation not established.",
+      "notes": "Two-pin pump connector planned; voltage and allocation not established.\nSchedule alias J-COOL; stable J-PUMP ID and prior history preserved. Voltage/load and switching topology unknown.",
       "evidence": ""
     },
     {
@@ -3202,7 +3748,7 @@
       "depth": null,
       "kind": "aux",
       "domain": "signal",
-      "status": "planned",
+      "status": "removed",
       "dimensionsVerified": false,
       "placementVerified": false,
       "pins": [
@@ -3219,7 +3765,7 @@
           "verified": false
         }
       ],
-      "notes": "Illustrative footprint only; select a suitable isolated normally-open dry-contact interface. Coil/driver and supply deliberately unassigned until independent GRBL spindle-enable output is verified. Not a safety relay or emergency stop.",
+      "notes": "Illustrative footprint only; select a suitable isolated normally-open dry-contact interface. Coil/driver and supply deliberately unassigned until independent GRBL spindle-enable output is verified. Not a safety relay or emergency stop.\nSuperseded by physical KR01 candidate in proposed configuration; retained as removed historical component for stable identity and earlier exports.",
       "surface": "backplate"
     },
     {
@@ -3349,6 +3895,541 @@
         "rearClearanceVerified": false,
         "face": "yellow-keypad"
       }
+    },
+    {
+      "id": "PE-SIG",
+      "name": "Double-row ground terminal left of SIG bank",
+      "kind": "terminal",
+      "domain": "unknown",
+      "status": "installed",
+      "x": 162,
+      "y": 397,
+      "w": 9,
+      "h": 70,
+      "surface": "backplate",
+      "pins": [
+        {
+          "id": "TOP.1",
+          "x": 3,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "TOP.2",
+          "x": 6,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "BOTTOM.1",
+          "x": 3,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "BOTTOM.2",
+          "x": 6,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Owner reports a double-row ground terminal immediately left of SIG01–SIG06. PE versus FE versus 0V function, DIN rail bonding, internal continuity, terminal count and dimensions unverified. Do not tie to signal returns or PE1 by proximity; no connections assigned.",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "plannedPosition": {
+        "x": 167,
+        "y": 397
+      }
+    },
+    {
+      "id": "KR01",
+      "name": "HF41F 24-ZS · spindle-run interface (candidate for existing K2)",
+      "kind": "aux",
+      "domain": "control",
+      "status": "planned",
+      "x": 342,
+      "y": 378,
+      "w": 14,
+      "h": 64,
+      "surface": "backplate",
+      "pins": [
+        {
+          "id": "A1",
+          "x": 3.5,
+          "y": 64,
+          "verified": false
+        },
+        {
+          "id": "A2",
+          "x": 10.5,
+          "y": 64,
+          "verified": false
+        },
+        {
+          "id": "11",
+          "x": 3.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "12",
+          "x": 7,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "14",
+          "x": 10.5,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Existing K2 VFD dry-contact interface remains authoritative and unchanged; this is a physical relay inventory proposal, not an electrically connected replacement.\nW-VFD-03/W-VFD-04 connect proposed VFD GND/FWD to contact 11/14; W-VFD-05 is a conditional trace-only 11→14 contact, NEVER an external wire. Coil source unresolved.",
+      "plannedPosition": {
+        "x": 350,
+        "y": 378
+      }
+    },
+    {
+      "id": "KR02",
+      "name": "HF41F 24-ZS · spindle cooling pump control (candidate)",
+      "kind": "aux",
+      "domain": "control",
+      "status": "planned",
+      "x": 358,
+      "y": 378,
+      "w": 14,
+      "h": 64,
+      "surface": "backplate",
+      "pins": [
+        {
+          "id": "A1",
+          "x": 3.5,
+          "y": 64,
+          "verified": false
+        },
+        {
+          "id": "A2",
+          "x": 10.5,
+          "y": 64,
+          "verified": false
+        },
+        {
+          "id": "11",
+          "x": 3.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "12",
+          "x": 7,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "14",
+          "x": 10.5,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Cooling pump motor rating, coil supply, switching device suitability and cooling interlock unknown. No circuit wired in model.\nNo supply, driver or switched load endpoints identified; do not assume FAN/SPN native output is an independent binary switch. Control and mains contact segregation to be checked.",
+      "plannedPosition": {
+        "x": 369,
+        "y": 378
+      }
+    },
+    {
+      "id": "KR03",
+      "name": "HF41F 24-ZS · dust extraction control (candidate)",
+      "kind": "aux",
+      "domain": "control",
+      "status": "planned",
+      "x": 374,
+      "y": 378,
+      "w": 14,
+      "h": 64,
+      "surface": "backplate",
+      "pins": [
+        {
+          "id": "A1",
+          "x": 3.5,
+          "y": 64,
+          "verified": false
+        },
+        {
+          "id": "A2",
+          "x": 10.5,
+          "y": 64,
+          "verified": false
+        },
+        {
+          "id": "11",
+          "x": 3.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "12",
+          "x": 7,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "14",
+          "x": 10.5,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Use only for an appropriately rated control input or contactor coil, not unverified direct motor switching. No circuit wired in model.\nNo supply, driver or switched load endpoints identified; do not assume FAN/SPN native output is an independent binary switch. Control and mains contact segregation to be checked.",
+      "plannedPosition": {
+        "x": 388,
+        "y": 378
+      }
+    },
+    {
+      "id": "J-USB-MCU",
+      "name": "USB-C Ø15 mm front-door service bulkhead",
+      "kind": "connector",
+      "domain": "control",
+      "status": "installed",
+      "surface": "door",
+      "x": 48,
+      "y": 475,
+      "w": 15,
+      "h": 15,
+      "pins": [
+        {
+          "id": "USB-C",
+          "x": 7.5,
+          "y": 7.5,
+          "verified": false
+        }
+      ],
+      "notes": "Owner confirms drilled 15 mm front-door cutout. Placement coordinates illustrative, not measured. Intended for MCU1 XIAO ESP32-C3 USB-C, not CTRL1 USB-B. No pin continuity/data/backfeed verified.",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "holeDiameterMm": 15,
+      "cutoutVerified": true
+    },
+    {
+      "id": "J-CTRL",
+      "name": "Run/Hold/Reset external control candidate",
+      "kind": "connector",
+      "domain": "signal",
+      "status": "planned",
+      "surface": "panel-b",
+      "x": 200,
+      "y": 42,
+      "w": 22,
+      "h": 22,
+      "pins": [
+        {
+          "id": "RUN",
+          "x": 6,
+          "y": 5,
+          "verified": false
+        },
+        {
+          "id": "HOLD",
+          "x": 12,
+          "y": 5,
+          "verified": false
+        },
+        {
+          "id": "RESET",
+          "x": 18,
+          "y": 5,
+          "verified": false
+        },
+        {
+          "id": "REF?",
+          "x": 11,
+          "y": 17,
+          "verified": false
+        }
+      ],
+      "notes": "Optional keyed low-voltage interface; existing handheld MPG may make it unnecessary. No independent electrical connections authorized.",
+      "dimensionsVerified": false,
+      "placementVerified": false
+    },
+    {
+      "id": "J-DUST",
+      "name": "Extraction remote-enable interface",
+      "kind": "connector",
+      "domain": "control",
+      "status": "planned",
+      "surface": "panel-b",
+      "x": 155,
+      "y": 85,
+      "w": 20,
+      "h": 20,
+      "pins": [
+        {
+          "id": "ENABLE.1",
+          "x": 5,
+          "y": 4,
+          "verified": false
+        },
+        {
+          "id": "ENABLE.2",
+          "x": 15,
+          "y": 4,
+          "verified": false
+        }
+      ],
+      "notes": "Candidate low-voltage remote-enable only; no mains motor switching inferred.\nProvisional panel B position moved left to avoid obscuring existing PE-PLATE-B terminal and W123 route. Not a drilled/mounted position.",
+      "dimensionsVerified": false,
+      "placementVerified": false
+    },
+    {
+      "id": "SIG7",
+      "name": "Proposed RESET double-level signal terminal",
+      "kind": "terminal",
+      "domain": "signal",
+      "status": "planned",
+      "surface": "backplate",
+      "x": 283,
+      "y": 397,
+      "w": 7,
+      "h": 70,
+      "pins": [
+        {
+          "id": "SIG.in",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "0V.in",
+          "x": 4.67,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "SIG.out",
+          "x": 2.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "0V.out",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "notes": "Not installed. Placement conflicts with adjacent controller envelope; dimensions and clearance unresolved. No electrical links proposed. Unplaced inventory; no mounting location assigned.",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "plannedPosition": {
+        "x": 283,
+        "y": 397
+      },
+      "placementState": "unplaced"
+    },
+    {
+      "id": "SIG8",
+      "name": "Optional additional double-level spare signal terminal",
+      "kind": "terminal",
+      "domain": "signal",
+      "status": "planned",
+      "surface": "backplate",
+      "x": 292,
+      "y": 397,
+      "w": 7,
+      "h": 70,
+      "pins": [
+        {
+          "id": "SIG.in",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "0V.in",
+          "x": 4.67,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "SIG.out",
+          "x": 2.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "0V.out",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "notes": "Not installed. Placement conflicts with adjacent controller envelope; reserve only. Unplaced inventory; no mounting location assigned.",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "plannedPosition": {
+        "x": 292,
+        "y": 397
+      },
+      "placementState": "unplaced"
+    },
+    {
+      "id": "TB-VFD01",
+      "name": "Optional analog VFD speed feedthrough",
+      "kind": "terminal",
+      "domain": "signal",
+      "status": "planned",
+      "surface": "backplate",
+      "x": 390,
+      "y": 331,
+      "w": 7,
+      "h": 25,
+      "pins": [
+        {
+          "id": "IN",
+          "x": 3.5,
+          "y": 25,
+          "verified": false
+        },
+        {
+          "id": "OUT",
+          "x": 3.5,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "notes": "No physical installation or electrical connections asserted. Unplaced inventory; no mounting location assigned.",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "placementState": "unplaced"
+    },
+    {
+      "id": "TB-VFD02",
+      "name": "Optional analog VFD reference feedthrough",
+      "kind": "terminal",
+      "domain": "signal",
+      "status": "planned",
+      "surface": "backplate",
+      "x": 399,
+      "y": 331,
+      "w": 7,
+      "h": 25,
+      "pins": [
+        {
+          "id": "IN",
+          "x": 3.5,
+          "y": 25,
+          "verified": false
+        },
+        {
+          "id": "OUT",
+          "x": 3.5,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "notes": "Analog reference is not PE/control supply return by assumption. Unplaced inventory; no mounting location assigned.",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "placementState": "unplaced"
+    },
+    {
+      "id": "FAN01",
+      "name": "Optional cabinet cooling fan interface",
+      "kind": "fan",
+      "domain": "control",
+      "status": "planned",
+      "surface": "backplate",
+      "x": 425,
+      "y": 476,
+      "w": 18,
+      "h": 18,
+      "pins": [
+        {
+          "id": "PWR+",
+          "x": 5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "RET?",
+          "x": 13,
+          "y": 0,
+          "verified": false
+        }
+      ],
+      "notes": "Unplaced optional fan interface. May refer to installed FAN1; identity and supply remain unconfirmed.",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "placementState": "unplaced",
+      "possibleDuplicateOf": "FAN1"
+    },
+    {
+      "id": "RAIL2A",
+      "name": "TH35 rail · proposed upper fuse row",
+      "x": 18,
+      "y": 133.5,
+      "w": 90,
+      "h": 35,
+      "depth": null,
+      "kind": "rail",
+      "domain": "mechanical",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [],
+      "notes": "Illustrative upper rail for stacked fuse bank. Verify available length, mounting and cable clearance.",
+      "surface": "backplate"
+    },
+    {
+      "id": "TB06",
+      "name": "Double-level 6 · spare",
+      "x": 85.67,
+      "y": 196,
+      "w": 7,
+      "h": 70,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "control",
+      "status": "planned",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "U.in",
+          "x": 2.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Additional block reported by owner. Proposed spare location; no electrical assignments. Verify dimensions and terminal continuity.",
+      "surface": "backplate"
     }
   ],
   "connections": [
@@ -5343,11 +6424,11 @@
       },
       "domain": "signal",
       "kind": "wire",
-      "status": "planned",
+      "status": "removed",
       "color": "#60a5fa",
       "gauge": "",
       "label": "W098",
-      "notes": "Proposed probe path; verify actual interface.",
+      "notes": "Proposed probe path; verify actual interface.\nHistorical optional probe concept deactivated: SIG04 is physically empty and reserved.",
       "route": [],
       "conductorColor": "blue",
       "conductorColorStatus": "proposed"
@@ -5364,11 +6445,11 @@
       },
       "domain": "signal",
       "kind": "wire",
-      "status": "planned",
+      "status": "removed",
       "color": "#60a5fa",
       "gauge": "",
       "label": "W099",
-      "notes": "Proposed probe path; verify actual interface.",
+      "notes": "Proposed probe path; verify actual interface.\nHistorical optional probe concept deactivated: SIG04 is physically empty and reserved.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -5385,11 +6466,11 @@
       },
       "domain": "signal",
       "kind": "wire",
-      "status": "planned",
+      "status": "removed",
       "color": "#60a5fa",
       "gauge": "",
       "label": "W100",
-      "notes": "Proposed probe path; verify actual interface.",
+      "notes": "Proposed probe path; verify actual interface.\nHistorical optional probe concept deactivated: SIG04 is physically empty and reserved.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -5406,11 +6487,11 @@
       },
       "domain": "signal",
       "kind": "wire",
-      "status": "planned",
+      "status": "removed",
       "color": "#60a5fa",
       "gauge": "",
       "label": "W101",
-      "notes": "Proposed probe path; verify actual interface.",
+      "notes": "Proposed probe path; verify actual interface.\nHistorical optional probe concept deactivated: SIG04 is physically empty and reserved.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -5427,11 +6508,11 @@
       },
       "domain": "signal",
       "kind": "wire",
-      "status": "planned",
+      "status": "removed",
       "color": "#60a5fa",
       "gauge": "",
       "label": "W102",
-      "notes": "Proposed probe path; verify actual interface.",
+      "notes": "Proposed probe path; verify actual interface.\nHistorical optional probe concept deactivated: SIG04 is physically empty and reserved.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -5439,7 +6520,7 @@
     {
       "id": "W103",
       "from": {
-        "component": "SIG4",
+        "component": "SIG3",
         "pin": "0V.out"
       },
       "to": {
@@ -5452,7 +6533,7 @@
       "color": "#94a3b8",
       "gauge": "",
       "label": "W103",
-      "notes": "Proposed common passive-input signal ground only; verify controller SIG-GND continuity, probe return compatibility, jumper fit and ratings before installation. Not PE, PSU return, isolated/differential return or VFD common. Single controller feed at SIG4; retain service slack.",
+      "notes": "Proposed common passive limit-switch return from SIG03 to CTRL1 SIG-GND. W103 ID and originally proposed black conductor retained; no return bonded to PE, 24V control 0V or VFD GND. Terminal continuity/bridge suitability unverified.",
       "route": [],
       "conductorColor": "black",
       "conductorColorStatus": "proposed"
@@ -6077,8 +7158,8 @@
         "pin": "GND"
       },
       "to": {
-        "component": "K2",
-        "pin": "COM"
+        "component": "KR01",
+        "pin": "11"
       },
       "domain": "signal",
       "kind": "wire",
@@ -6086,7 +7167,7 @@
       "color": "#fbbf24",
       "gauge": "",
       "label": "W-VFD-03",
-      "notes": "Proposed dry contact common; no external voltage on FWD.",
+      "notes": "Proposed dry contact common; no external voltage on FWD.\nExisting wire ID conserved during K2-to-KR01 candidate reconciliation; proposed only, no coil supply or command source assigned.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -6094,8 +7175,8 @@
     {
       "id": "W-VFD-04",
       "from": {
-        "component": "K2",
-        "pin": "NO"
+        "component": "KR01",
+        "pin": "14"
       },
       "to": {
         "component": "VFD1",
@@ -6107,7 +7188,7 @@
       "color": "#fbbf24",
       "gauge": "",
       "label": "W-VFD-04",
-      "notes": "Proposed normally-open forward run contact; no permanent FWD jumper; verify VFD settings and stop behavior.",
+      "notes": "Proposed normally-open forward run contact; no permanent FWD jumper; verify VFD settings and stop behavior.\nExisting wire ID conserved during K2-to-KR01 candidate reconciliation; proposed only, no coil supply or command source assigned.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -6115,12 +7196,12 @@
     {
       "id": "W-VFD-05",
       "from": {
-        "component": "K2",
-        "pin": "COM"
+        "component": "KR01",
+        "pin": "11"
       },
       "to": {
-        "component": "K2",
-        "pin": "NO"
+        "component": "KR01",
+        "pin": "14"
       },
       "domain": "signal",
       "kind": "internal",
@@ -6128,9 +7209,9 @@
       "color": "#fbbf24",
       "gauge": "",
       "label": "W-VFD-05",
-      "notes": "Hypothetical contact closure for trace only. No coil circuit specified; not safety-rated.",
+      "notes": "Hypothetical contact closure for trace only. No coil circuit specified; not safety-rated.\nExisting wire ID conserved during K2-to-KR01 candidate reconciliation; proposed only, no coil supply or command source assigned.",
       "route": [],
-      "condition": "K2 closed",
+      "condition": "KR01 energized",
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
     },
@@ -6503,11 +7584,11 @@
       },
       "domain": "signal",
       "kind": "bridge",
-      "status": "planned",
+      "status": "removed",
       "color": "#94a3b8",
       "gauge": "",
       "label": "B-SIG-0V-3",
-      "notes": "Proposed common passive-input signal ground only; verify controller SIG-GND continuity, probe return compatibility, jumper fit and ratings before installation. Not PE, PSU return, isolated/differential return or VFD common.",
+      "notes": "Proposed common passive-input signal ground only; verify controller SIG-GND continuity, probe return compatibility, jumper fit and ratings before installation. Not PE, PSU return, isolated/differential return or VFD common.\nHistorical SIG03–SIG04 bridge deactivated; SIG04 remains unassigned.",
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
@@ -6731,9 +7812,119 @@
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown",
       "harnessId": "H-VFD-HMI-01"
+    },
+    {
+      "id": "W-KR01-NC",
+      "from": {
+        "component": "KR01",
+        "pin": "11"
+      },
+      "to": {
+        "component": "KR01",
+        "pin": "12"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "W-KR01-NC",
+      "notes": "Hypothetical SPDT NC closure for static trace; mutually exclusive with NO when relay assumed energized. Contact functions require socket verification.",
+      "route": [],
+      "condition": "KR01 de-energized",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-KR02-NO",
+      "from": {
+        "component": "KR02",
+        "pin": "11"
+      },
+      "to": {
+        "component": "KR02",
+        "pin": "14"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "W-KR02-NO",
+      "notes": "Hypothetical SPDT NO closure for static trace; not an external wire, coil voltage, physical connection or safety guarantee.",
+      "route": [],
+      "condition": "KR02 energized",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-KR02-NC",
+      "from": {
+        "component": "KR02",
+        "pin": "11"
+      },
+      "to": {
+        "component": "KR02",
+        "pin": "12"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "W-KR02-NC",
+      "notes": "Hypothetical SPDT NC closure for static trace; mutually exclusive with NO when relay assumed energized. Contact functions require socket verification.",
+      "route": [],
+      "condition": "KR02 de-energized",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-KR03-NO",
+      "from": {
+        "component": "KR03",
+        "pin": "11"
+      },
+      "to": {
+        "component": "KR03",
+        "pin": "14"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "W-KR03-NO",
+      "notes": "Hypothetical SPDT NO closure for static trace; not an external wire, coil voltage, physical connection or safety guarantee.",
+      "route": [],
+      "condition": "KR03 energized",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-KR03-NC",
+      "from": {
+        "component": "KR03",
+        "pin": "11"
+      },
+      "to": {
+        "component": "KR03",
+        "pin": "12"
+      },
+      "domain": "signal",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "W-KR03-NC",
+      "notes": "Hypothetical SPDT NC closure for static trace; mutually exclusive with NO when relay assumed energized. Contact functions require socket verification.",
+      "route": [],
+      "condition": "KR03 de-energized",
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     }
   ],
-  "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.",
+  "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.\n2026-12-21: New owner-reported SIG ground block and three HF41F relay modules added as unverified physical inventory proposals. Earlier SIG4 probe and K2 wiring proposals preserved; conflict documented; no energized connections created.",
   "evidence": [
     {
       "id": "E01",
@@ -7022,12 +8213,42 @@
     {
       "id": "D15-SIG-GND",
       "status": "planned",
-      "text": "SIG1–SIG4 X/Y/Z/probe: three proposed 0V.out bridges and one SIG4-to-CTRL1 SIG-GND feed (W103). Four individual signal wires; SIG5/SIG6 remain unassigned. Proposed common passive-input signal ground only; verify controller SIG-GND continuity, probe return compatibility, jumper fit and ratings before installation. Not PE, PSU return, isolated/differential return or VFD common."
+      "text": "SIG1–SIG3 proposed passive limit input common: B-SIG-0V-1/2 and W103 SIG3-to-CTRL1 SIG-GND. SIG4–6 physically unassigned. Historical B-SIG-0V-3 and probe wires W098–W102 preserved as removed; no PE, VFD GND or PSU return tie. Physical bridging and controller return need verification."
     },
     {
       "id": "D16-HMI",
       "status": "planned",
       "text": "Relocate removable K8001UX keypad to door beside key latch. Separate H-VFD-HMI-01 ten-contact proposed harness via hinge with service loop, no pin functions inferred. Verify fit, cable, isolation and command-source settings; keypad STOP is not E-stop. No cutout or installation approved."
+    },
+    {
+      "id": "D17-SIG-HARDWARE",
+      "status": "reported",
+      "text": "Owner confirms SIG01–03 are physically installed limit-switch terminals and SIG04–06 physically empty spare blocks. Ground block immediately left of SIG bank exists, but PE/FE/0V function and continuity unknown. Previous optional probe path is retired in proposed graph while its wire IDs remain for audit."
+    },
+    {
+      "id": "D18-HF41F",
+      "status": "reported",
+      "text": "Owner reports three HF41F 24-ZS SPDT DIN relays and removable, unbridged jumpers. KR01 now hosts prior K2 VFD proposed dry-contact wires with IDs unchanged; K2 historical placeholder retired. KR02 cooling and KR03 extraction contacts have hypothetical conditional internal links only; no coil or motor load conductors. Approved right-of-controller DIN3 layout retained."
+    },
+    {
+      "id": "D19-RAIL3-ORDER",
+      "status": "reported",
+      "text": "Owner approves proposed left-to-right RAIL3 order DRV-X/Y/Z → PE-SIG → SIG1–6 → CTRL1 (MCU1 remains mounted on CTRL1) → KR01–03 → separate far-right VFD spindle cable corridor. Compact SIG spacing and controller shift are illustrative, not measured. K2 legacy proposal remains separate from physical relay inventory. No new wires or ground bonds. If relay contacts carry mains, reassess segregation and placement."
+    },
+    {
+      "id": "D20-CTRL1-USB-UP",
+      "status": "reported",
+      "text": "Owner supplied corrected USB-up CTRL1 2D spatial reference in PR #5. R04 = UART/ESP32-C3 HAT, MCU1 remains a distinct, attached traceable component with relative placement. Other R regions are conceptual normalized boxes, not measured CAD. Existing controller pin IDs preserved with provisional anchor redistribution. Native SPN/FAN/laser/VFD candidate ports documented but electrical output modes/pin order unknown."
+    },
+    {
+      "id": "D21-FIELD-INTERFACES",
+      "status": "reported",
+      "text": "Owner reports a drilled 15 mm front-door USB-C service bulkhead intended for MCU1 (XIAO ESP32-C3), not Doesbot's native USB-B. Other controller ports and planned field connectors registered as provisional selectable logical endpoints; no new physical conductors, relay coil supply or bridges inferred. SIG4–6 physically empty. SIG7/8 optional planned and placement needs redesign."
+    },
+    {
+      "id": "D21-STACKED-RAILS",
+      "status": "planned",
+      "text": "Proposed rail 2 uses an upper F01–F07 row and lower TB01–TB06 row beside the PSUs. Rail 3 retains the approved order with small service gaps. Coordinates and clearances are illustrative; verify rail mounting, terminal access and wire bend radii. No electrical assignments or bridges changed."
     }
   ],
   "layoutRevision": 3,
@@ -7666,328 +8887,6 @@
     "surface": "backplate",
     "view": "planned",
     "routes": {
-      "W043": [
-        [
-          300,
-          395.33
-        ],
-        [
-          294,
-          395.33
-        ],
-        [
-          294,
-          373
-        ],
-        [
-          182.33,
-          373
-        ],
-        [
-          182.33,
-          397
-        ]
-      ],
-      "W062": [
-        [
-          300,
-          414.67
-        ],
-        [
-          290,
-          414.67
-        ],
-        [
-          290,
-          379
-        ],
-        [
-          199.33,
-          379
-        ],
-        [
-          199.33,
-          397
-        ]
-      ],
-      "W081": [
-        [
-          300,
-          434
-        ],
-        [
-          286,
-          434
-        ],
-        [
-          286,
-          385
-        ],
-        [
-          216.33,
-          385
-        ],
-        [
-          216.33,
-          397
-        ]
-      ],
-      "W098": [
-        [
-          300,
-          453.33
-        ],
-        [
-          282,
-          453.33
-        ],
-        [
-          282,
-          391
-        ],
-        [
-          233.33,
-          391
-        ],
-        [
-          233.33,
-          397
-        ]
-      ],
-      "W103": [
-        [
-          235.67,
-          397
-        ],
-        [
-          235.67,
-          395.9
-        ],
-        [
-          241.05,
-          395.9
-        ],
-        [
-          241.05,
-          472.67
-        ],
-        [
-          300,
-          472.67
-        ]
-      ],
-      "W045": [
-        [
-          182.33,
-          467
-        ],
-        [
-          182.33,
-          505
-        ],
-        [
-          184,
-          505
-        ],
-        [
-          184,
-          548
-        ],
-        [
-          187,
-          548
-        ]
-      ],
-      "W051": [
-        [
-          184.67,
-          467
-        ],
-        [
-          184.67,
-          510
-        ],
-        [
-          187,
-          510
-        ],
-        [
-          187,
-          548
-        ]
-      ],
-      "W064": [
-        [
-          199.33,
-          467
-        ],
-        [
-          199.33,
-          515
-        ],
-        [
-          226.99999999999997,
-          515
-        ],
-        [
-          226.99999999999997,
-          548
-        ],
-        [
-          229.99999999999997,
-          548
-        ]
-      ],
-      "W070": [
-        [
-          201.67,
-          467
-        ],
-        [
-          201.67,
-          520
-        ],
-        [
-          229.99999999999997,
-          520
-        ],
-        [
-          229.99999999999997,
-          548
-        ]
-      ],
-      "W083": [
-        [
-          216.33,
-          467
-        ],
-        [
-          216.33,
-          525
-        ],
-        [
-          270,
-          525
-        ],
-        [
-          270,
-          548
-        ],
-        [
-          273,
-          548
-        ]
-      ],
-      "W087": [
-        [
-          218.67,
-          467
-        ],
-        [
-          218.67,
-          530
-        ],
-        [
-          273,
-          530
-        ],
-        [
-          273,
-          548
-        ]
-      ],
-      "W099": [
-        [
-          233.33,
-          467
-        ],
-        [
-          233.33,
-          535
-        ],
-        [
-          302,
-          535
-        ],
-        [
-          302,
-          548
-        ],
-        [
-          305,
-          548
-        ]
-      ],
-      "W102": [
-        [
-          235.67,
-          467
-        ],
-        [
-          235.67,
-          540
-        ],
-        [
-          305,
-          540
-        ],
-        [
-          305,
-          548
-        ]
-      ],
-      "W015": [
-        [
-          122.67,
-          254
-        ],
-        [
-          122.67,
-          327
-        ],
-        [
-          300.95,
-          327
-        ],
-        [
-          300.95,
-          276.9
-        ],
-        [
-          286.67,
-          276.9
-        ],
-        [
-          286.67,
-          278
-        ]
-      ],
-      "W011": [
-        [
-          112.33,
-          254
-        ],
-        [
-          112.33,
-          330
-        ],
-        [
-          297.05,
-          330
-        ],
-        [
-          297.05,
-          493.1
-        ],
-        [
-          329.67,
-          493.1
-        ],
-        [
-          329.67,
-          492
-        ]
-      ],
       "W117": [
         [
           17,
@@ -8072,42 +8971,6 @@
         [
           444,
           127
-        ]
-      ],
-      "W130": [
-        [
-          286.67,
-          308
-        ],
-        [
-          286.67,
-          345
-        ],
-        [
-          331.4,
-          345
-        ],
-        [
-          331.4,
-          404
-        ]
-      ],
-      "W129": [
-        [
-          275.33,
-          308
-        ],
-        [
-          275.33,
-          348
-        ],
-        [
-          326.2,
-          348
-        ],
-        [
-          326.2,
-          404
         ]
       ],
       "W009": [
@@ -8207,6 +9070,280 @@
           340,
           548
         ]
+      ],
+      "W045": [
+        [
+          182.33,
+          467
+        ],
+        [
+          182.33,
+          505
+        ],
+        [
+          184,
+          505
+        ],
+        [
+          184,
+          548
+        ],
+        [
+          187,
+          548
+        ]
+      ],
+      "W051": [
+        [
+          184.67,
+          467
+        ],
+        [
+          184.67,
+          510
+        ],
+        [
+          187,
+          510
+        ],
+        [
+          187,
+          548
+        ]
+      ],
+      "W011": [
+        [
+          112.33,
+          254
+        ],
+        [
+          112.33,
+          330
+        ],
+        [
+          297.05,
+          330
+        ],
+        [
+          297.05,
+          493.1
+        ],
+        [
+          329.67,
+          493.1
+        ],
+        [
+          329.67,
+          492
+        ]
+      ],
+      "W043": [
+        [
+          300,
+          395.33
+        ],
+        [
+          294,
+          395.33
+        ],
+        [
+          294,
+          373
+        ],
+        [
+          182.33,
+          373
+        ],
+        [
+          182.33,
+          397
+        ]
+      ],
+      "W062": [
+        [
+          300,
+          414.67
+        ],
+        [
+          290,
+          414.67
+        ],
+        [
+          290,
+          379
+        ],
+        [
+          199.33,
+          379
+        ],
+        [
+          199.33,
+          397
+        ]
+      ],
+      "W064": [
+        [
+          199.33,
+          467
+        ],
+        [
+          199.33,
+          515
+        ],
+        [
+          226.99999999999997,
+          515
+        ],
+        [
+          226.99999999999997,
+          548
+        ],
+        [
+          229.99999999999997,
+          548
+        ]
+      ],
+      "W070": [
+        [
+          201.67,
+          467
+        ],
+        [
+          201.67,
+          520
+        ],
+        [
+          229.99999999999997,
+          520
+        ],
+        [
+          229.99999999999997,
+          548
+        ]
+      ],
+      "W081": [
+        [
+          300,
+          434
+        ],
+        [
+          286,
+          434
+        ],
+        [
+          286,
+          385
+        ],
+        [
+          216.33,
+          385
+        ],
+        [
+          216.33,
+          397
+        ]
+      ],
+      "W083": [
+        [
+          216.33,
+          467
+        ],
+        [
+          216.33,
+          525
+        ],
+        [
+          270,
+          525
+        ],
+        [
+          270,
+          548
+        ],
+        [
+          273,
+          548
+        ]
+      ],
+      "W087": [
+        [
+          218.67,
+          467
+        ],
+        [
+          218.67,
+          530
+        ],
+        [
+          273,
+          530
+        ],
+        [
+          273,
+          548
+        ]
+      ],
+      "W129": [
+        [
+          275.33,
+          308
+        ],
+        [
+          275.33,
+          348
+        ],
+        [
+          326.2,
+          348
+        ],
+        [
+          326.2,
+          404
+        ]
+      ],
+      "W130": [
+        [
+          286.67,
+          308
+        ],
+        [
+          286.67,
+          345
+        ],
+        [
+          331.4,
+          345
+        ],
+        [
+          331.4,
+          404
+        ]
+      ],
+      "W015": [
+        [
+          122.67,
+          254
+        ],
+        [
+          122.67,
+          327
+        ],
+        [
+          300.95,
+          327
+        ],
+        [
+          300.95,
+          276.9
+        ],
+        [
+          286.67,
+          276.9
+        ],
+        [
+          286.67,
+          278
+        ]
       ]
     },
     "endpoints": {
@@ -8230,34 +9367,44 @@
           "pin": "V-"
         }
       ],
-      "W011": [
+      "W106": [
         {
-          "component": "TB04",
-          "pin": "U.out"
+          "component": "F06",
+          "pin": "OUT"
         },
         {
-          "component": "CTRL1",
-          "pin": "VIN"
+          "component": "START",
+          "pin": "NO1"
         }
       ],
-      "W015": [
+      "W117": [
         {
-          "component": "TB05",
-          "pin": "L.out"
+          "component": "PE-DOOR",
+          "pin": "PE"
         },
         {
-          "component": "DC1",
-          "pin": "IN-"
+          "component": "PE-CAB",
+          "pin": "PE"
         }
       ],
-      "W043": [
+      "W123": [
         {
-          "component": "CTRL1",
-          "pin": "Xlim"
+          "component": "PE-CAB",
+          "pin": "PE"
         },
         {
-          "component": "SIG1",
-          "pin": "SIG.out"
+          "component": "PE-PLATE-B",
+          "pin": "PE"
+        }
+      ],
+      "W-SP-4A": [
+        {
+          "component": "PE1",
+          "pin": "SPINDLE?"
+        },
+        {
+          "component": "J-SPINDLE",
+          "pin": "4"
         }
       ],
       "W045": [
@@ -8278,6 +9425,26 @@
         {
           "component": "SIG1",
           "pin": "0V.in"
+        }
+      ],
+      "W011": [
+        {
+          "component": "TB04",
+          "pin": "U.out"
+        },
+        {
+          "component": "CTRL1",
+          "pin": "VIN"
+        }
+      ],
+      "W043": [
+        {
+          "component": "CTRL1",
+          "pin": "Xlim"
+        },
+        {
+          "component": "SIG1",
+          "pin": "SIG.out"
         }
       ],
       "W062": [
@@ -8340,76 +9507,6 @@
           "pin": "0V.in"
         }
       ],
-      "W098": [
-        {
-          "component": "CTRL1",
-          "pin": "Probe"
-        },
-        {
-          "component": "SIG4",
-          "pin": "SIG.out"
-        }
-      ],
-      "W099": [
-        {
-          "component": "SIG4",
-          "pin": "SIG.in"
-        },
-        {
-          "component": "J-PROBE",
-          "pin": "1"
-        }
-      ],
-      "W102": [
-        {
-          "component": "J-PROBE",
-          "pin": "2"
-        },
-        {
-          "component": "SIG4",
-          "pin": "0V.in"
-        }
-      ],
-      "W103": [
-        {
-          "component": "SIG4",
-          "pin": "0V.out"
-        },
-        {
-          "component": "CTRL1",
-          "pin": "SIG-GND"
-        }
-      ],
-      "W106": [
-        {
-          "component": "F06",
-          "pin": "OUT"
-        },
-        {
-          "component": "START",
-          "pin": "NO1"
-        }
-      ],
-      "W117": [
-        {
-          "component": "PE-DOOR",
-          "pin": "PE"
-        },
-        {
-          "component": "PE-CAB",
-          "pin": "PE"
-        }
-      ],
-      "W123": [
-        {
-          "component": "PE-CAB",
-          "pin": "PE"
-        },
-        {
-          "component": "PE-PLATE-B",
-          "pin": "PE"
-        }
-      ],
       "W129": [
         {
           "component": "DC1",
@@ -8430,16 +9527,750 @@
           "pin": "GND"
         }
       ],
-      "W-SP-4A": [
+      "W015": [
         {
-          "component": "PE1",
-          "pin": "SPINDLE?"
+          "component": "TB05",
+          "pin": "L.out"
         },
         {
-          "component": "J-SPINDLE",
-          "pin": "4"
+          "component": "DC1",
+          "pin": "IN-"
         }
       ]
+    },
+    "supersededRoutes": {
+      "W103": {
+        "route": [
+          [
+            235.67,
+            397
+          ],
+          [
+            235.67,
+            395.9
+          ],
+          [
+            241.05,
+            395.9
+          ],
+          [
+            241.05,
+            472.67
+          ],
+          [
+            300,
+            472.67
+          ]
+        ],
+        "endpoints": [
+          {
+            "component": "SIG4",
+            "pin": "0V.out"
+          },
+          {
+            "component": "CTRL1",
+            "pin": "SIG-GND"
+          }
+        ],
+        "reason": "USB-up controller/SIG bank relocation or withdrawn historical probe; prior manual route retained for review."
+      },
+      "W098": {
+        "route": [
+          [
+            300,
+            453.33
+          ],
+          [
+            282,
+            453.33
+          ],
+          [
+            282,
+            391
+          ],
+          [
+            233.33,
+            391
+          ],
+          [
+            233.33,
+            397
+          ]
+        ],
+        "endpoints": [
+          {
+            "component": "CTRL1",
+            "pin": "Probe"
+          },
+          {
+            "component": "SIG4",
+            "pin": "SIG.out"
+          }
+        ],
+        "reason": "Historical optional probe remains removed; SIG04 is reserved."
+      },
+      "W099": {
+        "route": [
+          [
+            233.33,
+            467
+          ],
+          [
+            233.33,
+            535
+          ],
+          [
+            302,
+            535
+          ],
+          [
+            302,
+            548
+          ],
+          [
+            305,
+            548
+          ]
+        ],
+        "endpoints": [
+          {
+            "component": "SIG4",
+            "pin": "SIG.in"
+          },
+          {
+            "component": "J-PROBE",
+            "pin": "1"
+          }
+        ],
+        "reason": "Historical optional probe remains removed; SIG04 is reserved."
+      },
+      "W102": {
+        "route": [
+          [
+            235.67,
+            467
+          ],
+          [
+            235.67,
+            540
+          ],
+          [
+            305,
+            540
+          ],
+          [
+            305,
+            548
+          ]
+        ],
+        "endpoints": [
+          {
+            "component": "J-PROBE",
+            "pin": "2"
+          },
+          {
+            "component": "SIG4",
+            "pin": "0V.in"
+          }
+        ],
+        "reason": "Historical optional probe remains removed; SIG04 is reserved."
+      }
+    },
+    "routeRevision": 3,
+    "notes": "Reviewed main paths retained for unchanged circuit endpoints. Moved endpoints are reattached locally and checked against current geometry. Changed circuit identities remain archived for review."
+  },
+  "ctrlSpatialRevision": 1,
+  "relayTraceRevision": 1,
+  "harnessInventory": [
+    {
+      "id": "H-USB-MCU-01",
+      "name": "USB-C service cable, front door to MCU1",
+      "from": {
+        "component": "J-USB-MCU",
+        "pin": "USB-C"
+      },
+      "to": {
+        "component": "MCU1",
+        "pin": "USB-C"
+      },
+      "status": "planned",
+      "notes": "Logical whole-cable service link; no asserted conductor continuity, pin-level mapping or USB power-safe operation. Door hinge strain relief needed."
     }
-  }
+  ],
+  "portSchedule": [
+    {
+      "component": "CTRL1",
+      "port": "USB-B",
+      "destination": "Native GRBL service",
+      "usage": "unassigned",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "UART",
+      "destination": "MCU1 HAT",
+      "usage": "existing, pinout pending",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "PB / Probe",
+      "destination": "SIG4 → J-PROBE",
+      "usage": "candidate",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "RN / Run",
+      "destination": "SIG5 → J-CTRL.RUN",
+      "usage": "candidate",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "HD / Hold",
+      "destination": "SIG6 → J-CTRL.HOLD",
+      "usage": "candidate",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "RS / Reset",
+      "destination": "SIG7 → J-CTRL.RESET",
+      "usage": "candidate; not E-stop",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "X+/X- Y+/Y- Z+/Z-",
+      "destination": "SIG1–3 limit paths; assignment unresolved",
+      "usage": "reference only",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "FAN+ / FAN-",
+      "destination": "KR02 command candidate via compatible driver",
+      "usage": "output switching unknown",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "SPN+ / SPN-",
+      "destination": "KR01 command candidate via compatible driver",
+      "usage": "output switching/PWM unknown",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "48V-SPN",
+      "destination": "Unused DC motor spindle output",
+      "usage": "reserved",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "1–10V VFD",
+      "destination": "Existing W-VFD-01/02",
+      "usage": "proposed analog, unverified",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "PWM",
+      "destination": "No allocated wire",
+      "usage": "unassigned",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "FCES",
+      "destination": "No allocated wire",
+      "usage": "unidentified",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "LASER-2P/3P/4P",
+      "destination": "No allocated wire",
+      "usage": "reserved",
+      "verification": "not verified"
+    },
+    {
+      "component": "CTRL1",
+      "port": "OFFLINE",
+      "destination": "Offline control header",
+      "usage": "reserved",
+      "verification": "not verified"
+    },
+    {
+      "component": "MCU1",
+      "port": "USB-C",
+      "destination": "J-USB-MCU via H-USB-MCU-01",
+      "usage": "mechanical only",
+      "verification": "not verified"
+    },
+    {
+      "component": "KR01",
+      "port": "11/12/14",
+      "destination": "Existing W-VFD-03/04/05",
+      "usage": "proposed run contact",
+      "verification": "not verified"
+    },
+    {
+      "component": "KR02",
+      "port": "A1/A2/11/12/14",
+      "destination": "J-PUMP (J-COOL alias)",
+      "usage": "not wired; load unknown",
+      "verification": "not verified"
+    },
+    {
+      "component": "KR03",
+      "port": "A1/A2/11/12/14",
+      "destination": "J-DUST",
+      "usage": "not wired; load unknown",
+      "verification": "not verified"
+    }
+  ],
+  "interfaceInventoryRevision": 1,
+  "terminationCandidates": [
+    {
+      "id": "TC-PROBE-SIG",
+      "marker": "PROBE-SIG",
+      "from": "CTRL1::PB",
+      "to": "SIG4::SIG.out",
+      "status": "candidate",
+      "verification": "PB role/reference to verify",
+      "notes": "Proposed controller-side probe input. Legacy CTRL1::Probe also exists; do not create a duplicate actual input."
+    },
+    {
+      "id": "TC-PROBE-TIP",
+      "marker": "PROBE-TIP",
+      "from": "SIG4::SIG.in",
+      "to": "J-PROBE::1",
+      "status": "candidate",
+      "verification": "jack tip and panel isolation to verify",
+      "notes": "Field exit to two-contact TS jack; schematic only."
+    },
+    {
+      "id": "TC-PROBE-RET",
+      "marker": "PROBE-RET",
+      "from": "SIG4::0V.in",
+      "to": "J-PROBE::2",
+      "status": "candidate",
+      "verification": "input reference not confirmed",
+      "notes": "Do not bridge with SIG1–3 common, PE, VFD common or 24V PSU negative by inference."
+    },
+    {
+      "id": "TC-RUN-CTRL",
+      "marker": "CTRL-RUN",
+      "from": "CTRL1::RN",
+      "to": "SIG5::SIG.out",
+      "status": "candidate",
+      "verification": "controller function unverified",
+      "notes": "Conditional pendant Run input."
+    },
+    {
+      "id": "TC-RUN-FIELD",
+      "marker": "CTRL-RUN-FIELD",
+      "from": "SIG5::SIG.in",
+      "to": "J-CTRL::RUN",
+      "status": "candidate",
+      "verification": "pendant contacts unknown",
+      "notes": "Optional connector; no operator pendant changes authorized."
+    },
+    {
+      "id": "TC-HOLD-CTRL",
+      "marker": "CTRL-HOLD",
+      "from": "CTRL1::HD",
+      "to": "SIG6::SIG.out",
+      "status": "candidate",
+      "verification": "controller function unverified",
+      "notes": "Conditional Hold input."
+    },
+    {
+      "id": "TC-HOLD-FIELD",
+      "marker": "CTRL-HOLD-FIELD",
+      "from": "SIG6::SIG.in",
+      "to": "J-CTRL::HOLD",
+      "status": "candidate",
+      "verification": "pendant contacts unknown",
+      "notes": "Optional field connector."
+    },
+    {
+      "id": "TC-RESET-CTRL",
+      "marker": "CTRL-RESET",
+      "from": "CTRL1::RS",
+      "to": "SIG7::SIG.out",
+      "status": "candidate",
+      "verification": "terminal uninstalled, RS role unverified",
+      "notes": "RS is not an E-stop; do not treat as a safety function."
+    },
+    {
+      "id": "TC-RESET-FIELD",
+      "marker": "CTRL-RESET-FIELD",
+      "from": "SIG7::SIG.in",
+      "to": "J-CTRL::RESET",
+      "status": "candidate",
+      "verification": "terminal uninstalled",
+      "notes": "Only if keypad/MPG architecture needs discrete reset."
+    },
+    {
+      "id": "TC-USB",
+      "marker": "MCU-SERVICE-USB",
+      "from": "MCU1::USB-C",
+      "to": "J-USB-MCU::USB-C",
+      "status": "candidate",
+      "verification": "USB data, supply/backfeed unverified",
+      "notes": "Whole-cable harness H-USB-MCU-01; does not identify USB conductors."
+    },
+    {
+      "id": "TC-SPN-SPEED",
+      "marker": "SPN-SPEED",
+      "from": "CTRL1::VFD-10V?",
+      "to": "VFD1::10V IN",
+      "status": "candidate",
+      "verification": "analog polarity and voltage range unresolved",
+      "notes": "Previously proposed W-VFD-01 exists; do not duplicate that conductor."
+    },
+    {
+      "id": "TC-SPN-REF",
+      "marker": "SPN-REF",
+      "from": "CTRL1::VFD-GND?",
+      "to": "VFD1::GND",
+      "status": "candidate",
+      "verification": "isolation and analog reference unresolved",
+      "notes": "Previously proposed W-VFD-02 exists; do not tie to PE/24V return."
+    },
+    {
+      "id": "TC-SPN-RUN-COM",
+      "marker": "SPN-RUN-COM",
+      "from": "VFD1::GND",
+      "to": "KR01::11",
+      "status": "candidate",
+      "verification": "VFD settings and dry contact behavior unverified",
+      "notes": "Existing W-VFD-03 retained."
+    },
+    {
+      "id": "TC-SPN-RUN-NO",
+      "marker": "SPN-RUN",
+      "from": "KR01::14",
+      "to": "VFD1::FWD",
+      "status": "candidate",
+      "verification": "VFD settings and safety permissives unverified",
+      "notes": "Existing W-VFD-04 retained."
+    },
+    {
+      "id": "TC-KR01-COIL-A1",
+      "marker": "KR01-A1",
+      "from": "KR01::A1",
+      "to": null,
+      "status": "candidate",
+      "verification": "output/driver not chosen",
+      "notes": "Do not connect SPN PWM directly to coil."
+    },
+    {
+      "id": "TC-KR01-COIL-A2",
+      "marker": "KR01-A2",
+      "from": "KR01::A2",
+      "to": null,
+      "status": "candidate",
+      "verification": "output/driver not chosen",
+      "notes": "Leave jumpers absent."
+    },
+    {
+      "id": "TC-KR02-COIL-A1",
+      "marker": "KR02-A1",
+      "from": "KR02::A1",
+      "to": null,
+      "status": "candidate",
+      "verification": "cooling control source unknown",
+      "notes": "24V FAN output is not proven independently controllable."
+    },
+    {
+      "id": "TC-KR02-COIL-A2",
+      "marker": "KR02-A2",
+      "from": "KR02::A2",
+      "to": null,
+      "status": "candidate",
+      "verification": "return topology unknown",
+      "notes": "Do not bridge until sourcing/sinking architecture verified."
+    },
+    {
+      "id": "TC-KR02-CONTACT",
+      "marker": "COOL-CMD",
+      "from": "KR02::14",
+      "to": "J-PUMP::1",
+      "status": "candidate",
+      "verification": "pump/remote load voltage unknown",
+      "notes": "Use a rated external contactor/interface when appropriate; candidate only."
+    },
+    {
+      "id": "TC-KR03-COIL-A1",
+      "marker": "KR03-A1",
+      "from": "KR03::A1",
+      "to": null,
+      "status": "candidate",
+      "verification": "extraction command source unknown",
+      "notes": "No proven controller output."
+    },
+    {
+      "id": "TC-KR03-COIL-A2",
+      "marker": "KR03-A2",
+      "from": "KR03::A2",
+      "to": null,
+      "status": "candidate",
+      "verification": "return topology unknown",
+      "notes": "Do not bridge."
+    },
+    {
+      "id": "TC-KR03-CONTACT",
+      "marker": "DUST-CMD",
+      "from": "KR03::14",
+      "to": "J-DUST::ENABLE.1",
+      "status": "candidate",
+      "verification": "extraction remote interface not identified",
+      "notes": "No direct mains switching authorized."
+    },
+    {
+      "id": "TC-FAN-PLUS",
+      "marker": "FAN+",
+      "from": "CTRL1::FAN+",
+      "to": null,
+      "status": "candidate",
+      "verification": "behavior and rating unknown",
+      "notes": "Reserved native DC fan output, no downstream wire."
+    },
+    {
+      "id": "TC-FAN-MINUS",
+      "marker": "FAN-",
+      "from": "CTRL1::FAN-",
+      "to": null,
+      "status": "candidate",
+      "verification": "could be low-side PWM",
+      "notes": "Not presumed common with PSU return or relay A2."
+    },
+    {
+      "id": "TC-SPN-PLUS",
+      "marker": "SPN+",
+      "from": "CTRL1::SPN+",
+      "to": null,
+      "status": "candidate",
+      "verification": "DC spindle mode unresolved",
+      "notes": "Not assigned to VFD FWD contact."
+    },
+    {
+      "id": "TC-SPN-MINUS",
+      "marker": "SPN-",
+      "from": "CTRL1::SPN-",
+      "to": null,
+      "status": "candidate",
+      "verification": "may be PWM switching",
+      "notes": "Not assigned to relay coil without validated interface."
+    },
+    {
+      "id": "TC-PWM",
+      "marker": "PWM",
+      "from": "CTRL1::PWM",
+      "to": null,
+      "status": "candidate",
+      "verification": "pinout and role unknown",
+      "notes": "Reserve; no laser/SPN co-use implied."
+    },
+    {
+      "id": "TC-FCES",
+      "marker": "FCES",
+      "from": "CTRL1::FCES",
+      "to": null,
+      "status": "candidate",
+      "verification": "purpose unverified",
+      "notes": "Photographed marking only."
+    },
+    {
+      "id": "TC-LSR2",
+      "marker": "LASER-2P",
+      "from": "CTRL1::LSR-2P",
+      "to": null,
+      "status": "candidate",
+      "verification": "pinout not known",
+      "notes": "Reserved"
+    },
+    {
+      "id": "TC-LSR3",
+      "marker": "LASER-3P",
+      "from": "CTRL1::LSR-3P",
+      "to": null,
+      "status": "candidate",
+      "verification": "pinout not known",
+      "notes": "Reserved"
+    },
+    {
+      "id": "TC-LSR4",
+      "marker": "LASER-4P",
+      "from": "CTRL1::LSR-4P",
+      "to": null,
+      "status": "candidate",
+      "verification": "pinout not known",
+      "notes": "Reserved"
+    }
+  ],
+  "terminationScheduleRevision": 1,
+  "visualRevision": 1,
+  "vfdReference": {
+    "source": "docs/vfd-documentation.pdf",
+    "edition": "A2 series manual v1.80, printed pp. 6, 11–17",
+    "terminals": [
+      {
+        "id": "12V OUT",
+        "direction": "output",
+        "function": "12 V auxiliary supply",
+        "rating": "200 mA maximum"
+      },
+      {
+        "id": "5V OUT",
+        "direction": "output",
+        "function": "Supply for external potentiometer",
+        "rating": "50 mA maximum"
+      },
+      {
+        "id": "5V IN",
+        "direction": "input",
+        "function": "Analog frequency reference, 0–5 V",
+        "rating": "5 V effective, 6 V maximum"
+      },
+      {
+        "id": "10V IN",
+        "direction": "input",
+        "function": "Analog frequency reference, 0–10 V",
+        "rating": "10 V effective, 12 V maximum"
+      },
+      {
+        "id": "20mA IN",
+        "direction": "input",
+        "function": "Analog frequency reference, 0–20 mA",
+        "rating": "20 mA effective, 25 mA maximum"
+      },
+      {
+        "id": "5V Fout",
+        "direction": "output",
+        "function": "Frequency signal output",
+        "rating": "5 V maximum; waveform and scaling unconfirmed"
+      },
+      {
+        "id": "GND",
+        "direction": "reference",
+        "function": "Control circuit 0 V reference",
+        "rating": "Isolation from PE and other supplies unconfirmed"
+      },
+      {
+        "id": "FWD",
+        "direction": "input",
+        "function": "Forward rotation command",
+        "rating": "Contact circuit ratings unconfirmed"
+      },
+      {
+        "id": "REV",
+        "direction": "input",
+        "function": "Reverse rotation command",
+        "rating": "Contact circuit ratings unconfirmed"
+      },
+      {
+        "id": "RST",
+        "direction": "input",
+        "function": "External reset command",
+        "rating": "Contact circuit ratings unconfirmed"
+      },
+      {
+        "id": "D0/+",
+        "direction": "input",
+        "function": "Preset speed bit 0 or digital increase / forward jog",
+        "rating": "Mode dependent"
+      },
+      {
+        "id": "D1/-",
+        "direction": "input",
+        "function": "Preset speed bit 1 or digital decrease / reverse jog",
+        "rating": "Mode dependent"
+      },
+      {
+        "id": "D2/JOG",
+        "direction": "input",
+        "function": "Preset speed bit 2 or jog enable",
+        "rating": "Mode dependent"
+      },
+      {
+        "id": "Lk",
+        "direction": "relay output",
+        "function": "Normally open relay contact",
+        "rating": "Contact rating unconfirmed"
+      },
+      {
+        "id": "Lb",
+        "direction": "relay output",
+        "function": "Normally closed relay contact",
+        "rating": "Contact rating unconfirmed"
+      },
+      {
+        "id": "Lz",
+        "direction": "relay common",
+        "function": "Common of programmable relay",
+        "rating": "Contact rating unconfirmed"
+      }
+    ],
+    "parameters": [
+      {
+        "id": "Pn03",
+        "name": "Frequency source",
+        "values": "1 potentiometer; 2 panel buttons; 3 0–5 V; 4 0–10 V; 5 0–20 mA; 6 external digital; 7 multi-segment"
+      },
+      {
+        "id": "Pn04",
+        "name": "Command source",
+        "values": "1 panel; 2 external FWD/REV"
+      },
+      {
+        "id": "Pn05",
+        "name": "Direction enable",
+        "values": "1 forward only; 2 reverse only; 3 both"
+      },
+      {
+        "id": "Pn06",
+        "name": "Stop method",
+        "values": "1 coast; 2 decelerate"
+      },
+      {
+        "id": "Pn07",
+        "name": "External restart on power-up",
+        "values": "1 disabled; 2 enabled"
+      },
+      {
+        "id": "Pn08 / Pn09",
+        "name": "Acceleration / deceleration time",
+        "values": "0.01–650 s"
+      },
+      {
+        "id": "Pn10 / Pn11",
+        "name": "Maximum / minimum runtime frequency",
+        "values": "0.10–400 Hz"
+      },
+      {
+        "id": "Pn12",
+        "name": "Rated motor frequency",
+        "values": "10–400 Hz; use motor nameplate"
+      },
+      {
+        "id": "Pn28",
+        "name": "Relay output condition",
+        "values": "1 stopped; 2 running; 3 fault; 4 frequency increasing; 5 frequency decreasing; 6 frequency reached"
+      }
+    ],
+    "notes": [
+      "W-VFD-01/02 are proposed analog speed/reference only. Confirm controller output compatibility and polarity.",
+      "W-VFD-03/04 represent proposed KR01 dry-contact run path. W-VFD-05 is a hypothetical internal contact, not a conductor.",
+      "5V Fout is a possible feedback source. Verify waveform and scaling before any isolated interface.",
+      "Pn28 selects one relay condition at a time. Isolated ESP32 monitoring requires a suitable interface.",
+      "Cooling must be established before spindle operation. No cooling interlock or hardware safety approval is asserted."
+    ]
+  },
+  "stackedRailRevision": 1
 }

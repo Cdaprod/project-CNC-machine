@@ -9,7 +9,7 @@ const pos=(p,c,v)=>R.pos(p,c,v);
 const color=(w)=>{
  if(w.harnessId==='H-VFD-HMI-01')return '#7c3aed';
  if(w.domain==='signal'&&[w.from,w.to].some(e=>e.component==='CTRL1'&&e.pin==='SIG-GND'||/^SIG\d+$/.test(e.component)&&/^0V\./.test(e.pin)))return '#475569';
- if(w.domain==='signal'&&[w.from,w.to].some(e=>e.component==='VFD1'||e.component==='K2')){if([w.from,w.to].some(e=>e.pin==='10V IN'))return '#0f766e';if([w.from,w.to].some(e=>e.component==='CTRL1'))return '#475569';return '#b45309';}
+ if(w.domain==='signal'&&[w.from,w.to].some(e=>e.component==='VFD1'||e.component==='KR01')){if([w.from,w.to].some(e=>e.pin==='10V IN'))return '#0f766e';if([w.from,w.to].some(e=>e.component==='CTRL1'))return '#475569';return '#b45309';}
  if(w.domain==='PE')return '#15803d';
  if(w.domain==='AC'&&[w.from,w.to].some(e=>e.component==='J-SPINDLE'||e.component==='M-SPINDLE'))return ({U:'#b45309',V:'#be185d',W:'#7c3aed'})[[w.from,w.to].find(e=>['U','V','W'].includes(e.pin))?.pin]||'#b45309';
  if(w.domain==='AC')return w.acCandidate&&w.acRole==='L'?'#be185d':'#475569';
@@ -26,9 +26,9 @@ function render(p,sid,view='planned'){
  if(!s||!['planned','recorded'].includes(view))throw Error('Unknown guide surface or layout');
  const bounds=sid==='backplate'?p.cabinet:s;
  const by=new Map(p.components.map(c=>[c.id,c]));
- const visible=c=>c&&c.status!=='removed'&&(view==='planned'||c.status!=='planned');
+ const visible=c=>c&&c.status!=='removed'&&c.placementState!=='unplaced'&&(view==='planned'||c.status!=='planned');
  const parts=p.components.filter(c=>visible(c)&&surfaceOf(c)===sid);
- const wires=p.connections.filter(w=>!w.acCandidate&&w.status!=='removed'&&(view==='planned'||w.status!=='planned')&&visible(by.get(w.from.component))&&visible(by.get(w.to.component))&&[w.from,w.to].some(e=>surfaceOf(by.get(e.component))===sid));
+ const wires=p.connections.filter(w=>!w.acCandidate&&w.status!=='removed'&&!(w.kind==='internal'&&/^KR0[1-3] (energized|de-energized)$/.test(w.condition||''))&&(view==='planned'||w.status!=='planned')&&visible(by.get(w.from.component))&&visible(by.get(w.to.component))&&[w.from,w.to].some(e=>surfaceOf(by.get(e.component))===sid));
  const W=1440,margin=48,body=[],font='Arial, Helvetica, sans-serif';
  const text=(x,y,v,size=18,fill='#172b42',anchor='start',weight='normal')=>body.push('<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+fill+'" text-anchor="'+anchor+'" font-weight="'+weight+'">'+esc(v)+'</text>');
  const rect=(x,y,w,h,fill,stroke='none',extra='')=>body.push('<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="4" fill="'+fill+'" stroke="'+stroke+'" '+extra+'/>');

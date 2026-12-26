@@ -1,0 +1,62 @@
+name: Cabinet Studio regression
+
+on:
+  pull_request:
+    paths:
+      - "cabinet-studio/**"
+      - ".github/workflows/cabinet-studio.yml"
+  push:
+    paths:
+      - "cabinet-studio/**"
+      - ".github/workflows/cabinet-studio.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  offline-model:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check generated offline HTML is current
+        run: |
+          cd cabinet-studio
+          python3 scripts/build.py
+          git diff --exit-code -- index.html
+      - name: Run Python regression suite
+        run: |
+          cd cabinet-studio
+          python3 -m unittest discover -s tests -p "test_*.py"
+      - name: Run Node.js routing and trace tests
+        run: |
+          cd cabinet-studio
+          node --test tests/*.cjs
+
+  visual-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install browser for visual review
+        run: |
+          python3 -m venv /tmp/cabinet-browser
+          /tmp/cabinet-browser/bin/pip install playwright
+          /tmp/cabinet-browser/bin/python -m playwright install --with-deps chromium
+      - name: Prepare main baseline
+        run: |
+          mkdir -p /tmp/cabinet-main
+          git archive origin/main cabinet-studio | tar -x -C /tmp/cabinet-main
+          cd /tmp/cabinet-main/cabinet-studio
+          python3 scripts/build.py
+      - name: Capture matching viewport comparisons
+        run: |
+          /tmp/cabinet-browser/bin/python cabinet-studio/scripts/visual-review.py \
+            --baseline /tmp/cabinet-main/cabinet-studio \
+            --candidate cabinet-studio --output /tmp/cabinet-visual-review
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cabinet-visual-review
+          path: /tmp/cabinet-visual-review
+          if-no-files-found: warn

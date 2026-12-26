@@ -14,6 +14,15 @@ The app validates structure and endpoint references on JSON import. It performs 
 
 ## Selective diagram routing
 
-Optional `diagramRouting` contains a `surface`, `view`, a map of wire IDs to full orthogonal model-mm polylines (`routes`), and their original terminal identities (`endpoints`). The CNC-6040 profile targets only the 23 reviewed proposed-backplate wires. The shared router computes its original batch first, then validates and applies only eligible overrides. Manual `route` and `surfaceRoutes` take precedence. Changed endpoint coordinates, endpoint identities, or obstructed corridors fall back to the original router. Existing projects lacking the profile receive the seed profile on migration. This profile is diagram-only, not cable installation guidance or an electrical clearance specification.
+Optional `diagramRouting` contains a surface, view, wire IDs mapped to reviewed model-mm polylines, and their original terminal identities. The router prioritizes these paths before automatic lanes. When a terminal moves, it attempts short orthogonal connections to the reviewed middle or a safe detour around current obstacles. It reserves reviewed lanes and rejects overlaps between them. Manual `route` and `surfaceRoutes` still take precedence. Changed electrical identities and removed wires are never restored automatically. If no safe reattachment is found, the normal router remains available.
+
+Revision 3 restores archived paths only when the archived geometry and terminal identities match the shipped baseline and the local wire still has the same endpoints. Custom local routes are preserved. The profile is diagram-only and does not establish physical cable clearance or electrical safety.
 
 Crossings of independent visible conductors use a small visual gap on a selected route, not a graph edge or junction. Transition ports are still diagram destinations, not electrically connected conductors. Nearby labels reserve model-space collision boxes; offset labels may have thin leaders. The expanded preview reserves terminal text before wire markers, and both preview and SVG use the shared route and marker-placement functions. Very dense preview labels that cannot be placed remain discoverable via the existing wire/terminal tooltips and schedules.
+
+
+## Stacked Rail 2 proposal and Rail 3 spacing
+
+The planned view places F01–F07 on the upper Rail 2 segment and TB01–TB06 on the lower segment beside the PSUs. The illustrative footprints have a 10 mm gap between rows. TB06 is an unassigned spare. The recorded component coordinates and electrical graph are unchanged. Rail 3 retains the driver, PE-SIG, SIG, controller and relay order with service gaps. The separate spindle corridor remains to the right.
+
+The router prefers short individual fuse-to-terminal paths across the row gap. It also reattaches reviewed routes to moved terminals where possible. Existing local layouts are upgraded only when their proposed positions match the previous baseline. Custom layouts are retained for review. Dimensions, rail lengths, actual wire bend radii and mounting clearances still require measurement.
