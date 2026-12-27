@@ -9,7 +9,7 @@ const pos=(p,c,v)=>R.pos(p,c,v);
 const color=(w)=>{
  if(w.harnessId==='H-VFD-HMI-01')return '#7c3aed';
  if(w.domain==='signal'&&[w.from,w.to].some(e=>e.component==='CTRL1'&&e.pin==='SIG-GND'||/^SIG\d+$/.test(e.component)&&/^0V\./.test(e.pin)))return '#475569';
- if(w.domain==='signal'&&[w.from,w.to].some(e=>e.component==='VFD1'||e.component==='K2')){if([w.from,w.to].some(e=>e.pin==='10V IN'))return '#0f766e';if([w.from,w.to].some(e=>e.component==='CTRL1'))return '#475569';return '#b45309';}
+ if(w.domain==='signal'&&[w.from,w.to].some(e=>e.component==='VFD1'||e.component==='KR01')){if([w.from,w.to].some(e=>e.pin==='10V IN'))return '#0f766e';if([w.from,w.to].some(e=>e.component==='CTRL1'))return '#475569';return '#b45309';}
  if(w.domain==='PE')return '#15803d';
  if(w.domain==='AC'&&[w.from,w.to].some(e=>e.component==='J-SPINDLE'||e.component==='M-SPINDLE'))return ({U:'#b45309',V:'#be185d',W:'#7c3aed'})[[w.from,w.to].find(e=>['U','V','W'].includes(e.pin))?.pin]||'#b45309';
  if(w.domain==='AC')return w.acCandidate&&w.acRole==='L'?'#be185d':'#475569';
@@ -22,13 +22,14 @@ const color=(w)=>{
 const num=n=>Number.isFinite(Number(n))?Number(n):0;
 const file=(s,v)=>s+'-'+v+'.svg';
 function render(p,sid,view='planned'){
+ p=R.projectSchematic(p,view);
  const surfaces=p.surfaces||[{id:'backplate',name:'Cabinet backplate'}],s=surfaces.find(a=>a.id===sid);
  if(!s||!['planned','recorded'].includes(view))throw Error('Unknown guide surface or layout');
  const bounds=sid==='backplate'?p.cabinet:s;
  const by=new Map(p.components.map(c=>[c.id,c]));
- const visible=c=>c&&c.status!=='removed'&&(view==='planned'||c.status!=='planned');
+ const visible=c=>c&&c.status!=='removed'&&c.placementState!=='unplaced'&&(view==='planned'||c.status!=='planned');
  const parts=p.components.filter(c=>visible(c)&&surfaceOf(c)===sid);
- const wires=p.connections.filter(w=>!w.acCandidate&&w.status!=='removed'&&(view==='planned'||w.status!=='planned')&&visible(by.get(w.from.component))&&visible(by.get(w.to.component))&&[w.from,w.to].some(e=>surfaceOf(by.get(e.component))===sid));
+ const wires=p.connections.filter(w=>!w.acCandidate&&w.status!=='removed'&&!(w.kind==='internal'&&/^KR0[1-3] (energized|de-energized)$/.test(w.condition||''))&&(view==='planned'||w.status!=='planned')&&visible(by.get(w.from.component))&&visible(by.get(w.to.component))&&[w.from,w.to].some(e=>surfaceOf(by.get(e.component))===sid));
  const W=1440,margin=48,body=[],font='Arial, Helvetica, sans-serif';
  const text=(x,y,v,size=18,fill='#172b42',anchor='start',weight='normal')=>body.push('<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+fill+'" text-anchor="'+anchor+'" font-weight="'+weight+'">'+esc(v)+'</text>');
  const rect=(x,y,w,h,fill,stroke='none',extra='')=>body.push('<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="4" fill="'+fill+'" stroke="'+stroke+'" '+extra+'/>');
@@ -129,7 +130,7 @@ function render(p,sid,view='planned'){
    y+=8;
  }
  const observations=(p.asBuiltObservations||[]).filter(o=>{const c=by.get(o.component);return c&&surfaceOf(c)===sid;});if(observations.length){y+=34;text(margin,y,'04 / As-built observations — not complete electrical paths',24,'#10243b','start','bold');y+=24;for(const o of observations){const line1=o.id+' · '+o.component+' · '+o.state+' · '+o.evidence,ls=wrap(o.description,120),rh=44+ls.length*22;rect(margin,y,W-2*margin,rh,'#eff6ff','#bfdbfe');text(margin+12,y+22,line1,17,'#075985','start','bold');ls.forEach((l,i)=>text(margin+12,y+45+i*22,l,16));y+=rh+5}}
- y+=27;text(margin,y,'Generated from project JSON · '+view+' / '+sid+' · not a measured cable length or certified schematic.',17,'#475569');
+ y+=27;text(margin,y,'Generated from project JSON · compact symbols are schematic · '+view+' / '+sid+' · not a measured cable length or certified schematic.',17,'#475569');
  const H=y+35;
  return '<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" font-family="'+font+'"><title>'+esc(s.name+' '+view+' wiring guide')+'</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="'+W+'" height="'+H+'" fill="#ffffff"/>'+body.join('\n')+'</svg>\n';
 }
