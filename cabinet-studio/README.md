@@ -136,3 +136,19 @@ As recorded is the default. Cabinet-to-door, panel A and panel B have independen
 ## V0.3.2 — persistent SVG exports
 
 Current view and readable guide SVGs can now be saved directly into [evidence/outputs](evidence/outputs/README.md) with deterministic names and overwrite behavior. Run `python3 scripts/serve.py` from `cabinet-studio`, or use a supported directory picker. Full-file clipboard fallback replaces chunking. The optional server is separate from the standalone editor and does not write project JSON or push Git. For iPhone Safari on a trusted LAN, see the output-folder instructions. Tests: `python3 -m unittest discover -s tests -p 'test_*.py'`.
+
+
+## ZBF6 terminal label manufacturing
+
+The standalone **Exports → ZBF6 label manufacturing** workflow provides
+editable component selection, short printed IDs, top/bottom face orientation,
+stack grouping, configurable max strip length, integrated micro-bridges
+(including supports under both snap legs), optional face cant, and support
+alternatives. Export \`cabinet-labels.json\` for full geometry settings or CSV
+for assignment-only transfer. Settings persist in project exports as
+\`zbf6Manufacturing\`, without changing wiring or terminal records.
+
+[Complete workflow and pinned library dependency](docs/LABEL-MANUFACTURING.md) |
+[CadQuery/OpenCASCADE label geometry authority](https://github.com/Cdaprod/din-rail-component-library/blob/feature/zbf6-cabinet-label-manufacturing/docs/zbf6-manufacturing.md).
+The original STEP is stored once in the component library; generated files
+contain no printable build plate. CAD validation is not slicer or fit approval.
