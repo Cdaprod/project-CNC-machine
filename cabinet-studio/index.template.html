@@ -402,7 +402,131 @@ function guideDialog(){const names=surfaces();modal('Readable wiring guide SVG',
 function guideZip(files){const enc=new TextEncoder(),parts=[],central=[];let offset=0,cs=0;const table=Array.from({length:256},(_,n)=>{for(let i=0;i<8;i++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n>>>0});const crc=b=>{let c=0xffffffff;for(const v of b)c=table[(c^v)&255]^(c>>>8);return (c^0xffffffff)>>>0};for(const f of files){const n=enc.encode(f.name),b=enc.encode(f.data),c=crc(b),h=new Uint8Array(30+n.length),v=new DataView(h.buffer);v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint32(14,c,true);v.setUint32(18,b.length,true);v.setUint32(22,b.length,true);v.setUint16(26,n.length,true);h.set(n,30);parts.push(h,b);const q=new Uint8Array(46+n.length),u=new DataView(q.buffer);u.setUint32(0,0x02014b50,true);u.setUint16(4,20,true);u.setUint16(6,20,true);u.setUint32(16,c,true);u.setUint32(20,b.length,true);u.setUint32(24,b.length,true);u.setUint16(28,n.length,true);u.setUint32(42,offset,true);q.set(n,46);central.push(q);cs+=q.length;offset+=h.length+b.length;}const e=new Uint8Array(22),d=new DataView(e.buffer);d.setUint32(0,0x06054b50,true);d.setUint16(8,files.length,true);d.setUint16(10,files.length,true);d.setUint32(12,cs,true);d.setUint32(16,offset,true);return new Blob([...parts,...central,e],{type:'application/zip'})}
 function exportGuideZip(){const blob=guideZip([...CabinetGuides.all(p),{name:'cnc-6040.json',data:JSON.stringify(p,null,2)}]),url=URL.createObjectURL(blob);modal('All wiring guides ZIP','<div class="notice">Includes all surfaces, both layouts, and the exact current project JSON. Save or share this ZIP, then extract into your repository. No editor state was modified.</div><a id="zipDownload" download="cabinet-wiring-guides.zip">Download ZIP</a> <button id="zipShare">Share ZIP</button><div id="zipStatus"></div>');$('zipDownload').href=url;$('zipShare').onclick=async()=>{try{const f=new File([blob],'cabinet-wiring-guides.zip',{type:'application/zip'});if(!navigator.canShare?.({files:[f]}))throw Error('File sharing unsupported; use Download ZIP.');await navigator.share({files:[f]})}catch(e){$('zipStatus').textContent=e.message}}}
 
-$('exports').onclick=()=>{modal('Export project artifacts','<div class="notice">SVG uses physical millimetre dimensions; print at actual size, not fit-to-page. Verify a ruler after printing. Wire length excludes depth, bend allowance and service loops.</div><div class="row"><button id="expJson">Project JSON</button><button id="expPositions">Copy surface positions</button><button id="expBom">Component CSV</button><button id="expWires">Wire schedule CSV</button><button id="expTerms">Terminal schedule CSV</button><button id="expPorts">Port allocation CSV</button><button id="expCandidate">Candidate wire labels CSV</button><button id="expLabels">Marker labels CSV</button><button id="expGuide">Readable wiring guide SVG</button><button id="expAllGuides">All guide sheets ZIP</button><button id="expSvg">Current view SVG</button><button id="expReport">Review report</button></div>');$('expJson').onclick=exportProject;$('expPositions').onclick=()=>artifactDialog('positions-'+surface+'-'+view+'.json',JSON.stringify({format:'cabinet-position-snapshot-v1',surface,view,units:'mm',bounds:bounds(),positions:p.components.filter(c=>onSurface(c)&&!c.mirrorOf&&c.status!=='removed').map(c=>[c.id,pos(c).x,pos(c).y,c.w,c.h])}),'application/json');$('expBom').onclick=()=>download('components.csv',csv([['id','name','surface','kind','domain','status','x_mm','y_mm','width_mm','height_mm','depth_mm','dimensions_verified','placement_verified','notes'],...p.components.map(c=>[c.id,c.name,surfaceOf(c),c.kind,c.domain,c.status,pos(c).x,pos(c).y,c.w,c.h,c.depth,c.dimensionsVerified,c.placementVerified||false,c.notes])]),'text/csv');$('expWires').onclick=()=>download('wires.csv',csv([['id','from','to','kind','domain','function','status','condition','diagram_color','conductor_color','color_evidence','gauge','marker','drawn_mm','notes'],...p.connections.map(w=>[w.id,endKey(w.from),endKey(w.to),w.kind,w.domain,wireFunction(w),w.status,w.condition||'',functionColors[wireFunction(w)]||w.color,physicalColor(w),w.conductorColorStatus||'unknown',w.gauge,wireLabel(w),Number.isFinite(routeLen(w))?routeLen(w).toFixed(1):'',w.notes])]),'text/csv');$('expTerms').onclick=()=>download('terminals.csv',csv([['marker','component','pin','surface','x_local_mm','y_local_mm','verified','attached_connections'],...p.components.flatMap(c=>c.pins.map(t=>[terminalLabel(c,t),c.id,t.id,surfaceOf(c),t.x,t.y,t.verified,p.connections.filter(w=>w.status!=='removed'&&[w.from,w.to].some(e=>e.component===c.id&&e.pin===t.id)).map(w=>w.id).join('; ')]))]),'text/csv');$('expLabels').onclick=()=>download('marker-labels.csv',csv([['type','marker','location','status'],...p.connections.filter(w=>w.kind==='wire'&&w.status!=='removed').flatMap(w=>[['wire',wireLabel(w),endKey(w.from),w.status],['wire',wireLabel(w),endKey(w.to),w.status]]),...p.components.filter(c=>c.status!=='removed').flatMap(c=>c.pins.map(t=>['terminal',terminalLabel(c,t),surfaceOf(c),t.verified?'verified':'unverified']))]),'text/csv');$('expCandidate').onclick=()=>download('candidate-wire-markers.csv',csv([['id','label','from','to','status','verification','notes'],...(p.terminationCandidates||[]).map(t=>[t.id,t.marker,t.from,t.to||'',t.status,t.verification,t.notes])]),'text/csv');$('expPorts').onclick=()=>download('port-schedule.csv',csv([['component','port','destination','usage','verification'],...(p.portSchedule||[]).map(r=>[r.component,r.port,r.destination,r.usage,r.verification||'unknown'])]),'text/csv');$('expGuide').onclick=guideDialog;$('expAllGuides').onclick=exportGuideZip;$('expSvg').onclick=()=>{const b=$('board').cloneNode(true);b.removeAttribute('style');b.removeAttribute('id');b.setAttribute('font-family','system-ui, sans-serif');b.setAttribute('width',(bounds().width+36)+'mm');b.setAttribute('height',(bounds().height+36)+'mm');artifactDialog('cabinet-'+surface+'-'+view+'.svg',new XMLSerializer().serializeToString(b),'image/svg+xml')};$('expReport').onclick=()=>download('review.txt','Cabinet Studio · '+p.name+'\n'+review().map(x=>'- '+x).join('\n'),'text/plain')};
+
+/* ZBF6 physical-label manufacturing: explicit component selection, no electrical implications. */
+const ZBF6_FIELDS=['component','terminal','label','model','orientation','stack','position'];
+function zbf6Category(id){
+ if(/^F\d{2}$/.test(id))return 'FUSES';
+ if(/^SIG\d{1,2}$/.test(id))return 'SIGNALS';
+ if(/^TB\d{2}$/.test(id))return 'TERMINALS';
+ if(/^KR\d{2}$/.test(id))return 'RELAYS';
+ return null;
+}
+function zbf6Defaults(){
+ const rows=p.components.filter(c=>zbf6Category(c.id)&&c.status!=='removed').map(c=>({
+  component:c.id,
+  terminal:String(c.pins?.[0]?.id||'1'),
+  label:c.id,
+  stack:zbf6Category(c.id),
+  orientation:'top',
+  enabled:c.status==='installed'&&c.kind!=='aux'
+ }));
+ return {rows,config:{model:'ZBF6-0808710',body_width_mm:5.20,gap_mm:0.40,
+  max_stack:5,plate_spacing_mm:8.0,plate_columns:4,support_strategy:'integrated',
+  print_orientation:'side-standing',face_cant_degrees:0,
+  text_height_mm:2.2,text_relief_mm:0.18}};
+}
+function zbf6ManufacturingDialog(){
+ const prior=p.zbf6Manufacturing||{};
+ const defaults=zbf6Defaults();
+ const oldRows=new Map((prior.rows||[]).map(r=>[r.component,r]));
+ const draft={
+  rows:defaults.rows.map(r=>({...r,...oldRows.get(r.component)})),
+  config:{...defaults.config,...(prior.config||{})}
+ };
+ const preview=()=>{
+  const names=new Map();
+  for(const r of draft.rows.filter(r=>r.enabled)){
+   const key=String(r.stack).trim().toUpperCase();
+   names.set(key,(names.get(key)||0)+1);
+  }
+  const total=[...names.values()].reduce((a,b)=>a+b,0);
+  const max=Math.max(1,Number(draft.config.max_stack)||5);
+  return {total,stacks:[...names.values()].reduce((a,b)=>a+Math.ceil(b/max),0)};
+ };
+ const options=[
+  ['integrated','Integrated body + leg micro-bridges'],
+  ['slicer','OrcaSlicer supports (separate labels)'],
+  ['none','Separate labels, no integrated bridges']
+ ];
+ modal('ZBF6 label manufacturing',
+  '<div class="notice">Generate a manufacturing manifest from selected cabinet components. Fit to the physical ZBF6 holder, labels on top/bottom, and chosen stack assignments must be inspected before printing. No electrical connection is inferred. JSON includes all geometry options; CSV uses generator defaults unless overridden on the command line.</div>'+
+  '<div class="twocol">'+
+  '<label>Max labels per stack<input id="zbf6Max" type="number" min="1" max="100" value="'+esc(draft.config.max_stack)+'"></label>'+
+  '<label>Separation, mm<input id="zbf6Gap" type="number" min="0.2" max="1.5" step="0.05" value="'+esc(draft.config.gap_mm)+'"></label>'+
+  '<label>Face cant, degrees<input id="zbf6Cant" type="number" min="0" max="10" step="1" value="'+esc(draft.config.face_cant_degrees)+'"></label>'+
+  '<label>Plate spacing, mm<input id="zbf6Plate" type="number" min="2" max="50" step="1" value="'+esc(draft.config.plate_spacing_mm)+'"></label></div>'+
+  '<label>Support strategy<select id="zbf6Support">'+options.map(([v,t])=>'<option value="'+v+'"'+(draft.config.support_strategy===v?' selected':'')+'>'+t+'</option>').join('')+'</select></label>'+
+  '<div class="notice">Selected: <strong id="zbf6Count"></strong>. Long face text is automatically reduced to fit; labels above eight characters are rejected.</div>'+
+  '<div style="max-height:45vh;overflow:auto"><table style="width:100%;font-size:12px;border-collapse:collapse"><thead><tr><th>Use</th><th>Component</th><th>Print text</th><th>Stack</th><th>Face</th></tr></thead><tbody>'+
+  draft.rows.map((r,i)=>'<tr>'+
+   '<td><input type="checkbox" data-zbf6-index="'+i+'" data-zbf6-field="enabled"'+(r.enabled?' checked':'')+'></td>'+
+   '<td>'+esc(r.component)+'</td>'+
+   '<td><input style="width:75px" maxlength="8" data-zbf6-index="'+i+'" data-zbf6-field="label" value="'+esc(r.label)+'"></td>'+
+   '<td><input style="width:90px" data-zbf6-index="'+i+'" data-zbf6-field="stack" value="'+esc(r.stack)+'"></td>'+
+   '<td><select data-zbf6-index="'+i+'" data-zbf6-field="orientation"><option value="top"'+(r.orientation==='top'?' selected':'')+'>Top</option><option value="bottom"'+(r.orientation==='bottom'?' selected':'')+'>Bottom</option></select></td>'+
+   '</tr>').join('')+'</tbody></table></div>'+
+  '<div class="row"><button id="zbf6Json" class="primary">Save + export JSON</button>'+
+  '<button id="zbf6Csv">Save + export CSV</button>'+
+  '<button id="zbf6Selection">Select installed</button>'+
+  '<button id="zbf6Clear">Clear</button></div>');
+ const updateCount=()=>{
+  const q=preview();
+  $('zbf6Count').textContent=q.total+' labels / '+q.stacks+' estimated stacks';
+ };
+ const root=$('modalBody');
+ root.querySelectorAll('[data-zbf6-field]').forEach(el=>{
+  el.onchange=()=>{
+   const r=draft.rows[Number(el.dataset.zbf6Index)];
+   r[el.dataset.zbf6Field]=el.type==='checkbox'?el.checked:el.value.trim();
+   updateCount();
+  };
+ });
+ for(const [id,key] of [['zbf6Max','max_stack'],['zbf6Gap','gap_mm'],
+                        ['zbf6Cant','face_cant_degrees'],['zbf6Plate','plate_spacing_mm']]){
+  $(id).onchange=e=>{draft.config[key]=Number(e.target.value);updateCount()};
+ }
+ $('zbf6Support').onchange=e=>{draft.config.support_strategy=e.target.value;updateCount()};
+ $('zbf6Selection').onclick=()=>{draft.rows.forEach(r=>{
+  const c=p.components.find(c=>c.id===r.component);
+  r.enabled=c?.status==='installed'&&c?.kind!=='aux';
+ });root.querySelectorAll('[data-zbf6-field="enabled"]').forEach(el=>el.checked=draft.rows[Number(el.dataset.zbf6Index)].enabled);updateCount()};
+ $('zbf6Clear').onclick=()=>{draft.rows.forEach(r=>r.enabled=false);root.querySelectorAll('[data-zbf6-field="enabled"]').forEach(el=>el.checked=false);updateCount()};
+ const exportManifest=type=>{
+  try{
+   const cfg=draft.config;
+   if(!Number.isInteger(cfg.max_stack)||cfg.max_stack<1||cfg.max_stack>100||
+      !Number.isFinite(cfg.gap_mm)||cfg.gap_mm<.2||cfg.gap_mm>1.5||
+      !Number.isFinite(cfg.face_cant_degrees)||cfg.face_cant_degrees<0||cfg.face_cant_degrees>10||
+      !Number.isFinite(cfg.plate_spacing_mm)||cfg.plate_spacing_mm<2)throw Error('Invalid manufacturing parameters');
+   const selected=draft.rows.filter(r=>r.enabled);
+   if(!selected.length)throw Error('Select at least one label');
+   const groups=new Map();
+   const rows=[];
+   for(const r of selected){
+    if(!/^[a-zA-Z0-9 ._+/-]{1,8}$/.test(r.label))throw Error('Invalid printable text for '+r.component);
+    if(!/^[A-Za-z0-9_-]{1,40}$/.test(r.stack))throw Error('Invalid stack name for '+r.component);
+    const group=r.stack.toUpperCase();
+    const position=(groups.get(group)||0)+1;groups.set(group,position);
+    rows.push({component:r.component,terminal:r.terminal,label:r.label,
+      model:'ZBF6-0808710',orientation:r.orientation,
+      stack:group,position});
+   }
+   change(()=>{p.zbf6Manufacturing=copy(draft)});
+   if(type==='json')download('cabinet-labels.json',JSON.stringify({
+    schema_version:1,manufacturing:copy(cfg),labels:rows
+   },null,2)+'\n','application/json');
+   else download('cabinet-labels.csv',csv([ZBF6_FIELDS,
+    ...rows.map(r=>ZBF6_FIELDS.map(k=>r[k]))]),'text/csv');
+   updateCount();
+  }catch(error){alert(error.message)}
+ };
+ $('zbf6Json').onclick=()=>exportManifest('json');
+ $('zbf6Csv').onclick=()=>exportManifest('csv');
+ updateCount();
+}
+
+$('exports').onclick=()=>{modal('Export project artifacts','<div class="notice">SVG uses physical millimetre dimensions; print at actual size, not fit-to-page. Verify a ruler after printing. Wire length excludes depth, bend allowance and service loops.</div><div class="row"><button id="expJson">Project JSON</button><button id="expPositions">Copy surface positions</button><button id="expBom">Component CSV</button><button id="expWires">Wire schedule CSV</button><button id="expTerms">Terminal schedule CSV</button><button id="expPorts">Port allocation CSV</button><button id="expCandidate">Candidate wire labels CSV</button><button id="expLabels">Marker labels CSV</button><button id="expZbf6" class="primary">ZBF6 label manufacturing</button><button id="expGuide">Readable wiring guide SVG</button><button id="expAllGuides">All guide sheets ZIP</button><button id="expSvg">Current view SVG</button><button id="expReport">Review report</button></div>');$('expJson').onclick=exportProject;$('expZbf6').onclick=zbf6ManufacturingDialog;$('expPositions').onclick=()=>artifactDialog('positions-'+surface+'-'+view+'.json',JSON.stringify({format:'cabinet-position-snapshot-v1',surface,view,units:'mm',bounds:bounds(),positions:p.components.filter(c=>onSurface(c)&&!c.mirrorOf&&c.status!=='removed').map(c=>[c.id,pos(c).x,pos(c).y,c.w,c.h])}),'application/json');$('expBom').onclick=()=>download('components.csv',csv([['id','name','surface','kind','domain','status','x_mm','y_mm','width_mm','height_mm','depth_mm','dimensions_verified','placement_verified','notes'],...p.components.map(c=>[c.id,c.name,surfaceOf(c),c.kind,c.domain,c.status,pos(c).x,pos(c).y,c.w,c.h,c.depth,c.dimensionsVerified,c.placementVerified||false,c.notes])]),'text/csv');$('expWires').onclick=()=>download('wires.csv',csv([['id','from','to','kind','domain','function','status','condition','diagram_color','conductor_color','color_evidence','gauge','marker','drawn_mm','notes'],...p.connections.map(w=>[w.id,endKey(w.from),endKey(w.to),w.kind,w.domain,wireFunction(w),w.status,w.condition||'',functionColors[wireFunction(w)]||w.color,physicalColor(w),w.conductorColorStatus||'unknown',w.gauge,wireLabel(w),Number.isFinite(routeLen(w))?routeLen(w).toFixed(1):'',w.notes])]),'text/csv');$('expTerms').onclick=()=>download('terminals.csv',csv([['marker','component','pin','surface','x_local_mm','y_local_mm','verified','attached_connections'],...p.components.flatMap(c=>c.pins.map(t=>[terminalLabel(c,t),c.id,t.id,surfaceOf(c),t.x,t.y,t.verified,p.connections.filter(w=>w.status!=='removed'&&[w.from,w.to].some(e=>e.component===c.id&&e.pin===t.id)).map(w=>w.id).join('; ')]))]),'text/csv');$('expLabels').onclick=()=>download('marker-labels.csv',csv([['type','marker','location','status'],...p.connections.filter(w=>w.kind==='wire'&&w.status!=='removed').flatMap(w=>[['wire',wireLabel(w),endKey(w.from),w.status],['wire',wireLabel(w),endKey(w.to),w.status]]),...p.components.filter(c=>c.status!=='removed').flatMap(c=>c.pins.map(t=>['terminal',terminalLabel(c,t),surfaceOf(c),t.verified?'verified':'unverified']))]),'text/csv');$('expCandidate').onclick=()=>download('candidate-wire-markers.csv',csv([['id','label','from','to','status','verification','notes'],...(p.terminationCandidates||[]).map(t=>[t.id,t.marker,t.from,t.to||'',t.status,t.verification,t.notes])]),'text/csv');$('expPorts').onclick=()=>download('port-schedule.csv',csv([['component','port','destination','usage','verification'],...(p.portSchedule||[]).map(r=>[r.component,r.port,r.destination,r.usage,r.verification||'unknown'])]),'text/csv');$('expGuide').onclick=guideDialog;$('expAllGuides').onclick=exportGuideZip;$('expSvg').onclick=()=>{const b=$('board').cloneNode(true);b.removeAttribute('style');b.removeAttribute('id');b.setAttribute('font-family','system-ui, sans-serif');b.setAttribute('width',(bounds().width+36)+'mm');b.setAttribute('height',(bounds().height+36)+'mm');artifactDialog('cabinet-'+surface+'-'+view+'.svg',new XMLSerializer().serializeToString(b),'image/svg+xml')};$('expReport').onclick=()=>download('review.txt','Cabinet Studio · '+p.name+'\n'+review().map(x=>'- '+x).join('\n'),'text/plain')};
 function portInventoryDialog(){
  const rows=p.portSchedule||[];
  const used=new Set(p.connections.filter(w=>w.status!=='removed'&&w.kind!=='internal').flatMap(w=>[endKey(w.from),endKey(w.to)]));
