@@ -144,9 +144,9 @@ The standalone **Exports → ZBF6 label manufacturing** workflow provides
 editable component selection, short printed IDs, top/bottom face orientation,
 stack grouping, configurable max strip length, integrated micro-bridges
 (including supports under both snap legs), optional face cant, and support
-alternatives. Export \`cabinet-labels.json\` for full geometry settings or CSV
+alternatives. Export `cabinet-labels.json` for full geometry settings or CSV
 for assignment-only transfer. Settings persist in project exports as
-\`zbf6Manufacturing\`, without changing wiring or terminal records.
+`zbf6Manufacturing`, without changing wiring or terminal records.
 
 [Complete workflow and pinned library dependency](docs/LABEL-MANUFACTURING.md) |
 [CadQuery/OpenCASCADE label geometry authority](https://github.com/Cdaprod/din-rail-component-library/blob/feature/zbf6-cabinet-label-manufacturing/docs/zbf6-manufacturing.md).
