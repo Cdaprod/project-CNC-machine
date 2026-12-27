@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "component_library": "Cdaprod/din-rail-component-library",
+  "pinned_commit": "8ffb5ae164e0519c689252f17918870d942a290d",
+  "source_step_archive": "scripts/ZBF6-0808710-original.step.gz.b64",
+  "source_step_sha256": "de2773881edc9d538ff788221ad7da9e83d1b86910e5cb6904268090c58abfb4",
+  "generator": "scripts/zbf6_labels.py",
+  "manifest_schema_version": 1
+}
