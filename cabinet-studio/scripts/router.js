@@ -55,7 +55,7 @@ function simplify(a){const out=[];for(const q of a){if(same(out[out.length-1],q)
 // Reject actual self-overlap, not merely repeated vertices.
 function overlap(a,b,c,d){if(a[0]===b[0]&&c[0]===d[0]&&Math.abs(a[0]-c[0])<1e-7)return Math.max(0,Math.min(Math.max(a[1],b[1]),Math.max(c[1],d[1]))-Math.max(Math.min(a[1],b[1]),Math.min(c[1],d[1])));if(a[1]===b[1]&&c[1]===d[1]&&Math.abs(a[1]-c[1])<1e-7)return Math.max(0,Math.min(Math.max(a[0],b[0]),Math.max(c[0],d[0]))-Math.max(Math.min(a[0],b[0]),Math.min(c[0],d[0])));return 0}
 function clean(a){const q=simplify(a);for(let i=1;i<q.length;i++)for(let j=1;j<i;j++)if(overlap(q[i-1],q[i],q[j-1],q[j])>1e-6)return null;return q}
-function batch(p,sid,v='planned',showPlanned=v==='planned'){
+function baseBatch(p,sid,v='planned',showPlanned=v==='planned'){
  const by=new Map(p.components.map(c=>[c.id,c])),visible=c=>c&&c.status!=='removed'&&c.placementState!=='unplaced'&&(v==='planned'||c.status!=='planned');
  const parts=p.components.filter(c=>visible(c)&&sf(c)===sid),b=sid==='backplate'?p.cabinet:p.surfaces.find(s=>s.id===sid),W=b.width,H=b.height;
  const gap=1.05,obs=parts.filter(c=>!['rail','duct','label'].includes(c.kind)).map(c=>{const o=pos(p,c,v);return {id:c.id,x:o.x-gap,y:o.y-gap,r:o.x+c.w+gap,b:o.y+c.h+gap}});
@@ -293,6 +293,152 @@ function batch(p,sid,v='planned',showPlanned=v==='planned'){
  }return result;
 }
 
+
+// The proposed drawing can use compact symbols without modifying recorded
+// dimensions, pin coordinates, or physical attachment offsets.
+function projectSchematic(p,view='planned'){
+ if(view!=='planned'||p._schematicProjected||!p.schematicRouting?.enabled)return p;
+ const components=p.components.map(c=>{
+  const scale=Number.isFinite(c.plannedSchematicScaleY)&&c.plannedSchematicScaleY>0?c.plannedSchematicScaleY:1;
+  const parent=c.attachedTo&&p.components.find(a=>a.id===c.attachedTo);
+  const parentScale=parent?.plannedSchematicScaleY||1;
+  return {...c,h:c.h*scale,pins:c.pins.map(t=>({...t,y:t.y*scale})),
+   ...(c.attachmentOffset?{attachmentOffset:{...c.attachmentOffset,y:c.attachmentOffset.y*parentScale}}:{})};
+ });
+ return {...p,components,_schematicProjected:true};
+}
+function migrateSchematicLayout(q,seed){
+ if((q.schematicLayoutRevision||0)>=1)return q;
+ const old={"F01":{"x":25,"y":116},"F02":{"x":37,"y":116},"F03":{"x":49,"y":116},"F04":{"x":61,"y":116},"F05":{"x":73,"y":116},"F06":{"x":85,"y":116},"F07":{"x":97,"y":116},"TB01":{"x":26.67,"y":196},"TB02":{"x":38.67,"y":196},"TB03":{"x":50.67,"y":196},"TB04":{"x":61.67,"y":196},"TB05":{"x":73.67,"y":196},"TB06":{"x":85.67,"y":196},"PE-SIG":{"x":167,"y":397},"SIG1":{"x":184,"y":397},"SIG2":{"x":195,"y":397},"SIG3":{"x":206,"y":397},"SIG4":{"x":217,"y":397},"SIG5":{"x":228,"y":397},"SIG6":{"x":239,"y":397},"CTRL1":{"x":253,"y":376},"KR01":{"x":350,"y":378},"KR02":{"x":369,"y":378},"KR03":{"x":388,"y":378},"RAIL2A":{"x":18,"y":133.5}};
+ const by=(p,id)=>p.components.find(c=>c.id===id);
+ for(const [id,prev] of Object.entries(old)){
+  const c=by(q,id),s=by(seed,id),a=c&&(c.plannedPosition||c),z=s&&(s.plannedPosition||s);
+  if(!c||!s||c.placementVerified||c.plannedSchematicScaleY||
+    !((a.x===prev.x&&a.y===prev.y)||(a.x===z.x&&a.y===z.y))){
+   q.schematicLayoutConflict='Custom placement retained; review compact schematic layout manually.';return q;
+  }
+ }
+ for(const id of Object.keys(old)){
+  const c=by(q,id),s=by(seed,id);
+  c.plannedPosition={...(s.plannedPosition||{x:s.x,y:s.y})};
+  if(s.plannedSchematicScaleY)c.plannedSchematicScaleY=s.plannedSchematicScaleY;
+ }
+ q.schematicRouting={...seed.schematicRouting};q.schematicLayoutRevision=1;
+ delete q.schematicLayoutConflict;return q;
+}
+const fanout=(()=>{
+ const R={pos,hits,overlap,clean};
+const eq=(a,b)=>Math.abs(a[0]-b[0])<1e-6&&Math.abs(a[1]-b[1])<1e-6;
+const dist=(a,b)=>Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1]);
+
+const direction=(a,b)=>[Math.sign(b[0]-a[0]),Math.sign(b[1]-a[1])];
+const at=(a,d,n)=>[a[0]+d[0]*n,a[1]+d[1]*n];
+function fanout(p,sid,view,show,base){
+ const out={...base},by=new Map(p.components.map(c=>[c.id,c]));
+ const b=sid==='backplate'?p.cabinet:p.surfaces.find(s=>s.id===sid);
+ const obs=p.components.filter(c=>(c.surface||'backplate')===sid&&c.status!=='removed'&&c.placementState!=='unplaced'&&!['rail','duct','label'].includes(c.kind)).map(c=>{const o=R.pos(p,c,view);return {id:c.id,x:o.x-.7,y:o.y-.7,r:o.x+c.w+.7,b:o.y+c.h+.7}});
+ const wires=p.connections.filter(w=>w.kind==='wire'&&!w.route?.length&&!w.surfaceRoutes?.[sid]?.length&&base[w.id]&&!/reviewed|manual/i.test(base[w.id].routeAuthority||'')&&!base[w.id].unrouted&&base[w.id].paths[0]?.length>=2);
+ const reserved=[],stats={routed:0,retained:0};
+ for(const w of p.connections){const b=base[w.id];if(!b||b.unrouted||(!w.route?.length&&!w.surfaceRoutes?.[sid]?.length&&!/reviewed|manual/i.test(b.routeAuthority||'')))continue;for(const q of b.paths)for(let i=1;i<q.length;i++)reserved.push([q[i-1],q[i]]);}
+ const bounded=a=>a[0]>=0&&a[1]>=0&&a[0]<=b.width&&a[1]<=b.height;
+ const hits=(a,z,r)=>R.hits(a,z,r);
+ function owner(e){const c=by.get(e.component),ids=new Set([c.id]);let t=c;while(t.attachedTo&&by.has(t.attachedTo)){t=by.get(t.attachedTo);ids.add(t.id)}return ids}
+ function leads(a,next,e,idx,tight=false){
+  const d=direction(a,next),n=[-d[1],d[0]],own=owner(e);
+  if(Math.abs(d[0])+Math.abs(d[1])!==1)return [];
+  let exit=0;
+  for(const r of obs.filter(r=>own.has(r.id))){
+   if(d[0]&&a[1]>=r.y&&a[1]<=r.b)exit=Math.max(exit,d[0]>0?r.r-a[0]:a[0]-r.x);
+   if(d[1]&&a[0]>=r.x&&a[0]<=r.r)exit=Math.max(exit,d[1]>0?r.b-a[1]:a[1]-r.y);
+  }
+  const options=[];
+  for(const extra of (tight?[1.3,2,3]:[4+(idx%3)*1.5,8,11]))for(const sign of [idx%2?1:-1,idx%2?-1:1]){
+   const u=at(a,d,exit+extra),v=at(u,n,sign*(tight?1.5:2.5+(idx%3)));
+   if(!bounded(u)||!bounded(v)||obs.some(r=>!own.has(r.id)&&hits(a,u,r))||obs.some(r=>hits(u,v,r)))continue;
+   options.push([a,u,v]);
+  }
+  return options;
+ }
+ function middle(u,v,q){
+  const paths=[[u,[u[0],v[1]],v],[u,[v[0],u[1]],v]];
+  const xs=new Set([(u[0]+v[0])/2,u[0]-5,u[0]+5,v[0]-5,v[0]+5,...q.map(a=>a[0])]);
+  const ys=new Set([(u[1]+v[1])/2,u[1]-5,u[1]+5,v[1]-5,v[1]+5,...q.map(a=>a[1])]);
+  const near=(x,y,r)=>Math.abs(x-r)-Math.abs(y-r);
+  for(const r of obs){xs.add(r.x-1.5);xs.add(r.r+1.5);ys.add(r.y-1.5);ys.add(r.b+1.5)}
+  const X=[...xs].filter(x=>x>=0&&x<=b.width).sort((x,y)=>near(x,y,(u[0]+v[0])/2)).slice(0,9);
+  const Y=[...ys].filter(y=>y>=0&&y<=b.height).sort((x,y)=>near(x,y,(u[1]+v[1])/2)).slice(0,9);
+  for(const x of X)paths.push([u,[x,u[1]],[x,v[1]],v]);
+  for(const y of Y)paths.push([u,[u[0],y],[v[0],y],v]);
+  return paths;
+ }
+ function distanceToPath(a,q){let best=Infinity;for(let i=1;i<q.length;i++){let u=q[i-1],v=q[i];if(u[0]===v[0])best=Math.min(best,Math.abs(a[0]-u[0])+Math.max(Math.min(u[1],v[1])-a[1],0,a[1]-Math.max(u[1],v[1])));else if(u[1]===v[1])best=Math.min(best,Math.abs(a[1]-u[1])+Math.max(Math.min(u[0],v[0])-a[0],0,a[0]-Math.max(u[0],v[0])))}return best}
+ for(const [idx,w] of wires.sort((a,b)=>a.id.localeCompare(b.id)).entries()){
+  const r=base[w.id],q=r.paths[0],a=q[0],z=q.at(-1),cross=!!r.cross;
+  const local=cross?([w.from,w.to].find(e=>(by.get(e.component)?.surface||'backplate')===sid)):w.from;
+  if(!local){stats.retained++;continue}
+  let starts=leads(a,q[1],local,idx),ends=cross?[[z]]:leads(z,q.at(-2),w.to,idx+1);
+  if(!starts.length)starts=leads(a,q[1],local,idx,true);
+  if(!ends.length&&!cross)ends=leads(z,q.at(-2),w.to,idx+1,true);
+  let best=null,cost=Infinity;
+  for(const first of starts)for(const last of ends){
+   const u=first.at(-1),v=last.at(-1);
+   for(const mid of middle(u,v,q)){
+    const raw=[...first,...mid.slice(1),...last.slice(0,-1).reverse()];
+    const path=R.clean(raw);if(!path||path.length<4||!path.every(bounded))continue;
+    const d1=direction(path[0],path[1]),d0=direction(a,q[1]);if(!eq(d1,d0)||dist(path[0],path[1])<dist(a,first[1])-1e-5)continue;
+    if(!cross){const dl=direction(path.at(-1),path.at(-2)),dr=direction(z,q.at(-2));if(!eq(dl,dr)||dist(path.at(-1),path.at(-2))<dist(z,last[1])-1e-5)continue}
+    let ok=true,score=(path.length-2)*4;
+    for(let i=1;i<path.length;i++){
+     const x=path[i-1],y=path[i],ignore=new Set();
+     if(i===1)for(const id of owner(local))ignore.add(id);
+     if(i===path.length-1&&!cross)for(const id of owner(w.to))ignore.add(id);
+     if(obs.some(o=>!ignore.has(o.id)&&hits(x,y,o))){ok=false;break}
+     const len=dist(x,y);score+=len+Math.min(30,distanceToPath([(x[0]+y[0])/2,(x[1]+y[1])/2],q))*.6;
+     for(const [c,d] of reserved)score+=overlap(x,y,c,d)*35;
+    }
+    if(ok&&score<cost){best=path;cost=score}
+   }
+  }
+  // Preserve the original obstacle-avoiding middle when the direct
+  // channel candidates cannot get around a PSU, controller or driver.
+  if(!best&&q.length>2){
+   const elbow=(u,v)=>[[u,[u[0],v[1]],v],[u,[v[0],u[1]],v]];
+   for(const first of starts)for(const last of ends){
+    const u=first.at(-1),v=last.at(-1);
+    for(let i=1;i<q.length-1;i++)for(let j=i;j<q.length-1;j++)
+     for(const left of elbow(u,q[i]))for(const right of elbow(q[j],v)){
+      const raw=[...first,...left.slice(1),...q.slice(i+1,j+1),...right.slice(1),...last.slice(0,-1).reverse()];
+      const path=R.clean(raw);if(!path||path.length<4||!path.every(bounded))continue;
+      if(!eq(direction(path[0],path[1]),direction(a,q[1]))||dist(path[0],path[1])<dist(a,first[1])-1e-5)continue;
+      if(!cross&&(!eq(direction(path.at(-1),path.at(-2)),direction(z,q.at(-2)))||dist(path.at(-1),path.at(-2))<dist(z,last[1])-1e-5))continue;
+      let ok=true,score=(path.length-2)*4;
+      for(let k=1;k<path.length;k++){
+       const x=path[k-1],y=path[k],ignore=new Set();
+       if(k===1)for(const id of owner(local))ignore.add(id);
+       if(k===path.length-1&&!cross)for(const id of owner(w.to))ignore.add(id);
+       if(obs.some(o=>!ignore.has(o.id)&&hits(x,y,o))){ok=false;break}
+       score+=dist(x,y);
+       for(const [c,d] of reserved)score+=overlap(x,y,c,d)*35;
+      }
+      if(ok&&score<cost){best=path;cost=score}
+     }
+   }
+  }
+  if(best){out[w.id]={...r,paths:[best],selective:true,routeAuthority:'schematic fan-out preview'};stats.routed++;}
+  else{stats.retained++;best=q;}
+  for(let i=1;i<best.length;i++)reserved.push([best[i-1],best[i]]);
+ }
+
+ return out;
+}
+
+return fanout;})();
+
+function batch(p,sid,v='planned',showPlanned=v==='planned'){
+ const q=projectSchematic(p,v),base=baseBatch(q,sid,v,showPlanned);
+ return v==='planned'&&showPlanned&&q.schematicRouting?.enabled?fanout(q,sid,v,showPlanned,base):base;
+}
+
 // Independent intersections are displayed as gaps in the selected conductor,
  // never as added electrical junctions. The underlying route and length stay intact.
 function displayPath(id,routing,X=x=>x,Y=y=>y){
@@ -398,5 +544,5 @@ function relayContactCondition(w,energized={}){
  const on=!!energized[m[1]];
  return m[2]==='energized'?on:!on;
 }
-const api={migrateStackedLayout,migrateReviewedRoutes,terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
+const api={projectSchematic,migrateSchematicLayout,migrateStackedLayout,migrateReviewedRoutes,terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

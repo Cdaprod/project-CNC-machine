@@ -16,9 +16,9 @@ for(const id of ['W043','W062','W081']){
 }
 assert.deepEqual(planned,R.batch(p,'backplate','planned',true));
 const moved=clone(p);moved.components.find(c=>c.id==='SIG1').plannedPosition={x:181,y:397};
-const mr=R.batch(moved,'backplate','planned',true);assert(!mr.W043.unrouted);assert.deepEqual(mr.W043.paths[0].at(-1),[183.33,397]);
+const mr=R.batch(moved,'backplate','planned',true);assert(!mr.W043.unrouted);const m=R.projectSchematic(moved,'planned'),c=m.components.find(c=>c.id==='SIG1'),z=R.pos(m,c,'planned'),pin=c.pins.find(t=>t.id===m.connections.find(w=>w.id==='W043').to.pin);assert.deepEqual(mr.W043.paths[0].at(-1),[z.x+pin.x,z.y+pin.y]);
 const changed=clone(p);changed.connections.find(w=>w.id==='W043').to.component='SIG2';
-assert(!R.batch(changed,'backplate','planned',true).W043?.selective,'changed circuit must not reuse reviewed path');
+assert(!/reviewed/.test(R.batch(changed,'backplate','planned',true).W043?.routeAuthority||''),'changed circuit must not reuse reviewed path');
 const prior=clone(p);prior.diagramRouting.routeRevision=2;
 prior.diagramRouting.supersededRoutes={};for(const id of ['W043','W011']){
  prior.diagramRouting.supersededRoutes[id]={route:prior.diagramRouting.routes[id],endpoints:prior.diagramRouting.endpoints[id]};

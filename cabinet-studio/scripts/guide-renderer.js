@@ -22,6 +22,7 @@ const color=(w)=>{
 const num=n=>Number.isFinite(Number(n))?Number(n):0;
 const file=(s,v)=>s+'-'+v+'.svg';
 function render(p,sid,view='planned'){
+ p=R.projectSchematic(p,view);
  const surfaces=p.surfaces||[{id:'backplate',name:'Cabinet backplate'}],s=surfaces.find(a=>a.id===sid);
  if(!s||!['planned','recorded'].includes(view))throw Error('Unknown guide surface or layout');
  const bounds=sid==='backplate'?p.cabinet:s;
@@ -129,7 +130,7 @@ function render(p,sid,view='planned'){
    y+=8;
  }
  const observations=(p.asBuiltObservations||[]).filter(o=>{const c=by.get(o.component);return c&&surfaceOf(c)===sid;});if(observations.length){y+=34;text(margin,y,'04 / As-built observations — not complete electrical paths',24,'#10243b','start','bold');y+=24;for(const o of observations){const line1=o.id+' · '+o.component+' · '+o.state+' · '+o.evidence,ls=wrap(o.description,120),rh=44+ls.length*22;rect(margin,y,W-2*margin,rh,'#eff6ff','#bfdbfe');text(margin+12,y+22,line1,17,'#075985','start','bold');ls.forEach((l,i)=>text(margin+12,y+45+i*22,l,16));y+=rh+5}}
- y+=27;text(margin,y,'Generated from project JSON · '+view+' / '+sid+' · not a measured cable length or certified schematic.',17,'#475569');
+ y+=27;text(margin,y,'Generated from project JSON · compact symbols are schematic · '+view+' / '+sid+' · not a measured cable length or certified schematic.',17,'#475569');
  const H=y+35;
  return '<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" font-family="'+font+'"><title>'+esc(s.name+' '+view+' wiring guide')+'</title><desc>Static non-interactive guide with endpoint and terminal schedules. Proposed connections are not verified.</desc><rect width="'+W+'" height="'+H+'" fill="#ffffff"/>'+body.join('\n')+'</svg>\n';
 }

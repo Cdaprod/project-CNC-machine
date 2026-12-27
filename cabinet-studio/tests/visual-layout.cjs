@@ -1,6 +1,6 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict');
-const R=require('../scripts/router'),p=require('../projects/cnc-6040.json');
+const R=require('../scripts/router'),p=R.projectSchematic(require('../projects/cnc-6040.json'),'planned');
 const by=id=>p.components.find(c=>c.id===id);
 test('unplaced parts do not occupy the proposed mounting plane',()=>{
  for(const id of ['SIG7','SIG8','TB-VFD01','TB-VFD02'])assert.equal(by(id).placementState,'unplaced');

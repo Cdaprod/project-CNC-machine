@@ -19,8 +19,8 @@ test('USB-up spatial map and relative R04 UART HAT follow controller placement',
 test('relay bank is placed to the right without duplicating old K2',()=>{
  const c=components.get('CTRL1'),old=components.get('K2');assert.equal(old.status,'removed');
  const end=R.pos(p,c,'planned').x+c.w;
- for(const id of ['KR01','KR02','KR03']){const k=components.get(id);assert(k.x>=end);assert(k.x+k.w<=p.cabinet.width);assert.equal(k.status,'planned');assert.deepEqual(k.pins.map(x=>x.id),['A1','A2','11','12','14']);}
- const ks=['KR01','KR02','KR03'].map(id=>components.get(id));assert(ks[0].x+ks[0].w<=ks[1].x&&ks[1].x+ks[1].w<=ks[2].x);
+ for(const id of ['KR01','KR02','KR03']){const k=components.get(id);assert(R.pos(p,k,'planned').x>=end);assert(R.pos(p,k,'planned').x+k.w<=p.cabinet.width);assert.equal(k.status,'planned');assert.deepEqual(k.pins.map(x=>x.id),['A1','A2','11','12','14']);}
+ const ks=['KR01','KR02','KR03'].map(id=>components.get(id));assert(R.pos(p,ks[0],'planned').x+ks[0].w<=R.pos(p,ks[1],'planned').x&&R.pos(p,ks[1],'planned').x+ks[1].w<=R.pos(p,ks[2],'planned').x);
 });
 test('existing VFD conductors retain stable identity and unknown insulation color',()=>{
  const ids=['W-VFD-01','W-VFD-02','W-VFD-03','W-VFD-04','W-VFD-05'];
