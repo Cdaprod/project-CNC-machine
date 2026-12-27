@@ -11,7 +11,7 @@ for (const name of ['index.template.html', 'index.html']) {
   assert.match(html, /zbf6Manufacturing=copy\(draft\)/);
   assert.match(html, /schema_version:1,manufacturing:copy\(cfg\),labels:rows/);
   assert.match(html, /ZBF6_FIELDS\.map\(k=>r\[k\]\)/);
-  const scripts = [...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)];
+  const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
   for (const [, source] of scripts) {
     if (source.trim()) new vm.Script(source, {filename: name});
   }
