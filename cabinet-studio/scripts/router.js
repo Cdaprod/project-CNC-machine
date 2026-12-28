@@ -61,7 +61,7 @@ function migrateRail1(q,seed){
     })){
    q.rail1MigrationConflict='Custom driver supply route preserved; manual corridor review required.';return q;
   }
-  for(const id of Object.keys(old)){const c=own(id),r=ref(id);Object.assign(c,clone(r));}
+  for(const id of Object.keys(old)){const c=own(id),r=ref(id);c.x=r.x;c.y=r.y;if(/^TBAC-/.test(id)){c.w=r.w;c.h=r.h;c.pins=clone(r.pins);c.terminalLevels=clone(r.terminalLevels);c.hardwareFamily=r.hardwareFamily;c.notes=(c.notes||'')+' · Migrated to owner-confirmed Phoenix Contact four-terminal model.';}}
   for(const id of ['TBAC-L3','TBAC-R4','TBAC-R5'])q.components.push(clone(ref(id)));
   d.supersededRoutes={...(d.supersededRoutes||{})};
   for(const id of ['W008','W009']){d.supersededRoutes[id]=clone(expected[id]);delete d.routes[id];delete d.endpoints[id];}
