@@ -10,7 +10,7 @@ function bottomPort(p,sid,w){if(sid!=='backplate'||w.surfaceRoutes?.[sid]?.lengt
 function hmiPort(p,sid,w){if(w.harnessId!=='H-VFD-HMI-01'||!remoteSurface(p,w,sid))return null;const a=p.hmiHarnessPorts?.[sid];return a?{...a,key:w.harnessId}:null}
 function wirePortal(p,sid,w){return hmiPort(p,sid,w)||bottomPort(p,sid,w)||harnessPort(p,sid,remoteSurface(p,w,sid))}
 function harnessKey(p,sid,w){return hmiPort(p,sid,w)?.key||bottomPort(p,sid,w)?.key||remoteSurface(p,w,sid)}
-function harnessGroups(p,sid,wires){const groups=new Map();for(const w of wires){const remote=remoteSurface(p,w,sid);if(!remote)continue;const key=harnessKey(p,sid,w);if(!groups.has(key))groups.set(key,{key,remote,port:wirePortal(p,sid,w),wires:[]});groups.get(key).wires.push(w)}return [...groups.values()]}
+function harnessGroups(p,sid,wires){const groups=new Map();for(const w of wires){if(w.kind==='internal')continue;const remote=remoteSurface(p,w,sid);if(!remote)continue;const key=harnessKey(p,sid,w);if(!groups.has(key))groups.set(key,{key,remote,port:wirePortal(p,sid,w),wires:[]});groups.get(key).wires.push(w)}return [...groups.values()]}
 function migrateHarness(p,seed){if((p.harnessRevision||0)>=1)return p;p.harnessPorts=JSON.parse(JSON.stringify(seed.harnessPorts||{}));p.harnessRevision=1;return p}
 
 // Restore only archived paths whose identity and geometry match the shipped
