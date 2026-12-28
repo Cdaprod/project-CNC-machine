@@ -152,8 +152,8 @@
       "name": "AC upstream double-level terminal",
       "x": 147,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -162,19 +162,31 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "L1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "L2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Actual terminal level/bridge assignments unknown. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
       "surface": "backplate",
       "terminalLevels": [
@@ -188,15 +200,17 @@
           "role": "N",
           "status": "owner-confirmed level role"
         }
-      ]
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     },
     {
       "id": "TBAC-L2",
       "name": "AC upstream double-level terminal",
       "x": 157,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -205,19 +219,31 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "L1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "L2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Actual terminal level/bridge assignments unknown. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
       "surface": "backplate",
       "terminalLevels": [
@@ -231,7 +257,9 @@
           "role": "N",
           "status": "owner-confirmed level role"
         }
-      ]
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     },
     {
       "id": "K1",
@@ -365,8 +393,8 @@
       "name": "AC switched double-level terminal",
       "x": 277,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -375,19 +403,31 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "T1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "T2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Existing AC terminal bank position; actual terminal level, jumper and wire destinations untraced. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
       "surface": "backplate",
       "terminalLevels": [
@@ -401,15 +441,17 @@
           "role": "N",
           "status": "owner-confirmed level role"
         }
-      ]
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     },
     {
       "id": "TBAC-R2",
       "name": "AC switched double-level terminal",
       "x": 287,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -418,19 +460,31 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "T1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "T2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Existing AC terminal bank position; actual terminal level, jumper and wire destinations untraced. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
       "surface": "backplate",
       "terminalLevels": [
@@ -444,15 +498,17 @@
           "role": "N",
           "status": "owner-confirmed level role"
         }
-      ]
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     },
     {
       "id": "TBAC-R3",
       "name": "AC switched double-level terminal",
       "x": 297,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -461,19 +517,31 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "T1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "T2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Actual terminal level/bridge assignments unknown. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
       "surface": "backplate",
       "terminalLevels": [
@@ -487,7 +555,9 @@
           "role": "N",
           "status": "owner-confirmed level role"
         }
-      ]
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     },
     {
       "id": "QF1",
@@ -4528,8 +4598,8 @@
       "name": "AC upstream double-level terminal",
       "x": 167,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -4538,19 +4608,31 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "L1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "L2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Owner-confirmed physical Rail 1 double-level terminal (2026-12-28). Upper level line, lower level neutral per owner; individual landing and bridge metal continuity not documented pin-by-pin. Position and size estimated. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
       "surface": "backplate",
       "terminalLevels": [
@@ -4564,15 +4646,17 @@
           "role": "N",
           "status": "owner-confirmed level role"
         }
-      ]
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     },
     {
       "id": "TBAC-R4",
       "name": "AC switched double-level terminal",
       "x": 307,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -4581,19 +4665,31 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "T1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "T2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Owner-confirmed physical Rail 1 double-level terminal (2026-12-28). Upper level line, lower level neutral per owner; individual landing and bridge metal continuity not documented pin-by-pin. Position and size estimated. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
       "surface": "backplate",
       "terminalLevels": [
@@ -4607,15 +4703,17 @@
           "role": "N",
           "status": "owner-confirmed level role"
         }
-      ]
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     },
     {
       "id": "TBAC-R5",
       "name": "AC switched double-level terminal",
       "x": 317,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -4624,19 +4722,31 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "T1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "T2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Owner-confirmed physical Rail 1 double-level terminal (2026-12-28). Upper level line, lower level neutral per owner; individual landing and bridge metal continuity not documented pin-by-pin. Position and size estimated. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
       "surface": "backplate",
       "terminalLevels": [
@@ -4650,7 +4760,9 @@
           "role": "N",
           "status": "owner-confirmed level role"
         }
-      ]
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     }
   ],
   "connections": [
@@ -10716,7 +10828,8 @@
       "internal jumper continuity, type and terminal level independence",
       "branch breaker terminal assignment and ratings",
       "measured Rail 1 positions and clearances"
-    ]
+    ],
+    "hardwareFamily": "Phoenix Contact double-level, shared TB01 geometry"
   },
-  "rail1Revision": 1
+  "rail1Revision": 2
 }
