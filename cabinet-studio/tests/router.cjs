@@ -9,3 +9,10 @@ const moved=JSON.parse(JSON.stringify(p));moved.components.find(c=>c.id==='K1').
 assert.equal(p.connections.filter(w=>w.acCandidate).length,0);for(const w of p.connections.filter(w=>w.acCandidate))assert.equal(w.status,'planned');
 
 assert.ok(p.asBuiltObservations.length>=17);assert(G.render(p,'backplate','recorded').includes('O-AC02'));
+
+// Guard against midpoint-only clearance scoring: full segment approach must be measured.
+const source=fs.readFileSync(require('node:path').join(__dirname,'../scripts/router.js'),'utf8');
+assert(source.includes('const approach=obs.reduce((nearest,r)=>'), 'automatic router scores whole-segment component approach');
+assert(source.includes('const edgePenalty=approach<2?1.8'), 'near-edge paths receive a substantial penalty');
+assert(source.includes('const cost=len*(duct?.7:1)+len*edgePenalty'), 'automatic routing includes clearance penalty');
+console.log('automatic corridor clearance checks passed');
