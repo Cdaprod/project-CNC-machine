@@ -197,6 +197,7 @@ function baseBatch(p,sid,v='planned',showPlanned=v==='planned'){
    register(w,points);
   }
  }
+ }
  // Control station jumpers: choose a deliberate loop beyond the enclosure, not a tight edge-hugging U.
  if(sid==='door'){for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&['W107','W108'].includes(w.id))){const a=ep(w.from),z=ep(w.to),c=by.get('START'),d=by.get('ESTOP'),o=pos(p,c,v),q=pos(p,d,v),lo=Math.max(o.y+c.h,q.y+d.h)+10,hi=Math.min(o.y,q.y)-10,x=w.id==='W108'?o.x+c.w+9:(q.x+d.w+o.x)/2;register(w,[[a[0],lo],[x,lo],[x,hi],[z[0],hi]]);}}
  if(sid==='backplate'){
