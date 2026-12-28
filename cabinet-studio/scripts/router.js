@@ -174,12 +174,26 @@ function baseBatch(p,sid,v='planned',showPlanned=v==='planned'){
    if(a&&z&&a[0]===co.x&&z[1]===397)register(w,[[lane,a[1]],[lane,level],[z[0],level]]);
   }
  }
- const duct=parts.find(c=>c.id==='DUCT1');
- if(duct){const d=pos(p,duct,v);
- for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&/^TB0[1-3]$/.test(w.from.component)&&/^DRV-[XYZ]$/.test(w.to.component)&&/^V[+-]$/.test(w.to.pin))){
- const i='XYZ'.indexOf(w.to.component.slice(-1)),neg=w.to.pin==='V-',c=by.get(w.to.component),o=pos(p,c,v),a=ep(w.from),z=ep(w.to),x=o.x+c.w+(neg?1.5:3.1),y=d.y+8+i*9+(neg?0:3),bot=o.y+c.h+(neg?4:7);
- register(w,[[a[0],y],[x,y],[x,bot],[z[0],bot]]);
- }}
+ const duct=parts.find(c=>c.id==='DUCT1'),driverGroup=p.diagramRouting?.driverSupplyCorridor;
+ if(duct&&v==='planned'&&driverGroup?.side==='left'&&driverGroup.enabled){
+  const d=pos(p,duct,v),fl=by.get('FL1'),f=fl&&pos(p,fl,v),driverX=by.get('DRV-X'),first=driverX&&pos(p,driverX,v);
+  // The owner-reviewed driver supply pairs all approach the LEFT side of their
+  // respective driver. Detour TB02 around FL1 before entering the driver gap.
+  // Layout-relative positions move with the driver/duct; no live wire identities change.
+  for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&!w.surfaceRoutes?.[sid]?.length&&
+    /^TB0[1-3]$/.test(w.from.component)&&/^DRV-[XYZ]$/.test(w.to.component)&&/^V[+-]$/.test(w.to.pin)&&
+    w.from.component==='TB0'+('XYZ'.indexOf(w.to.component.slice(-1))+1))){
+   const i='XYZ'.indexOf(w.to.component.slice(-1)),neg=w.to.pin==='V-',c=by.get(w.to.component),o=pos(p,c,v),a=ep(w.from),z=ep(w.to);
+   if(!a||!z||!first||!f)continue;
+   const near=o.x-(neg?1.5:3.1),left=i===0?first.x-(neg?7:9):i===1?first.x-(neg?2.5:4.5):near;
+   // Input lead-outs are staggered to keep adjacent conductors distinct.
+   const lead=a[1]+(i===0?(neg?9:6):i===1?(neg?16:13):(neg?13:16));
+   const afterFilter=f.y+fl.h+(neg?6:11);
+   const bottom=o.y+c.h+(neg?4:7);
+   const points=i===1?[[a[0],lead],[left,lead],[left,afterFilter],[near,afterFilter],[near,bottom],[z[0],bottom]]:
+                [[a[0],lead],[left,lead],[left,bottom],[z[0],bottom]];
+   register(w,points);
+  }
  }
  // Control station jumpers: choose a deliberate loop beyond the enclosure, not a tight edge-hugging U.
  if(sid==='door'){for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&['W107','W108'].includes(w.id))){const a=ep(w.from),z=ep(w.to),c=by.get('START'),d=by.get('ESTOP'),o=pos(p,c,v),q=pos(p,d,v),lo=Math.max(o.y+c.h,q.y+d.h)+10,hi=Math.min(o.y,q.y)-10,x=w.id==='W108'?o.x+c.w+9:(q.x+d.w+o.x)/2;register(w,[[a[0],lo],[x,lo],[x,hi],[z[0],hi]]);}}
@@ -230,7 +244,7 @@ function baseBatch(p,sid,v='planned',showPlanned=v==='planned'){
  if(best){reserve.push(...best.paths[0].slice(1).map((b,i)=>[best.paths[0][i],b]));result[w.id]={paths:best.paths,cross:true,unrouted:false,portal:goal,remote,routeAuthority:manual.length?'manual':'diagram-only bounded corridor'};continue}
  result[w.id]={paths:[[q],[goal]],cross:true,unrouted:true,portal:goal,remote,reason:manual.length?'Cross-surface waypoints obstructed or non-orthogonal':'No clear route to transition port'};continue
 }if(w.kind!=='wire'){const sigBridge=w.kind==='bridge'&&w.id.startsWith('B-SIG-0V-')&&[w.from,w.to].every(e=>/^SIG[1-4]$/.test(e.component)&&e.pin==='0V.out');const pts=sigBridge&&a[1]===z[1]? [a,[a[0],a[1]+3],[z[0],z[1]+3],z]:[a,z];result[w.id]={paths:[pts],internal:true,unrouted:false};continue}
- if(preferred.has(w.id)){result[w.id]={paths:[preferred.get(w.id)],lane:true,...(reviewed.has(w.id)?{selective:true,routeAuthority:'diagram-only reviewed staircase'}:{})};continue}
+ if(preferred.has(w.id)){const driverSupplyLeft=!!(p.diagramRouting?.driverSupplyCorridor?.enabled&&p.diagramRouting.driverSupplyCorridor.side==='left'&&/^W00[235689]$/.test(w.id));result[w.id]={paths:[preferred.get(w.id)],lane:true,...(driverSupplyLeft?{driverSupplyLeft:true,routeAuthority:'proposed shared left-side driver supply corridor'}:{}),...(reviewed.has(w.id)?{selective:true,routeAuthority:'diagram-only reviewed staircase'}:{})};continue}
  const aa=ex(w.from),bb=ex(w.to);if(w.route?.length){let best=null;for(const u of aa)for(const v of bb){const q=[u,...w.route,v];if(q.slice(1).every((x,i)=>clear(q[i],x)))best=clean([a,...q,z])}result[w.id]=best?{paths:[best]}:{paths:[[a],[z]],unrouted:true,reason:'Manual waypoints obstructed or non-orthogonal'};continue}
  let best=null;for(const u of aa)for(const v of bb){const r=search(u,v,w.domain,a,z);if(!r)continue;const cost=r.cost+Math.abs(a[0]-u[0])+Math.abs(a[1]-u[1])+Math.abs(z[0]-v[0])+Math.abs(z[1]-v[1]);if(!best||cost<best.cost)best={...r,cost}}
  if(best){for(let i=1;i<best.chain.length;i++){const k=ek(best.chain[i-1],best.chain[i]);if(!used.has(k))used.set(k,[]);used.get(k).push(w.domain)}const pts=clean([a,...best.points,z]);if(pts&&new Set(pts.map(q=>q.join(','))).size===pts.length){result[w.id]={paths:[pts]};continue}}
@@ -337,7 +351,7 @@ function fanout(p,sid,view,show,base){
  const out={...base},by=new Map(p.components.map(c=>[c.id,c]));
  const b=sid==='backplate'?p.cabinet:p.surfaces.find(s=>s.id===sid);
  const obs=p.components.filter(c=>(c.surface||'backplate')===sid&&c.status!=='removed'&&c.placementState!=='unplaced'&&!['rail','duct','label'].includes(c.kind)).map(c=>{const o=R.pos(p,c,view);return {id:c.id,x:o.x-.7,y:o.y-.7,r:o.x+c.w+.7,b:o.y+c.h+.7}});
- const wires=p.connections.filter(w=>w.kind==='wire'&&!w.route?.length&&!w.surfaceRoutes?.[sid]?.length&&base[w.id]&&!/reviewed|manual/i.test(base[w.id].routeAuthority||'')&&!base[w.id].unrouted&&base[w.id].paths[0]?.length>=2);
+ const wires=p.connections.filter(w=>w.kind==='wire'&&!w.route?.length&&!w.surfaceRoutes?.[sid]?.length&&base[w.id]&&!base[w.id].driverSupplyLeft&&!/reviewed|manual/i.test(base[w.id].routeAuthority||'')&&!base[w.id].unrouted&&base[w.id].paths[0]?.length>=2);
  const reserved=[],stats={routed:0,retained:0};
  for(const w of p.connections){const b=base[w.id];if(!b||b.unrouted||(!w.route?.length&&!w.surfaceRoutes?.[sid]?.length&&!/reviewed|manual/i.test(b.routeAuthority||'')))continue;for(const q of b.paths)for(let i=1;i<q.length;i++)reserved.push([q[i-1],q[i]]);}
  const bounded=a=>a[0]>=0&&a[1]>=0&&a[0]<=b.width&&a[1]<=b.height;
