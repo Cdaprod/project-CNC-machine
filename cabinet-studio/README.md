@@ -10,6 +10,14 @@ Open `index.html` in a desktop browser. The starter cabinet, component footprint
 
 [Full photographic evidence catalog (26 distinct images)](evidence/README.md)
 
+## Rail 1 as-built functional distribution (2026-12-28)
+
+The owner's photographed Rail 1 has **three upstream double-level AC blocks (TBAC-L1–L3)** and **five downstream double-level AC blocks (TBAC-R1–R5)**, with **six wire ends per bank**, not six blocks per bank. The upper level is AC **L** and the lower level is AC **N** according to the owner. There are twelve physical conductor label inventory entries; exact label-to-terminal landings have not been mapped and are intentionally null rather than fabricated.
+
+The owner-confirmed functional path is **AC bulkhead → rotary S0 → Q0 incoming breaker → TBAC-L**, feeding **PSU-02** for the independent 24 V contactor/auxiliary latching supply and the **K1** main power input. K1 switched output feeds **TBAC-R → QF1 → PSU-01** and **TBAC-R → QF2/QF3 → existing FL1 filter/VFD1**. Protective earth from the bulkhead terminates separately at the DIN-rail PE distribution. These are functional relationships, **not a verified pin-by-pin wiring diagram or an approval to energize**. Conductor landings, jumper continuity, K1 contact assignments, protection ratings and measured placements still require reconciliation.
+
+Authoritative data: `projects/cnc-6040.json` → `rail1AsBuilt`; the portable `index.html` includes the updated inventory. See [Rail 1 functional SVG](docs/rail1-functional.svg), regenerated with `node scripts/render-rail1.cjs`, and guard tests in `tests/rail1-asbuilt.cjs`. The original 165 pin-level graph connections are preserved; functional path annotations must not be mistaken for physical wire entries in the Trace panel. The Rail 1 label inventory is **not yet a verified ZBF6 manufacturing manifest**.
+
 ## Start here
 
 1. Open `index.html` from the repository or extracted ZIP. On a Mac, use Chrome, Safari or Firefox. If file-origin storage or opening is restricted, run `python3 -m http.server 8765 --bind 127.0.0.1` from this folder and open `http://127.0.0.1:8765/`.
