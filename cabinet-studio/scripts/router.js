@@ -65,6 +65,29 @@ function migrateDriverSupplyCorridor(q,seed){
 
 // Add Rail 1 revisions to an untouched older local project without discarding user placements.
 // Custom or wired legacy AC layouts require manual reconciliation: no forced mutation.
+/** Adopt new Rail 1 AC proposal only when old S0/Q0 contacts are untouched. */
+function migrateRail1Pinout(q,seed){
+ if((q.rail1PinoutRevision||0)>=1)return q;
+ const own=id=>q.components.find(c=>c.id===id),fresh=id=>seed.components.find(c=>c.id===id),clone=x=>JSON.parse(JSON.stringify(x));
+ const s0=own('S0'),q0=own('Q0'),pe=own('PE1');
+ const original=(c,ids)=>c&&!c.pins.some(t=>t.verified)&&JSON.stringify(c.pins.map(t=>t.id))===JSON.stringify(ids);
+ const baseline=original(s0,['LINE?','LOAD?'])&&original(q0,['LINE?','LOAD?'])&&pe?.pins.some(t=>t.id==='IN'&&t.y===0&&!t.verified);
+ const occupied=q.connections.some(w=>[w.from,w.to].some(e=>['S0','Q0'].includes(e.component)))||(q.asBuiltObservations||[]).some(o=>['S0','Q0'].includes(o.component)&&o.pin);
+ const duplicate=q.connections.some(w=>/^R1-(AC|SW|CB|BLK|BRG|PE)-/.test(w.id))||!!own('J-AC-IN');
+ if(!baseline||occupied||duplicate){
+  q.rail1PinoutMigrationConflict='Existing customized S0/Q0/PE1 contacts or AC wires preserved; import the new proposed pinout manually.';
+  return q;
+ }
+ for(const id of ['S0','Q0']){const c=own(id);c.pins=clone(fresh(id).pins);c.notes=(c.notes||'')+'\nOwner-proposed Rail 1 upstream AC pinout (not electrically verified).';}
+ pe.pins.find(t=>t.id==='IN').y=pe.h;
+ q.components.push(clone(fresh('J-AC-IN')));
+ for(const w of seed.connections.filter(w=>/^R1-(AC|SW|CB|BLK|BRG|PE)-/.test(w.id)))q.connections.push(clone(w));
+ if(!q.rail1AsBuilt)q.rail1AsBuilt=clone(seed.rail1AsBuilt);
+ else if(!q.rail1AsBuilt.pinoutPlan)q.rail1AsBuilt.pinoutPlan=clone(seed.rail1AsBuilt.pinoutPlan);
+ q.rail1PinoutRevision=1;delete q.rail1PinoutMigrationConflict;
+ return q;
+}
+
 function migrateRail1(q,seed){
  if((q.rail1Revision||0)>=2&&q.rail1AsBuilt?.functionalGraphRevision>=1&&q.driverSupplyCorridorRevision>=1)return q;
  const own=id=>q.components.find(c=>c.id===id),ref=id=>seed.components.find(c=>c.id===id),clone=x=>JSON.parse(JSON.stringify(x));
@@ -641,5 +664,5 @@ function relayContactCondition(w,energized={}){
  const on=!!energized[m[1]];
  return m[2]==='energized'?on:!on;
 }
-const api={projectSchematic,migrateSchematicLayout,migrateDriverSupplyCorridor,migrateRail1,migrateStackedLayout,migrateReviewedRoutes,terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
+const api={projectSchematic,migrateSchematicLayout,migrateDriverSupplyCorridor,migrateRail1,migrateRail1Pinout,migrateStackedLayout,migrateReviewedRoutes,terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
