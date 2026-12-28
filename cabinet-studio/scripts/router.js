@@ -178,20 +178,20 @@ function baseBatch(p,sid,v='planned',showPlanned=v==='planned'){
  if(duct&&v==='planned'&&driverGroup?.side==='left'&&driverGroup.enabled){
   const d=pos(p,duct,v),fl=by.get('FL1'),f=fl&&pos(p,fl,v),driverX=by.get('DRV-X'),first=driverX&&pos(p,driverX,v);
   // The owner-reviewed driver supply pairs all approach the LEFT side of their
-  // respective driver. Detour TB02 around FL1 before entering the driver gap.
+  // respective driver. All three pairs pass left of FL1 before branching in DUCT1.
   // Layout-relative positions move with the driver/duct; no live wire identities change.
   for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&!w.surfaceRoutes?.[sid]?.length&&
     /^TB0[1-3]$/.test(w.from.component)&&/^DRV-[XYZ]$/.test(w.to.component)&&/^V[+-]$/.test(w.to.pin)&&
     w.from.component==='TB0'+('XYZ'.indexOf(w.to.component.slice(-1))+1))){
    const i='XYZ'.indexOf(w.to.component.slice(-1)),neg=w.to.pin==='V-',c=by.get(w.to.component),o=pos(p,c,v),a=ep(w.from),z=ep(w.to);
    if(!a||!z||!first||!f)continue;
-   const near=o.x-(neg?1.5:3.1),left=i===0?first.x-(neg?7:9):i===1?first.x-(neg?2.5:4.5):near;
-   // Input lead-outs are staggered to keep adjacent conductors distinct.
-   const lead=a[1]+(i===0?(neg?9:6):i===1?(neg?16:13):(neg?13:16));
-   const afterFilter=f.y+fl.h+(neg?6:11);
+   const near=o.x-(neg?1.5:3.1);
+   // Six distinct schematic lanes pass left of FL1 before branching in DUCT1.
+   const left=f.x-2-(i*2+(neg?0:1))*1.2;
+   const lead=a[1]+6+i*5+(neg?0:2);
+   const branch=d.y+8+i*9+(neg?0:3);
    const bottom=o.y+c.h+(neg?4:7);
-   const points=i===1?[[a[0],lead],[left,lead],[left,afterFilter],[near,afterFilter],[near,bottom],[z[0],bottom]]:
-                [[a[0],lead],[left,lead],[left,bottom],[z[0],bottom]];
+   const points=[[a[0],lead],[left,lead],[left,branch],[near,branch],[near,bottom],[z[0],bottom]];
    register(w,points);
   }
  }
