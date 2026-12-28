@@ -22,6 +22,8 @@ function oldProject(){
    delete c.terminalLevels;delete c.hardwareFamily;
   }
  }
+ // Reconstruct exact old (pre-expansion) breaker placement before testing safe inventory upgrade.
+ for(const [id,x] of [['QF1',309],['QF2',355],['QF3',379]])q.components.find(c=>c.id===id).x=x;
  q.diagramRouting.routes.W008=clone(seed.diagramRouting.supersededRoutes.W008.route);
  q.diagramRouting.routes.W009=clone(seed.diagramRouting.supersededRoutes.W009.route);
  q.diagramRouting.endpoints.W008=clone(seed.diagramRouting.supersededRoutes.W008.endpoints);
