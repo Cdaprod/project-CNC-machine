@@ -237,7 +237,7 @@ function baseBatch(p,sid,v='planned',showPlanned=v==='planned'){
    const near=o.x-(neg?1.5:3.1);
    // Six distinct schematic lanes pass left of FL1 before branching in DUCT1.
    const left=f.x-2-(i*2+(neg?0:1))*1.2;
-   const lead=a[1]+6+i*5+(neg?0:2);
+   const lead=a[1]+(i===2?(neg?16:13):6+i*5+(neg?0:2));
    const branch=d.y+8+i*9+(neg?0:3);
    const bottom=o.y+c.h+(neg?4:7);
    const points=[[a[0],lead],[left,lead],[left,branch],[near,branch],[near,bottom],[z[0],bottom]];
