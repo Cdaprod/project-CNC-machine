@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="700" viewBox="0 0 1340 700" role="img" aria-label="Cabinet Studio proposed Rail 1 AC pinout L N PE">
+<title>Cabinet Rail 1: owner-proposed incoming AC paths</title><desc>Not to scale. Proposed pin assignments; no electrical or installation verification. L gold, N blue, PE green.</desc>
+<rect width="1340" height="700" fill="#0a1422"/>
+<text x="48" y="52" text-anchor="start" fill="#e9f3ff" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700">RAIL 1 · AC PINOUT AND DISTRIBUTION</text>
+<text x="48" y="85" text-anchor="start" fill="#a8bed1" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="400">Owner-proposed · 10 AC wires · 4 independent L/N bridges · physical continuity unverified</text>
+<rect x="45" y="157" width="140" height="185" rx="12" fill="#1c2c40" stroke="#7088a2" stroke-width="1.5"/>
+<text x="60" y="187" text-anchor="start" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Bulkhead</text>
+<text x="60" y="211" text-anchor="start" fill="#b6cbe0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400">approx X:0 Y:25</text>
+<text x="60" y="325" text-anchor="start" fill="#8ea8be" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400">L  /  N  /  G</text>
+<rect x="250" y="157" width="167" height="185" rx="12" fill="#1c2c40" stroke="#7088a2" stroke-width="1.5"/>
+<text x="265" y="187" text-anchor="start" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">S0</text>
+<text x="265" y="211" text-anchor="start" fill="#b6cbe0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400">three-pole isolator</text>
+<text x="265" y="325" text-anchor="start" fill="#8ea8be" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400">T3 / L3 unused</text>
+<rect x="477" y="157" width="154" height="185" rx="12" fill="#1c2c40" stroke="#7088a2" stroke-width="1.5"/>
+<text x="492" y="187" text-anchor="start" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Q0</text>
+<text x="492" y="211" text-anchor="start" fill="#b6cbe0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400">DZ47N-63 · 2P</text>
+<text x="492" y="325" text-anchor="start" fill="#8ea8be" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400">top: L1/L2</text>
+<rect x="688" y="157" width="167" height="185" rx="12" fill="#1c2c40" stroke="#7088a2" stroke-width="1.5"/>
+<text x="703" y="187" text-anchor="start" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">TBAC-L1</text>
+<text x="703" y="211" text-anchor="start" fill="#b6cbe0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400">Phoenix double-level</text>
+<text x="703" y="325" text-anchor="start" fill="#8ea8be" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400">bottom upper L / lower N</text>
+<rect x="936" y="111" width="164" height="134" rx="12" fill="#1c2c40" stroke="#7088a2" stroke-width="1.5"/>
+<text x="951" y="141" text-anchor="start" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">TBAC-L2</text>
+<text x="951" y="165" text-anchor="start" fill="#b6cbe0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400">bridged L and N</text>
+<text x="951" y="228" text-anchor="start" fill="#8ea8be" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400">PSU-02 branch</text>
+<rect x="936" y="360" width="164" height="134" rx="12" fill="#1c2c40" stroke="#7088a2" stroke-width="1.5"/>
+<text x="951" y="390" text-anchor="start" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">TBAC-L3</text>
+<text x="951" y="414" text-anchor="start" fill="#b6cbe0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400">bridged L and N</text>
+<text x="951" y="477" text-anchor="start" fill="#8ea8be" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400">K1 branch</text>
+<rect x="1160" y="111" width="146" height="134" rx="12" fill="#1c2c40" stroke="#7088a2" stroke-width="1.5"/>
+<text x="1175" y="141" text-anchor="start" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">PSU-02</text>
+<text x="1175" y="165" text-anchor="start" fill="#b6cbe0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400">24 V · 3.2 A</text>
+<text x="1175" y="228" text-anchor="start" fill="#8ea8be" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400">input L and N</text>
+<rect x="1160" y="360" width="146" height="134" rx="12" fill="#1c2c40" stroke="#7088a2" stroke-width="1.5"/>
+<text x="1175" y="390" text-anchor="start" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">K1</text>
+<text x="1175" y="414" text-anchor="start" fill="#b6cbe0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400">CJX2-1810</text>
+<text x="1175" y="477" text-anchor="start" fill="#8ea8be" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400">1L1 and 3L2</text>
+<rect x="249" y="546" width="167" height="85" rx="12" fill="#1c2c40" stroke="#7088a2" stroke-width="1.5"/>
+<text x="264" y="576" text-anchor="start" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">PE1</text>
+<text x="264" y="600" text-anchor="start" fill="#b6cbe0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400">G at bottom IN</text>
+<path d="M185 225 H250" fill="none" stroke="#fcbf4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="190" y="211" text-anchor="start" fill="#fcbf4f" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">L → T1</text>
+<path d="M185 273 H250" fill="none" stroke="#65aefb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="190" y="294" text-anchor="start" fill="#65aefb" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">N → T2</text>
+<path d="M417 225 H477" fill="none" stroke="#fcbf4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="423" y="211" text-anchor="start" fill="#fcbf4f" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">L1 → L1</text>
+<path d="M417 273 H477" fill="none" stroke="#65aefb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="423" y="294" text-anchor="start" fill="#65aefb" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">L2 → L2</text>
+<path d="M631 225 H688" fill="none" stroke="#fcbf4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="636" y="211" text-anchor="start" fill="#fcbf4f" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">T1 → upper</text>
+<path d="M631 273 H688" fill="none" stroke="#65aefb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="636" y="294" text-anchor="start" fill="#65aefb" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">T2 → lower</text>
+<path d="M855 225 H889 V172 H936" fill="none" stroke="#fcbf4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="860" y="158" text-anchor="start" fill="#fcbf4f" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">L bridge → L2</text>
+<path d="M855 273 H910 V208 H936" fill="none" stroke="#65aefb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="864" y="303" text-anchor="start" fill="#65aefb" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">N bridge → L2</text>
+<path d="M889 172 V414 H936" fill="none" stroke="#fcbf4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="876" y="398" text-anchor="start" fill="#fcbf4f" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">L bridge → L3</text>
+<path d="M910 208 V463 H936" fill="none" stroke="#65aefb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="900" y="483" text-anchor="start" fill="#65aefb" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">N bridge → L3</text>
+<path d="M1100 165 H1160" fill="none" stroke="#fcbf4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1124" y="153" text-anchor="start" fill="#fcbf4f" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">L</text>
+<path d="M1100 207 H1160" fill="none" stroke="#65aefb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1124" y="229" text-anchor="start" fill="#65aefb" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">N</text>
+<path d="M1100 414 H1160" fill="none" stroke="#fcbf4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1105" y="400" text-anchor="start" fill="#fcbf4f" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">1L1</text>
+<path d="M1100 461 H1160" fill="none" stroke="#65aefb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1105" y="482" text-anchor="start" fill="#65aefb" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">3L2</text>
+<path d="M103 342 V585 H249" fill="none" stroke="#55d29e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="45" y="526" text-anchor="start" fill="#55d29e" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">PE-IN → PE1.IN · W118</text>
+<text x="265" y="213" text-anchor="start" fill="#d9e7f6" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">top L1 / L2 / L3</text>
+<text x="265" y="331" text-anchor="start" fill="#d9e7f6" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">bottom T1 / T2 / T3</text>
+<text x="491" y="213" text-anchor="start" fill="#d9e7f6" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">top L1 / L2</text>
+<text x="491" y="331" text-anchor="start" fill="#d9e7f6" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">bottom T1 / T2</text>
+<text x="702" y="209" text-anchor="start" fill="#fcbf4f" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">upper L</text>
+<text x="702" y="318" text-anchor="start" fill="#65aefb" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">lower N</text>
+<text x="470" y="570" text-anchor="start" fill="#bfd2e5" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400">S0 / Q0 contact closures require explicit hypothetical toggles in Studio Trace.</text>
+<text x="48" y="664" text-anchor="start" fill="#f6c87c" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">PROPOSED ONLY · Diagram not to scale · Validate device pole markings, bridges, earth and protection before installation.</text>
+</svg>
