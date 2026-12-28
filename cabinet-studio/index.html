@@ -30,6 +30,53 @@ function migrateReviewedRoutes(q,seed){
  d.routeRevision=3;return q;
 }
 
+// Add Rail 1 revisions to an untouched older local project without discarding user placements.
+// Custom or wired legacy AC layouts require manual reconciliation: no forced mutation.
+function migrateRail1(q,seed){
+ if((q.rail1Revision||0)>=2&&q.rail1AsBuilt?.functionalGraphRevision>=1&&q.driverSupplyCorridorRevision>=1)return q;
+ const own=id=>q.components.find(c=>c.id===id),ref=id=>seed.components.find(c=>c.id===id),clone=x=>JSON.parse(JSON.stringify(x));
+ const old={ 'TBAC-L1':[151,49,9,65],'TBAC-L2':[161,49,9,65],
+  'TBAC-R1':[277,49,9,65],'TBAC-R2':[287,49,9,65],'TBAC-R3':[297,49,9,65],
+  'QF1':[309,27,43,91],'QF2':[355,27,22,91],'QF3':[379,27,22,91]};
+ const left=q.components.filter(c=>/^TBAC-L[1-5]$/.test(c.id)),right=q.components.filter(c=>/^TBAC-R[1-5]$/.test(c.id));
+ const legacy=left.length===2&&right.length===3;
+ const current=left.length===3&&right.length===5;
+ if(!legacy&&!current){q.rail1MigrationConflict='Unrecognized Rail 1 block inventory; existing project retained.';return q;}
+ if(legacy){
+  for(const [id,shape]of Object.entries(old)){
+   const c=own(id),s=ref(id);
+   if(!c||!s||c.placementVerified||c.dimensionsVerified||c.plannedPosition||
+     [c.x,c.y,c.w,c.h].some((n,i)=>n!==shape[i])||
+     (/^TBAC-/.test(id)&&(c.pins.length!==2||q.connections.some(w=>[w.from,w.to].some(e=>e.component===id))))){
+    q.rail1MigrationConflict='Customized or wired Rail 1 layout preserved; import/reconcile latest physical AC inventory manually.';
+    return q;
+   }
+  }
+  // Old W008/009 right-hand overlays can only be superseded if unchanged.
+  const d=q.diagramRouting,expected=seed.diagramRouting?.supersededRoutes||{};
+  if(!d||!d.routes||!d.endpoints||
+    ['W008','W009'].some(id=>{
+      const prior=expected[id];
+      return !prior||!d.routes[id]||!d.endpoints[id]||
+        JSON.stringify(d.routes[id])!==JSON.stringify(prior.route)||
+        JSON.stringify(d.endpoints[id])!==JSON.stringify(prior.endpoints);
+    })){
+   q.rail1MigrationConflict='Custom driver supply route preserved; manual corridor review required.';return q;
+  }
+  for(const id of Object.keys(old)){const c=own(id),r=ref(id);c.x=r.x;c.y=r.y;if(/^TBAC-/.test(id)){c.w=r.w;c.h=r.h;c.pins=clone(r.pins);c.terminalLevels=clone(r.terminalLevels);c.hardwareFamily=r.hardwareFamily;c.notes=(c.notes||'')+' · Migrated to owner-confirmed Phoenix Contact four-terminal model.';}}
+  for(const id of ['TBAC-L3','TBAC-R4','TBAC-R5'])q.components.push(clone(ref(id)));
+  d.supersededRoutes={...(d.supersededRoutes||{})};
+  for(const id of ['W008','W009']){d.supersededRoutes[id]=clone(expected[id]);delete d.routes[id];delete d.endpoints[id];}
+ }
+ if(!q.rail1AsBuilt)q.rail1AsBuilt=clone(seed.rail1AsBuilt);
+ if(!q.diagramRouting)q.diagramRouting=clone(seed.diagramRouting);
+ if(!q.diagramRouting.driverSupplyCorridor)q.diagramRouting.driverSupplyCorridor=clone(seed.diagramRouting.driverSupplyCorridor);
+ if((q.rail1Revision||0)<2)q.rail1Revision=2;
+ if(!q.driverSupplyCorridorRevision)q.driverSupplyCorridorRevision=1;
+ delete q.rail1MigrationConflict;
+ return q;
+}
+
 // Upgrade the untouched proposed layout without replacing local edits.
 function migrateStackedLayout(q,seed){
  if((q.stackedRailRevision||0)>=1)return q;
@@ -561,7 +608,7 @@ function relayContactCondition(w,energized={}){
  const on=!!energized[m[1]];
  return m[2]==='energized'?on:!on;
 }
-const api={projectSchematic,migrateSchematicLayout,migrateStackedLayout,migrateReviewedRoutes,terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
+const api={projectSchematic,migrateSchematicLayout,migrateRail1,migrateStackedLayout,migrateReviewedRoutes,terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
 </script><script>/* Cabinet Studio static guide renderer. Shared by browser and Node; no DOM or dependencies. */
 (function(root){
@@ -882,6 +929,7 @@ function migrateInterfaceInventory(q){
 function migrateVisual(q){
  CabinetRouting.migrateStackedLayout(q,seed);
  CabinetRouting.migrateSchematicLayout(q,seed);
+ CabinetRouting.migrateRail1(q,seed);
  CabinetRouting.migrateReviewedRoutes(q,seed);
  if(!q.vfdReference&&seed.vfdReference)q.vfdReference=copy(seed.vfdReference);
  if((q.visualRevision||0)>=1)return q;
