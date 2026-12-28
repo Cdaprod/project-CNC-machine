@@ -319,7 +319,16 @@ function baseBatch(p,sid,v='planned',showPlanned=v==='planned'){
  const push=(n,f)=>{let i=heap.length;heap.push([n,f]);while(i){const k=(i-1)>>1;if(heap[k][1]<=f)break;heap[i]=heap[k];i=k}heap[i]=[n,f]};
  const pop=()=>{const r=heap[0],q=heap.pop();if(heap.length){let i=0;while(i*2+1<heap.length){let k=i*2+1;if(k+1<heap.length&&heap[k+1][1]<heap[k][1])k++;if(heap[k][1]>=q[1])break;heap[i]=heap[k];i=k}heap[i]=q}return r};
  const h=n=>{const a=point(n);return (Math.abs(a[0]-goal[0])+Math.abs(a[1]-goal[1]))*.7};dist[A*3]=0;push(A*3,h(A));let end=-1;
- while(heap.length){const [s,f]=pop(),n=Math.floor(s/3),dir=s%3;if(f>dist[s]+h(n)+1e-7)continue;if(n===B){end=s;break}const opts=[];if(edges[n]&1)opts.push([n+1,1]);if(edges[n]&2)opts.push([n+nx,2]);if(n%nx&&edges[n-1]&1)opts.push([n-1,1]);if(n>=nx&&edges[n-nx]&2)opts.push([n-nx,2]);for(const [m,d] of opts){const a=point(n),b=point(m);if(n===A&&((b[0]-a[0])*(start[0]-source[0])+(b[1]-a[1])*(start[1]-source[1])<0)||m===B&&((b[0]-a[0])*(target[0]-goal[0])+(b[1]-a[1])*(target[1]-goal[1])<0))continue;const len=Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1]),mid=[(a[0]+b[0])/2,(a[1]+b[1])/2],duct=ducts.some(r=>inside(mid,r)),u=used.get(ek(n,m))||[],cost=len*(duct?.7:1)+len*(obs.some(r=>{const dx=Math.max(r.x-mid[0],0,mid[0]-r.r),dy=Math.max(r.y-mid[1],0,mid[1]-r.b);return dx+dy<1.8})?.32:0)+len*u.reduce((a,x)=>a+(x===domain?4:9),0)+reserve.reduce((s,q)=>s+overlap(a,b,q[0],q[1])*12,0)+(dir&&dir!==d?12:0),z=m*3+d,g=dist[s]+cost;if(g+1e-7<dist[z]){dist[z]=g;prev[z]=s;push(z,g+h(m))}}}
+ while(heap.length){const [s,f]=pop(),n=Math.floor(s/3),dir=s%3;if(f>dist[s]+h(n)+1e-7)continue;if(n===B){end=s;break}const opts=[];if(edges[n]&1)opts.push([n+1,1]);if(edges[n]&2)opts.push([n+nx,2]);if(n%nx&&edges[n-1]&1)opts.push([n-1,1]);if(n>=nx&&edges[n-nx]&2)opts.push([n-nx,2]);for(const [m,d] of opts){const a=point(n),b=point(m);if(n===A&&((b[0]-a[0])*(start[0]-source[0])+(b[1]-a[1])*(start[1]-source[1])<0)||m===B&&((b[0]-a[0])*(target[0]-goal[0])+(b[1]-a[1])*(target[1]-goal[1])<0))continue;const len=Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1]),mid=[(a[0]+b[0])/2,(a[1]+b[1])/2],duct=ducts.some(r=>inside(mid,r)),u=used.get(ek(n,m))||[];
+ // Penalize the closest approach anywhere on a segment, not just its midpoint.
+ // This favors intentional corridors without changing terminal identities or reviewed routes.
+ const approach=obs.reduce((nearest,r)=>{
+  const dx=a[0]===b[0]?Math.max(r.x-a[0],0,a[0]-r.r):Math.max(r.x-Math.max(a[0],b[0]),0,Math.min(a[0],b[0])-r.r);
+  const dy=a[1]===b[1]?Math.max(r.y-a[1],0,a[1]-r.b):Math.max(r.y-Math.max(a[1],b[1]),0,Math.min(a[1],b[1])-r.b);
+  return Math.min(nearest,dx+dy);
+ },Infinity);
+ const edgePenalty=approach<2?1.8:approach<4?.65:approach<6?.18:0;
+ const cost=len*(duct?.7:1)+len*edgePenalty+len*u.reduce((a,x)=>a+(x===domain?4:9),0)+reserve.reduce((s,q)=>s+overlap(a,b,q[0],q[1])*12,0)+(dir&&dir!==d?12:0),z=m*3+d,g=dist[s]+cost;if(g+1e-7<dist[z]){dist[z]=g;prev[z]=s;push(z,g+h(m))}}}
  if(end<0)return null;const chain=[];for(let s=end;s>=0;s=prev[s])chain.push(Math.floor(s/3));chain.reverse();return {chain,cost:dist[end],points:chain.map(point)}}
  const result={};
  for(const w of [...ws].sort((a,b)=>Number(!!a.acCandidate)-Number(!!b.acCandidate))){const a=ep(w.from),z=ep(w.to),cross=sf(by.get(w.from.component))!==sf(by.get(w.to.component)),local=sf(by.get(w.from.component))===sid?w.from:w.to;if(!a||!z){result[w.id]={paths:[],unrouted:true};continue}if(cross){
