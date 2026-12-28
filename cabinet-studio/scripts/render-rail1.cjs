@@ -1,7 +1,83 @@
 'use strict';
-/** Generate a functional, explicitly non-pin-level Rail 1 SVG from the canonical cabinet project. */
-const fs=require('node:fs');const path=require('node:path');
-const render=function(p){const a=p.rail1AsBuilt;if(!a)throw Error("Missing rail1AsBuilt");const S=[];const t=(x,y,s,z=14,color="#dce5f1",weight="400")=>S.push(`<text x="${x}" y="${y}" font-size="${z}" fill="${color}" font-weight="${weight}">${s}</text>`);const rect=(x,y,w,h,fill,stroke="#64748b",r=6)=>S.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" stroke="${stroke}"/>`);const line=(d,color="#94a3b8",width=2,dash="")=>S.push(`<path d="${d}" fill="none" stroke="${color}" stroke-width="${width}" ${dash?`stroke-dasharray="${dash}"`:""} marker-end="url(#arrow)"/>`);S.push(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Rail 1 owner-confirmed functional distribution and physical terminal bank inventory"><title>Cabinet Studio Rail 1 — as-built functional distribution</title><desc>Illustrative functional paths, not verified terminal-to-terminal installation wiring.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="#94a3b8"/></marker></defs><rect width="1200" height="760" fill="#101a2b"/>`);t(38,43,"RAIL 1 / OWNER-CONFIRMED FUNCTIONAL TOPOLOGY",24,"#f3f7fd","700");t(38,70,"Three upstream blocks • K1 magnetic contactor • five downstream blocks • 12 wire-end labels",15,"#adc0d5");rect(38,95,1124,214,"#19263a","#52627a",8);rect(65,178,1070,18,"#627084","#91a0b3",1);const block=(x,id)=>{rect(x,126,27,110,"#c4cbd2","#7f8b99",2);rect(x+4,137,19,33,"#e1e5e9","#8e99a5",1);rect(x+4,187,19,33,"#e1e5e9","#8e99a5",1);S.push(`<circle cx="${x+13.5}" cy="152" r="5" fill="#ba4555"/><circle cx="${x+13.5}" cy="204" r="5" fill="#3b82b5"/>`);t(x-4,253,id.replace("TBAC-",""),10,"#e7eef8","600")};a.banks[0].blockIds.forEach((id,i)=>block(266+i*32,id));a.banks[1].blockIds.forEach((id,i)=>block(697+i*32,id));rect(110,135,96,94,"#35445b","#94a3b8",5);t(126,170,"S0",24,"#f6f8fe","700");t(126,196,"Rotary",13);rect(216,135,42,94,"#34475f","#a0aec0",4);t(221,176,"Q0",15,"#f6f8fe","700");rect(394,119,114,127,"#273345","#bac4d2",6);rect(406,153,90,55,"#30569a","#8cb1f3",4);t(421,173,"K1",22,"white","700");t(412,194,"CJX2-1810",11,"white");rect(517,128,42,101,"#e3e2d6","#7a8290",3);t(520,167,"F8",13,"#25313f","700");t(520,185,"-11",13,"#25313f","700");rect(883,135,70,95,"#364760","#94a3b8",4);t(897,177,"QF1",18,"white","700");rect(970,135,45,95,"#364760","#94a3b8",4);t(976,177,"QF2",14,"white","700");rect(1021,135,45,95,"#364760","#94a3b8",4);t(1028,177,"QF3",14,"white","700");t(266,116,"TBAC-L / 3",15,"#ffce74","700");t(697,116,"TBAC-R / 5",15,"#8cd7ff","700");line("M258 180 H264","#d6a455",3,"5 4");line("M366 180 H393","#d6a455",3,"5 4");line("M559 180 H696","#60a5fa",3,"5 4");line("M857 180 H882","#60a5fa",3,"5 4");line("M953 180 H969","#60a5fa",3,"5 4");t(266,280,"UPSTREAM / UNSWITCHED",13,"#ffce74","700");t(697,280,"DOWNSTREAM / SWITCHED",13,"#8cd7ff","700");rect(38,329,1124,278,"#18263a","#435970",8);t(57,356,"FUNCTIONAL PATHS — dotted route style does not represent installed conductor routing",15,"#e8f1fa","600");const node=(x,y,w,title,sub,accent="#8db9dd")=>{rect(x,y,w,55,"#233950",accent,5);t(x+12,y+22,title,15,"#f4f8fe","700");t(x+12,y+42,sub,11,"#bfd1e4")};node(58,382,160,"AC bulkhead","L / N / PE");node(250,382,165,"S0 → Q0","disconnect + breaker");node(450,382,170,"TBAC-L","unswitched L / N","#f0b45c");node(651,382,140,"K1","main poles / coil");node(824,382,165,"TBAC-R","switched L / N","#71c6fc");line("M218 409 H250");line("M415 409 H450");line("M620 409 H651");line("M791 409 H824");node(277,494,165,"PSU-02","24V control supply","#f0b45c");node(466,494,220,"F8-11 auxiliary","latching / E-stop chain","#f0b45c");line("M535 437 V471 H358 V494","#f0b45c",2,"5 5");line("M442 521 H466","#f0b45c",2,"5 5");node(824,494,145,"QF1 → PSU-01","switched supply","#71c6fc");node(985,494,152,"QF2/QF3 → VFD","filter / drive","#71c6fc");line("M907 437 V494","#71c6fc",2,"5 5");line("M950 437 V471 H1062 V494","#71c6fc",2,"5 5");node(58,494,180,"PE1 DIN ground","protective earth","#78cb9b");line("M136 437 V494","#78cb9b",2,"5 5");rect(38,625,1124,100,"#1a2b40","#435970",7);t(58,651,"LABEL INVENTORY (wire ends, not 12 physical blocks)",16,"#eef6ff","700");for(const [side,x]of[["left",58],["right",627]]){const labels=a.labels.filter(l=>l.side===side);labels.forEach((l,i)=>{rect(x+i*85,664,76,31,side==="left"?"#59402c":"#23415e",side==="left"?"#bf8640":"#528dc0",4);t(x+12+i*85,685,l.text,13,"#fff","600")})}t(59,713,"Physical label slots and K1 pole assignments remain unverified; no 1:1 contactor wiring is asserted.",12,"#c0cedf");t(58,741,"SOURCE: cabinet-studio/projects/cnc-6040.json · rail1AsBuilt revision 1",12,"#8fa4ba");S.push("</svg>");return S.join("\n")+"\n";};
+/** Render owner-confirmed functional Rail 1 topology and four-terminal Phoenix Contact inventory from project JSON. */
+const fs=require('node:fs'),path=require('node:path');
+const render=function render(p){
+ const a=p.rail1AsBuilt,by=new Map(p.components.map(c=>[c.id,c])),out=[];
+ if(a.banks[0].blockIds.length!==3||a.banks[1].blockIds.length!==5)throw Error('Rail 1 model no longer matches owner inventory');
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
+ const text=(x,y,s,size=15,color='#dce5f1',weight=400,anchor='start')=>out.push(`<text x="${x}" y="${y}" fill="${color}" font-size="${size}" font-weight="${weight}" text-anchor="${anchor}">${esc(s)}</text>`);
+ const rect=(x,y,w,h,fill,stroke='#566a80',radius=5)=>out.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${radius}" fill="${fill}" stroke="${stroke}"/>`);
+ const path=(d,color='#90a7bb',sw=2,dash='')=>out.push(`<path d="${d}" stroke="${color}" stroke-width="${sw}" ${dash?`stroke-dasharray="${dash}"`:''} fill="none" marker-end="url(#arr)"/>`);
+ const box=(x,y,w,h,title,subtitle,tone='#7da8cc')=>{rect(x,y,w,h,'#27374b',tone);text(x+12,y+22,title,15,'#f2f8ff',700);if(subtitle)text(x+12,y+41,subtitle,11,'#b9c8d8')};
+ out.push('<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-label="CNC cabinet Rail 1 owner-reported AC distribution, Phoenix Contact terminal inventory and functional traces"><title>Cabinet Studio · Rail 1 AC distribution</title><desc>Illustrative functional topology. Eight Phoenix Contact double-level blocks modeled with four terminals each. Not a physically verified or energized conductor wiring diagram.</desc><defs><marker id="arr" markerWidth="5" markerHeight="5" refX="4.4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5" fill="#90a7bb"/></marker></defs>');
+ rect(0,0,1200,820,'#101a2b','#101a2b',0);
+ text(40,43,'RAIL 1 / OWNER-CONFIRMED FUNCTIONAL TOPOLOGY',25,'#f4f8fd',700);
+ text(40,69,'3 upstream + 5 downstream double-level blocks · 12 observed wire ends · proposed label text',15,'#b8c9da');
+ rect(38,94,1124,256,'#17283d','#445970',9);rect(62,202,1076,19,'#5e6c7c','#a9b7c4',1);
+ function terminal(x,id){
+  const c=by.get(id);if(!c||c.pins.length!==4)throw Error('Expected Phoenix Contact four-pin block '+id);
+  const top=138,height=143,width=26;
+  rect(x,top,width,height,'#c3ccd4','#667586',3);
+  rect(x+3,top+7,width-6,height-14,'#e1e5e9','#9ca7b0',1);
+  // Two independent levels, each with an input and output terminal marker.
+  for(let i=0;i<2;i++){
+   const px=x+8+i*10,col=i===0?'#c95e6b':'#408cba';
+   out.push(`<circle cx="${px}" cy="${top+12}" r="3.8" fill="${col}" stroke="#5b6978"/>`);
+   out.push(`<circle cx="${px}" cy="${top+height-12}" r="3.8" fill="${col}" stroke="#5b6978"/>`);
+   text(px,top+67,i===0?'L':'N',9,'#283c55',700,'middle');
+  }
+  const title=`${id}: ${c.w} x ${c.h} mm provisional; ${c.pins.map(q=>q.id).join(', ')}`;
+  out.push(`<title>${esc(title)}</title>`);
+  text(x+width/2,top+height+14,id.replace('TBAC-',''),10,'#e6f1ff',700,'middle');
+ }
+ const leftX=[277,310,343],rightX=[710,743,776,809,842];
+ a.banks[0].blockIds.forEach((id,i)=>terminal(leftX[i],id));
+ a.banks[1].blockIds.forEach((id,i)=>terminal(rightX[i],id));
+ box(77,165,98,80,'S0','Disconnect','#dbac61');
+ box(192,165,65,80,'Q0','Breaker','#c8d0dc');
+ box(402,165,132,80,'K1','CJX2-1810','#6e9ad9');
+ box(545,165,66,80,'F8-11','Auxiliary','#ceb47b');
+ box(906,165,79,80,'QF1','PSU-01','#8ab3d5');
+ box(998,165,65,80,'QF2','VFD L*','#8ab3d5');
+ box(1069,165,65,80,'QF3','VFD N*','#8ab3d5');
+ text(279,127,'TBAC-L · UNSWITCHED',14,'#f2c477',700);
+ text(711,127,'TBAC-R · SWITCHED',14,'#79d1ff',700);
+ path('M175 206 H192');path('M257 206 H275');path('M369 206 H402','#e6bd66',2.3,'5 4');
+ path('M611 206 H708','#79d1ff',2.4,'5 4');path('M868 206 H905','#79d1ff',2.4,'5 4');
+ text(40,325,'FOUR logical terminal positions per block: U.in / U.out (L), L.in / L.out (N). Physical slots not assigned.',13,'#cadbea');
+ rect(38,365,1124,269,'#17283d','#445970',9);
+ text(57,392,'FUNCTIONAL EQUIPMENT PATHS · not terminal-to-terminal wiring',16,'#f2f8ff',700);
+ box(57,411,174,62,'AC bulkhead','L / N / PE');
+ box(252,411,176,62,'S0 → Q0','Main disconnect + CB');
+ box(451,411,167,62,'TBAC-L','Unswitched L / N','#dfad60');
+ box(653,411,145,62,'K1','Main contactor');
+ box(836,411,169,62,'TBAC-R','Switched L / N','#79d1ff');
+ path('M231 440 H252');path('M428 440 H451');path('M618 440 H653');path('M798 440 H836','#79d1ff',2.3,'5 4');
+ box(57,525,181,61,'PE1 DIN rail','Protective earth','#74c8a1');
+ box(270,525,165,61,'PSU-02','24 V control supply','#dfad60');
+ box(456,525,224,61,'F8-11 · K1 coil','Latch/aux relationship','#dfad60');
+ box(718,525,182,61,'QF1 → PSU-01','Switched supply','#79d1ff');
+ box(916,525,216,61,'QF2/QF3 → VFD','Filter and VFD','#79d1ff');
+ path('M145 473 V525','#74c8a1',2,'5 5');
+ path('M531 473 V505 H352 V525','#dfad60',2,'5 5');
+ path('M435 556 H456','#dfad60',2,'5 5');
+ path('M920 473 V525','#79d1ff',2,'5 5');
+ path('M945 473 V498 H1013 V525','#79d1ff',2,'5 5');
+ text(57,612,'S0 and K1 are conditional control states in Studio, not measured continuity or voltage.',12,'#becfdf');
+ rect(38,652,1124,118,'#1c3048','#445970',9);
+ text(57,678,'12 CANDIDATE CONDUCTOR LABELS · NOT YET ASSIGNED TO PHYSICAL SLOTS',15,'#f2f8ff',700);
+ for(const [side,x]of[['left',58],['right',630]]){
+  a.labels.filter(l=>l.side===side).forEach((l,i)=>{
+   rect(x+i*88,692,80,35,side==='left'?'#694b2e':'#294d6d',side==='left'?'#c89149':'#65abd8',4);
+   text(x+i*88+40,715,l.candidateText||l.text,14,'#fff',700,'middle');
+  });
+ }
+ text(58,753,'Proposed labels and bridge groups require physical slot mapping before ZBF6 printing or installation.',12,'#c5d3e4');
+ text(40,800,'SOURCE projects/cnc-6040.json · rail1AsBuilt · schematic geometry, not a measured scale drawing',12,'#8ea5b8');
+ out.push('</svg>');
+ return out.join('\n')+'\n';
+};
 const project=JSON.parse(fs.readFileSync(path.join(__dirname,'../projects/cnc-6040.json'),'utf8'));
-const svg=render(project);
-const dest=path.join(__dirname,'../docs/rail1-functional.svg');fs.writeFileSync(dest,svg);console.log('Generated '+dest);
+const dest=path.join(__dirname,'../docs/rail1-functional.svg');
+fs.writeFileSync(dest,render(project));
+console.log('Generated '+dest);
