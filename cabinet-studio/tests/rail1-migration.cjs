@@ -5,7 +5,12 @@ const seed=require('../projects/cnc-6040.json'),clone=x=>JSON.parse(JSON.stringi
 function oldProject(){
  const q=clone(seed);
  for(const k of ['rail1AsBuilt','rail1Revision','driverSupplyCorridorRevision'])delete q[k];
- q.components=q.components.filter(c=>!['TBAC-L3','TBAC-R4','TBAC-R5'].includes(c.id));
+ q.components=q.components.filter(c=>!['TBAC-L3','TBAC-R4','TBAC-R5','J-AC-IN'].includes(c.id));
+ q.connections=q.connections.filter(w=>!/^R1-(AC|BRG|BLK|SW|CB|PE)-/.test(w.id));
+ q.components.find(c=>c.id==='S0').pins=[{id:'LINE?',x:33,y:0,verified:false},{id:'LOAD?',x:33,y:74,verified:false}];
+ q.components.find(c=>c.id==='Q0').pins=[{id:'LINE?',x:19.5,y:0,verified:false},{id:'LOAD?',x:19.5,y:86,verified:false}];
+ q.components.find(c=>c.id==='PE1').pins.find(t=>t.id==='IN').y=0;
+ delete q.rail1PinoutRevision;
  const old={ 'TBAC-L1':[151,49,9,65],'TBAC-L2':[161,49,9,65],
   'TBAC-R1':[277,49,9,65],'TBAC-R2':[287,49,9,65],'TBAC-R3':[297,49,9,65],
   'QF1':[309,27,43,91],'QF2':[355,27,22,91],'QF3':[379,27,22,91]};
@@ -45,3 +50,18 @@ const wired=oldProject();wired.connections.push({id:'OWNER-AC',from:{component:'
 R.migrateRail1(wired,seed);assert(wired.rail1MigrationConflict);
 assert.equal(wired.components.filter(c=>/^TBAC-L/.test(c.id)).length,2,'do not overwrite owner-installed wires');
 console.log('Rail 1 legacy migration, conflict guard, no-wire rewrite and idempotence passed');
+
+// Legacy local project can receive pinout only after existing wiring/placement reconciliation.
+const pinLegacy=clone(seed);delete pinLegacy.rail1PinoutRevision;
+pinLegacy.components=pinLegacy.components.filter(c=>c.id!=='J-AC-IN');
+pinLegacy.connections=pinLegacy.connections.filter(w=>!/^R1-(AC|BRG|BLK|SW|CB|PE)-/.test(w.id));
+pinLegacy.components.find(c=>c.id==='S0').pins=[{id:'LINE?',x:33,y:0,verified:false},{id:'LOAD?',x:33,y:74,verified:false}];
+pinLegacy.components.find(c=>c.id==='Q0').pins=[{id:'LINE?',x:19.5,y:0,verified:false},{id:'LOAD?',x:19.5,y:86,verified:false}];
+pinLegacy.components.find(c=>c.id==='PE1').pins.find(t=>t.id==='IN').y=0;
+R.migrateRail1Pinout(pinLegacy,seed);
+assert.equal(pinLegacy.rail1PinoutRevision,1);
+assert.equal(pinLegacy.connections.filter(w=>/^R1-AC-/.test(w.id)).length,10);
+const stable=JSON.stringify(pinLegacy);R.migrateRail1Pinout(pinLegacy,seed);assert.equal(JSON.stringify(pinLegacy),stable,'pinout migration idempotent');
+const customPin=clone(pinLegacy);delete customPin.rail1PinoutRevision;customPin.components.find(c=>c.id==='S0').pins.push({id:'OWNER',x:12,y:12,verified:true});
+const preserved=JSON.stringify(customPin.connections);R.migrateRail1Pinout(customPin,seed);
+assert(customPin.rail1PinoutMigrationConflict);assert.equal(JSON.stringify(customPin.connections),preserved);
