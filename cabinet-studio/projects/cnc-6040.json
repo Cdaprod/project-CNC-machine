@@ -149,8 +149,8 @@
     },
     {
       "id": "TBAC-L1",
-      "name": "AC terminal",
-      "x": 151,
+      "name": "AC upstream double-level terminal",
+      "x": 147,
       "y": 49,
       "w": 9,
       "h": 65,
@@ -174,14 +174,26 @@
           "verified": false
         }
       ],
-      "notes": "Actual terminal level/bridge assignments unknown.",
+      "notes": "Actual terminal level/bridge assignments unknown. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ]
     },
     {
       "id": "TBAC-L2",
-      "name": "AC terminal",
-      "x": 161,
+      "name": "AC upstream double-level terminal",
+      "x": 157,
       "y": 49,
       "w": 9,
       "h": 65,
@@ -205,9 +217,21 @@
           "verified": false
         }
       ],
-      "notes": "Actual terminal level/bridge assignments unknown.",
+      "notes": "Actual terminal level/bridge assignments unknown. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ]
     },
     {
       "id": "K1",
@@ -338,7 +362,7 @@
     },
     {
       "id": "TBAC-R1",
-      "name": "AC terminal",
+      "name": "AC switched double-level terminal",
       "x": 277,
       "y": 49,
       "w": 9,
@@ -363,13 +387,25 @@
           "verified": false
         }
       ],
-      "notes": "Existing AC terminal bank position; actual terminal level, jumper and wire destinations untraced.",
+      "notes": "Existing AC terminal bank position; actual terminal level, jumper and wire destinations untraced. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ]
     },
     {
       "id": "TBAC-R2",
-      "name": "AC terminal",
+      "name": "AC switched double-level terminal",
       "x": 287,
       "y": 49,
       "w": 9,
@@ -394,13 +430,25 @@
           "verified": false
         }
       ],
-      "notes": "Existing AC terminal bank position; actual terminal level, jumper and wire destinations untraced.",
+      "notes": "Existing AC terminal bank position; actual terminal level, jumper and wire destinations untraced. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ]
     },
     {
       "id": "TBAC-R3",
-      "name": "AC terminal",
+      "name": "AC switched double-level terminal",
       "x": 297,
       "y": 49,
       "w": 9,
@@ -425,14 +473,26 @@
           "verified": false
         }
       ],
-      "notes": "Actual terminal level/bridge assignments unknown.",
+      "notes": "Actual terminal level/bridge assignments unknown. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ]
     },
     {
       "id": "QF1",
       "name": "Kerwinn KWB8Z-63-H",
-      "x": 309,
+      "x": 329,
       "y": 27,
       "w": 43,
       "h": 91,
@@ -468,14 +528,14 @@
           "verified": false
         }
       ],
-      "notes": "Existing two-pole breaker, photographed label Power Supply Breaker (E02). Owner reports installed wiring. Exact pole endpoints untraced. DC marking visible; electrical suitability is a separate review, not a proposed replacement in this record. Owner assigns PSU branch; AC-rated replacement required before commissioning.",
+      "notes": "Existing two-pole breaker, photographed label Power Supply Breaker (E02). Owner reports installed wiring. Exact pole endpoints untraced. DC marking visible; electrical suitability is a separate review, not a proposed replacement in this record. Owner assigns PSU branch; AC-rated replacement required before commissioning. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28.",
       "evidence": "E02",
       "surface": "backplate"
     },
     {
       "id": "QF2",
       "name": "CNYH DZ47-63 C3",
-      "x": 355,
+      "x": 375,
       "y": 27,
       "w": 22,
       "h": 91,
@@ -499,14 +559,14 @@
           "verified": false
         }
       ],
-      "notes": "Existing CNYH DZ47-63 C3 breaker. White conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown. Owner assigns proposed VFD L pole; installed 3 A unit unsuitable. Replace with coordinated listed protection; 20 A candidate only, sizing unverified.",
+      "notes": "Existing CNYH DZ47-63 C3 breaker. White conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown. Owner assigns proposed VFD L pole; installed 3 A unit unsuitable. Replace with coordinated listed protection; 20 A candidate only, sizing unverified. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28.",
       "evidence": "E02",
       "surface": "backplate"
     },
     {
       "id": "QF3",
       "name": "CNYH DZ47-63 C3",
-      "x": 379,
+      "x": 399,
       "y": 27,
       "w": 22,
       "h": 91,
@@ -530,7 +590,7 @@
           "verified": false
         }
       ],
-      "notes": "Existing CNYH DZ47-63 C3 breaker. Black conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown. Owner assigns proposed VFD N pole; installed 3 A unit unsuitable. Replace with coordinated listed protection; 20 A candidate only, sizing unverified.",
+      "notes": "Existing CNYH DZ47-63 C3 breaker. Black conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown. Owner assigns proposed VFD N pole; installed 3 A unit unsuitable. Replace with coordinated listed protection; 20 A candidate only, sizing unverified. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -4462,6 +4522,135 @@
         "y": 210
       },
       "plannedSchematicScaleY": 0.6
+    },
+    {
+      "id": "TBAC-L3",
+      "name": "AC upstream double-level terminal",
+      "x": 167,
+      "y": 49,
+      "w": 9,
+      "h": 65,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "L1?",
+          "x": 4.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L2?",
+          "x": 4.5,
+          "y": 65,
+          "verified": false
+        }
+      ],
+      "notes": "Owner-confirmed physical Rail 1 double-level terminal (2026-12-28). Upper level line, lower level neutral per owner; individual landing and bridge metal continuity not documented pin-by-pin. Position and size estimated. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
+      "evidence": "E01",
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ]
+    },
+    {
+      "id": "TBAC-R4",
+      "name": "AC switched double-level terminal",
+      "x": 307,
+      "y": 49,
+      "w": 9,
+      "h": 65,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "T1?",
+          "x": 4.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "T2?",
+          "x": 4.5,
+          "y": 65,
+          "verified": false
+        }
+      ],
+      "notes": "Owner-confirmed physical Rail 1 double-level terminal (2026-12-28). Upper level line, lower level neutral per owner; individual landing and bridge metal continuity not documented pin-by-pin. Position and size estimated. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
+      "evidence": "E01",
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ]
+    },
+    {
+      "id": "TBAC-R5",
+      "name": "AC switched double-level terminal",
+      "x": 317,
+      "y": 49,
+      "w": 9,
+      "h": 65,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "T1?",
+          "x": 4.5,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "T2?",
+          "x": 4.5,
+          "y": 65,
+          "verified": false
+        }
+      ],
+      "notes": "Owner-confirmed physical Rail 1 double-level terminal (2026-12-28). Upper level line, lower level neutral per owner; individual landing and bridge metal continuity not documented pin-by-pin. Position and size estimated. Owner: upper row L, lower row N; exact physical wire landing pending mapping.",
+      "evidence": "E01",
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ]
     }
   ],
   "connections": [
@@ -8319,7 +8508,7 @@
   ],
   "controlRevision": 1,
   "powerArchitecture": {
-    "status": "as-built evidence capture; incomplete point-to-point trace",
+    "status": "Owner-confirmed Rail 1 functional distribution (2026-12-28); pin-by-pin trace still incomplete",
     "meter": {
       "supply": "owner reports downstream of S0; off when S0 opens",
       "currentSensing": "owner reports incoming cabinet AC neutral",
@@ -8328,18 +8517,18 @@
     "branches": [
       {
         "load": "PSU-02",
-        "relationship": "owner reports control/latching supply",
-        "endpoints": "untraced"
+        "relationship": "unswitched AC from TBAC-L; supplies 24V latching circuit using K1 physical auxiliary",
+        "endpoints": "functional topology confirmed; pin mapping pending"
       },
       {
         "load": "PSU-01",
-        "relationship": "owner reports K1-controlled",
-        "endpoints": "untraced"
+        "relationship": "K1 switched via TBAC-R and QF1 breaker",
+        "endpoints": "functional topology confirmed; pin mapping pending"
       },
       {
         "load": "VFD1",
-        "relationship": "owner reports K1-controlled",
-        "endpoints": "untraced"
+        "relationship": "K1 switched via TBAC-R and QF2/QF3 breaker branch and existing FL1",
+        "endpoints": "functional topology confirmed; pin mapping pending"
       }
     ],
     "breakerInventory": [
@@ -8361,12 +8550,11 @@
       }
     ],
     "unresolved": [
-      "Q0 and QF1–QF3 point-to-point conductor destinations",
-      "S0 actual pole and supply mapping",
-      "AC terminal block levels and bridges",
-      "K1 main contact pole wiring",
-      "meter supply terminals and current sensor",
-      "coil polarity and exact auxiliary terminal numbers; reference schematic illustrates topology, not verified pin mapping"
+      "Q0/S0 exact pin and pole identities",
+      "TBAC-L/R individual wire-to-slot mapping and bridge continuity",
+      "K1 main pole mapping, physical auxiliary numbering and contact continuity",
+      "QF1–QF3 exact pin assignments, installed ratings and protection suitability",
+      "meter actual terminals and sensor"
     ]
   },
   "powerRevision": 2,
@@ -10309,5 +10497,226 @@
   "schematicRouting": {
     "enabled": true,
     "description": "Proposed drawing only. Shortened symbols and wire lead-outs are illustrative; physical dimensions and recorded terminals remain unchanged."
-  }
+  },
+  "rail1AsBuilt": {
+    "revision": 1,
+    "source": "Owner photographs and topology statement, 2026-12-28",
+    "physical": "Rail 1 has three double-level upstream AC blocks and five double-level downstream AC blocks.",
+    "topologyStatus": "owner-confirmed functional relationships; exact pin-level conductor routing not verified in repository",
+    "banks": [
+      {
+        "id": "TBAC-L",
+        "role": "upstream-unswitched",
+        "blockIds": [
+          "TBAC-L1",
+          "TBAC-L2",
+          "TBAC-L3"
+        ],
+        "occupiedWireEnds": 6,
+        "levelRoles": {
+          "upper": "L",
+          "lower": "N"
+        },
+        "bridgeState": "owner reports bridged; exact jumper connectivity not individually measured in model"
+      },
+      {
+        "id": "TBAC-R",
+        "role": "downstream-switched",
+        "blockIds": [
+          "TBAC-R1",
+          "TBAC-R2",
+          "TBAC-R3",
+          "TBAC-R4",
+          "TBAC-R5"
+        ],
+        "occupiedWireEnds": 6,
+        "levelRoles": {
+          "upper": "L",
+          "lower": "N"
+        },
+        "bridgeState": "owner reports bridged; exact jumper connectivity not individually measured in model"
+      }
+    ],
+    "labels": [
+      {
+        "id": "R1-U-01",
+        "text": "U-01",
+        "side": "left",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+      },
+      {
+        "id": "R1-U-02",
+        "text": "U-02",
+        "side": "left",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+      },
+      {
+        "id": "R1-U-03",
+        "text": "U-03",
+        "side": "left",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+      },
+      {
+        "id": "R1-U-04",
+        "text": "U-04",
+        "side": "left",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+      },
+      {
+        "id": "R1-U-05",
+        "text": "U-05",
+        "side": "left",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+      },
+      {
+        "id": "R1-U-06",
+        "text": "U-06",
+        "side": "left",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+      },
+      {
+        "id": "R1-D-01",
+        "text": "S-01",
+        "side": "right",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+      },
+      {
+        "id": "R1-D-02",
+        "text": "S-02",
+        "side": "right",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+      },
+      {
+        "id": "R1-D-03",
+        "text": "S-03",
+        "side": "right",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+      },
+      {
+        "id": "R1-D-04",
+        "text": "S-04",
+        "side": "right",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+      },
+      {
+        "id": "R1-D-05",
+        "text": "S-05",
+        "side": "right",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+      },
+      {
+        "id": "R1-D-06",
+        "text": "S-06",
+        "side": "right",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+      }
+    ],
+    "links": [
+      {
+        "from": "Cabinet AC bulkhead L/N",
+        "to": "S0",
+        "via": "rotary disconnect",
+        "state": "owner-confirmed functional"
+      },
+      {
+        "from": "Cabinet AC bulkhead PE",
+        "to": "PE1",
+        "via": "protective-earth DIN terminal",
+        "state": "owner-confirmed functional"
+      },
+      {
+        "from": "S0",
+        "to": "Q0",
+        "via": "incoming breaker",
+        "state": "owner-confirmed functional"
+      },
+      {
+        "from": "Q0",
+        "to": "TBAC-L",
+        "via": "unswitched AC distribution",
+        "state": "owner-confirmed functional"
+      },
+      {
+        "from": "TBAC-L",
+        "to": "PSU-02",
+        "via": "independent control supply",
+        "state": "owner-confirmed functional"
+      },
+      {
+        "from": "PSU-02",
+        "to": "K1-AUX",
+        "via": "24V latching circuit through physical auxiliary contact",
+        "state": "owner-confirmed functional; no claim of exact AUX pins"
+      },
+      {
+        "from": "TBAC-L",
+        "to": "K1",
+        "via": "contactor input",
+        "state": "owner-confirmed functional; main poles not mapped"
+      },
+      {
+        "from": "K1",
+        "to": "TBAC-R",
+        "via": "contactor-switched output",
+        "state": "owner-confirmed functional; main poles not mapped"
+      },
+      {
+        "from": "TBAC-R",
+        "to": "QF1",
+        "via": "PSU-01 breaker branch",
+        "state": "owner-confirmed functional"
+      },
+      {
+        "from": "QF1",
+        "to": "PSU-01",
+        "via": "switched PSU",
+        "state": "owner-confirmed functional"
+      },
+      {
+        "from": "TBAC-R",
+        "to": "QF2/QF3",
+        "via": "VFD breaker branch",
+        "state": "owner-confirmed functional"
+      },
+      {
+        "from": "QF2/QF3",
+        "to": "VFD1",
+        "via": "existing FL1 filter path",
+        "state": "owner-confirmed functional; exact electrical endpoints untraced"
+      }
+    ],
+    "display": "Functional trace in docs/rail1-functional.svg. Existing connections list retains only pin-level wires; no fictitious AC terminal wires have been added.",
+    "unresolved": [
+      "12 wire-to-physical-terminal label positions",
+      "individual contactor power pole endpoints",
+      "internal jumper continuity, type and terminal level independence",
+      "branch breaker terminal assignment and ratings",
+      "measured Rail 1 positions and clearances"
+    ]
+  },
+  "rail1Revision": 1
 }
