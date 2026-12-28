@@ -21,7 +21,10 @@ for(const [side,count,ends] of [['left',3,6],['right',5,6]]){
   assert(terminal,'missing '+id);
   assert.equal(terminal.terminalLevels.length,2);
   assert.deepEqual(terminal.terminalLevels.map(t=>t.role),['L','N']);
-  assert.equal(terminal.pins.length,2);
+  assert.equal(terminal.pins.length,4);
+  assert.deepEqual(terminal.pins,c.get('TB01').pins);
+  assert.equal(terminal.w,c.get('TB01').w);
+  assert.equal(terminal.h,c.get('TB01').h);
  }
 }
 assert.equal(a.labels.length,12);
