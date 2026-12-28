@@ -384,7 +384,7 @@
           "verified": false
         }
       ],
-      "notes": "Coil voltage, duty and load/inrush suitability unverified; A1/A2 locations illustrative. Owner confirms F8-11 is mechanically attached; main power contact functions are conditional on coil state.",
+      "notes": "Coil voltage, duty and load/inrush suitability unverified; A1/A2 locations illustrative. Owner confirms F8-11 is mechanically attached; main power contact functions are conditional on coil state. Owner 2026-12-28: integrated 13NO is reported as landing for PSU-02 negative, integrated 14NO has no outgoing conductor. These are K1 body terminals, NOT the F8-11 auxiliary contacts. Wire identity, function and isolation unverified.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -427,7 +427,7 @@
           "verified": false
         }
       ],
-      "notes": "Owner confirms physical snap-on attachment to K1; mechanically follows K1. NO seal-in contact reported; exact terminal designations and continuity unverified. Not an independent relay or safety-rated contact.",
+      "notes": "Owner confirms physical snap-on attachment to K1; mechanically follows K1. NO seal-in contact reported; exact terminal designations and continuity unverified. Not an independent relay or safety-rated contact. Owner 2026-12-28: physically separate F8-11 upper NO receives PSU-02 positive branch; lower NO routes to door latching harness. Existing W109/W111 functional edges remain hypothetical; exact physical pins and F06/door junction unverified.",
       "evidence": "E02",
       "surface": "backplate",
       "attachedTo": "K1",
@@ -8901,6 +8901,50 @@
       "route": [],
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "R1-DC-01",
+      "from": {
+        "component": "PSU-02",
+        "pin": "-V2"
+      },
+      "to": {
+        "component": "K1",
+        "pin": "13NO"
+      },
+      "domain": "return",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#cbd5e1",
+      "gauge": "",
+      "label": "0V-K13",
+      "notes": "Owner-reported proposed physical lead: PSU-02 negative output routed around Rail 1 perimeter to the CJX2-1810 INTEGRATED 13NO terminal. CJX2-1810 14NO is reported unused; no assumed continuation through contact. Exact PSU terminal and isolated continuity NOT verified. Diagram route illustrative only; do not energize from this model.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "verificationRequired": true
+    },
+    {
+      "id": "R1-DC-02",
+      "from": {
+        "component": "PSU-02",
+        "pin": "+V2"
+      },
+      "to": {
+        "component": "K1-AUX",
+        "pin": "NO?1"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fb923c",
+      "gauge": "",
+      "label": "24V-AUX",
+      "notes": "Owner-reported PSU-02 +24 V branch to UPPER NO of attached F8-11 K1-AUX; this is NOT the CJX2-1810 integrated 13NO. F8-11 NO markings and exact PSU output pair unverified. Existing W109 depicts a separately PROPOSED fused supply relationship to the same auxiliary terminal: do not infer the fuse bypass or an electrically common tee until tracing actual wiring. Illustrative route only; not approved for energization.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "verificationRequired": true
     }
   ],
   "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.\n2026-12-21: New owner-reported SIG ground block and three HF41F relay modules added as unverified physical inventory proposals. Earlier SIG4 probe and K2 wiring proposals preserved; conflict documented; no energized connections created.",
@@ -10270,6 +10314,58 @@
           286.67,
           278
         ]
+      ],
+      "R1-DC-01": [
+        [
+          162.4,
+          148
+        ],
+        [
+          162.4,
+          136
+        ],
+        [
+          174,
+          136
+        ],
+        [
+          174,
+          18
+        ],
+        [
+          231,
+          18
+        ],
+        [
+          231,
+          27
+        ]
+      ],
+      "R1-DC-02": [
+        [
+          145.2,
+          148
+        ],
+        [
+          145.2,
+          133
+        ],
+        [
+          139,
+          133
+        ],
+        [
+          139,
+          8
+        ],
+        [
+          252.67,
+          8
+        ],
+        [
+          252.67,
+          30
+        ]
       ]
     },
     "endpoints": {
@@ -10441,6 +10537,26 @@
         {
           "component": "DC1",
           "pin": "IN-"
+        }
+      ],
+      "R1-DC-01": [
+        {
+          "component": "PSU-02",
+          "pin": "-V2"
+        },
+        {
+          "component": "K1",
+          "pin": "13NO"
+        }
+      ],
+      "R1-DC-02": [
+        {
+          "component": "PSU-02",
+          "pin": "+V2"
+        },
+        {
+          "component": "K1-AUX",
+          "pin": "NO?1"
         }
       ]
     },
@@ -11716,5 +11832,41 @@
   },
   "rail1Revision": 2,
   "driverSupplyCorridorRevision": 1,
-  "rail1PinoutRevision": 1
+  "rail1PinoutRevision": 1,
+  "rail1DcContactsRevision": 1,
+  "rail1DcContacts": {
+    "revision": 1,
+    "status": "OWNER-REPORTED PROPOSED DC; NOT ELECTRICALLY VERIFIED",
+    "source": "Owner's annotated schematic and CJX2-1810 with F8-11 photo, 2026-12-28",
+    "polarity": {
+      "negative": {
+        "from": "PSU-02.-V2 (candidate output)",
+        "to": "K1.13NO (integrated contact on CJX2-1810)",
+        "continuation": "K1.14NO reportedly unused"
+      },
+      "positive": {
+        "from": "PSU-02.+V2 (candidate output)",
+        "to": "K1-AUX.NO?1 (F8-11 upper NO)",
+        "continuation": "K1-AUX.NO?2 -> door latching circuit owner-reported; existing W111 START.STOP.NC1 endpoint unverified"
+      }
+    },
+    "physicalWireIds": [
+      "R1-DC-01",
+      "R1-DC-02"
+    ],
+    "existingFunctionalEdges": [
+      "W109",
+      "W111",
+      "W112",
+      "W116"
+    ],
+    "uncertainties": [
+      "F8-11 physical terminal numbering not electrically validated",
+      "Exact PSU-02 paired +/- output terminals not individually verified",
+      "Reported PSU+ direct branch vs existing W109 F06 fused feed could bypass protection; resolve before approving connection",
+      "Door loop/return junction and contactor coil supply not verified",
+      "A NO contact should not be treated as a direct supply-to-load jumper; open/closed conductive states require validation"
+    ],
+    "safety": "CAD is for inspection only. Do not energize, install, or assert that the emergency-stop function is compliant."
+  }
 }

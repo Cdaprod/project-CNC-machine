@@ -188,7 +188,32 @@ function migrateVisual(q){
  }
  q.visualRevision=1;return q;
 }
+// Non-destructive adoption of owner-reported K1 / F8-11 DC routes. Never overwrite local edits.
+function migrateRail1DcContacts(q){
+ if((q.rail1DcContactsRevision||0)>=1)return q;
+ const wires=(seed.connections||[]).filter(w=>/^R1-DC-/.test(w.id));
+ const ref=id=>seed.components.find(c=>c.id===id),own=id=>q.components.find(c=>c.id===id);
+ const conflicts=[];
+ q.diagramRouting=q.diagramRouting||{};q.diagramRouting.routes=q.diagramRouting.routes||{};q.diagramRouting.endpoints=q.diagramRouting.endpoints||{};
+ for(const w of wires){
+  if(q.connections.some(x=>x.id===w.id)){conflicts.push('existing conductor ID '+w.id);continue;}
+  if(![w.from,w.to].every(e=>own(e.component)?.pins.some(t=>t.id===e.pin))){conflicts.push('missing terminal for '+w.id);continue;}
+  if(q.connections.some(x=>x.status!=='planned'&&x.status!=='removed'&&[x.from,x.to].some(e=>e.component===w.to.component&&e.pin===w.to.pin))){conflicts.push('non-proposed endpoint already used by '+w.id);continue;}
+  q.connections.push(copy(w));
+  // Route coordinates only when owner has not repositioned either endpoint.
+  const unchanged=[w.from,w.to].every(e=>{
+   const a=own(e.component),b=ref(e.component),at=a?.pins.find(t=>t.id===e.pin),bt=b?.pins.find(t=>t.id===e.pin);
+   return a&&b&&at&&bt&&a.x===b.x&&a.y===b.y&&at.x===bt.x&&at.y===bt.y;
+  });
+  if(unchanged&&!q.diagramRouting.routes[w.id]){q.diagramRouting.routes[w.id]=copy(seed.diagramRouting.routes[w.id]);q.diagramRouting.endpoints[w.id]=copy(seed.diagramRouting.endpoints[w.id]);}
+ }
+ q.rail1DcContacts=copy(seed.rail1DcContacts);
+ if(conflicts.length)q.rail1DcContacts.migrationConflicts=conflicts;
+ q.rail1DcContactsRevision=1;
+ return q;
+}
 p=migrateVisual(migrateInterfaceInventory(migrateCtrlRelay(migrateSig(migrateBottom(migrateSpindle(migratePhysical(migratePower(migrateControl(migrateDoor(mergeEvidence(p)))))))))));
+p=migrateRail1DcContacts(p);
 function remember(){undo.push(copy(p));if(undo.length>60)undo.shift();redo=[]}function persist(){try{localStorage.setItem(KEY,JSON.stringify(p));$('persist').textContent='Saved locally · export JSON for durable backup'}catch(e){$('persist').textContent='Autosave unavailable — export JSON now'}}function change(fn){remember();fn();persist();render()}
 const part=id=>p.components.find(c=>c.id===id),wire=id=>p.connections.find(w=>w.id===id),pos=c=>CabinetRouting.pos(p,c,view),visible=c=>c.status!=='removed'&&c.placementState!=='unplaced'&&(view==='planned'||c.status!=='planned'),endKey=e=>e.component+'::'+e.pin;
 const surfaces=()=>p.surfaces||seed.surfaces, surfaceOf=c=>c?.surface||'backplate', currentSurface=()=>surfaces().find(s=>s.id===surface)||surfaces()[0], onSurface=c=>surfaceOf(c)===surface, bounds=()=>surface==='backplate'?p.cabinet:currentSurface();
