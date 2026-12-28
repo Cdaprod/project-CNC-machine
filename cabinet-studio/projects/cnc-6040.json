@@ -10686,7 +10686,11 @@
         "side": "left",
         "physicalTerminalId": null,
         "conductorRole": null,
-        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "IN-L",
+        "candidateCircuit": "incoming",
+        "candidateConductorRole": "L",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
       },
       {
         "id": "R1-U-02",
@@ -10694,7 +10698,11 @@
         "side": "left",
         "physicalTerminalId": null,
         "conductorRole": null,
-        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "IN-N",
+        "candidateCircuit": "incoming",
+        "candidateConductorRole": "N",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
       },
       {
         "id": "R1-U-03",
@@ -10702,7 +10710,11 @@
         "side": "left",
         "physicalTerminalId": null,
         "conductorRole": null,
-        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "PS2-L",
+        "candidateCircuit": "PSU-02 branch",
+        "candidateConductorRole": "L",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
       },
       {
         "id": "R1-U-04",
@@ -10710,7 +10722,11 @@
         "side": "left",
         "physicalTerminalId": null,
         "conductorRole": null,
-        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "PS2-N",
+        "candidateCircuit": "PSU-02 branch",
+        "candidateConductorRole": "N",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
       },
       {
         "id": "R1-U-05",
@@ -10718,7 +10734,11 @@
         "side": "left",
         "physicalTerminalId": null,
         "conductorRole": null,
-        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "K1-L",
+        "candidateCircuit": "contactor input",
+        "candidateConductorRole": "L",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
       },
       {
         "id": "R1-U-06",
@@ -10726,7 +10746,11 @@
         "side": "left",
         "physicalTerminalId": null,
         "conductorRole": null,
-        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "K1-N",
+        "candidateCircuit": "contactor input",
+        "candidateConductorRole": "N",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
       },
       {
         "id": "R1-D-01",
@@ -10734,7 +10758,11 @@
         "side": "right",
         "physicalTerminalId": null,
         "conductorRole": null,
-        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "K1-L",
+        "candidateCircuit": "contactor output",
+        "candidateConductorRole": "L",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
       },
       {
         "id": "R1-D-02",
@@ -10742,7 +10770,11 @@
         "side": "right",
         "physicalTerminalId": null,
         "conductorRole": null,
-        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "K1-N",
+        "candidateCircuit": "contactor output",
+        "candidateConductorRole": "N",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
       },
       {
         "id": "R1-D-03",
@@ -10750,7 +10782,11 @@
         "side": "right",
         "physicalTerminalId": null,
         "conductorRole": null,
-        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "PS1-L",
+        "candidateCircuit": "PSU-01 branch",
+        "candidateConductorRole": "L",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
       },
       {
         "id": "R1-D-04",
@@ -10758,7 +10794,11 @@
         "side": "right",
         "physicalTerminalId": null,
         "conductorRole": null,
-        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "PS1-N",
+        "candidateCircuit": "PSU-01 branch",
+        "candidateConductorRole": "N",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
       },
       {
         "id": "R1-D-05",
@@ -10766,7 +10806,11 @@
         "side": "right",
         "physicalTerminalId": null,
         "conductorRole": null,
-        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "VFD-L",
+        "candidateCircuit": "VFD breaker branch",
+        "candidateConductorRole": "L",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
       },
       {
         "id": "R1-D-06",
@@ -10774,7 +10818,11 @@
         "side": "right",
         "physicalTerminalId": null,
         "conductorRole": null,
-        "status": "inventory-confirmed; exact slot and circuit pending mapping"
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "VFD-N",
+        "candidateCircuit": "VFD breaker branch",
+        "candidateConductorRole": "N",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
       }
     ],
     "links": [
@@ -10782,73 +10830,109 @@
         "from": "Cabinet AC bulkhead L/N",
         "to": "S0",
         "via": "rotary disconnect",
-        "state": "owner-confirmed functional"
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
       },
       {
         "from": "Cabinet AC bulkhead PE",
         "to": "PE1",
         "via": "protective-earth DIN terminal",
-        "state": "owner-confirmed functional"
+        "state": "owner-confirmed functional",
+        "domain": "PE",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
       },
       {
         "from": "S0",
         "to": "Q0",
         "via": "incoming breaker",
-        "state": "owner-confirmed functional"
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": "S0_CLOSED",
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
       },
       {
         "from": "Q0",
         "to": "TBAC-L",
         "via": "unswitched AC distribution",
-        "state": "owner-confirmed functional"
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
       },
       {
         "from": "TBAC-L",
         "to": "PSU-02",
         "via": "independent control supply",
-        "state": "owner-confirmed functional"
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
       },
       {
         "from": "PSU-02",
         "to": "K1-AUX",
         "via": "24V latching circuit through physical auxiliary contact",
-        "state": "owner-confirmed functional; no claim of exact AUX pins"
+        "state": "owner-confirmed functional; no claim of exact AUX pins",
+        "domain": "CONTROL_24V",
+        "condition": "S0_CLOSED",
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
       },
       {
         "from": "TBAC-L",
         "to": "K1",
         "via": "contactor input",
-        "state": "owner-confirmed functional; main poles not mapped"
+        "state": "owner-confirmed functional; main poles not mapped",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
       },
       {
         "from": "K1",
         "to": "TBAC-R",
         "via": "contactor-switched output",
-        "state": "owner-confirmed functional; main poles not mapped"
+        "state": "owner-confirmed functional; main poles not mapped",
+        "domain": "AC_LN",
+        "condition": "K1_ENGAGED",
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
       },
       {
         "from": "TBAC-R",
         "to": "QF1",
         "via": "PSU-01 breaker branch",
-        "state": "owner-confirmed functional"
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
       },
       {
         "from": "QF1",
         "to": "PSU-01",
         "via": "switched PSU",
-        "state": "owner-confirmed functional"
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
       },
       {
         "from": "TBAC-R",
         "to": "QF2/QF3",
         "via": "VFD breaker branch",
-        "state": "owner-confirmed functional"
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
       },
       {
         "from": "QF2/QF3",
         "to": "VFD1",
         "via": "existing FL1 filter path",
-        "state": "owner-confirmed functional; exact electrical endpoints untraced"
+        "state": "owner-confirmed functional; exact electrical endpoints untraced",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
       }
     ],
     "display": "Functional trace in docs/rail1-functional.svg. Existing connections list retains only pin-level wires; no fictitious AC terminal wires have been added.",
@@ -10859,7 +10943,64 @@
       "branch breaker terminal assignment and ratings",
       "measured Rail 1 positions and clearances"
     ],
-    "hardwareFamily": "Phoenix Contact double-level, shared TB01 geometry"
+    "hardwareFamily": "Phoenix Contact double-level, shared TB01 geometry",
+    "bridgeGroups": [
+      {
+        "bank": "TBAC-L",
+        "level": "upper",
+        "conductorRole": "L",
+        "memberBlocks": [
+          "TBAC-L1",
+          "TBAC-L2",
+          "TBAC-L3"
+        ],
+        "status": "owner-reported bridged physical group; exact bridge terminal designations and continuity record pending",
+        "electricalPortMappings": null
+      },
+      {
+        "bank": "TBAC-L",
+        "level": "lower",
+        "conductorRole": "N",
+        "memberBlocks": [
+          "TBAC-L1",
+          "TBAC-L2",
+          "TBAC-L3"
+        ],
+        "status": "owner-reported bridged physical group; exact bridge terminal designations and continuity record pending",
+        "electricalPortMappings": null
+      },
+      {
+        "bank": "TBAC-R",
+        "level": "upper",
+        "conductorRole": "L",
+        "memberBlocks": [
+          "TBAC-R1",
+          "TBAC-R2",
+          "TBAC-R3",
+          "TBAC-R4",
+          "TBAC-R5"
+        ],
+        "status": "owner-reported bridged physical group; exact bridge terminal designations and continuity record pending",
+        "electricalPortMappings": null
+      },
+      {
+        "bank": "TBAC-R",
+        "level": "lower",
+        "conductorRole": "N",
+        "memberBlocks": [
+          "TBAC-R1",
+          "TBAC-R2",
+          "TBAC-R3",
+          "TBAC-R4",
+          "TBAC-R5"
+        ],
+        "status": "owner-reported bridged physical group; exact bridge terminal designations and continuity record pending",
+        "electricalPortMappings": null
+      }
+    ],
+    "functionalGraphRevision": 1,
+    "functionalTraceSemantics": "Directed equipment-level reachability only. S0_CLOSED and K1_ENGAGED are hypothetical control states, not measurements or safety determinations. AC_LN represents paired line/neutral distribution without assigning contactor poles.",
+    "labelScheduleRevision": 1
   },
   "rail1Revision": 2,
   "driverSupplyCorridorRevision": 1
