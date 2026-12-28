@@ -25,7 +25,11 @@
       "pins": [],
       "notes": "Rail position and length estimated; measure actual profile and usable length.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 12,
+        "y": 52
+      }
     },
     {
       "id": "RAIL2",
@@ -65,7 +69,11 @@
       "pins": [],
       "notes": "Rail position and length estimated; measure actual profile and usable length.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 12,
+        "y": 416
+      }
     },
     {
       "id": "DUCT1",
@@ -114,7 +122,11 @@
       ],
       "notes": "Rotary main disconnect. Owner reports meter supply downstream of S0 and off when S0 opens. Actual poles, physical conductor endpoints and line/neutral pin identities untraced.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 38,
+        "y": 36
+      }
     },
     {
       "id": "Q0",
@@ -2480,7 +2492,11 @@
       ],
       "notes": "Voltage and supply assignment not confirmed.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 381,
+        "y": 482
+      }
     },
     {
       "id": "J-MOT-X",
@@ -3117,8 +3133,8 @@
       "evidence": "E01",
       "surface": "backplate",
       "plannedPosition": {
-        "x": 285,
-        "y": 500
+        "x": 303,
+        "y": 483
       }
     },
     {
@@ -3365,7 +3381,11 @@
         }
       ],
       "notes": "Owner reports small ground block left of rotary disconnect on AC DIN rail. Terminal count, assignments and bonding method provisional; verify rated PE block. Proposed separate spindle protective-earth termination; confirm block has a suitable independently rated terminal. Do not double-land wires without approval. Proposed filter bonding requires an additional rated termination; availability unverified.",
-      "evidence": ""
+      "evidence": "",
+      "plannedPosition": {
+        "x": 15,
+        "y": 43
+      }
     },
     {
       "id": "PE-IN",
@@ -4138,8 +4158,8 @@
       "placementVerified": false,
       "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Existing K2 VFD dry-contact interface remains authoritative and unchanged; this is a physical relay inventory proposal, not an electrically connected replacement.\nW-VFD-03/W-VFD-04 connect proposed VFD GND/FWD to contact 11/14; W-VFD-05 is a conditional trace-only 11→14 contact, NEVER an external wire. Coil source unresolved.",
       "plannedPosition": {
-        "x": 367,
-        "y": 390
+        "x": 369,
+        "y": 413
       },
       "plannedSchematicScaleY": 0.625
     },
@@ -4191,7 +4211,7 @@
       "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Cooling pump motor rating, coil supply, switching device suitability and cooling interlock unknown. No circuit wired in model.\nNo supply, driver or switched load endpoints identified; do not assume FAN/SPN native output is an independent binary switch. Control and mains contact segregation to be checked.",
       "plannedPosition": {
         "x": 386,
-        "y": 390
+        "y": 413
       },
       "plannedSchematicScaleY": 0.625
     },
@@ -4242,8 +4262,8 @@
       "placementVerified": false,
       "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Use only for an appropriately rated control input or contactor coil, not unverified direct motor switching. No circuit wired in model.\nNo supply, driver or switched load endpoints identified; do not assume FAN/SPN native output is an independent binary switch. Control and mains contact segregation to be checked.",
       "plannedPosition": {
-        "x": 405,
-        "y": 390
+        "x": 404,
+        "y": 413
       },
       "plannedSchematicScaleY": 0.625
     },
