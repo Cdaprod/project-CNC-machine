@@ -108,19 +108,43 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "LINE?",
+          "id": "L1",
+          "x": 15,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L2",
           "x": 33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "LOAD?",
+          "id": "L3",
+          "x": 51,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "T1",
+          "x": 15,
+          "y": 74,
+          "verified": false
+        },
+        {
+          "id": "T2",
           "x": 33,
+          "y": 74,
+          "verified": false
+        },
+        {
+          "id": "T3",
+          "x": 51,
           "y": 74,
           "verified": false
         }
       ],
-      "notes": "Rotary main disconnect. Owner reports meter supply downstream of S0 and off when S0 opens. Actual poles, physical conductor endpoints and line/neutral pin identities untraced.",
+      "notes": "Rotary main disconnect. Owner reports meter supply downstream of S0 and off when S0 opens. Actual poles, physical conductor endpoints and line/neutral pin identities untraced.\nOwner-proposed (2026-12-28): three pole pairs T1→L1 (L), T2→L2 (N), unused T3→L3. Bottom T terminals and top L terminals; marking/rating unverified.",
       "evidence": "E01",
       "surface": "backplate",
       "plannedPosition": {
@@ -143,19 +167,31 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "LINE?",
-          "x": 19.5,
+          "id": "L1",
+          "x": 10,
           "y": 0,
           "verified": false
         },
         {
-          "id": "LOAD?",
-          "x": 19.5,
+          "id": "L2",
+          "x": 29,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "T1",
+          "x": 10,
+          "y": 86,
+          "verified": false
+        },
+        {
+          "id": "T2",
+          "x": 29,
           "y": 86,
           "verified": false
         }
       ],
-      "notes": "Existing breaker, upstream/downstream endpoint assignments untraced. Do not infer order from placement.",
+      "notes": "Existing breaker, upstream/downstream endpoint assignments untraced. Do not infer order from placement.\nOwner-proposed (2026-12-28): DZ47N-63 two-pole breaker; top inputs L1/L2, bottom outputs T1/T2; protection and switching state unverified.",
       "evidence": "E01",
       "surface": "backplate"
     },
@@ -3334,7 +3370,7 @@
         {
           "id": "IN",
           "x": 5,
-          "y": 0,
+          "y": 62,
           "verified": false
         },
         {
@@ -3380,7 +3416,7 @@
           "verified": false
         }
       ],
-      "notes": "Owner reports small ground block left of rotary disconnect on AC DIN rail. Terminal count, assignments and bonding method provisional; verify rated PE block. Proposed separate spindle protective-earth termination; confirm block has a suitable independently rated terminal. Do not double-land wires without approval. Proposed filter bonding requires an additional rated termination; availability unverified.",
+      "notes": "Owner reports small ground block left of rotary disconnect on AC DIN rail. Terminal count, assignments and bonding method provisional; verify rated PE block. Proposed separate spindle protective-earth termination; confirm block has a suitable independently rated terminal. Do not double-land wires without approval. Proposed filter bonding requires an additional rated termination; availability unverified.\nIncoming G owner-reported to bottom PE1.IN; existing W118 from PE-IN.PE retained, not duplicated.",
       "evidence": "",
       "plannedPosition": {
         "x": 15,
@@ -4783,6 +4819,43 @@
       ],
       "plannedSchematicScaleY": 0.6,
       "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
+    },
+    {
+      "id": "J-AC-IN",
+      "name": "L/N/G bulkhead · inside proxy",
+      "surface": "backplate",
+      "x": 0,
+      "y": 25,
+      "w": 12,
+      "h": 17,
+      "depth": null,
+      "kind": "connector",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "L",
+          "x": 12,
+          "y": 3,
+          "verified": false
+        },
+        {
+          "id": "N",
+          "x": 12,
+          "y": 8.5,
+          "verified": false
+        },
+        {
+          "id": "PE",
+          "x": 12,
+          "y": 14,
+          "verified": false
+        }
+      ],
+      "notes": "Owner-reported L/N/G bulkhead at approximately x0,y25. Diagram proxy; PE identifies same PE-IN.PE source and existing W118, not a second PE conductor. Coordinates unmeasured.",
+      "evidence": "E01"
     }
   ],
   "connections": [
@@ -8275,6 +8348,559 @@
       "condition": "KR03 de-energized",
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "R1-AC-01",
+      "from": {
+        "component": "J-AC-IN",
+        "pin": "L"
+      },
+      "to": {
+        "component": "S0",
+        "pin": "T1"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-AC-01",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-AC-02",
+      "from": {
+        "component": "J-AC-IN",
+        "pin": "N"
+      },
+      "to": {
+        "component": "S0",
+        "pin": "T2"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-AC-02",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-AC-03",
+      "from": {
+        "component": "S0",
+        "pin": "L1"
+      },
+      "to": {
+        "component": "Q0",
+        "pin": "L1"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-AC-03",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-AC-04",
+      "from": {
+        "component": "S0",
+        "pin": "L2"
+      },
+      "to": {
+        "component": "Q0",
+        "pin": "L2"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-AC-04",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-AC-05",
+      "from": {
+        "component": "Q0",
+        "pin": "T1"
+      },
+      "to": {
+        "component": "TBAC-L1",
+        "pin": "U.out"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-AC-05",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Bottom upper L1.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-AC-06",
+      "from": {
+        "component": "Q0",
+        "pin": "T2"
+      },
+      "to": {
+        "component": "TBAC-L1",
+        "pin": "L.out"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-AC-06",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Bottom lower L1.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-AC-07",
+      "from": {
+        "component": "TBAC-L2",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "PSU-02",
+        "pin": "L"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-AC-07",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. PSU-02 24 V / 3.2 A control branch, PSU input terminal positions illustrative.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-AC-08",
+      "from": {
+        "component": "TBAC-L2",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "PSU-02",
+        "pin": "N"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-AC-08",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. PSU-02 control branch.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-AC-09",
+      "from": {
+        "component": "TBAC-L3",
+        "pin": "U.in"
+      },
+      "to": {
+        "component": "K1",
+        "pin": "1L1"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-AC-09",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. K1 upper incoming main pole.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-AC-10",
+      "from": {
+        "component": "TBAC-L3",
+        "pin": "L.in"
+      },
+      "to": {
+        "component": "K1",
+        "pin": "3L2"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-AC-10",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. K1 second upper incoming main pole.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-SW-L",
+      "from": {
+        "component": "S0",
+        "pin": "T1"
+      },
+      "to": {
+        "component": "S0",
+        "pin": "L1"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-SW-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L",
+      "condition": "S0_CLOSED"
+    },
+    {
+      "id": "R1-SW-N",
+      "from": {
+        "component": "S0",
+        "pin": "T2"
+      },
+      "to": {
+        "component": "S0",
+        "pin": "L2"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-SW-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N",
+      "condition": "S0_CLOSED"
+    },
+    {
+      "id": "R1-CB-L",
+      "from": {
+        "component": "Q0",
+        "pin": "L1"
+      },
+      "to": {
+        "component": "Q0",
+        "pin": "T1"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-CB-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L",
+      "condition": "Q0_CLOSED"
+    },
+    {
+      "id": "R1-CB-N",
+      "from": {
+        "component": "Q0",
+        "pin": "L2"
+      },
+      "to": {
+        "component": "Q0",
+        "pin": "T2"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-CB-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N",
+      "condition": "Q0_CLOSED"
+    },
+    {
+      "id": "R1-BLK-L1-L",
+      "from": {
+        "component": "TBAC-L1",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "TBAC-L1",
+        "pin": "U.in"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-BLK-L1-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-BLK-L1-N",
+      "from": {
+        "component": "TBAC-L1",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "TBAC-L1",
+        "pin": "L.in"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-BLK-L1-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-BLK-L2-L",
+      "from": {
+        "component": "TBAC-L2",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "TBAC-L2",
+        "pin": "U.in"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-BLK-L2-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-BLK-L2-N",
+      "from": {
+        "component": "TBAC-L2",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "TBAC-L2",
+        "pin": "L.in"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-BLK-L2-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-BLK-L3-L",
+      "from": {
+        "component": "TBAC-L3",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "TBAC-L3",
+        "pin": "U.in"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-BLK-L3-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-BLK-L3-N",
+      "from": {
+        "component": "TBAC-L3",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "TBAC-L3",
+        "pin": "L.in"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-BLK-L3-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-BRG-L-12",
+      "from": {
+        "component": "TBAC-L1",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "TBAC-L2",
+        "pin": "U.out"
+      },
+      "domain": "AC",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-BRG-L-12",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Upper L bank bridge; part number/ampacity unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-BRG-N-12",
+      "from": {
+        "component": "TBAC-L1",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "TBAC-L2",
+        "pin": "L.out"
+      },
+      "domain": "AC",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-BRG-N-12",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Lower N bank bridge independently segregated; part number/ampacity unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-BRG-L-23",
+      "from": {
+        "component": "TBAC-L2",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "TBAC-L3",
+        "pin": "U.out"
+      },
+      "domain": "AC",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-BRG-L-23",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Upper L bank bridge; part number/ampacity unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-BRG-N-23",
+      "from": {
+        "component": "TBAC-L2",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "TBAC-L3",
+        "pin": "L.out"
+      },
+      "domain": "AC",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-BRG-N-23",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Lower N bank bridge independently segregated; part number/ampacity unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-PE-REF",
+      "from": {
+        "component": "J-AC-IN",
+        "pin": "PE"
+      },
+      "to": {
+        "component": "PE-IN",
+        "pin": "PE"
+      },
+      "domain": "PE",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#22c55e",
+      "gauge": "",
+      "label": "R1-PE-REF",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Schematic same-source reference only: no extra conductor. Existing W118 PE-IN.PE→PE1.IN remains.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     }
   ],
   "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.\n2026-12-21: New owner-reported SIG ground block and three HF41F relay modules added as unverified physical inventory proposals. Earlier SIG4 probe and K2 wiring proposals preserved; conflict documented; no energized connections created.",
@@ -10664,7 +11290,7 @@
     "revision": 1,
     "source": "Owner photographs and topology statement, 2026-12-28",
     "physical": "Rail 1 has three double-level upstream AC blocks and five double-level downstream AC blocks.",
-    "topologyStatus": "owner-confirmed functional relationships; exact pin-level conductor routing not verified in repository",
+    "topologyStatus": "owner-proposed upstream physical pin edges and bridge connections, explicitly NOT verified",
     "banks": [
       {
         "id": "TBAC-L",
@@ -10879,7 +11505,7 @@
         "via": "unswitched AC distribution",
         "state": "owner-confirmed functional",
         "domain": "AC_LN",
-        "condition": null,
+        "condition": "Q0_CLOSED",
         "mapping": "owner-confirmed functional topology; no physical pin assignment"
       },
       {
@@ -10958,7 +11584,7 @@
     "display": "Functional trace in docs/rail1-functional.svg. Existing connections list retains only pin-level wires; no fictitious AC terminal wires have been added.",
     "unresolved": [
       "12 wire-to-physical-terminal label positions",
-      "individual contactor power pole endpoints",
+      "K1 downstream main output terminals unresolved; 1L1/3L2 upstream inputs proposed",
       "internal jumper continuity, type and terminal level independence",
       "branch breaker terminal assignment and ratings",
       "measured Rail 1 positions and clearances"
@@ -11020,8 +11646,75 @@
     ],
     "functionalGraphRevision": 1,
     "functionalTraceSemantics": "Directed equipment-level reachability only. S0_CLOSED and K1_ENGAGED are hypothetical control states, not measurements or safety determinations. AC_LN represents paired line/neutral distribution without assigning contactor poles.",
-    "labelScheduleRevision": 1
+    "labelScheduleRevision": 1,
+    "pinoutPlan": {
+      "revision": 1,
+      "status": "OWNER-PROPOSED; electrically unverified",
+      "source": "Owner 2026-12-28 description and switch/breaker/contactor photographs",
+      "inlet": {
+        "component": "J-AC-IN",
+        "approxX": 0,
+        "approxY": 25
+      },
+      "s0": {
+        "bottom": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "top": [
+          "L1",
+          "L2",
+          "L3"
+        ],
+        "unused": [
+          "T3",
+          "L3"
+        ]
+      },
+      "q0": {
+        "model": "DZ47N-63",
+        "top": [
+          "L1",
+          "L2"
+        ],
+        "bottom": [
+          "T1",
+          "T2"
+        ]
+      },
+      "branches": {
+        "TBAC-L1": "Q0 lower outputs, upper L/lower N",
+        "TBAC-L2": "PSU-02 24V 3.2A",
+        "TBAC-L3": "K1 upper 1L1 and 3L2"
+      },
+      "physicalWireIds": [
+        "R1-AC-01",
+        "R1-AC-02",
+        "R1-AC-03",
+        "R1-AC-04",
+        "R1-AC-05",
+        "R1-AC-06",
+        "R1-AC-07",
+        "R1-AC-08",
+        "R1-AC-09",
+        "R1-AC-10"
+      ],
+      "bridgeIds": [
+        "R1-BRG-L-12",
+        "R1-BRG-N-12",
+        "R1-BRG-L-23",
+        "R1-BRG-N-23"
+      ],
+      "incomingPE": "J-AC-IN.PE is a proxy to PE-IN.PE and existing W118 to bottom PE1.IN; no second PE wire",
+      "switchConditions": [
+        "S0_CLOSED",
+        "Q0_CLOSED"
+      ],
+      "noElectricalVerification": true
+    }
   },
   "rail1Revision": 2,
-  "driverSupplyCorridorRevision": 1
+  "driverSupplyCorridorRevision": 1,
+  "rail1PinoutRevision": 1
 }
