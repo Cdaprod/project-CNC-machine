@@ -28,6 +28,41 @@ function migrateReviewedRoutes(q,seed){
  d.routeRevision=3;return q;
 }
 
+
+/**
+ * Retire exact historical Z-driver detours even when a previously saved Studio
+ * project already has current Rail 1 revisions. Never replace an edited route,
+ * explicit wire waypoint, or changed electrical endpoint.
+ */
+function migrateDriverSupplyCorridor(q,seed){
+ const d=q.diagramRouting,s=seed.diagramRouting;
+ if(!d||!s?.driverSupplyCorridor?.enabled)return q;
+ const equal=(a,b)=>a?.component===b?.component&&a?.pin===b?.pin;
+ for(const id of s.driverSupplyCorridor.wireIds){
+  const w=q.connections.find(w=>w.id===id),original=seed.connections.find(w=>w.id===id);
+  if(!w||!original||!equal(w.from,original.from)||!equal(w.to,original.to)){
+   q.driverSupplyCorridorConflict='Driver supply endpoints changed; preserve custom routing for manual review.';return q;
+  }
+ }
+ for(const id of ['W008','W009']){
+  const route=d.routes?.[id],archived=s.supersededRoutes?.[id];
+  if(!route)continue;
+  if(!archived||JSON.stringify(route)!==JSON.stringify(archived.route)||
+    JSON.stringify(d.endpoints?.[id])!==JSON.stringify(archived.endpoints)){
+   q.driverSupplyCorridorConflict='Custom Z-driver supply overlay preserved; manual corridor review required.';return q;
+  }
+ }
+ d.routes=d.routes||{};d.endpoints=d.endpoints||{};d.supersededRoutes=d.supersededRoutes||{};
+ for(const id of ['W008','W009'])if(d.routes[id]){
+  d.supersededRoutes[id]=JSON.parse(JSON.stringify(s.supersededRoutes[id]));
+  delete d.routes[id];delete d.endpoints[id];
+ }
+ if(!d.driverSupplyCorridor)d.driverSupplyCorridor=JSON.parse(JSON.stringify(s.driverSupplyCorridor));
+ q.driverSupplyCorridorRevision=Math.max(2,q.driverSupplyCorridorRevision||0);
+ delete q.driverSupplyCorridorConflict;
+ return q;
+}
+
 // Add Rail 1 revisions to an untouched older local project without discarding user placements.
 // Custom or wired legacy AC layouts require manual reconciliation: no forced mutation.
 function migrateRail1(q,seed){
@@ -606,5 +641,5 @@ function relayContactCondition(w,energized={}){
  const on=!!energized[m[1]];
  return m[2]==='energized'?on:!on;
 }
-const api={projectSchematic,migrateSchematicLayout,migrateRail1,migrateStackedLayout,migrateReviewedRoutes,terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
+const api={projectSchematic,migrateSchematicLayout,migrateDriverSupplyCorridor,migrateRail1,migrateStackedLayout,migrateReviewedRoutes,terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

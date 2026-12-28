@@ -155,6 +155,7 @@ function migrateVisual(q){
  CabinetRouting.migrateSchematicLayout(q,seed);
  CabinetRouting.migrateRail1(q,seed);
  CabinetRouting.migrateReviewedRoutes(q,seed);
+ CabinetRouting.migrateDriverSupplyCorridor(q,seed);
  if(!q.vfdReference&&seed.vfdReference)q.vfdReference=copy(seed.vfdReference);
  if((q.visualRevision||0)>=1)return q;
  const get=id=>q.components.find(c=>c.id===id),ref=id=>seed.components.find(c=>c.id===id);
