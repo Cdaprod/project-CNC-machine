@@ -43,11 +43,11 @@ test('all candidate labels reference existing terminal identities and never impe
  }
  const usb=p.terminationCandidates.find(c=>c.id==='TC-USB');assert.equal(usb.marker,'MCU-SERVICE-USB');
 });
-test('all original electrical endpoints preserved; only distinct proposed Rail 1 IDs added',()=>{
+test('original electrical endpoints preserved with additive Rail 1 DC and spindle-shield proposals',()=>{
  const original=p.connections.filter(w=>!/^R1-(AC|SW|CB|BLK|BRG|PE)-/.test(w.id));
  const proposal=p.connections.filter(w=>/^R1-(AC|SW|CB|BLK|BRG|PE)-/.test(w.id));
- assert.equal(original.length,165);
- assert.equal(proposal.length,25);
+ assert.equal(original.length,169);
+ assert.equal(proposal.length,25);assert.equal(original.filter(w=>w.domain==='shield'&&w.id.startsWith('W-SP-5')).length,2);
  assert(proposal.every(w=>w.status==='planned'));
  assert.equal(new Set(p.connections.map(w=>w.id)).size,p.connections.length);
  for(const w of p.connections)for(const e of [w.from,w.to])assert(get(e.component)?.pins.some(t=>t.id===e.pin),w.id);

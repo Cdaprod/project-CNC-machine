@@ -25,10 +25,10 @@ test('separate proposed PSU negative and positive landings carry no verified cla
 });
 test('portable Cabinet Studio preserves evidence and supports non-destructive DC migration',()=>{
  const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
- const seed=JSON.parse(html.match(/<script id="seed" type="application\\/json">([\\s\\S]*?)<\\/script>/)[1]);
- const photos=JSON.parse(html.match(/<script id="photos" type="application\\/json">([\\s\\S]*?)<\\/script>/)[1]);
+ const seed=JSON.parse(html.split('<script id="seed" type="application/json">')[1].split('</script>')[0]);
+ const photos=JSON.parse(html.split('<script id="photos" type="application/json">')[1].split('</script>')[0]);
  assert.deepEqual(seed.rail1DcContacts,p.rail1DcContacts);
  assert(photos&&Object.keys(photos).length>=26);
- assert.match(html,/function migrateRail1DcContacts\\(q\\)/);
+ assert(html.includes('function migrateRail1DcContacts(q)'));
  assert.match(html,/missing terminal for /);
 });
