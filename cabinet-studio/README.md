@@ -10,6 +10,20 @@ Open `index.html` in a desktop browser. The starter cabinet, component footprint
 
 [Full photographic evidence catalog (26 distinct images)](evidence/README.md)
 
+## Rail 1 as-built functional distribution (2026-12-28)
+
+The owner-confirmed physical Rail 1 includes **three upstream Phoenix Contact double-level AC blocks (TBAC-L1–L3)** and **five downstream Phoenix Contact double-level AC blocks (TBAC-R1–R5)**, with **six observed wire ends per bank**, not six blocks per bank. All eight blocks reuse the same **provisional 7 × 70 mm and U.in/L.in/U.out/L.out four-pin geometry** as TB01; the exact Phoenix Contact part number, measurements and physical wire landing positions remain unverified. There are twelve provisional label inventory entries, six per bank.
+
+Owner-confirmed *functional* distribution: **cabinet AC bulkhead → S0 rotary disconnect → Q0 breaker → TBAC-L**, feeding **PSU-02** (independent control supply/latching circuit through K1's attached F8-11 auxiliary) and the **K1 main contactor input**. When K1 engages, its output feeds **TBAC-R → QF1 → PSU-01** and **TBAC-R → QF2/QF3 → existing FL1/VFD1 branch**. Incoming PE has a separate DIN-rail ground path. Upper/lower levels represent L/N and both banks have owner-reported bridging. **Exact bridge contact mapping, K1 pole wiring, protection suitability and line/neutral terminations have not been established as individual graph wires.** The existing pin-level `connections` graph is not extended with fabricated AC links.
+
+In the standalone Studio, select **Rail 1 paths** to inspect hypothetical S0/K1 states and domain-separated AC, PE and 24 V functional reachability. Selecting an edge highlights its equipment in the proposed layout. This overlay is **not** the pin-level Wire/Trace tool, does not measure voltages and cannot energize any hardware. The source-of-truth is `projects/cnc-6040.json` → `rail1AsBuilt`, implemented by `scripts/rail1-trace.js` and tested by `tests/rail1-functional-trace.cjs`.
+
+**Rail 2A → Rail 3:** W002/W003, W005/W006, and W008/W009 use the shared placement-relative **left-side driver supply corridor**, detouring TB02 past FL1 rather than routing TB03 to the right. The superseded right-side W008/W009 overlays are preserved for audit. `scripts/router.js` owns the route rule, and `tests/driver-supply-left.cjs` covers all six power conductors. Routing is a drawing preference, not proof of an installed wire path.
+
+The generated [Rail 1 functional SVG](docs/rail1-functional.svg) is reproducible with `node scripts/render-rail1.cjs`. **Exports → Rail 1 AC candidates CSV** provides twelve short, provisional label texts (`IN-L`, `PS2-L`, etc.) without physical slot assignments. Source: `manufacturing/rail1-ac-label-candidates.csv`, reproducible with `node scripts/rail1-label-candidates.cjs`. These candidate rows are deliberately **not auto-enabled** for the ZBF6 printable manufacturing manifest until the owner approves each wire-to-label slot mapping.
+
+Remaining owner evidence for physical pin-level completion: block/contact terminal numbers, which jumper bridges which level, twelve observed wire landings and K1 main pole wiring, relevant breaker ratings, and measured rail clearances. **No electrical installation, safety verification, manufacturing approval, production deployment, or physical cutover is implied.**
+
 ## Start here
 
 1. Open `index.html` from the repository or extracted ZIP. On a Mac, use Chrome, Safari or Firefox. If file-origin storage or opening is restricted, run `python3 -m http.server 8765 --bind 127.0.0.1` from this folder and open `http://127.0.0.1:8765/`.
@@ -152,3 +166,18 @@ for assignment-only transfer. Settings persist in project exports as
 [CadQuery/OpenCASCADE label geometry authority](https://github.com/Cdaprod/din-rail-component-library/blob/feature/zbf6-cabinet-label-manufacturing/docs/zbf6-manufacturing.md).
 The original STEP is stored once in the component library; generated files
 contain no printable build plate. CAD validation is not slicer or fit approval.
+
+
+### 2026-12-28 · Owner-proposed upstream AC pinout
+
+The `rail1PinoutRevision=1` model translates the owner's switch, breaker and AC terminal photographs into **proposed—not installed or verified—wiring**: a schematic bulkhead at approximate `(0,25)`, S0's bottom T1/T2/T3 to upper L1/L2/L3 (third pole unused), Q0 DZ47N-63 dual top L1/L2 and bottom T1/T2, Q0 output to the bottom upper/live and lower/neutral positions of TBAC-L1, separate live/neutral bridges across TBAC-L1–L3, TBAC-L2 to PSU-02 (24 V, 3.2 A), and TBAC-L3 to upper CJX2-1810 K1 inputs 1L1 and 3L2. Incoming PE remains the existing PE-IN.PE → PE1.IN wire W118; the latter terminal is drawn at the bottom and J-AC-IN.PE is an internal proxy, not a duplicate conductor.
+
+In Studio: select **Proposed layout**, enable **Proposed wiring**, use **AC circuit filter**, and select **Rail 1 paths** for hypothetical S0/Q0 and K1 conditional tracing. L and N have separate model colors and contact closures are only simulated, default open. Ten new pin-level AC wire records, four independent L/N bridge records, and eleven internal/proxy continuity records all remain `planned`, never `verified`. A legible, non-scale rendering is generated by `node scripts/render-rail1-pinout.cjs` into [docs/rail1-pinout.svg](docs/rail1-pinout.svg).
+
+Old locally saved projects migrate only if legacy S0/Q0 terminals and PE1 landing are unmodified and no existing wires use those terminals. Custom state is retained with `rail1PinoutMigrationConflict` instead of overwritten. Owner review and qualified de-energized verification are still required for actual terminal numbering, protective-earth continuity, bridge hardware/ampacity, short-circuit protection, conductor size, routing clearance and control/stop behavior. This software is not an instruction to connect energized mains.
+
+## 2026-12-31 · Proposed five-contact spindle aviation bulkhead
+
+The already installed four-contact spindle connector is **not yet replaced**. The source model now documents a proposed five-contact upgrade: 1/U, 2/V, 3/W, 4/dedicated PE, 5/dedicated shield drain. The separate W-SP-5A internal shield-to-chassis bond and W-SP-5B field cable shield are planned only, not installed or verified. Shield field end is explicitly NOT bonded to the spindle case in the model. Chassis bonding must use a rated, dedicated termination; a PE1.CHASSIS reference does not authorize double-landing. Verify manufacturer pin numbering and connector ratings. A drain pin is not equivalent to a 360-degree EMC termination.
+
+[Shareable complete proposed cabinet SVG](docs/cabinet-proposed-wiring-5pin.svg) includes all five surfaces and all 194 connection records; wire path geometry is schematic rather than physically verified. Generate with `node scripts/render-proposed-overview.cjs` and check with `node --test tests/spindle-five-pin.cjs`. Previous Rail 1/driver routes and conductor identities are preserved. Never use this export as authorization to energize equipment.

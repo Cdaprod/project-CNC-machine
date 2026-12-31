@@ -20,6 +20,13 @@ def main():
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 page.goto((root / "index.html").resolve().as_uri(), wait_until="load", timeout=120000)
+                # Only the candidate must boot directly into Proposed with wiring visible.
+                # The main-branch baseline still opens its historical default.
+                if name == "candidate":
+                    assert page.locator("#plan").evaluate("(el) => el.classList.contains('active')"), "Proposed layout is not the default"
+                    assert page.locator("#showPlanned").is_checked(), "Proposed wiring is disabled at startup"
+                    assert page.locator("#board").locator("rect").count() > 0, "SVG cabinet preview did not render"
+                    assert not errors, f"Startup JavaScript errors: {errors}"
                 page.locator("#plan").click()
                 page.locator("#board").scroll_into_view_if_needed()
                 page.screenshot(path=str(args.output / f"{size}-{name}-page.png"))

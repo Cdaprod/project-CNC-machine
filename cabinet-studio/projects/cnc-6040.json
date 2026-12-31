@@ -25,7 +25,11 @@
       "pins": [],
       "notes": "Rail position and length estimated; measure actual profile and usable length.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 12,
+        "y": 52
+      }
     },
     {
       "id": "RAIL2",
@@ -65,7 +69,11 @@
       "pins": [],
       "notes": "Rail position and length estimated; measure actual profile and usable length.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 12,
+        "y": 416
+      }
     },
     {
       "id": "DUCT1",
@@ -100,21 +108,49 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "LINE?",
+          "id": "L1",
+          "x": 15,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L2",
           "x": 33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "LOAD?",
+          "id": "L3",
+          "x": 51,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "T1",
+          "x": 15,
+          "y": 74,
+          "verified": false
+        },
+        {
+          "id": "T2",
           "x": 33,
+          "y": 74,
+          "verified": false
+        },
+        {
+          "id": "T3",
+          "x": 51,
           "y": 74,
           "verified": false
         }
       ],
-      "notes": "Rotary main disconnect. Owner reports meter supply downstream of S0 and off when S0 opens. Actual poles, physical conductor endpoints and line/neutral pin identities untraced.",
+      "notes": "Rotary main disconnect. Owner reports meter supply downstream of S0 and off when S0 opens. Actual poles, physical conductor endpoints and line/neutral pin identities untraced.\nOwner-proposed (2026-12-28): three pole pairs T1→L1 (L), T2→L2 (N), unused T3→L3. Bottom T terminals and top L terminals; marking/rating unverified.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 38,
+        "y": 36
+      }
     },
     {
       "id": "Q0",
@@ -131,29 +167,41 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "LINE?",
-          "x": 19.5,
+          "id": "L1",
+          "x": 10,
           "y": 0,
           "verified": false
         },
         {
-          "id": "LOAD?",
-          "x": 19.5,
+          "id": "L2",
+          "x": 29,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "T1",
+          "x": 10,
+          "y": 86,
+          "verified": false
+        },
+        {
+          "id": "T2",
+          "x": 29,
           "y": 86,
           "verified": false
         }
       ],
-      "notes": "Existing breaker, upstream/downstream endpoint assignments untraced. Do not infer order from placement.",
+      "notes": "Existing breaker, upstream/downstream endpoint assignments untraced. Do not infer order from placement.\nOwner-proposed (2026-12-28): DZ47N-63 two-pole breaker; top inputs L1/L2, bottom outputs T1/T2; protection and switching state unverified.",
       "evidence": "E01",
       "surface": "backplate"
     },
     {
       "id": "TBAC-L1",
-      "name": "AC terminal",
-      "x": 151,
+      "name": "AC upstream double-level terminal",
+      "x": 147,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -162,29 +210,55 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "L1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "L2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Actual terminal level/bridge assignments unknown.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     },
     {
       "id": "TBAC-L2",
-      "name": "AC terminal",
-      "x": 161,
+      "name": "AC upstream double-level terminal",
+      "x": 157,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -193,21 +267,47 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "L1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "L2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Actual terminal level/bridge assignments unknown.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     },
     {
       "id": "K1",
@@ -284,7 +384,7 @@
           "verified": false
         }
       ],
-      "notes": "Coil voltage, duty and load/inrush suitability unverified; A1/A2 locations illustrative. Owner confirms F8-11 is mechanically attached; main power contact functions are conditional on coil state.",
+      "notes": "Coil voltage, duty and load/inrush suitability unverified; A1/A2 locations illustrative. Owner confirms F8-11 is mechanically attached; main power contact functions are conditional on coil state. Owner 2026-12-28: integrated 13NO is reported as landing for PSU-02 negative, integrated 14NO has no outgoing conductor. These are K1 body terminals, NOT the F8-11 auxiliary contacts. Wire identity, function and isolation unverified.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -327,7 +427,7 @@
           "verified": false
         }
       ],
-      "notes": "Owner confirms physical snap-on attachment to K1; mechanically follows K1. NO seal-in contact reported; exact terminal designations and continuity unverified. Not an independent relay or safety-rated contact.",
+      "notes": "Owner confirms physical snap-on attachment to K1; mechanically follows K1. NO seal-in contact reported; exact terminal designations and continuity unverified. Not an independent relay or safety-rated contact. Owner 2026-12-28: physically separate F8-11 upper NO receives PSU-02 positive branch; lower NO routes to door latching harness. Existing W109/W111 functional edges remain hypothetical; exact physical pins and F06/door junction unverified.",
       "evidence": "E02",
       "surface": "backplate",
       "attachedTo": "K1",
@@ -338,11 +438,11 @@
     },
     {
       "id": "TBAC-R1",
-      "name": "AC terminal",
+      "name": "AC switched double-level terminal",
       "x": 277,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -351,29 +451,55 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "T1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "T2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Existing AC terminal bank position; actual terminal level, jumper and wire destinations untraced.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     },
     {
       "id": "TBAC-R2",
-      "name": "AC terminal",
+      "name": "AC switched double-level terminal",
       "x": 287,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -382,29 +508,55 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "T1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "T2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Existing AC terminal bank position; actual terminal level, jumper and wire destinations untraced.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     },
     {
       "id": "TBAC-R3",
-      "name": "AC terminal",
+      "name": "AC switched double-level terminal",
       "x": 297,
       "y": 49,
-      "w": 9,
-      "h": 65,
+      "w": 7,
+      "h": 70,
       "depth": null,
       "kind": "terminal",
       "domain": "AC",
@@ -413,26 +565,52 @@
       "placementVerified": false,
       "pins": [
         {
-          "id": "T1?",
-          "x": 4.5,
+          "id": "U.in",
+          "x": 2.33,
           "y": 0,
           "verified": false
         },
         {
-          "id": "T2?",
-          "x": 4.5,
-          "y": 65,
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
           "verified": false
         }
       ],
-      "notes": "Actual terminal level/bridge assignments unknown.",
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
     },
     {
       "id": "QF1",
       "name": "Kerwinn KWB8Z-63-H",
-      "x": 309,
+      "x": 329,
       "y": 27,
       "w": 43,
       "h": 91,
@@ -468,14 +646,14 @@
           "verified": false
         }
       ],
-      "notes": "Existing two-pole breaker, photographed label Power Supply Breaker (E02). Owner reports installed wiring. Exact pole endpoints untraced. DC marking visible; electrical suitability is a separate review, not a proposed replacement in this record. Owner assigns PSU branch; AC-rated replacement required before commissioning.",
+      "notes": "Existing two-pole breaker, photographed label Power Supply Breaker (E02). Owner reports installed wiring. Exact pole endpoints untraced. DC marking visible; electrical suitability is a separate review, not a proposed replacement in this record. Owner assigns PSU branch; AC-rated replacement required before commissioning. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28.",
       "evidence": "E02",
       "surface": "backplate"
     },
     {
       "id": "QF2",
       "name": "CNYH DZ47-63 C3",
-      "x": 355,
+      "x": 375,
       "y": 27,
       "w": 22,
       "h": 91,
@@ -499,14 +677,14 @@
           "verified": false
         }
       ],
-      "notes": "Existing CNYH DZ47-63 C3 breaker. White conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown. Owner assigns proposed VFD L pole; installed 3 A unit unsuitable. Replace with coordinated listed protection; 20 A candidate only, sizing unverified.",
+      "notes": "Existing CNYH DZ47-63 C3 breaker. White conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown. Owner assigns proposed VFD L pole; installed 3 A unit unsuitable. Replace with coordinated listed protection; 20 A candidate only, sizing unverified. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28.",
       "evidence": "E02",
       "surface": "backplate"
     },
     {
       "id": "QF3",
       "name": "CNYH DZ47-63 C3",
-      "x": 379,
+      "x": 399,
       "y": 27,
       "w": 22,
       "h": 91,
@@ -530,7 +708,7 @@
           "verified": false
         }
       ],
-      "notes": "Existing CNYH DZ47-63 C3 breaker. Black conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown. Owner assigns proposed VFD N pole; installed 3 A unit unsuitable. Replace with coordinated listed protection; 20 A candidate only, sizing unverified.",
+      "notes": "Existing CNYH DZ47-63 C3 breaker. Black conductor visible at upper terminal in E02; far end untraced. Actual circuit assignment unknown. Owner assigns proposed VFD N pole; installed 3 A unit unsuitable. Replace with coordinated listed protection; 20 A candidate only, sizing unverified. Rail 1 position remains estimated; terminal count reconciled to owner photograph 2026-12-28.",
       "evidence": "E02",
       "surface": "backplate"
     },
@@ -2350,7 +2528,11 @@
       ],
       "notes": "Voltage and supply assignment not confirmed.",
       "evidence": "E01",
-      "surface": "backplate"
+      "surface": "backplate",
+      "plannedPosition": {
+        "x": 381,
+        "y": 482
+      }
     },
     {
       "id": "J-MOT-X",
@@ -2612,10 +2794,10 @@
     },
     {
       "id": "J-SPINDLE",
-      "name": "Spindle connector",
+      "name": "Spindle bulkhead · proposed 5-contact",
       "x": 65,
       "y": 48,
-      "w": 25,
+      "w": 30,
       "h": 25,
       "depth": null,
       "kind": "connector",
@@ -2647,9 +2829,17 @@
           "x": 20,
           "y": 0,
           "verified": false
+        },
+        {
+          "id": "5",
+          "x": 25,
+          "y": 0,
+          "verified": false,
+          "status": "planned",
+          "purpose": "shield drain only"
         }
       ],
-      "notes": "User intends four pins including PE; exact installed connection unknown. Separate spindle port; four-pin plan retained, exact installed pin count/phase/PE assignment unverified.",
+      "notes": "Installed four-contact bulkhead is retained as existing hardware. A FIVE-contact replacement is PROPOSED, not yet installed or electrically verified. Schematic pins: 1 U; 2 V; 3 W; 4 PE protective earth; 5 shield drain exclusively. Manufacturer connector pin numbering, mounting orientation, ratings and PE continuity unverified. Distinct shield contact is not equivalent to a 360-degree EMC termination; prefer 360-degree shield bonding where practical. Never unplug a live VFD output.",
       "evidence": "E01",
       "surface": "panel-b"
     },
@@ -2987,8 +3177,8 @@
       "evidence": "E01",
       "surface": "backplate",
       "plannedPosition": {
-        "x": 285,
-        "y": 500
+        "x": 303,
+        "y": 483
       }
     },
     {
@@ -3188,7 +3378,7 @@
         {
           "id": "IN",
           "x": 5,
-          "y": 0,
+          "y": 62,
           "verified": false
         },
         {
@@ -3234,8 +3424,12 @@
           "verified": false
         }
       ],
-      "notes": "Owner reports small ground block left of rotary disconnect on AC DIN rail. Terminal count, assignments and bonding method provisional; verify rated PE block. Proposed separate spindle protective-earth termination; confirm block has a suitable independently rated terminal. Do not double-land wires without approval. Proposed filter bonding requires an additional rated termination; availability unverified.",
-      "evidence": ""
+      "notes": "Owner reports small ground block left of rotary disconnect on AC DIN rail. Terminal count, assignments and bonding method provisional; verify rated PE block. Proposed separate spindle protective-earth termination; confirm block has a suitable independently rated terminal. Do not double-land wires without approval. Proposed filter bonding requires an additional rated termination; availability unverified.\nIncoming G owner-reported to bottom PE1.IN; existing W118 from PE-IN.PE retained, not duplicated.",
+      "evidence": "",
+      "plannedPosition": {
+        "x": 15,
+        "y": 43
+      }
     },
     {
       "id": "PE-IN",
@@ -3825,9 +4019,17 @@
           "x": 75,
           "y": 36,
           "verified": false
+        },
+        {
+          "id": "CABLE-SHIELD",
+          "x": 90,
+          "y": 36,
+          "verified": false,
+          "status": "planned",
+          "purpose": "isolated shield cable end, NOT spindle body"
         }
       ],
-      "notes": "Owner reports spindle exists; U/V/W are logical phase endpoints, not connector pin identification. PE must be confirmed continuous to metal spindle body before operation; previous pin-4 continuity was unresolved.",
+      "notes": "Owner reports spindle exists; U/V/W are logical phase endpoints, not connector pin identification. PE must be confirmed continuous to metal spindle body before operation; previous pin-4 continuity was unresolved. CABLE-SHIELD denotes the proposed shield/drain endpoint of field cable, NOT a second protective-earth or connected spindle body. Existing spindle-side braid is owner-reported ungrounded.",
       "evidence": ""
     },
     {
@@ -4008,8 +4210,8 @@
       "placementVerified": false,
       "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Existing K2 VFD dry-contact interface remains authoritative and unchanged; this is a physical relay inventory proposal, not an electrically connected replacement.\nW-VFD-03/W-VFD-04 connect proposed VFD GND/FWD to contact 11/14; W-VFD-05 is a conditional trace-only 11→14 contact, NEVER an external wire. Coil source unresolved.",
       "plannedPosition": {
-        "x": 367,
-        "y": 390
+        "x": 369,
+        "y": 413
       },
       "plannedSchematicScaleY": 0.625
     },
@@ -4061,7 +4263,7 @@
       "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Cooling pump motor rating, coil supply, switching device suitability and cooling interlock unknown. No circuit wired in model.\nNo supply, driver or switched load endpoints identified; do not assume FAN/SPN native output is an independent binary switch. Control and mains contact segregation to be checked.",
       "plannedPosition": {
         "x": 386,
-        "y": 390
+        "y": 413
       },
       "plannedSchematicScaleY": 0.625
     },
@@ -4112,8 +4314,8 @@
       "placementVerified": false,
       "notes": "Owner reports three removable-bridge HF41F 24-ZS slim DIN relay modules with 41F-1Z-C4-N-1 sockets. Nominal 24 V relay; coil polarity, actual socket terminal numbering, module width, contact rating for load type and base arrangement need verified datasheet/measurement. Owner-approved proposed order on RAIL3: after CTRL1, before the separate far-right spindle cable corridor. Coordinates and fit remain illustrative; verify clearances and electrical segregation. Individual removable jumpers reported not permanently bridged; no graph connections or bridges are added. Use only for an appropriately rated control input or contactor coil, not unverified direct motor switching. No circuit wired in model.\nNo supply, driver or switched load endpoints identified; do not assume FAN/SPN native output is an independent binary switch. Control and mains contact segregation to be checked.",
       "plannedPosition": {
-        "x": 405,
-        "y": 390
+        "x": 404,
+        "y": 413
       },
       "plannedSchematicScaleY": 0.625
     },
@@ -4462,6 +4664,214 @@
         "y": 210
       },
       "plannedSchematicScaleY": 0.6
+    },
+    {
+      "id": "TBAC-L3",
+      "name": "AC upstream double-level terminal",
+      "x": 167,
+      "y": 49,
+      "w": 7,
+      "h": 70,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "U.in",
+          "x": 2.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
+      "evidence": "E01",
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
+    },
+    {
+      "id": "TBAC-R4",
+      "name": "AC switched double-level terminal",
+      "x": 307,
+      "y": 49,
+      "w": 7,
+      "h": 70,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "U.in",
+          "x": 2.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
+      "evidence": "E01",
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
+    },
+    {
+      "id": "TBAC-R5",
+      "name": "AC switched double-level terminal",
+      "x": 317,
+      "y": 49,
+      "w": 7,
+      "h": 70,
+      "depth": null,
+      "kind": "terminal",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "U.in",
+          "x": 2.33,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "L.in",
+          "x": 4.67,
+          "y": 0,
+          "verified": false
+        },
+        {
+          "id": "U.out",
+          "x": 2.33,
+          "y": 70,
+          "verified": false
+        },
+        {
+          "id": "L.out",
+          "x": 4.67,
+          "y": 70,
+          "verified": false
+        }
+      ],
+      "notes": "Owner confirms same Phoenix Contact double-level hardware as TB01. Shared provisional geometry and four terminal positions; upper L, lower N. Individual wire landings and jumper continuity not mapped.",
+      "evidence": "E01",
+      "surface": "backplate",
+      "terminalLevels": [
+        {
+          "level": "upper",
+          "role": "L",
+          "status": "owner-confirmed level role"
+        },
+        {
+          "level": "lower",
+          "role": "N",
+          "status": "owner-confirmed level role"
+        }
+      ],
+      "plannedSchematicScaleY": 0.6,
+      "hardwareFamily": "Phoenix Contact double-level (same hardware as TB01; exact catalog number unverified)"
+    },
+    {
+      "id": "J-AC-IN",
+      "name": "L/N/G bulkhead · inside proxy",
+      "surface": "backplate",
+      "x": 0,
+      "y": 25,
+      "w": 12,
+      "h": 17,
+      "depth": null,
+      "kind": "connector",
+      "domain": "AC",
+      "status": "installed",
+      "dimensionsVerified": false,
+      "placementVerified": false,
+      "pins": [
+        {
+          "id": "L",
+          "x": 12,
+          "y": 3,
+          "verified": false
+        },
+        {
+          "id": "N",
+          "x": 12,
+          "y": 8.5,
+          "verified": false
+        },
+        {
+          "id": "PE",
+          "x": 12,
+          "y": 14,
+          "verified": false
+        }
+      ],
+      "notes": "Owner-reported L/N/G bulkhead at approximately x0,y25. Diagram proxy; PE identifies same PE-IN.PE source and existing W118, not a second PE conductor. Coordinates unmeasured.",
+      "evidence": "E01"
     }
   ],
   "connections": [
@@ -7954,6 +8364,645 @@
       "condition": "KR03 de-energized",
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "R1-AC-01",
+      "from": {
+        "component": "J-AC-IN",
+        "pin": "L"
+      },
+      "to": {
+        "component": "S0",
+        "pin": "T1"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "IN-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-AC-02",
+      "from": {
+        "component": "J-AC-IN",
+        "pin": "N"
+      },
+      "to": {
+        "component": "S0",
+        "pin": "T2"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "IN-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-AC-03",
+      "from": {
+        "component": "S0",
+        "pin": "L1"
+      },
+      "to": {
+        "component": "Q0",
+        "pin": "L1"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "S0-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-AC-04",
+      "from": {
+        "component": "S0",
+        "pin": "L2"
+      },
+      "to": {
+        "component": "Q0",
+        "pin": "L2"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "S0-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-AC-05",
+      "from": {
+        "component": "Q0",
+        "pin": "T1"
+      },
+      "to": {
+        "component": "TBAC-L1",
+        "pin": "U.out"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "Q0-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Bottom upper L1.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-AC-06",
+      "from": {
+        "component": "Q0",
+        "pin": "T2"
+      },
+      "to": {
+        "component": "TBAC-L1",
+        "pin": "L.out"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "Q0-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Bottom lower L1.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-AC-07",
+      "from": {
+        "component": "TBAC-L2",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "PSU-02",
+        "pin": "L"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "PS2-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. PSU-02 24 V / 3.2 A control branch, PSU input terminal positions illustrative.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-AC-08",
+      "from": {
+        "component": "TBAC-L2",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "PSU-02",
+        "pin": "N"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "PS2-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. PSU-02 control branch.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-AC-09",
+      "from": {
+        "component": "TBAC-L3",
+        "pin": "U.in"
+      },
+      "to": {
+        "component": "K1",
+        "pin": "1L1"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "K1-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. K1 upper incoming main pole.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-AC-10",
+      "from": {
+        "component": "TBAC-L3",
+        "pin": "L.in"
+      },
+      "to": {
+        "component": "K1",
+        "pin": "3L2"
+      },
+      "domain": "AC",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "K1-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. K1 second upper incoming main pole.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-SW-L",
+      "from": {
+        "component": "S0",
+        "pin": "T1"
+      },
+      "to": {
+        "component": "S0",
+        "pin": "L1"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-SW-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L",
+      "condition": "S0_CLOSED"
+    },
+    {
+      "id": "R1-SW-N",
+      "from": {
+        "component": "S0",
+        "pin": "T2"
+      },
+      "to": {
+        "component": "S0",
+        "pin": "L2"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-SW-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N",
+      "condition": "S0_CLOSED"
+    },
+    {
+      "id": "R1-CB-L",
+      "from": {
+        "component": "Q0",
+        "pin": "L1"
+      },
+      "to": {
+        "component": "Q0",
+        "pin": "T1"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-CB-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L",
+      "condition": "Q0_CLOSED"
+    },
+    {
+      "id": "R1-CB-N",
+      "from": {
+        "component": "Q0",
+        "pin": "L2"
+      },
+      "to": {
+        "component": "Q0",
+        "pin": "T2"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-CB-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N",
+      "condition": "Q0_CLOSED"
+    },
+    {
+      "id": "R1-BLK-L1-L",
+      "from": {
+        "component": "TBAC-L1",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "TBAC-L1",
+        "pin": "U.in"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-BLK-L1-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-BLK-L1-N",
+      "from": {
+        "component": "TBAC-L1",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "TBAC-L1",
+        "pin": "L.in"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-BLK-L1-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-BLK-L2-L",
+      "from": {
+        "component": "TBAC-L2",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "TBAC-L2",
+        "pin": "U.in"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-BLK-L2-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-BLK-L2-N",
+      "from": {
+        "component": "TBAC-L2",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "TBAC-L2",
+        "pin": "L.in"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-BLK-L2-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-BLK-L3-L",
+      "from": {
+        "component": "TBAC-L3",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "TBAC-L3",
+        "pin": "U.in"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "R1-BLK-L3-L",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-BLK-L3-N",
+      "from": {
+        "component": "TBAC-L3",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "TBAC-L3",
+        "pin": "L.in"
+      },
+      "domain": "AC",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "R1-BLK-L3-N",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-BRG-L-12",
+      "from": {
+        "component": "TBAC-L1",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "TBAC-L2",
+        "pin": "U.out"
+      },
+      "domain": "AC",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "B-L12",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Upper L bank bridge; part number/ampacity unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-BRG-N-12",
+      "from": {
+        "component": "TBAC-L1",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "TBAC-L2",
+        "pin": "L.out"
+      },
+      "domain": "AC",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "B-N12",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Lower N bank bridge independently segregated; part number/ampacity unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-BRG-L-23",
+      "from": {
+        "component": "TBAC-L2",
+        "pin": "U.out"
+      },
+      "to": {
+        "component": "TBAC-L3",
+        "pin": "U.out"
+      },
+      "domain": "AC",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#fbbf24",
+      "gauge": "",
+      "label": "B-L23",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Upper L bank bridge; part number/ampacity unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "L"
+    },
+    {
+      "id": "R1-BRG-N-23",
+      "from": {
+        "component": "TBAC-L2",
+        "pin": "L.out"
+      },
+      "to": {
+        "component": "TBAC-L3",
+        "pin": "L.out"
+      },
+      "domain": "AC",
+      "kind": "bridge",
+      "status": "planned",
+      "color": "#60a5fa",
+      "gauge": "",
+      "label": "B-N23",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Lower N bank bridge independently segregated; part number/ampacity unverified.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "acRole": "N"
+    },
+    {
+      "id": "R1-PE-REF",
+      "from": {
+        "component": "J-AC-IN",
+        "pin": "PE"
+      },
+      "to": {
+        "component": "PE-IN",
+        "pin": "PE"
+      },
+      "domain": "PE",
+      "kind": "internal",
+      "status": "planned",
+      "color": "#22c55e",
+      "gauge": "",
+      "label": "R1-PE-REF",
+      "notes": "2026-12-28 owner PROPOSED pin connection (not installed/verified in CAD). Verify isolated circuit, device marking, L/N segregation, jumpers, ratings, PE and stop behavior before commissioning. Schematic same-source reference only: no extra conductor. Existing W118 PE-IN.PE→PE1.IN remains.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "R1-DC-01",
+      "from": {
+        "component": "PSU-02",
+        "pin": "-V2"
+      },
+      "to": {
+        "component": "K1",
+        "pin": "13NO"
+      },
+      "domain": "return",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#cbd5e1",
+      "gauge": "",
+      "label": "0V-K13",
+      "notes": "Owner-reported proposed physical lead: PSU-02 negative output routed around Rail 1 perimeter to the CJX2-1810 INTEGRATED 13NO terminal. CJX2-1810 14NO is reported unused; no assumed continuation through contact. Exact PSU terminal and isolated continuity NOT verified. Diagram route illustrative only; do not energize from this model.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "verificationRequired": true
+    },
+    {
+      "id": "R1-DC-02",
+      "from": {
+        "component": "PSU-02",
+        "pin": "+V2"
+      },
+      "to": {
+        "component": "K1-AUX",
+        "pin": "NO?1"
+      },
+      "domain": "control",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#fb923c",
+      "gauge": "",
+      "label": "24V-AUX",
+      "notes": "Owner-reported PSU-02 +24 V branch to UPPER NO of attached F8-11 K1-AUX; this is NOT the CJX2-1810 integrated 13NO. F8-11 NO markings and exact PSU output pair unverified. Existing W109 depicts a separately PROPOSED fused supply relationship to the same auxiliary terminal: do not infer the fuse bypass or an electrically common tee until tracing actual wiring. Illustrative route only; not approved for energization.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown",
+      "verificationRequired": true
+    },
+    {
+      "id": "W-SP-5A",
+      "from": {
+        "component": "PE1",
+        "pin": "CHASSIS"
+      },
+      "to": {
+        "component": "J-SPINDLE",
+        "pin": "5"
+      },
+      "domain": "shield",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#eab308",
+      "gauge": "",
+      "label": "SH-INT",
+      "notes": "PROPOSED cabinet shield-drain bonding at rated chassis/EMC termination; PE1.CHASSIS is a reference location, not permission for double-landing or using an unsuitable PE terminal. Prefer a 360-degree EMC clamp. Verify chassis bond and pin rating.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-SP-5B",
+      "from": {
+        "component": "J-SPINDLE",
+        "pin": "5"
+      },
+      "to": {
+        "component": "M-SPINDLE",
+        "pin": "CABLE-SHIELD"
+      },
+      "domain": "shield",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#eab308",
+      "gauge": "",
+      "label": "SH-EXT",
+      "notes": "PROPOSED cable shield/drain to a dedicated fifth connector contact; field endpoint indicates braid only, no asserted ground at spindle body; PE remains separate on pin 4. Check mating contacts and actual continuity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     }
   ],
   "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.\n2026-12-21: New owner-reported SIG ground block and three HF41F relay modules added as unverified physical inventory proposals. Earlier SIG4 probe and K2 wiring proposals preserved; conflict documented; no energized connections created.",
@@ -8319,7 +9368,7 @@
   ],
   "controlRevision": 1,
   "powerArchitecture": {
-    "status": "as-built evidence capture; incomplete point-to-point trace",
+    "status": "Owner-confirmed Rail 1 functional distribution (2026-12-28); pin-by-pin trace still incomplete",
     "meter": {
       "supply": "owner reports downstream of S0; off when S0 opens",
       "currentSensing": "owner reports incoming cabinet AC neutral",
@@ -8328,18 +9377,18 @@
     "branches": [
       {
         "load": "PSU-02",
-        "relationship": "owner reports control/latching supply",
-        "endpoints": "untraced"
+        "relationship": "unswitched AC from TBAC-L; supplies 24V latching circuit using K1 physical auxiliary",
+        "endpoints": "functional topology confirmed; pin mapping pending"
       },
       {
         "load": "PSU-01",
-        "relationship": "owner reports K1-controlled",
-        "endpoints": "untraced"
+        "relationship": "K1 switched via TBAC-R and QF1 breaker",
+        "endpoints": "functional topology confirmed; pin mapping pending"
       },
       {
         "load": "VFD1",
-        "relationship": "owner reports K1-controlled",
-        "endpoints": "untraced"
+        "relationship": "K1 switched via TBAC-R and QF2/QF3 breaker branch and existing FL1",
+        "endpoints": "functional topology confirmed; pin mapping pending"
       }
     ],
     "breakerInventory": [
@@ -8361,12 +9410,11 @@
       }
     ],
     "unresolved": [
-      "Q0 and QF1–QF3 point-to-point conductor destinations",
-      "S0 actual pole and supply mapping",
-      "AC terminal block levels and bridges",
-      "K1 main contact pole wiring",
-      "meter supply terminals and current sensor",
-      "coil polarity and exact auxiliary terminal numbers; reference schematic illustrates topology, not verified pin mapping"
+      "Q0/S0 exact pin and pole identities",
+      "TBAC-L/R individual wire-to-slot mapping and bridge continuity",
+      "K1 main pole mapping, physical auxiliary numbering and contact continuity",
+      "QF1–QF3 exact pin assignments, installed ratings and protection suitability",
+      "meter actual terminals and sensor"
     ]
   },
   "powerRevision": 2,
@@ -8892,7 +9940,7 @@
     },
     "J-SPINDLE": {
       "fraction": 0.7555555555555555,
-      "label": "Spindle",
+      "label": "Spindle · 5-contact proposed",
       "verified": false
     }
   },
@@ -9003,58 +10051,6 @@
         [
           444,
           127
-        ]
-      ],
-      "W009": [
-        [
-          106.67,
-          254
-        ],
-        [
-          106.67,
-          345
-        ],
-        [
-          160.5,
-          345
-        ],
-        [
-          160.5,
-          509
-        ],
-        [
-          129,
-          509
-        ],
-        [
-          129,
-          505
-        ]
-      ],
-      "W008": [
-        [
-          104.33,
-          254
-        ],
-        [
-          104.33,
-          348
-        ],
-        [
-          162.1,
-          348
-        ],
-        [
-          162.1,
-          512
-        ],
-        [
-          123,
-          512
-        ],
-        [
-          123,
-          505
         ]
       ],
       "W-SP-4A": [
@@ -9376,29 +10372,61 @@
           286.67,
           278
         ]
+      ],
+      "R1-DC-01": [
+        [
+          162.4,
+          148
+        ],
+        [
+          162.4,
+          136
+        ],
+        [
+          174,
+          136
+        ],
+        [
+          174,
+          18
+        ],
+        [
+          231,
+          18
+        ],
+        [
+          231,
+          27
+        ]
+      ],
+      "R1-DC-02": [
+        [
+          145.2,
+          148
+        ],
+        [
+          145.2,
+          133
+        ],
+        [
+          139,
+          133
+        ],
+        [
+          139,
+          8
+        ],
+        [
+          252.67,
+          8
+        ],
+        [
+          252.67,
+          30
+        ]
       ]
     },
     "endpoints": {
-      "W008": [
-        {
-          "component": "TB03",
-          "pin": "U.out"
-        },
-        {
-          "component": "DRV-Z",
-          "pin": "V+"
-        }
-      ],
-      "W009": [
-        {
-          "component": "TB03",
-          "pin": "L.out"
-        },
-        {
-          "component": "DRV-Z",
-          "pin": "V-"
-        }
-      ],
       "W106": [
         {
           "component": "F06",
@@ -9568,6 +10596,26 @@
           "component": "DC1",
           "pin": "IN-"
         }
+      ],
+      "R1-DC-01": [
+        {
+          "component": "PSU-02",
+          "pin": "-V2"
+        },
+        {
+          "component": "K1",
+          "pin": "13NO"
+        }
+      ],
+      "R1-DC-02": [
+        {
+          "component": "PSU-02",
+          "pin": "+V2"
+        },
+        {
+          "component": "K1-AUX",
+          "pin": "NO?1"
+        }
       ]
     },
     "supersededRoutes": {
@@ -9706,10 +10754,112 @@
           }
         ],
         "reason": "Historical optional probe remains removed; SIG04 is reserved."
+      },
+      "W008": {
+        "route": [
+          [
+            104.33,
+            254
+          ],
+          [
+            104.33,
+            348
+          ],
+          [
+            162.1,
+            348
+          ],
+          [
+            162.1,
+            512
+          ],
+          [
+            123,
+            512
+          ],
+          [
+            123,
+            505
+          ]
+        ],
+        "endpoints": [
+          {
+            "component": "TB03",
+            "pin": "U.out"
+          },
+          {
+            "component": "DRV-Z",
+            "pin": "V+"
+          }
+        ],
+        "reason": "Owner-directed left-side driver supply corridor supersedes right-side overlay (2026-12-28)"
+      },
+      "W009": {
+        "route": [
+          [
+            106.67,
+            254
+          ],
+          [
+            106.67,
+            345
+          ],
+          [
+            160.5,
+            345
+          ],
+          [
+            160.5,
+            509
+          ],
+          [
+            129,
+            509
+          ],
+          [
+            129,
+            505
+          ]
+        ],
+        "endpoints": [
+          {
+            "component": "TB03",
+            "pin": "L.out"
+          },
+          {
+            "component": "DRV-Z",
+            "pin": "V-"
+          }
+        ],
+        "reason": "Owner-directed left-side driver supply corridor supersedes right-side overlay (2026-12-28)"
       }
     },
     "routeRevision": 3,
-    "notes": "Reviewed main paths retained for unchanged circuit endpoints. Moved endpoints are reattached locally and checked against current geometry. Changed circuit identities remain archived for review."
+    "notes": "Reviewed main paths retained for unchanged circuit endpoints. Moved endpoints are reattached locally and checked against current geometry. Changed circuit identities remain archived for review.",
+    "driverSupplyCorridor": {
+      "enabled": true,
+      "side": "left",
+      "source": [
+        "TB01",
+        "TB02",
+        "TB03"
+      ],
+      "destinations": [
+        "DRV-X",
+        "DRV-Y",
+        "DRV-Z"
+      ],
+      "wireIds": [
+        "W002",
+        "W003",
+        "W005",
+        "W006",
+        "W008",
+        "W009"
+      ],
+      "status": "owner-reviewed drawing corridor only; not measured cable tray or physical conductor route",
+      "revision": 1
+    }
   },
   "ctrlSpatialRevision": 1,
   "relayTraceRevision": 1,
@@ -10309,5 +11459,473 @@
   "schematicRouting": {
     "enabled": true,
     "description": "Proposed drawing only. Shortened symbols and wire lead-outs are illustrative; physical dimensions and recorded terminals remain unchanged."
-  }
+  },
+  "rail1AsBuilt": {
+    "revision": 1,
+    "source": "Owner photographs and topology statement, 2026-12-28",
+    "physical": "Rail 1 has three double-level upstream AC blocks and five double-level downstream AC blocks.",
+    "topologyStatus": "owner-proposed upstream physical pin edges and bridge connections, explicitly NOT verified",
+    "banks": [
+      {
+        "id": "TBAC-L",
+        "role": "upstream-unswitched",
+        "blockIds": [
+          "TBAC-L1",
+          "TBAC-L2",
+          "TBAC-L3"
+        ],
+        "occupiedWireEnds": 6,
+        "levelRoles": {
+          "upper": "L",
+          "lower": "N"
+        },
+        "bridgeState": "owner reports bridged; exact jumper connectivity not individually measured in model"
+      },
+      {
+        "id": "TBAC-R",
+        "role": "downstream-switched",
+        "blockIds": [
+          "TBAC-R1",
+          "TBAC-R2",
+          "TBAC-R3",
+          "TBAC-R4",
+          "TBAC-R5"
+        ],
+        "occupiedWireEnds": 6,
+        "levelRoles": {
+          "upper": "L",
+          "lower": "N"
+        },
+        "bridgeState": "owner reports bridged; exact jumper connectivity not individually measured in model"
+      }
+    ],
+    "labels": [
+      {
+        "id": "R1-U-01",
+        "text": "U-01",
+        "side": "left",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "IN-L",
+        "candidateCircuit": "incoming",
+        "candidateConductorRole": "L",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
+      },
+      {
+        "id": "R1-U-02",
+        "text": "U-02",
+        "side": "left",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "IN-N",
+        "candidateCircuit": "incoming",
+        "candidateConductorRole": "N",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
+      },
+      {
+        "id": "R1-U-03",
+        "text": "U-03",
+        "side": "left",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "PS2-L",
+        "candidateCircuit": "PSU-02 branch",
+        "candidateConductorRole": "L",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
+      },
+      {
+        "id": "R1-U-04",
+        "text": "U-04",
+        "side": "left",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "PS2-N",
+        "candidateCircuit": "PSU-02 branch",
+        "candidateConductorRole": "N",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
+      },
+      {
+        "id": "R1-U-05",
+        "text": "U-05",
+        "side": "left",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "K1-L",
+        "candidateCircuit": "contactor input",
+        "candidateConductorRole": "L",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
+      },
+      {
+        "id": "R1-U-06",
+        "text": "U-06",
+        "side": "left",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "K1-N",
+        "candidateCircuit": "contactor input",
+        "candidateConductorRole": "N",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
+      },
+      {
+        "id": "R1-D-01",
+        "text": "S-01",
+        "side": "right",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "K1-L",
+        "candidateCircuit": "contactor output",
+        "candidateConductorRole": "L",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
+      },
+      {
+        "id": "R1-D-02",
+        "text": "S-02",
+        "side": "right",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "K1-N",
+        "candidateCircuit": "contactor output",
+        "candidateConductorRole": "N",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
+      },
+      {
+        "id": "R1-D-03",
+        "text": "S-03",
+        "side": "right",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "PS1-L",
+        "candidateCircuit": "PSU-01 branch",
+        "candidateConductorRole": "L",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
+      },
+      {
+        "id": "R1-D-04",
+        "text": "S-04",
+        "side": "right",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "PS1-N",
+        "candidateCircuit": "PSU-01 branch",
+        "candidateConductorRole": "N",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
+      },
+      {
+        "id": "R1-D-05",
+        "text": "S-05",
+        "side": "right",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "VFD-L",
+        "candidateCircuit": "VFD breaker branch",
+        "candidateConductorRole": "L",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
+      },
+      {
+        "id": "R1-D-06",
+        "text": "S-06",
+        "side": "right",
+        "physicalTerminalId": null,
+        "conductorRole": null,
+        "status": "inventory-confirmed; exact slot and circuit pending mapping",
+        "candidateText": "VFD-N",
+        "candidateCircuit": "VFD breaker branch",
+        "candidateConductorRole": "N",
+        "candidateStatus": "unapproved candidate; exact physical label landing not mapped"
+      }
+    ],
+    "links": [
+      {
+        "from": "Cabinet AC bulkhead L/N",
+        "to": "S0",
+        "via": "rotary disconnect",
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
+      },
+      {
+        "from": "Cabinet AC bulkhead PE",
+        "to": "PE1",
+        "via": "protective-earth DIN terminal",
+        "state": "owner-confirmed functional",
+        "domain": "PE",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
+      },
+      {
+        "from": "S0",
+        "to": "Q0",
+        "via": "incoming breaker",
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": "S0_CLOSED",
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
+      },
+      {
+        "from": "Q0",
+        "to": "TBAC-L",
+        "via": "unswitched AC distribution",
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": "Q0_CLOSED",
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
+      },
+      {
+        "from": "TBAC-L",
+        "to": "PSU-02",
+        "via": "independent control supply",
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
+      },
+      {
+        "from": "PSU-02",
+        "to": "K1-AUX",
+        "via": "24V latching circuit through physical auxiliary contact",
+        "state": "owner-confirmed functional; no claim of exact AUX pins",
+        "domain": "CONTROL_24V",
+        "condition": "S0_CLOSED",
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
+      },
+      {
+        "from": "TBAC-L",
+        "to": "K1",
+        "via": "contactor input",
+        "state": "owner-confirmed functional; main poles not mapped",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
+      },
+      {
+        "from": "K1",
+        "to": "TBAC-R",
+        "via": "contactor-switched output",
+        "state": "owner-confirmed functional; main poles not mapped",
+        "domain": "AC_LN",
+        "condition": "K1_ENGAGED",
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
+      },
+      {
+        "from": "TBAC-R",
+        "to": "QF1",
+        "via": "PSU-01 breaker branch",
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
+      },
+      {
+        "from": "QF1",
+        "to": "PSU-01",
+        "via": "switched PSU",
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
+      },
+      {
+        "from": "TBAC-R",
+        "to": "QF2/QF3",
+        "via": "VFD breaker branch",
+        "state": "owner-confirmed functional",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
+      },
+      {
+        "from": "QF2/QF3",
+        "to": "VFD1",
+        "via": "existing FL1 filter path",
+        "state": "owner-confirmed functional; exact electrical endpoints untraced",
+        "domain": "AC_LN",
+        "condition": null,
+        "mapping": "owner-confirmed functional topology; no physical pin assignment"
+      }
+    ],
+    "display": "Functional trace in docs/rail1-functional.svg. Existing connections list retains only pin-level wires; no fictitious AC terminal wires have been added.",
+    "unresolved": [
+      "12 wire-to-physical-terminal label positions",
+      "K1 downstream main output terminals unresolved; 1L1/3L2 upstream inputs proposed",
+      "internal jumper continuity, type and terminal level independence",
+      "branch breaker terminal assignment and ratings",
+      "measured Rail 1 positions and clearances"
+    ],
+    "hardwareFamily": "Phoenix Contact double-level, shared TB01 geometry",
+    "bridgeGroups": [
+      {
+        "bank": "TBAC-L",
+        "level": "upper",
+        "conductorRole": "L",
+        "memberBlocks": [
+          "TBAC-L1",
+          "TBAC-L2",
+          "TBAC-L3"
+        ],
+        "status": "owner-reported bridged physical group; exact bridge terminal designations and continuity record pending",
+        "electricalPortMappings": null
+      },
+      {
+        "bank": "TBAC-L",
+        "level": "lower",
+        "conductorRole": "N",
+        "memberBlocks": [
+          "TBAC-L1",
+          "TBAC-L2",
+          "TBAC-L3"
+        ],
+        "status": "owner-reported bridged physical group; exact bridge terminal designations and continuity record pending",
+        "electricalPortMappings": null
+      },
+      {
+        "bank": "TBAC-R",
+        "level": "upper",
+        "conductorRole": "L",
+        "memberBlocks": [
+          "TBAC-R1",
+          "TBAC-R2",
+          "TBAC-R3",
+          "TBAC-R4",
+          "TBAC-R5"
+        ],
+        "status": "owner-reported bridged physical group; exact bridge terminal designations and continuity record pending",
+        "electricalPortMappings": null
+      },
+      {
+        "bank": "TBAC-R",
+        "level": "lower",
+        "conductorRole": "N",
+        "memberBlocks": [
+          "TBAC-R1",
+          "TBAC-R2",
+          "TBAC-R3",
+          "TBAC-R4",
+          "TBAC-R5"
+        ],
+        "status": "owner-reported bridged physical group; exact bridge terminal designations and continuity record pending",
+        "electricalPortMappings": null
+      }
+    ],
+    "functionalGraphRevision": 1,
+    "functionalTraceSemantics": "Directed equipment-level reachability only. S0_CLOSED and K1_ENGAGED are hypothetical control states, not measurements or safety determinations. AC_LN represents paired line/neutral distribution without assigning contactor poles.",
+    "labelScheduleRevision": 1,
+    "pinoutPlan": {
+      "revision": 1,
+      "status": "OWNER-PROPOSED; electrically unverified",
+      "source": "Owner 2026-12-28 description and switch/breaker/contactor photographs",
+      "inlet": {
+        "component": "J-AC-IN",
+        "approxX": 0,
+        "approxY": 25
+      },
+      "s0": {
+        "bottom": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "top": [
+          "L1",
+          "L2",
+          "L3"
+        ],
+        "unused": [
+          "T3",
+          "L3"
+        ]
+      },
+      "q0": {
+        "model": "DZ47N-63",
+        "top": [
+          "L1",
+          "L2"
+        ],
+        "bottom": [
+          "T1",
+          "T2"
+        ]
+      },
+      "branches": {
+        "TBAC-L1": "Q0 lower outputs, upper L/lower N",
+        "TBAC-L2": "PSU-02 24V 3.2A",
+        "TBAC-L3": "K1 upper 1L1 and 3L2"
+      },
+      "physicalWireIds": [
+        "R1-AC-01",
+        "R1-AC-02",
+        "R1-AC-03",
+        "R1-AC-04",
+        "R1-AC-05",
+        "R1-AC-06",
+        "R1-AC-07",
+        "R1-AC-08",
+        "R1-AC-09",
+        "R1-AC-10"
+      ],
+      "bridgeIds": [
+        "R1-BRG-L-12",
+        "R1-BRG-N-12",
+        "R1-BRG-L-23",
+        "R1-BRG-N-23"
+      ],
+      "incomingPE": "J-AC-IN.PE is a proxy to PE-IN.PE and existing W118 to bottom PE1.IN; no second PE wire",
+      "switchConditions": [
+        "S0_CLOSED",
+        "Q0_CLOSED"
+      ],
+      "noElectricalVerification": true
+    }
+  },
+  "rail1Revision": 2,
+  "driverSupplyCorridorRevision": 1,
+  "rail1PinoutRevision": 1,
+  "rail1DcContactsRevision": 1,
+  "rail1DcContacts": {
+    "revision": 1,
+    "status": "OWNER-REPORTED PROPOSED DC; NOT ELECTRICALLY VERIFIED",
+    "source": "Owner's annotated schematic and CJX2-1810 with F8-11 photo, 2026-12-28",
+    "polarity": {
+      "negative": {
+        "from": "PSU-02.-V2 (candidate output)",
+        "to": "K1.13NO (integrated contact on CJX2-1810)",
+        "continuation": "K1.14NO reportedly unused"
+      },
+      "positive": {
+        "from": "PSU-02.+V2 (candidate output)",
+        "to": "K1-AUX.NO?1 (F8-11 upper NO)",
+        "continuation": "K1-AUX.NO?2 -> door latching circuit owner-reported; existing W111 START.STOP.NC1 endpoint unverified"
+      }
+    },
+    "physicalWireIds": [
+      "R1-DC-01",
+      "R1-DC-02"
+    ],
+    "existingFunctionalEdges": [
+      "W109",
+      "W111",
+      "W112",
+      "W116"
+    ],
+    "uncertainties": [
+      "F8-11 physical terminal numbering not electrically validated",
+      "Exact PSU-02 paired +/- output terminals not individually verified",
+      "Reported PSU+ direct branch vs existing W109 F06 fused feed could bypass protection; resolve before approving connection",
+      "Door loop/return junction and contactor coil supply not verified",
+      "A NO contact should not be treated as a direct supply-to-load jumper; open/closed conductive states require validation"
+    ],
+    "safety": "CAD is for inspection only. Do not energize, install, or assert that the emergency-stop function is compliant."
+  },
+  "spindleShieldRevision": 1
 }

@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-label="CNC cabinet Rail 1 owner-reported AC distribution, Phoenix Contact terminal inventory and functional traces"><title>Cabinet Studio · Rail 1 AC distribution</title><desc>Illustrative functional topology. Eight Phoenix Contact double-level blocks modeled with four terminals each. Not a physically verified or energized conductor wiring diagram.</desc><defs><marker id="arr" markerWidth="5" markerHeight="5" refX="4.4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5" fill="#90a7bb"/></marker></defs>
+<rect x="0" y="0" width="1200" height="820" rx="0" fill="#101a2b" stroke="#101a2b"/>
+<text x="40" y="43" fill="#f4f8fd" font-size="25" font-weight="700" text-anchor="start">RAIL 1 / OWNER-CONFIRMED FUNCTIONAL TOPOLOGY</text>
+<text x="40" y="69" fill="#b8c9da" font-size="15" font-weight="400" text-anchor="start">3 upstream + 5 downstream double-level blocks · 12 observed wire ends · proposed label text</text>
+<rect x="38" y="94" width="1124" height="256" rx="9" fill="#17283d" stroke="#445970"/>
+<rect x="62" y="202" width="1076" height="19" rx="1" fill="#5e6c7c" stroke="#a9b7c4"/>
+<rect x="277" y="138" width="26" height="143" rx="3" fill="#c3ccd4" stroke="#667586"/>
+<rect x="280" y="145" width="20" height="129" rx="1" fill="#e1e5e9" stroke="#9ca7b0"/>
+<circle cx="285" cy="150" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<circle cx="285" cy="269" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<text x="285" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">L</text>
+<circle cx="295" cy="150" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<circle cx="295" cy="269" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<text x="295" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">N</text>
+<title>TBAC-L1: 7 x 70 mm provisional; U.in, L.in, U.out, L.out</title>
+<text x="290" y="295" fill="#e6f1ff" font-size="10" font-weight="700" text-anchor="middle">L1</text>
+<rect x="310" y="138" width="26" height="143" rx="3" fill="#c3ccd4" stroke="#667586"/>
+<rect x="313" y="145" width="20" height="129" rx="1" fill="#e1e5e9" stroke="#9ca7b0"/>
+<circle cx="318" cy="150" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<circle cx="318" cy="269" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<text x="318" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">L</text>
+<circle cx="328" cy="150" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<circle cx="328" cy="269" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<text x="328" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">N</text>
+<title>TBAC-L2: 7 x 70 mm provisional; U.in, L.in, U.out, L.out</title>
+<text x="323" y="295" fill="#e6f1ff" font-size="10" font-weight="700" text-anchor="middle">L2</text>
+<rect x="343" y="138" width="26" height="143" rx="3" fill="#c3ccd4" stroke="#667586"/>
+<rect x="346" y="145" width="20" height="129" rx="1" fill="#e1e5e9" stroke="#9ca7b0"/>
+<circle cx="351" cy="150" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<circle cx="351" cy="269" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<text x="351" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">L</text>
+<circle cx="361" cy="150" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<circle cx="361" cy="269" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<text x="361" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">N</text>
+<title>TBAC-L3: 7 x 70 mm provisional; U.in, L.in, U.out, L.out</title>
+<text x="356" y="295" fill="#e6f1ff" font-size="10" font-weight="700" text-anchor="middle">L3</text>
+<rect x="710" y="138" width="26" height="143" rx="3" fill="#c3ccd4" stroke="#667586"/>
+<rect x="713" y="145" width="20" height="129" rx="1" fill="#e1e5e9" stroke="#9ca7b0"/>
+<circle cx="718" cy="150" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<circle cx="718" cy="269" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<text x="718" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">L</text>
+<circle cx="728" cy="150" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<circle cx="728" cy="269" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<text x="728" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">N</text>
+<title>TBAC-R1: 7 x 70 mm provisional; U.in, L.in, U.out, L.out</title>
+<text x="723" y="295" fill="#e6f1ff" font-size="10" font-weight="700" text-anchor="middle">R1</text>
+<rect x="743" y="138" width="26" height="143" rx="3" fill="#c3ccd4" stroke="#667586"/>
+<rect x="746" y="145" width="20" height="129" rx="1" fill="#e1e5e9" stroke="#9ca7b0"/>
+<circle cx="751" cy="150" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<circle cx="751" cy="269" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<text x="751" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">L</text>
+<circle cx="761" cy="150" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<circle cx="761" cy="269" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<text x="761" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">N</text>
+<title>TBAC-R2: 7 x 70 mm provisional; U.in, L.in, U.out, L.out</title>
+<text x="756" y="295" fill="#e6f1ff" font-size="10" font-weight="700" text-anchor="middle">R2</text>
+<rect x="776" y="138" width="26" height="143" rx="3" fill="#c3ccd4" stroke="#667586"/>
+<rect x="779" y="145" width="20" height="129" rx="1" fill="#e1e5e9" stroke="#9ca7b0"/>
+<circle cx="784" cy="150" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<circle cx="784" cy="269" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<text x="784" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">L</text>
+<circle cx="794" cy="150" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<circle cx="794" cy="269" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<text x="794" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">N</text>
+<title>TBAC-R3: 7 x 70 mm provisional; U.in, L.in, U.out, L.out</title>
+<text x="789" y="295" fill="#e6f1ff" font-size="10" font-weight="700" text-anchor="middle">R3</text>
+<rect x="809" y="138" width="26" height="143" rx="3" fill="#c3ccd4" stroke="#667586"/>
+<rect x="812" y="145" width="20" height="129" rx="1" fill="#e1e5e9" stroke="#9ca7b0"/>
+<circle cx="817" cy="150" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<circle cx="817" cy="269" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<text x="817" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">L</text>
+<circle cx="827" cy="150" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<circle cx="827" cy="269" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<text x="827" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">N</text>
+<title>TBAC-R4: 7 x 70 mm provisional; U.in, L.in, U.out, L.out</title>
+<text x="822" y="295" fill="#e6f1ff" font-size="10" font-weight="700" text-anchor="middle">R4</text>
+<rect x="842" y="138" width="26" height="143" rx="3" fill="#c3ccd4" stroke="#667586"/>
+<rect x="845" y="145" width="20" height="129" rx="1" fill="#e1e5e9" stroke="#9ca7b0"/>
+<circle cx="850" cy="150" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<circle cx="850" cy="269" r="3.8" fill="#c95e6b" stroke="#5b6978"/>
+<text x="850" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">L</text>
+<circle cx="860" cy="150" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<circle cx="860" cy="269" r="3.8" fill="#408cba" stroke="#5b6978"/>
+<text x="860" y="205" fill="#283c55" font-size="9" font-weight="700" text-anchor="middle">N</text>
+<title>TBAC-R5: 7 x 70 mm provisional; U.in, L.in, U.out, L.out</title>
+<text x="855" y="295" fill="#e6f1ff" font-size="10" font-weight="700" text-anchor="middle">R5</text>
+<rect x="77" y="165" width="98" height="80" rx="5" fill="#27374b" stroke="#dbac61"/>
+<text x="89" y="187" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">S0</text>
+<text x="89" y="206" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">Disconnect</text>
+<rect x="192" y="165" width="65" height="80" rx="5" fill="#27374b" stroke="#c8d0dc"/>
+<text x="204" y="187" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">Q0</text>
+<text x="204" y="206" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">Breaker</text>
+<rect x="402" y="165" width="132" height="80" rx="5" fill="#27374b" stroke="#6e9ad9"/>
+<text x="414" y="187" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">K1</text>
+<text x="414" y="206" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">CJX2-1810</text>
+<rect x="545" y="165" width="66" height="80" rx="5" fill="#27374b" stroke="#ceb47b"/>
+<text x="557" y="187" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">F8-11</text>
+<text x="557" y="206" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">Auxiliary</text>
+<rect x="906" y="165" width="79" height="80" rx="5" fill="#27374b" stroke="#8ab3d5"/>
+<text x="918" y="187" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">QF1</text>
+<text x="918" y="206" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">PSU-01</text>
+<rect x="998" y="165" width="65" height="80" rx="5" fill="#27374b" stroke="#8ab3d5"/>
+<text x="1010" y="187" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">QF2</text>
+<text x="1010" y="206" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">VFD L*</text>
+<rect x="1069" y="165" width="65" height="80" rx="5" fill="#27374b" stroke="#8ab3d5"/>
+<text x="1081" y="187" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">QF3</text>
+<text x="1081" y="206" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">VFD N*</text>
+<text x="279" y="127" fill="#f2c477" font-size="14" font-weight="700" text-anchor="start">TBAC-L · UNSWITCHED</text>
+<text x="711" y="127" fill="#79d1ff" font-size="14" font-weight="700" text-anchor="start">TBAC-R · SWITCHED</text>
+<path d="M175 206 H192" stroke="#90a7bb" stroke-width="2"  fill="none" marker-end="url(#arr)"/>
+<path d="M257 206 H275" stroke="#90a7bb" stroke-width="2"  fill="none" marker-end="url(#arr)"/>
+<path d="M369 206 H402" stroke="#e6bd66" stroke-width="2.3" stroke-dasharray="5 4" fill="none" marker-end="url(#arr)"/>
+<path d="M611 206 H708" stroke="#79d1ff" stroke-width="2.4" stroke-dasharray="5 4" fill="none" marker-end="url(#arr)"/>
+<path d="M868 206 H905" stroke="#79d1ff" stroke-width="2.4" stroke-dasharray="5 4" fill="none" marker-end="url(#arr)"/>
+<text x="40" y="325" fill="#cadbea" font-size="13" font-weight="400" text-anchor="start">FOUR logical terminal positions per block: U.in / U.out (L), L.in / L.out (N). Physical slots not assigned.</text>
+<rect x="38" y="365" width="1124" height="269" rx="9" fill="#17283d" stroke="#445970"/>
+<text x="57" y="392" fill="#f2f8ff" font-size="16" font-weight="700" text-anchor="start">FUNCTIONAL EQUIPMENT PATHS · not terminal-to-terminal wiring</text>
+<rect x="57" y="411" width="174" height="62" rx="5" fill="#27374b" stroke="#7da8cc"/>
+<text x="69" y="433" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">AC bulkhead</text>
+<text x="69" y="452" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">L / N / PE</text>
+<rect x="252" y="411" width="176" height="62" rx="5" fill="#27374b" stroke="#7da8cc"/>
+<text x="264" y="433" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">S0 → Q0</text>
+<text x="264" y="452" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">Main disconnect + CB</text>
+<rect x="451" y="411" width="167" height="62" rx="5" fill="#27374b" stroke="#dfad60"/>
+<text x="463" y="433" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">TBAC-L</text>
+<text x="463" y="452" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">Unswitched L / N</text>
+<rect x="653" y="411" width="145" height="62" rx="5" fill="#27374b" stroke="#7da8cc"/>
+<text x="665" y="433" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">K1</text>
+<text x="665" y="452" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">Main contactor</text>
+<rect x="836" y="411" width="169" height="62" rx="5" fill="#27374b" stroke="#79d1ff"/>
+<text x="848" y="433" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">TBAC-R</text>
+<text x="848" y="452" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">Switched L / N</text>
+<path d="M231 440 H252" stroke="#90a7bb" stroke-width="2"  fill="none" marker-end="url(#arr)"/>
+<path d="M428 440 H451" stroke="#90a7bb" stroke-width="2"  fill="none" marker-end="url(#arr)"/>
+<path d="M618 440 H653" stroke="#90a7bb" stroke-width="2"  fill="none" marker-end="url(#arr)"/>
+<path d="M798 440 H836" stroke="#79d1ff" stroke-width="2.3" stroke-dasharray="5 4" fill="none" marker-end="url(#arr)"/>
+<rect x="57" y="525" width="181" height="61" rx="5" fill="#27374b" stroke="#74c8a1"/>
+<text x="69" y="547" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">PE1 DIN rail</text>
+<text x="69" y="566" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">Protective earth</text>
+<rect x="270" y="525" width="165" height="61" rx="5" fill="#27374b" stroke="#dfad60"/>
+<text x="282" y="547" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">PSU-02</text>
+<text x="282" y="566" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">24 V control supply</text>
+<rect x="456" y="525" width="224" height="61" rx="5" fill="#27374b" stroke="#dfad60"/>
+<text x="468" y="547" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">F8-11 · K1 coil</text>
+<text x="468" y="566" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">Latch/aux relationship</text>
+<rect x="718" y="525" width="182" height="61" rx="5" fill="#27374b" stroke="#79d1ff"/>
+<text x="730" y="547" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">QF1 → PSU-01</text>
+<text x="730" y="566" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">Switched supply</text>
+<rect x="916" y="525" width="216" height="61" rx="5" fill="#27374b" stroke="#79d1ff"/>
+<text x="928" y="547" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">QF2/QF3 → VFD</text>
+<text x="928" y="566" fill="#b9c8d8" font-size="11" font-weight="400" text-anchor="start">Filter and VFD</text>
+<path d="M145 473 V525" stroke="#74c8a1" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arr)"/>
+<path d="M531 473 V505 H352 V525" stroke="#dfad60" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arr)"/>
+<path d="M435 556 H456" stroke="#dfad60" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arr)"/>
+<path d="M920 473 V525" stroke="#79d1ff" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arr)"/>
+<path d="M945 473 V498 H1013 V525" stroke="#79d1ff" stroke-width="2" stroke-dasharray="5 5" fill="none" marker-end="url(#arr)"/>
+<text x="57" y="612" fill="#becfdf" font-size="12" font-weight="400" text-anchor="start">S0 and K1 are conditional control states in Studio, not measured continuity or voltage.</text>
+<rect x="38" y="652" width="1124" height="118" rx="9" fill="#1c3048" stroke="#445970"/>
+<text x="57" y="678" fill="#f2f8ff" font-size="15" font-weight="700" text-anchor="start">12 CANDIDATE CONDUCTOR LABELS · NOT YET ASSIGNED TO PHYSICAL SLOTS</text>
+<rect x="58" y="692" width="80" height="35" rx="4" fill="#694b2e" stroke="#c89149"/>
+<text x="98" y="715" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">IN-L</text>
+<rect x="146" y="692" width="80" height="35" rx="4" fill="#694b2e" stroke="#c89149"/>
+<text x="186" y="715" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">IN-N</text>
+<rect x="234" y="692" width="80" height="35" rx="4" fill="#694b2e" stroke="#c89149"/>
+<text x="274" y="715" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">PS2-L</text>
+<rect x="322" y="692" width="80" height="35" rx="4" fill="#694b2e" stroke="#c89149"/>
+<text x="362" y="715" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">PS2-N</text>
+<rect x="410" y="692" width="80" height="35" rx="4" fill="#694b2e" stroke="#c89149"/>
+<text x="450" y="715" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">K1-L</text>
+<rect x="498" y="692" width="80" height="35" rx="4" fill="#694b2e" stroke="#c89149"/>
+<text x="538" y="715" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">K1-N</text>
+<rect x="630" y="692" width="80" height="35" rx="4" fill="#294d6d" stroke="#65abd8"/>
+<text x="670" y="715" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">K1-L</text>
+<rect x="718" y="692" width="80" height="35" rx="4" fill="#294d6d" stroke="#65abd8"/>
+<text x="758" y="715" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">K1-N</text>
+<rect x="806" y="692" width="80" height="35" rx="4" fill="#294d6d" stroke="#65abd8"/>
+<text x="846" y="715" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">PS1-L</text>
+<rect x="894" y="692" width="80" height="35" rx="4" fill="#294d6d" stroke="#65abd8"/>
+<text x="934" y="715" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">PS1-N</text>
+<rect x="982" y="692" width="80" height="35" rx="4" fill="#294d6d" stroke="#65abd8"/>
+<text x="1022" y="715" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">VFD-L</text>
+<rect x="1070" y="692" width="80" height="35" rx="4" fill="#294d6d" stroke="#65abd8"/>
+<text x="1110" y="715" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">VFD-N</text>
+<text x="58" y="753" fill="#c5d3e4" font-size="12" font-weight="400" text-anchor="start">Proposed labels and bridge groups require physical slot mapping before ZBF6 printing or installation.</text>
+<text x="40" y="800" fill="#8ea5b8" font-size="12" font-weight="400" text-anchor="start">SOURCE projects/cnc-6040.json · rail1AsBuilt · schematic geometry, not a measured scale drawing</text>
+</svg>

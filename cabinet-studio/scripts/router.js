@@ -8,7 +8,7 @@ function bottomPort(p,sid,w){if(sid!=='backplate'||w.surfaceRoutes?.[sid]?.lengt
 function hmiPort(p,sid,w){if(w.harnessId!=='H-VFD-HMI-01'||!remoteSurface(p,w,sid))return null;const a=p.hmiHarnessPorts?.[sid];return a?{...a,key:w.harnessId}:null}
 function wirePortal(p,sid,w){return hmiPort(p,sid,w)||bottomPort(p,sid,w)||harnessPort(p,sid,remoteSurface(p,w,sid))}
 function harnessKey(p,sid,w){return hmiPort(p,sid,w)?.key||bottomPort(p,sid,w)?.key||remoteSurface(p,w,sid)}
-function harnessGroups(p,sid,wires){const groups=new Map();for(const w of wires){const remote=remoteSurface(p,w,sid);if(!remote)continue;const key=harnessKey(p,sid,w);if(!groups.has(key))groups.set(key,{key,remote,port:wirePortal(p,sid,w),wires:[]});groups.get(key).wires.push(w)}return [...groups.values()]}
+function harnessGroups(p,sid,wires){const groups=new Map();for(const w of wires){if(w.kind==='internal')continue;const remote=remoteSurface(p,w,sid);if(!remote)continue;const key=harnessKey(p,sid,w);if(!groups.has(key))groups.set(key,{key,remote,port:wirePortal(p,sid,w),wires:[]});groups.get(key).wires.push(w)}return [...groups.values()]}
 function migrateHarness(p,seed){if((p.harnessRevision||0)>=1)return p;p.harnessPorts=JSON.parse(JSON.stringify(seed.harnessPorts||{}));p.harnessRevision=1;return p}
 
 // Restore only archived paths whose identity and geometry match the shipped
@@ -26,6 +26,111 @@ function migrateReviewedRoutes(q,seed){
   delete d.supersededRoutes[id];
  }
  d.routeRevision=3;return q;
+}
+
+
+/**
+ * Retire exact historical Z-driver detours even when a previously saved Studio
+ * project already has current Rail 1 revisions. Never replace an edited route,
+ * explicit wire waypoint, or changed electrical endpoint.
+ */
+function migrateDriverSupplyCorridor(q,seed){
+ const d=q.diagramRouting,s=seed.diagramRouting;
+ if(!d||!s?.driverSupplyCorridor?.enabled)return q;
+ const equal=(a,b)=>a?.component===b?.component&&a?.pin===b?.pin;
+ for(const id of s.driverSupplyCorridor.wireIds){
+  const w=q.connections.find(w=>w.id===id),original=seed.connections.find(w=>w.id===id);
+  if(!w||!original||!equal(w.from,original.from)||!equal(w.to,original.to)){
+   q.driverSupplyCorridorConflict='Driver supply endpoints changed; preserve custom routing for manual review.';return q;
+  }
+ }
+ for(const id of ['W008','W009']){
+  const route=d.routes?.[id],archived=s.supersededRoutes?.[id];
+  if(!route)continue;
+  if(!archived||JSON.stringify(route)!==JSON.stringify(archived.route)||
+    JSON.stringify(d.endpoints?.[id])!==JSON.stringify(archived.endpoints)){
+   q.driverSupplyCorridorConflict='Custom Z-driver supply overlay preserved; manual corridor review required.';return q;
+  }
+ }
+ d.routes=d.routes||{};d.endpoints=d.endpoints||{};d.supersededRoutes=d.supersededRoutes||{};
+ for(const id of ['W008','W009'])if(d.routes[id]){
+  d.supersededRoutes[id]=JSON.parse(JSON.stringify(s.supersededRoutes[id]));
+  delete d.routes[id];delete d.endpoints[id];
+ }
+ if(!d.driverSupplyCorridor)d.driverSupplyCorridor=JSON.parse(JSON.stringify(s.driverSupplyCorridor));
+ q.driverSupplyCorridorRevision=Math.max(2,q.driverSupplyCorridorRevision||0);
+ delete q.driverSupplyCorridorConflict;
+ return q;
+}
+
+// Add Rail 1 revisions to an untouched older local project without discarding user placements.
+// Custom or wired legacy AC layouts require manual reconciliation: no forced mutation.
+/** Adopt new Rail 1 AC proposal only when old S0/Q0 contacts are untouched. */
+function migrateRail1Pinout(q,seed){
+ if((q.rail1PinoutRevision||0)>=1)return q;
+ const own=id=>q.components.find(c=>c.id===id),fresh=id=>seed.components.find(c=>c.id===id),clone=x=>JSON.parse(JSON.stringify(x));
+ const s0=own('S0'),q0=own('Q0'),pe=own('PE1');
+ const original=(c,ids)=>c&&!c.pins.some(t=>t.verified)&&JSON.stringify(c.pins.map(t=>t.id))===JSON.stringify(ids);
+ const baseline=original(s0,['LINE?','LOAD?'])&&original(q0,['LINE?','LOAD?'])&&pe?.pins.some(t=>t.id==='IN'&&t.y===0&&!t.verified);
+ const occupied=q.connections.some(w=>[w.from,w.to].some(e=>['S0','Q0'].includes(e.component)))||(q.asBuiltObservations||[]).some(o=>['S0','Q0'].includes(o.component)&&o.pin);
+ const duplicate=q.connections.some(w=>/^R1-(AC|SW|CB|BLK|BRG|PE)-/.test(w.id))||!!own('J-AC-IN');
+ if(!baseline||occupied||duplicate){
+  q.rail1PinoutMigrationConflict='Existing customized S0/Q0/PE1 contacts or AC wires preserved; import the new proposed pinout manually.';
+  return q;
+ }
+ for(const id of ['S0','Q0']){const c=own(id);c.pins=clone(fresh(id).pins);c.notes=(c.notes||'')+'\nOwner-proposed Rail 1 upstream AC pinout (not electrically verified).';}
+ pe.pins.find(t=>t.id==='IN').y=pe.h;
+ q.components.push(clone(fresh('J-AC-IN')));
+ for(const w of seed.connections.filter(w=>/^R1-(AC|SW|CB|BLK|BRG|PE)-/.test(w.id)))q.connections.push(clone(w));
+ if(!q.rail1AsBuilt)q.rail1AsBuilt=clone(seed.rail1AsBuilt);
+ else if(!q.rail1AsBuilt.pinoutPlan)q.rail1AsBuilt.pinoutPlan=clone(seed.rail1AsBuilt.pinoutPlan);
+ q.rail1PinoutRevision=1;delete q.rail1PinoutMigrationConflict;
+ return q;
+}
+
+function migrateRail1(q,seed){
+ if((q.rail1Revision||0)>=2&&q.rail1AsBuilt?.functionalGraphRevision>=1&&q.driverSupplyCorridorRevision>=1)return q;
+ const own=id=>q.components.find(c=>c.id===id),ref=id=>seed.components.find(c=>c.id===id),clone=x=>JSON.parse(JSON.stringify(x));
+ const old={ 'TBAC-L1':[151,49,9,65],'TBAC-L2':[161,49,9,65],
+  'TBAC-R1':[277,49,9,65],'TBAC-R2':[287,49,9,65],'TBAC-R3':[297,49,9,65],
+  'QF1':[309,27,43,91],'QF2':[355,27,22,91],'QF3':[379,27,22,91]};
+ const left=q.components.filter(c=>/^TBAC-L[1-5]$/.test(c.id)),right=q.components.filter(c=>/^TBAC-R[1-5]$/.test(c.id));
+ const legacy=left.length===2&&right.length===3;
+ const current=left.length===3&&right.length===5;
+ if(!legacy&&!current){q.rail1MigrationConflict='Unrecognized Rail 1 block inventory; existing project retained.';return q;}
+ if(legacy){
+  for(const [id,shape]of Object.entries(old)){
+   const c=own(id),s=ref(id);
+   if(!c||!s||c.placementVerified||c.dimensionsVerified||c.plannedPosition||
+     [c.x,c.y,c.w,c.h].some((n,i)=>n!==shape[i])||
+     (/^TBAC-/.test(id)&&(c.pins.length!==2||q.connections.some(w=>[w.from,w.to].some(e=>e.component===id))))){
+    q.rail1MigrationConflict='Customized or wired Rail 1 layout preserved; import/reconcile latest physical AC inventory manually.';
+    return q;
+   }
+  }
+  // Old W008/009 right-hand overlays can only be superseded if unchanged.
+  const d=q.diagramRouting,expected=seed.diagramRouting?.supersededRoutes||{};
+  if(!d||!d.routes||!d.endpoints||
+    ['W008','W009'].some(id=>{
+      const prior=expected[id];
+      return !prior||!d.routes[id]||!d.endpoints[id]||
+        JSON.stringify(d.routes[id])!==JSON.stringify(prior.route)||
+        JSON.stringify(d.endpoints[id])!==JSON.stringify(prior.endpoints);
+    })){
+   q.rail1MigrationConflict='Custom driver supply route preserved; manual corridor review required.';return q;
+  }
+  for(const id of Object.keys(old)){const c=own(id),r=ref(id);c.x=r.x;c.y=r.y;if(/^TBAC-/.test(id)){c.w=r.w;c.h=r.h;c.pins=clone(r.pins);c.terminalLevels=clone(r.terminalLevels);c.hardwareFamily=r.hardwareFamily;c.notes=(c.notes||'')+' · Migrated to owner-confirmed Phoenix Contact four-terminal model.';}}
+  for(const id of ['TBAC-L3','TBAC-R4','TBAC-R5'])q.components.push(clone(ref(id)));
+  d.supersededRoutes={...(d.supersededRoutes||{})};
+  for(const id of ['W008','W009']){d.supersededRoutes[id]=clone(expected[id]);delete d.routes[id];delete d.endpoints[id];}
+ }
+ if(!q.rail1AsBuilt)q.rail1AsBuilt=clone(seed.rail1AsBuilt);
+ if(!q.diagramRouting)q.diagramRouting=clone(seed.diagramRouting);
+ if(!q.diagramRouting.driverSupplyCorridor)q.diagramRouting.driverSupplyCorridor=clone(seed.diagramRouting.driverSupplyCorridor);
+ if((q.rail1Revision||0)<2)q.rail1Revision=2;
+ if(!q.driverSupplyCorridorRevision)q.driverSupplyCorridorRevision=1;
+ delete q.rail1MigrationConflict;
+ return q;
 }
 
 // Upgrade the untouched proposed layout without replacing local edits.
@@ -174,12 +279,27 @@ function baseBatch(p,sid,v='planned',showPlanned=v==='planned'){
    if(a&&z&&a[0]===co.x&&z[1]===397)register(w,[[lane,a[1]],[lane,level],[z[0],level]]);
   }
  }
- const duct=parts.find(c=>c.id==='DUCT1');
- if(duct){const d=pos(p,duct,v);
- for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&/^TB0[1-3]$/.test(w.from.component)&&/^DRV-[XYZ]$/.test(w.to.component)&&/^V[+-]$/.test(w.to.pin))){
- const i='XYZ'.indexOf(w.to.component.slice(-1)),neg=w.to.pin==='V-',c=by.get(w.to.component),o=pos(p,c,v),a=ep(w.from),z=ep(w.to),x=o.x+c.w+(neg?1.5:3.1),y=d.y+8+i*9+(neg?0:3),bot=o.y+c.h+(neg?4:7);
- register(w,[[a[0],y],[x,y],[x,bot],[z[0],bot]]);
- }}
+ const duct=parts.find(c=>c.id==='DUCT1'),driverGroup=p.diagramRouting?.driverSupplyCorridor;
+ if(duct&&v==='planned'&&driverGroup?.side==='left'&&driverGroup.enabled){
+  const d=pos(p,duct,v),fl=by.get('FL1'),f=fl&&pos(p,fl,v),driverX=by.get('DRV-X'),first=driverX&&pos(p,driverX,v);
+  // The owner-reviewed driver supply pairs all approach the LEFT side of their
+  // respective driver. All three pairs pass left of FL1 before branching in DUCT1.
+  // Layout-relative positions move with the driver/duct; no live wire identities change.
+  for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&!w.surfaceRoutes?.[sid]?.length&&
+    /^TB0[1-3]$/.test(w.from.component)&&/^DRV-[XYZ]$/.test(w.to.component)&&/^V[+-]$/.test(w.to.pin)&&
+    w.from.component==='TB0'+('XYZ'.indexOf(w.to.component.slice(-1))+1))){
+   const i='XYZ'.indexOf(w.to.component.slice(-1)),neg=w.to.pin==='V-',c=by.get(w.to.component),o=pos(p,c,v),a=ep(w.from),z=ep(w.to);
+   if(!a||!z||!first||!f)continue;
+   const near=o.x-(neg?1.5:3.1);
+   // Six distinct schematic lanes pass left of FL1 before branching in DUCT1.
+   const left=f.x-2-(i*2+(neg?0:1))*1.2;
+   const lead=a[1]+(i===2?(neg?16:13):6+i*5+(neg?0:2));
+   const branch=d.y+8+i*9+(neg?0:3);
+   const bottom=o.y+c.h+(neg?4:7);
+   const points=[[a[0],lead],[left,lead],[left,branch],[near,branch],[near,bottom],[z[0],bottom]];
+   register(w,points);
+  }
+ }
  }
  // Control station jumpers: choose a deliberate loop beyond the enclosure, not a tight edge-hugging U.
  if(sid==='door'){for(const w of ws.filter(w=>w.kind==='wire'&&!w.route?.length&&['W107','W108'].includes(w.id))){const a=ep(w.from),z=ep(w.to),c=by.get('START'),d=by.get('ESTOP'),o=pos(p,c,v),q=pos(p,d,v),lo=Math.max(o.y+c.h,q.y+d.h)+10,hi=Math.min(o.y,q.y)-10,x=w.id==='W108'?o.x+c.w+9:(q.x+d.w+o.x)/2;register(w,[[a[0],lo],[x,lo],[x,hi],[z[0],hi]]);}}
@@ -199,7 +319,16 @@ function baseBatch(p,sid,v='planned',showPlanned=v==='planned'){
  const push=(n,f)=>{let i=heap.length;heap.push([n,f]);while(i){const k=(i-1)>>1;if(heap[k][1]<=f)break;heap[i]=heap[k];i=k}heap[i]=[n,f]};
  const pop=()=>{const r=heap[0],q=heap.pop();if(heap.length){let i=0;while(i*2+1<heap.length){let k=i*2+1;if(k+1<heap.length&&heap[k+1][1]<heap[k][1])k++;if(heap[k][1]>=q[1])break;heap[i]=heap[k];i=k}heap[i]=q}return r};
  const h=n=>{const a=point(n);return (Math.abs(a[0]-goal[0])+Math.abs(a[1]-goal[1]))*.7};dist[A*3]=0;push(A*3,h(A));let end=-1;
- while(heap.length){const [s,f]=pop(),n=Math.floor(s/3),dir=s%3;if(f>dist[s]+h(n)+1e-7)continue;if(n===B){end=s;break}const opts=[];if(edges[n]&1)opts.push([n+1,1]);if(edges[n]&2)opts.push([n+nx,2]);if(n%nx&&edges[n-1]&1)opts.push([n-1,1]);if(n>=nx&&edges[n-nx]&2)opts.push([n-nx,2]);for(const [m,d] of opts){const a=point(n),b=point(m);if(n===A&&((b[0]-a[0])*(start[0]-source[0])+(b[1]-a[1])*(start[1]-source[1])<0)||m===B&&((b[0]-a[0])*(target[0]-goal[0])+(b[1]-a[1])*(target[1]-goal[1])<0))continue;const len=Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1]),mid=[(a[0]+b[0])/2,(a[1]+b[1])/2],duct=ducts.some(r=>inside(mid,r)),u=used.get(ek(n,m))||[],cost=len*(duct?.7:1)+len*(obs.some(r=>{const dx=Math.max(r.x-mid[0],0,mid[0]-r.r),dy=Math.max(r.y-mid[1],0,mid[1]-r.b);return dx+dy<1.8})?.32:0)+len*u.reduce((a,x)=>a+(x===domain?4:9),0)+reserve.reduce((s,q)=>s+overlap(a,b,q[0],q[1])*12,0)+(dir&&dir!==d?12:0),z=m*3+d,g=dist[s]+cost;if(g+1e-7<dist[z]){dist[z]=g;prev[z]=s;push(z,g+h(m))}}}
+ while(heap.length){const [s,f]=pop(),n=Math.floor(s/3),dir=s%3;if(f>dist[s]+h(n)+1e-7)continue;if(n===B){end=s;break}const opts=[];if(edges[n]&1)opts.push([n+1,1]);if(edges[n]&2)opts.push([n+nx,2]);if(n%nx&&edges[n-1]&1)opts.push([n-1,1]);if(n>=nx&&edges[n-nx]&2)opts.push([n-nx,2]);for(const [m,d] of opts){const a=point(n),b=point(m);if(n===A&&((b[0]-a[0])*(start[0]-source[0])+(b[1]-a[1])*(start[1]-source[1])<0)||m===B&&((b[0]-a[0])*(target[0]-goal[0])+(b[1]-a[1])*(target[1]-goal[1])<0))continue;const len=Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1]),mid=[(a[0]+b[0])/2,(a[1]+b[1])/2],duct=ducts.some(r=>inside(mid,r)),u=used.get(ek(n,m))||[];
+ // Penalize the closest approach anywhere on a segment, not just its midpoint.
+ // This favors intentional corridors without changing terminal identities or reviewed routes.
+ const approach=obs.reduce((nearest,r)=>{
+  const dx=a[0]===b[0]?Math.max(r.x-a[0],0,a[0]-r.r):Math.max(r.x-Math.max(a[0],b[0]),0,Math.min(a[0],b[0])-r.r);
+  const dy=a[1]===b[1]?Math.max(r.y-a[1],0,a[1]-r.b):Math.max(r.y-Math.max(a[1],b[1]),0,Math.min(a[1],b[1])-r.b);
+  return Math.min(nearest,dx+dy);
+ },Infinity);
+ const edgePenalty=approach<2?1.8:approach<4?.65:approach<6?.18:0;
+ const cost=len*(duct?.7:1)+len*edgePenalty+len*u.reduce((a,x)=>a+(x===domain?4:9),0)+reserve.reduce((s,q)=>s+overlap(a,b,q[0],q[1])*12,0)+(dir&&dir!==d?12:0),z=m*3+d,g=dist[s]+cost;if(g+1e-7<dist[z]){dist[z]=g;prev[z]=s;push(z,g+h(m))}}}
  if(end<0)return null;const chain=[];for(let s=end;s>=0;s=prev[s])chain.push(Math.floor(s/3));chain.reverse();return {chain,cost:dist[end],points:chain.map(point)}}
  const result={};
  for(const w of [...ws].sort((a,b)=>Number(!!a.acCandidate)-Number(!!b.acCandidate))){const a=ep(w.from),z=ep(w.to),cross=sf(by.get(w.from.component))!==sf(by.get(w.to.component)),local=sf(by.get(w.from.component))===sid?w.from:w.to;if(!a||!z){result[w.id]={paths:[],unrouted:true};continue}if(cross){
@@ -230,7 +359,7 @@ function baseBatch(p,sid,v='planned',showPlanned=v==='planned'){
  if(best){reserve.push(...best.paths[0].slice(1).map((b,i)=>[best.paths[0][i],b]));result[w.id]={paths:best.paths,cross:true,unrouted:false,portal:goal,remote,routeAuthority:manual.length?'manual':'diagram-only bounded corridor'};continue}
  result[w.id]={paths:[[q],[goal]],cross:true,unrouted:true,portal:goal,remote,reason:manual.length?'Cross-surface waypoints obstructed or non-orthogonal':'No clear route to transition port'};continue
 }if(w.kind!=='wire'){const sigBridge=w.kind==='bridge'&&w.id.startsWith('B-SIG-0V-')&&[w.from,w.to].every(e=>/^SIG[1-4]$/.test(e.component)&&e.pin==='0V.out');const pts=sigBridge&&a[1]===z[1]? [a,[a[0],a[1]+3],[z[0],z[1]+3],z]:[a,z];result[w.id]={paths:[pts],internal:true,unrouted:false};continue}
- if(preferred.has(w.id)){result[w.id]={paths:[preferred.get(w.id)],lane:true,...(reviewed.has(w.id)?{selective:true,routeAuthority:'diagram-only reviewed staircase'}:{})};continue}
+ if(preferred.has(w.id)){const driverSupplyLeft=!!(p.diagramRouting?.driverSupplyCorridor?.enabled&&p.diagramRouting.driverSupplyCorridor.side==='left'&&/^W00[235689]$/.test(w.id));result[w.id]={paths:[preferred.get(w.id)],lane:true,...(driverSupplyLeft?{driverSupplyLeft:true,routeAuthority:'proposed shared left-side driver supply corridor'}:{}),...(reviewed.has(w.id)?{selective:true,routeAuthority:'diagram-only reviewed staircase'}:{})};continue}
  const aa=ex(w.from),bb=ex(w.to);if(w.route?.length){let best=null;for(const u of aa)for(const v of bb){const q=[u,...w.route,v];if(q.slice(1).every((x,i)=>clear(q[i],x)))best=clean([a,...q,z])}result[w.id]=best?{paths:[best]}:{paths:[[a],[z]],unrouted:true,reason:'Manual waypoints obstructed or non-orthogonal'};continue}
  let best=null;for(const u of aa)for(const v of bb){const r=search(u,v,w.domain,a,z);if(!r)continue;const cost=r.cost+Math.abs(a[0]-u[0])+Math.abs(a[1]-u[1])+Math.abs(z[0]-v[0])+Math.abs(z[1]-v[1]);if(!best||cost<best.cost)best={...r,cost}}
  if(best){for(let i=1;i<best.chain.length;i++){const k=ek(best.chain[i-1],best.chain[i]);if(!used.has(k))used.set(k,[]);used.get(k).push(w.domain)}const pts=clean([a,...best.points,z]);if(pts&&new Set(pts.map(q=>q.join(','))).size===pts.length){result[w.id]={paths:[pts]};continue}}
@@ -337,7 +466,7 @@ function fanout(p,sid,view,show,base){
  const out={...base},by=new Map(p.components.map(c=>[c.id,c]));
  const b=sid==='backplate'?p.cabinet:p.surfaces.find(s=>s.id===sid);
  const obs=p.components.filter(c=>(c.surface||'backplate')===sid&&c.status!=='removed'&&c.placementState!=='unplaced'&&!['rail','duct','label'].includes(c.kind)).map(c=>{const o=R.pos(p,c,view);return {id:c.id,x:o.x-.7,y:o.y-.7,r:o.x+c.w+.7,b:o.y+c.h+.7}});
- const wires=p.connections.filter(w=>w.kind==='wire'&&!w.route?.length&&!w.surfaceRoutes?.[sid]?.length&&base[w.id]&&!/reviewed|manual/i.test(base[w.id].routeAuthority||'')&&!base[w.id].unrouted&&base[w.id].paths[0]?.length>=2);
+ const wires=p.connections.filter(w=>w.kind==='wire'&&!w.route?.length&&!w.surfaceRoutes?.[sid]?.length&&base[w.id]&&!base[w.id].driverSupplyLeft&&!/reviewed|manual/i.test(base[w.id].routeAuthority||'')&&!base[w.id].unrouted&&base[w.id].paths[0]?.length>=2);
  const reserved=[],stats={routed:0,retained:0};
  for(const w of p.connections){const b=base[w.id];if(!b||b.unrouted||(!w.route?.length&&!w.surfaceRoutes?.[sid]?.length&&!/reviewed|manual/i.test(b.routeAuthority||'')))continue;for(const q of b.paths)for(let i=1;i<q.length;i++)reserved.push([q[i-1],q[i]]);}
  const bounded=a=>a[0]>=0&&a[1]>=0&&a[0]<=b.width&&a[1]<=b.height;
@@ -544,5 +673,5 @@ function relayContactCondition(w,energized={}){
  const on=!!energized[m[1]];
  return m[2]==='energized'?on:!on;
 }
-const api={projectSchematic,migrateSchematicLayout,migrateStackedLayout,migrateReviewedRoutes,terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
+const api={projectSchematic,migrateSchematicLayout,migrateDriverSupplyCorridor,migrateRail1,migrateRail1Pinout,migrateStackedLayout,migrateReviewedRoutes,terminalLabels,displayPath,labelBox,migrateHmi,migrateSigGround,pos,batch,hits,overlap,clean,remoteSurface,harnessPort,harnessGroups,migrateHarness,wirePortal,harnessKey,relayContactCondition};if(typeof module==='object'&&module.exports)module.exports=api;else root.CabinetRouting=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
