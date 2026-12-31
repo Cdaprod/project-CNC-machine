@@ -1,0 +1,1357 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="2730" viewBox="0 0 1920 2730" role="img" aria-labelledby="title desc"><title id="title">Cabinet Studio proposed wiring with five-contact spindle bulkhead</title><desc id="desc">Five cabinet surfaces and every connection from the current source model. Proposed fifth pin is shield drain separate from fourth protective earth.</desc><rect width="1920" height="2730" fill="#0d1925"/><text x="35" y="58" font-family="Arial,sans-serif" font-size="32" fill="#fff">CABINET STUDIO · COMPLETE PROPOSED WIRING</text><text x="35" y="89" font-family="Arial,sans-serif" font-size="17" fill="#b7cadb">CNC-6040 · 96 components · 194 connections · 5-contact proposed spindle connector</text><text x="35" y="113" font-family="Arial,sans-serif" font-size="15" fill="#ffd582">Latest project topology; route geometry conceptual. Not an electrical commissioning approval.</text><rect x="35" y="170" width="810" height="760" rx="5" fill="#172937" stroke="#547188"/>
+<text x="50" y="199" font-family="Arial,sans-serif" font-size="20" fill="#fff">Main cabinet backplate</text>
+<path d="M192 478 H192 V480 H192" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W001 F01.OUT to TB01.U.in</title></path>
+<path d="M192 569 H192 V853 H192" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W002 TB01.U.out to DRV-X.V+</title></path>
+<path d="M195 569 H198 V853 H200" stroke="#b3c4cf" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W003 TB01.L.out to DRV-X.V-</title></path>
+<path d="M207 478 H207 V480 H207" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W004 F02.OUT to TB02.U.in</title></path>
+<path d="M207 569 H231 V853 H254" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W005 TB02.U.out to DRV-Y.V+</title></path>
+<path d="M210 569 H236 V853 H262" stroke="#b3c4cf" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W006 TB02.L.out to DRV-Y.V-</title></path>
+<path d="M223 478 H223 V480 H223" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W007 F03.OUT to TB03.U.in</title></path>
+<path d="M223 569 H269 V853 H316" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W008 TB03.U.out to DRV-Z.V+</title></path>
+<path d="M226 569 H275 V853 H324" stroke="#b3c4cf" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W009 TB03.L.out to DRV-Z.V-</title></path>
+<path d="M237 478 H237 V480 H237" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W010 F04.OUT to TB04.U.in</title></path>
+<path d="M237 569 H409 V859 H582" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W011 TB04.U.out to CTRL1.VIN</title></path>
+<path d="M240 569 H415 V859 H590" stroke="#b3c4cf" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W012 TB04.L.out to CTRL1.GND</title></path>
+<path d="M252 478 H252 V480 H252" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W013 F05.OUT to TB05.U.in</title></path>
+<path d="M252 569 H402 V825 H553" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W014 TB05.U.out to DC1.IN+</title></path>
+<path d="M255 569 H411 V825 H567" stroke="#b3c4cf" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W015 TB05.L.out to DC1.IN-</title></path>
+<path d="M405 396 H299 V389 H192" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W016 PSU-01.+V1 to F01.IN</title></path>
+<path d="M192 389 H200 V389 H207" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W017 F01.IN to F02.IN</title></path>
+<path d="M207 389 H215 V389 H223" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W018 F02.IN to F03.IN</title></path>
+<path d="M460 396 H328 V480 H195" stroke="#b3c4cf" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W019 PSU-01.-V1 to TB01.L.in</title></path>
+<path d="M195 480 H203 V480 H210" stroke="#b3c4cf" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W020 TB01.L.in to TB02.L.in</title></path>
+<path d="M210 480 H218 V480 H226" stroke="#b3c4cf" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W021 TB02.L.in to TB03.L.in</title></path>
+<path d="M328 402 H282 V389 H237" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W022 PSU-02.+V1 to F04.IN</title></path>
+<path d="M237 389 H244 V389 H252" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W023 F04.IN to F05.IN</title></path>
+<path d="M252 389 H259 V389 H267" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W024 F05.IN to F06.IN</title></path>
+<path d="M350 402 H295 V480 H240" stroke="#b3c4cf" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W025 PSU-02.-V1 to TB04.L.in</title></path>
+<path d="M240 480 H247 V480 H255" stroke="#b3c4cf" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W026 TB04.L.in to TB05.L.in</title></path>
+<path d="M491 785 H445 V734 H400" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W043 CTRL1.Xlim to SIG1.SIG.out</title></path>
+<path d="M400 823 H46" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W045 SIG1.SIG.in to J-LIM-X.1</title></path>
+<path d="M403 823 H46" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W051 J-LIM-X.2 to SIG1.0V.in</title></path>
+<path d="M207 853 H46" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W054 DRV-X.A+ to J-MOT-X.1</title></path>
+<path d="M215 853 H46" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W056 DRV-X.A- to J-MOT-X.2</title></path>
+<path d="M223 853 H46" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W058 DRV-X.B+ to J-MOT-X.4</title></path>
+<path d="M230 853 H46" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W060 DRV-X.B- to J-MOT-X.5</title></path>
+<path d="M491 792 H452 V734 H414" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W062 CTRL1.Ylim to SIG2.SIG.out</title></path>
+<path d="M414 823 H46" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W064 SIG2.SIG.in to J-LIM-Y.1</title></path>
+<path d="M417 823 H46" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W070 J-LIM-Y.2 to SIG2.0V.in</title></path>
+<path d="M269 853 H46" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W073 DRV-Y.A+ to J-MOT-Y.1</title></path>
+<path d="M277 853 H46" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W075 DRV-Y.A- to J-MOT-Y.2</title></path>
+<path d="M285 853 H46" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W077 DRV-Y.B+ to J-MOT-Y.4</title></path>
+<path d="M292 853 H46" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W079 DRV-Y.B- to J-MOT-Y.5</title></path>
+<path d="M491 800 H459 V734 H428" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W081 CTRL1.Zlim to SIG3.SIG.out</title></path>
+<path d="M428 823 H46" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W083 SIG3.SIG.in to J-LIM-Z.1</title></path>
+<path d="M431 823 H46" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W087 J-LIM-Z.2 to SIG3.0V.in</title></path>
+<path d="M331 853 H46" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W090 DRV-Z.A+ to J-MOT-Z.1</title></path>
+<path d="M339 853 H46" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W092 DRV-Z.A- to J-MOT-Z.2</title></path>
+<path d="M346 853 H46" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W094 DRV-Z.B+ to J-MOT-Z.4</title></path>
+<path d="M354 853 H46" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W096 DRV-Z.B- to J-MOT-Z.5</title></path>
+<path d="M431 734 H461 V818 H491" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W103 SIG3.0V.out to CTRL1.SIG-GND</title></path>
+<path d="M267 478 H46" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W106 F06.OUT to START.NO1</title></path>
+<path d="M267 478 H371 V253 H475" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W109 F06.OUT to K1-AUX.NO?1</title></path>
+<path d="M382 287 H46" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W110 ESTOP.NC2 to K1.A1</title></path>
+<path d="M475 360 H834" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W111 K1-AUX.NO?2 to START.STOP.NC1</title></path>
+<path d="M382 326 H371 V402 H361" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W112 K1.A2 to PSU-02.-V2</title></path>
+<path d="M177 878 H46" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="none" fill="none" opacity=".8"><title>W117 PE-DOOR.PE to PE-CAB.PE</title></path>
+<path d="M181 348 H46" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W118 PE-IN.PE to PE1.IN</title></path>
+<path d="M194 269 H185 V878 H177" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W119 PE1.CHASSIS to PE-CAB.PE</title></path>
+<path d="M181 348 H297 V597 H412" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W120 PE1.PSU-M to PSU-01.PE</title></path>
+<path d="M187 348 H259 V593 H331" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W121 PE1.PSU-C to PSU-02.PE</title></path>
+<path d="M177 878 H46" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W122 PE-CAB.PE to PE-PLATE-A.PE</title></path>
+<path d="M177 878 H46" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W123 PE-CAB.PE to PE-PLATE-B.PE</title></path>
+<path d="M553 863 H480 V726 H406" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W129 DC1.OUT+ to MCU1.5V?</title></path>
+<path d="M567 863 H490 V726 H413" stroke="#b3c4cf" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W130 DC1.OUT- to MCU1.GND</title></path>
+<path d="M491 828 H533 V579 H575" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-VFD-01 CTRL1.VFD-10V? to VFD1.10V IN</title></path>
+<path d="M491 839 H546 V579 H602" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-VFD-02 CTRL1.VFD-GND? to VFD1.GND</title></path>
+<path d="M602 579 H614 V737 H626" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-VFD-03 VFD1.GND to KR01.11</title></path>
+<path d="M635 737 H623 V579 H611" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-VFD-04 KR01.14 to VFD1.FWD</title></path>
+<path d="M600 603 H834" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-1A VFD1.U to J-SPINDLE.1</title></path>
+<path d="M616 603 H834" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-2A VFD1.V to J-SPINDLE.2</title></path>
+<path d="M631 603 H834" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-3A VFD1.W to J-SPINDLE.3</title></path>
+<path d="M200 309 H46" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-4A PE1.SPINDLE? to J-SPINDLE.4</title></path>
+<path d="M643 364 H415 V573 H186" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-FL-1 QF2.OUT? to FL1.IN-L?</title></path>
+<path d="M674 364 H430 V589 H186" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-FL-2 QF3.OUT? to FL1.IN-N?</title></path>
+<path d="M261 573 H408 V603 H555" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-FL-3 FL1.OUT-L? to VFD1.AC1?</title></path>
+<path d="M261 589 H415 V603 H570" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-FL-4 FL1.OUT-N? to VFD1.AC2?</title></path>
+<path d="M200 326 H193 V581 H186" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-FL-5 PE1.FILTER? to FL1.PE?</title></path>
+<path d="M194 348 H389 V603 H585" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-FL-6 PE1.VFD to VFD1.PE?</title></path>
+<path d="M403 734 H410 V734 H417" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>B-SIG-0V-1 SIG1.0V.out to SIG2.0V.out</title></path>
+<path d="M417 734 H424 V734 H431" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>B-SIG-0V-2 SIG2.0V.out to SIG3.0V.out</title></path>
+<path d="M606 469 H834" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-01 VFD1.HMI.01 to HMI1.J1.01</title></path>
+<path d="M611 469 H834" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-02 VFD1.HMI.02 to HMI1.J1.02</title></path>
+<path d="M616 469 H834" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-03 VFD1.HMI.03 to HMI1.J1.03</title></path>
+<path d="M621 469 H834" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-04 VFD1.HMI.04 to HMI1.J1.04</title></path>
+<path d="M626 469 H834" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-05 VFD1.HMI.05 to HMI1.J1.05</title></path>
+<path d="M606 474 H834" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-06 VFD1.HMI.06 to HMI1.J1.06</title></path>
+<path d="M611 474 H834" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-07 VFD1.HMI.07 to HMI1.J1.07</title></path>
+<path d="M616 474 H834" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-08 VFD1.HMI.08 to HMI1.J1.08</title></path>
+<path d="M621 474 H834" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-09 VFD1.HMI.09 to HMI1.J1.09</title></path>
+<path d="M626 474 H834" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-10 VFD1.HMI.10 to HMI1.J1.10</title></path>
+<path d="M171 250 H197 V354 H223" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-AC-01 J-AC-IN.L to S0.T1</title></path>
+<path d="M171 257 H208 V354 H245" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-AC-02 J-AC-IN.N to S0.T2</title></path>
+<path d="M223 260 H263 V252 H304" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-AC-03 S0.L1 to Q0.L1</title></path>
+<path d="M245 260 H286 V252 H328" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-AC-04 S0.L2 to Q0.L2</title></path>
+<path d="M304 360 H324 V365 H344" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-AC-05 Q0.T1 to TBAC-L1.U.out</title></path>
+<path d="M328 360 H337 V365 H347" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-AC-06 Q0.T2 to TBAC-L1.L.out</title></path>
+<path d="M357 365 H358 V593 H358" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-AC-07 TBAC-L2.U.out to PSU-02.L</title></path>
+<path d="M360 365 H352 V593 H345" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-AC-08 TBAC-L2.L.out to PSU-02.N</title></path>
+<path d="M370 277 H384 V249 H398" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-AC-09 TBAC-L3.U.in to K1.1L1</title></path>
+<path d="M373 277 H394 V249 H415" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-AC-10 TBAC-L3.L.in to K1.3L2</title></path>
+<path d="M344 365 H351 V365 H357" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-BRG-L-12 TBAC-L1.U.out to TBAC-L2.U.out</title></path>
+<path d="M347 365 H354 V365 H360" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-BRG-N-12 TBAC-L1.L.out to TBAC-L2.L.out</title></path>
+<path d="M357 365 H363 V365 H370" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-BRG-L-23 TBAC-L2.U.out to TBAC-L3.U.out</title></path>
+<path d="M360 365 H366 V365 H373" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-BRG-N-23 TBAC-L2.L.out to TBAC-L3.L.out</title></path>
+<path d="M361 402 H404 V249 H448" stroke="#b3c4cf" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-DC-01 PSU-02.-V2 to K1.13NO</title></path>
+<path d="M339 402 H407 V253 H475" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>R1-DC-02 PSU-02.+V2 to K1-AUX.NO?1</title></path>
+<path d="M194 269 H46" stroke="#f2bf60" stroke-width="2.8" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-5A PE1.CHASSIS to J-SPINDLE.5</title></path>
+<rect x="171" y="281" width="518" height="44" rx="5" fill="#344756" stroke="#728ba1"/>
+<rect x="178" y="485" width="329" height="44" rx="5" fill="#344756" stroke="#728ba1"/>
+<rect x="171" y="741" width="518" height="44" rx="5" fill="#344756" stroke="#728ba1"/>
+<rect x="178" y="618" width="518" height="51" rx="5" fill="#344756" stroke="#728ba1"/>
+<rect x="204" y="260" width="83" height="94" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="207" y="307" font-family="Arial,sans-serif" font-size="12" fill="#fff">S0</text>
+<circle cx="223" cy="260" r="1.8" fill="#bed5df"><title>S0.L1</title></circle>
+<circle cx="245" cy="260" r="1.8" fill="#bed5df"><title>S0.L2</title></circle>
+<circle cx="268" cy="260" r="1.8" fill="#bed5df"><title>S0.L3</title></circle>
+<circle cx="223" cy="354" r="1.8" fill="#bed5df"><title>S0.T1</title></circle>
+<circle cx="245" cy="354" r="1.8" fill="#bed5df"><title>S0.T2</title></circle>
+<circle cx="268" cy="354" r="1.8" fill="#bed5df"><title>S0.T3</title></circle>
+<rect x="291" y="252" width="49" height="109" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="294" y="306" font-family="Arial,sans-serif" font-size="12" fill="#fff">Q0</text>
+<circle cx="304" cy="252" r="1.8" fill="#bed5df"><title>Q0.L1</title></circle>
+<circle cx="328" cy="252" r="1.8" fill="#bed5df"><title>Q0.L2</title></circle>
+<circle cx="304" cy="360" r="1.8" fill="#bed5df"><title>Q0.T1</title></circle>
+<circle cx="328" cy="360" r="1.8" fill="#bed5df"><title>Q0.T2</title></circle>
+<rect x="341" y="277" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="344" cy="277" r="1.8" fill="#bed5df"><title>TBAC-L1.U.in</title></circle>
+<circle cx="347" cy="277" r="1.8" fill="#bed5df"><title>TBAC-L1.L.in</title></circle>
+<circle cx="344" cy="365" r="1.8" fill="#bed5df"><title>TBAC-L1.U.out</title></circle>
+<circle cx="347" cy="365" r="1.8" fill="#bed5df"><title>TBAC-L1.L.out</title></circle>
+<rect x="354" y="277" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="357" cy="277" r="1.8" fill="#bed5df"><title>TBAC-L2.U.in</title></circle>
+<circle cx="360" cy="277" r="1.8" fill="#bed5df"><title>TBAC-L2.L.in</title></circle>
+<circle cx="357" cy="365" r="1.8" fill="#bed5df"><title>TBAC-L2.U.out</title></circle>
+<circle cx="360" cy="365" r="1.8" fill="#bed5df"><title>TBAC-L2.L.out</title></circle>
+<rect x="382" y="249" width="82" height="115" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="385" y="307" font-family="Arial,sans-serif" font-size="12" fill="#fff">K1</text>
+<circle cx="398" cy="249" r="1.8" fill="#bed5df"><title>K1.1L1</title></circle>
+<circle cx="415" cy="249" r="1.8" fill="#bed5df"><title>K1.3L2</title></circle>
+<circle cx="431" cy="249" r="1.8" fill="#bed5df"><title>K1.5L3</title></circle>
+<circle cx="448" cy="249" r="1.8" fill="#bed5df"><title>K1.13NO</title></circle>
+<circle cx="398" cy="364" r="1.8" fill="#bed5df"><title>K1.2T1</title></circle>
+<circle cx="415" cy="364" r="1.8" fill="#bed5df"><title>K1.4T2</title></circle>
+<circle cx="431" cy="364" r="1.8" fill="#bed5df"><title>K1.6T3</title></circle>
+<circle cx="448" cy="364" r="1.8" fill="#bed5df"><title>K1.14NO</title></circle>
+<circle cx="382" cy="287" r="1.8" fill="#bed5df"><title>K1.A1</title></circle>
+<circle cx="382" cy="326" r="1.8" fill="#bed5df"><title>K1.A2</title></circle>
+<rect x="468" y="253" width="21" height="107" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="471" y="307" font-family="Arial,sans-serif" font-size="7" fill="#fff">K1-AUX</text>
+<circle cx="475" cy="253" r="1.8" fill="#bed5df"><title>K1-AUX.NO?1</title></circle>
+<circle cx="482" cy="253" r="1.8" fill="#bed5df"><title>K1-AUX.NC?1</title></circle>
+<circle cx="475" cy="360" r="1.8" fill="#bed5df"><title>K1-AUX.NO?2</title></circle>
+<circle cx="482" cy="360" r="1.8" fill="#bed5df"><title>K1-AUX.NC?2</title></circle>
+<rect x="506" y="277" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="509" cy="277" r="1.8" fill="#bed5df"><title>TBAC-R1.U.in</title></circle>
+<circle cx="512" cy="277" r="1.8" fill="#bed5df"><title>TBAC-R1.L.in</title></circle>
+<circle cx="509" cy="365" r="1.8" fill="#bed5df"><title>TBAC-R1.U.out</title></circle>
+<circle cx="512" cy="365" r="1.8" fill="#bed5df"><title>TBAC-R1.L.out</title></circle>
+<rect x="518" y="277" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="521" cy="277" r="1.8" fill="#bed5df"><title>TBAC-R2.U.in</title></circle>
+<circle cx="524" cy="277" r="1.8" fill="#bed5df"><title>TBAC-R2.L.in</title></circle>
+<circle cx="521" cy="365" r="1.8" fill="#bed5df"><title>TBAC-R2.U.out</title></circle>
+<circle cx="524" cy="365" r="1.8" fill="#bed5df"><title>TBAC-R2.L.out</title></circle>
+<rect x="531" y="277" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="534" cy="277" r="1.8" fill="#bed5df"><title>TBAC-R3.U.in</title></circle>
+<circle cx="537" cy="277" r="1.8" fill="#bed5df"><title>TBAC-R3.L.in</title></circle>
+<circle cx="534" cy="365" r="1.8" fill="#bed5df"><title>TBAC-R3.U.out</title></circle>
+<circle cx="537" cy="365" r="1.8" fill="#bed5df"><title>TBAC-R3.L.out</title></circle>
+<rect x="571" y="249" width="54" height="115" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="574" y="307" font-family="Arial,sans-serif" font-size="12" fill="#fff">QF1</text>
+<circle cx="590" cy="249" r="1.8" fill="#bed5df"><title>QF1.IN1?</title></circle>
+<circle cx="608" cy="249" r="1.8" fill="#bed5df"><title>QF1.IN2?</title></circle>
+<circle cx="590" cy="364" r="1.8" fill="#bed5df"><title>QF1.OUT1?</title></circle>
+<circle cx="608" cy="364" r="1.8" fill="#bed5df"><title>QF1.OUT2?</title></circle>
+<rect x="630" y="249" width="28" height="115" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="633" y="307" font-family="Arial,sans-serif" font-size="12" fill="#fff">QF2</text>
+<circle cx="643" cy="249" r="1.8" fill="#bed5df"><title>QF2.IN?</title></circle>
+<circle cx="643" cy="364" r="1.8" fill="#bed5df"><title>QF2.OUT?</title></circle>
+<rect x="660" y="249" width="28" height="115" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="663" y="307" font-family="Arial,sans-serif" font-size="12" fill="#fff">QF3</text>
+<circle cx="674" cy="249" r="1.8" fill="#bed5df"><title>QF3.IN?</title></circle>
+<circle cx="674" cy="364" r="1.8" fill="#bed5df"><title>QF3.OUT?</title></circle>
+<rect x="187" y="389" width="10" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="192" cy="389" r="1.8" fill="#bed5df"><title>F01.IN</title></circle>
+<circle cx="192" cy="478" r="1.8" fill="#bed5df"><title>F01.OUT</title></circle>
+<rect x="202" y="389" width="10" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="207" cy="389" r="1.8" fill="#bed5df"><title>F02.IN</title></circle>
+<circle cx="207" cy="478" r="1.8" fill="#bed5df"><title>F02.OUT</title></circle>
+<rect x="218" y="389" width="10" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="223" cy="389" r="1.8" fill="#bed5df"><title>F03.IN</title></circle>
+<circle cx="223" cy="478" r="1.8" fill="#bed5df"><title>F03.OUT</title></circle>
+<rect x="233" y="389" width="8" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="237" cy="389" r="1.8" fill="#bed5df"><title>F04.IN</title></circle>
+<circle cx="237" cy="478" r="1.8" fill="#bed5df"><title>F04.OUT</title></circle>
+<rect x="248" y="389" width="8" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="252" cy="389" r="1.8" fill="#bed5df"><title>F05.IN</title></circle>
+<circle cx="252" cy="478" r="1.8" fill="#bed5df"><title>F05.OUT</title></circle>
+<rect x="263" y="389" width="8" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="267" cy="389" r="1.8" fill="#bed5df"><title>F06.IN</title></circle>
+<circle cx="267" cy="478" r="1.8" fill="#bed5df"><title>F06.OUT</title></circle>
+<rect x="278" y="389" width="8" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="282" cy="389" r="1.8" fill="#bed5df"><title>F07.IN</title></circle>
+<circle cx="282" cy="478" r="1.8" fill="#bed5df"><title>F07.OUT</title></circle>
+<rect x="189" y="480" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="192" cy="480" r="1.8" fill="#bed5df"><title>TB01.U.in</title></circle>
+<circle cx="195" cy="480" r="1.8" fill="#bed5df"><title>TB01.L.in</title></circle>
+<circle cx="192" cy="569" r="1.8" fill="#bed5df"><title>TB01.U.out</title></circle>
+<circle cx="195" cy="569" r="1.8" fill="#bed5df"><title>TB01.L.out</title></circle>
+<rect x="205" y="480" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="207" cy="480" r="1.8" fill="#bed5df"><title>TB02.U.in</title></circle>
+<circle cx="210" cy="480" r="1.8" fill="#bed5df"><title>TB02.L.in</title></circle>
+<circle cx="207" cy="569" r="1.8" fill="#bed5df"><title>TB02.U.out</title></circle>
+<circle cx="210" cy="569" r="1.8" fill="#bed5df"><title>TB02.L.out</title></circle>
+<rect x="220" y="480" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="223" cy="480" r="1.8" fill="#bed5df"><title>TB03.U.in</title></circle>
+<circle cx="226" cy="480" r="1.8" fill="#bed5df"><title>TB03.L.in</title></circle>
+<circle cx="223" cy="569" r="1.8" fill="#bed5df"><title>TB03.U.out</title></circle>
+<circle cx="226" cy="569" r="1.8" fill="#bed5df"><title>TB03.L.out</title></circle>
+<rect x="234" y="480" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="237" cy="480" r="1.8" fill="#bed5df"><title>TB04.U.in</title></circle>
+<circle cx="240" cy="480" r="1.8" fill="#bed5df"><title>TB04.L.in</title></circle>
+<circle cx="237" cy="569" r="1.8" fill="#bed5df"><title>TB04.U.out</title></circle>
+<circle cx="240" cy="569" r="1.8" fill="#bed5df"><title>TB04.L.out</title></circle>
+<rect x="249" y="480" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="252" cy="480" r="1.8" fill="#bed5df"><title>TB05.U.in</title></circle>
+<circle cx="255" cy="480" r="1.8" fill="#bed5df"><title>TB05.L.in</title></circle>
+<circle cx="252" cy="569" r="1.8" fill="#bed5df"><title>TB05.U.out</title></circle>
+<circle cx="255" cy="569" r="1.8" fill="#bed5df"><title>TB05.L.out</title></circle>
+<rect x="317" y="402" width="54" height="191" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="320" y="497" font-family="Arial,sans-serif" font-size="12" fill="#fff">PSU-02</text>
+<circle cx="328" cy="402" r="1.8" fill="#bed5df"><title>PSU-02.+V1</title></circle>
+<circle cx="339" cy="402" r="1.8" fill="#bed5df"><title>PSU-02.+V2</title></circle>
+<circle cx="350" cy="402" r="1.8" fill="#bed5df"><title>PSU-02.-V1</title></circle>
+<circle cx="361" cy="402" r="1.8" fill="#bed5df"><title>PSU-02.-V2</title></circle>
+<circle cx="331" cy="593" r="1.8" fill="#bed5df"><title>PSU-02.PE</title></circle>
+<circle cx="345" cy="593" r="1.8" fill="#bed5df"><title>PSU-02.N</title></circle>
+<circle cx="358" cy="593" r="1.8" fill="#bed5df"><title>PSU-02.L</title></circle>
+<rect x="378" y="396" width="136" height="201" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="381" y="496" font-family="Arial,sans-serif" font-size="12" fill="#fff">PSU-01</text>
+<circle cx="405" cy="396" r="1.8" fill="#bed5df"><title>PSU-01.+V1</title></circle>
+<circle cx="433" cy="396" r="1.8" fill="#bed5df"><title>PSU-01.+V2</title></circle>
+<circle cx="460" cy="396" r="1.8" fill="#bed5df"><title>PSU-01.-V1</title></circle>
+<circle cx="487" cy="396" r="1.8" fill="#bed5df"><title>PSU-01.-V2</title></circle>
+<circle cx="412" cy="597" r="1.8" fill="#bed5df"><title>PSU-01.PE</title></circle>
+<circle cx="446" cy="597" r="1.8" fill="#bed5df"><title>PSU-01.N</title></circle>
+<circle cx="480" cy="597" r="1.8" fill="#bed5df"><title>PSU-01.L</title></circle>
+<rect x="540" y="396" width="152" height="207" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="543" y="499" font-family="Arial,sans-serif" font-size="12" fill="#fff">VFD1</text>
+<circle cx="555" cy="603" r="1.8" fill="#bed5df"><title>VFD1.AC1?</title></circle>
+<circle cx="570" cy="603" r="1.8" fill="#bed5df"><title>VFD1.AC2?</title></circle>
+<circle cx="585" cy="603" r="1.8" fill="#bed5df"><title>VFD1.PE?</title></circle>
+<circle cx="600" cy="603" r="1.8" fill="#bed5df"><title>VFD1.U</title></circle>
+<circle cx="616" cy="603" r="1.8" fill="#bed5df"><title>VFD1.V</title></circle>
+<circle cx="631" cy="603" r="1.8" fill="#bed5df"><title>VFD1.W</title></circle>
+<circle cx="549" cy="579" r="1.8" fill="#bed5df"><title>VFD1.12V OUT</title></circle>
+<circle cx="558" cy="579" r="1.8" fill="#bed5df"><title>VFD1.5V OUT</title></circle>
+<circle cx="566" cy="579" r="1.8" fill="#bed5df"><title>VFD1.5V IN</title></circle>
+<circle cx="575" cy="579" r="1.8" fill="#bed5df"><title>VFD1.10V IN</title></circle>
+<circle cx="584" cy="579" r="1.8" fill="#bed5df"><title>VFD1.20mA IN</title></circle>
+<circle cx="593" cy="579" r="1.8" fill="#bed5df"><title>VFD1.5V Fout</title></circle>
+<circle cx="602" cy="579" r="1.8" fill="#bed5df"><title>VFD1.GND</title></circle>
+<circle cx="611" cy="579" r="1.8" fill="#bed5df"><title>VFD1.FWD</title></circle>
+<circle cx="619" cy="579" r="1.8" fill="#bed5df"><title>VFD1.REV</title></circle>
+<circle cx="628" cy="579" r="1.8" fill="#bed5df"><title>VFD1.RST</title></circle>
+<circle cx="637" cy="579" r="1.8" fill="#bed5df"><title>VFD1.D0/+</title></circle>
+<circle cx="646" cy="579" r="1.8" fill="#bed5df"><title>VFD1.D1/-</title></circle>
+<circle cx="655" cy="579" r="1.8" fill="#bed5df"><title>VFD1.D2/JOG</title></circle>
+<circle cx="664" cy="579" r="1.8" fill="#bed5df"><title>VFD1.Lk</title></circle>
+<circle cx="673" cy="579" r="1.8" fill="#bed5df"><title>VFD1.Lb</title></circle>
+<circle cx="681" cy="579" r="1.8" fill="#bed5df"><title>VFD1.Lz</title></circle>
+<circle cx="606" cy="469" r="1.8" fill="#bed5df"><title>VFD1.HMI.01</title></circle>
+<circle cx="611" cy="469" r="1.8" fill="#bed5df"><title>VFD1.HMI.02</title></circle>
+<circle cx="616" cy="469" r="1.8" fill="#bed5df"><title>VFD1.HMI.03</title></circle>
+<circle cx="621" cy="469" r="1.8" fill="#bed5df"><title>VFD1.HMI.04</title></circle>
+<circle cx="626" cy="469" r="1.8" fill="#bed5df"><title>VFD1.HMI.05</title></circle>
+<circle cx="606" cy="474" r="1.8" fill="#bed5df"><title>VFD1.HMI.06</title></circle>
+<circle cx="611" cy="474" r="1.8" fill="#bed5df"><title>VFD1.HMI.07</title></circle>
+<circle cx="616" cy="474" r="1.8" fill="#bed5df"><title>VFD1.HMI.08</title></circle>
+<circle cx="621" cy="474" r="1.8" fill="#bed5df"><title>VFD1.HMI.09</title></circle>
+<circle cx="626" cy="474" r="1.8" fill="#bed5df"><title>VFD1.HMI.10</title></circle>
+<rect x="186" y="557" width="75" height="48" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="189" y="581" font-family="Arial,sans-serif" font-size="12" fill="#fff">FL1</text>
+<circle cx="186" cy="581" r="1.8" fill="#bed5df"><title>FL1.PE?</title></circle>
+<circle cx="186" cy="573" r="1.8" fill="#bed5df"><title>FL1.IN-L?</title></circle>
+<circle cx="186" cy="589" r="1.8" fill="#bed5df"><title>FL1.IN-N?</title></circle>
+<circle cx="261" cy="573" r="1.8" fill="#bed5df"><title>FL1.OUT-L?</title></circle>
+<circle cx="261" cy="589" r="1.8" fill="#bed5df"><title>FL1.OUT-N?</title></circle>
+<rect x="185" y="691" width="53" height="162" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="188" y="772" font-family="Arial,sans-serif" font-size="12" fill="#fff">DRV-X</text>
+<circle cx="192" cy="691" r="1.8" fill="#bed5df"><title>DRV-X.PUL+</title></circle>
+<circle cx="200" cy="691" r="1.8" fill="#bed5df"><title>DRV-X.PUL-</title></circle>
+<circle cx="207" cy="691" r="1.8" fill="#bed5df"><title>DRV-X.DIR+</title></circle>
+<circle cx="215" cy="691" r="1.8" fill="#bed5df"><title>DRV-X.DIR-</title></circle>
+<circle cx="223" cy="691" r="1.8" fill="#bed5df"><title>DRV-X.ENA+</title></circle>
+<circle cx="230" cy="691" r="1.8" fill="#bed5df"><title>DRV-X.ENA-</title></circle>
+<circle cx="192" cy="853" r="1.8" fill="#bed5df"><title>DRV-X.V+</title></circle>
+<circle cx="200" cy="853" r="1.8" fill="#bed5df"><title>DRV-X.V-</title></circle>
+<circle cx="207" cy="853" r="1.8" fill="#bed5df"><title>DRV-X.A+</title></circle>
+<circle cx="215" cy="853" r="1.8" fill="#bed5df"><title>DRV-X.A-</title></circle>
+<circle cx="223" cy="853" r="1.8" fill="#bed5df"><title>DRV-X.B+</title></circle>
+<circle cx="230" cy="853" r="1.8" fill="#bed5df"><title>DRV-X.B-</title></circle>
+<rect x="247" y="691" width="53" height="162" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="250" y="772" font-family="Arial,sans-serif" font-size="12" fill="#fff">DRV-Y</text>
+<circle cx="254" cy="691" r="1.8" fill="#bed5df"><title>DRV-Y.PUL+</title></circle>
+<circle cx="262" cy="691" r="1.8" fill="#bed5df"><title>DRV-Y.PUL-</title></circle>
+<circle cx="269" cy="691" r="1.8" fill="#bed5df"><title>DRV-Y.DIR+</title></circle>
+<circle cx="277" cy="691" r="1.8" fill="#bed5df"><title>DRV-Y.DIR-</title></circle>
+<circle cx="285" cy="691" r="1.8" fill="#bed5df"><title>DRV-Y.ENA+</title></circle>
+<circle cx="292" cy="691" r="1.8" fill="#bed5df"><title>DRV-Y.ENA-</title></circle>
+<circle cx="254" cy="853" r="1.8" fill="#bed5df"><title>DRV-Y.V+</title></circle>
+<circle cx="262" cy="853" r="1.8" fill="#bed5df"><title>DRV-Y.V-</title></circle>
+<circle cx="269" cy="853" r="1.8" fill="#bed5df"><title>DRV-Y.A+</title></circle>
+<circle cx="277" cy="853" r="1.8" fill="#bed5df"><title>DRV-Y.A-</title></circle>
+<circle cx="285" cy="853" r="1.8" fill="#bed5df"><title>DRV-Y.B+</title></circle>
+<circle cx="292" cy="853" r="1.8" fill="#bed5df"><title>DRV-Y.B-</title></circle>
+<rect x="309" y="691" width="53" height="162" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="312" y="772" font-family="Arial,sans-serif" font-size="12" fill="#fff">DRV-Z</text>
+<circle cx="316" cy="691" r="1.8" fill="#bed5df"><title>DRV-Z.PUL+</title></circle>
+<circle cx="324" cy="691" r="1.8" fill="#bed5df"><title>DRV-Z.PUL-</title></circle>
+<circle cx="331" cy="691" r="1.8" fill="#bed5df"><title>DRV-Z.DIR+</title></circle>
+<circle cx="339" cy="691" r="1.8" fill="#bed5df"><title>DRV-Z.DIR-</title></circle>
+<circle cx="346" cy="691" r="1.8" fill="#bed5df"><title>DRV-Z.ENA+</title></circle>
+<circle cx="354" cy="691" r="1.8" fill="#bed5df"><title>DRV-Z.ENA-</title></circle>
+<circle cx="316" cy="853" r="1.8" fill="#bed5df"><title>DRV-Z.V+</title></circle>
+<circle cx="324" cy="853" r="1.8" fill="#bed5df"><title>DRV-Z.V-</title></circle>
+<circle cx="331" cy="853" r="1.8" fill="#bed5df"><title>DRV-Z.A+</title></circle>
+<circle cx="339" cy="853" r="1.8" fill="#bed5df"><title>DRV-Z.A-</title></circle>
+<circle cx="346" cy="853" r="1.8" fill="#bed5df"><title>DRV-Z.B+</title></circle>
+<circle cx="354" cy="853" r="1.8" fill="#bed5df"><title>DRV-Z.B-</title></circle>
+<rect x="491" y="713" width="112" height="147" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="494" y="786" font-family="Arial,sans-serif" font-size="12" fill="#fff">CTRL1</text>
+<circle cx="516" cy="713" r="1.8" fill="#bed5df"><title>CTRL1.USB</title></circle>
+<circle cx="536" cy="766" r="1.8" fill="#bed5df"><title>CTRL1.UART</title></circle>
+<circle cx="582" cy="859" r="1.8" fill="#bed5df"><title>CTRL1.VIN</title></circle>
+<circle cx="590" cy="859" r="1.8" fill="#bed5df"><title>CTRL1.GND</title></circle>
+<circle cx="491" cy="785" r="1.8" fill="#bed5df"><title>CTRL1.Xlim</title></circle>
+<circle cx="491" cy="792" r="1.8" fill="#bed5df"><title>CTRL1.Ylim</title></circle>
+<circle cx="491" cy="800" r="1.8" fill="#bed5df"><title>CTRL1.Zlim</title></circle>
+<circle cx="491" cy="809" r="1.8" fill="#bed5df"><title>CTRL1.Probe</title></circle>
+<circle cx="491" cy="818" r="1.8" fill="#bed5df"><title>CTRL1.SIG-GND</title></circle>
+<circle cx="603" cy="742" r="1.8" fill="#bed5df"><title>CTRL1.X.STEP</title></circle>
+<circle cx="603" cy="748" r="1.8" fill="#bed5df"><title>CTRL1.X.DIR</title></circle>
+<circle cx="603" cy="762" r="1.8" fill="#bed5df"><title>CTRL1.Y.STEP</title></circle>
+<circle cx="603" cy="768" r="1.8" fill="#bed5df"><title>CTRL1.Y.DIR</title></circle>
+<circle cx="603" cy="781" r="1.8" fill="#bed5df"><title>CTRL1.Z.STEP</title></circle>
+<circle cx="603" cy="787" r="1.8" fill="#bed5df"><title>CTRL1.Z.DIR</title></circle>
+<circle cx="603" cy="805" r="1.8" fill="#bed5df"><title>CTRL1.EN</title></circle>
+<circle cx="491" cy="828" r="1.8" fill="#bed5df"><title>CTRL1.VFD-10V?</title></circle>
+<circle cx="491" cy="839" r="1.8" fill="#bed5df"><title>CTRL1.VFD-GND?</title></circle>
+<circle cx="518" cy="713" r="1.8" fill="#bed5df"><title>CTRL1.USB-B</title></circle>
+<circle cx="496" cy="765" r="1.8" fill="#bed5df"><title>CTRL1.OFFLINE</title></circle>
+<circle cx="491" cy="775" r="1.8" fill="#bed5df"><title>CTRL1.RS</title></circle>
+<circle cx="491" cy="780" r="1.8" fill="#bed5df"><title>CTRL1.PB</title></circle>
+<circle cx="491" cy="785" r="1.8" fill="#bed5df"><title>CTRL1.RN</title></circle>
+<circle cx="491" cy="790" r="1.8" fill="#bed5df"><title>CTRL1.HD</title></circle>
+<circle cx="491" cy="796" r="1.8" fill="#bed5df"><title>CTRL1.X+</title></circle>
+<circle cx="491" cy="799" r="1.8" fill="#bed5df"><title>CTRL1.X-</title></circle>
+<circle cx="491" cy="801" r="1.8" fill="#bed5df"><title>CTRL1.Y+</title></circle>
+<circle cx="491" cy="804" r="1.8" fill="#bed5df"><title>CTRL1.Y-</title></circle>
+<circle cx="491" cy="806" r="1.8" fill="#bed5df"><title>CTRL1.Z+</title></circle>
+<circle cx="491" cy="809" r="1.8" fill="#bed5df"><title>CTRL1.Z-</title></circle>
+<circle cx="491" cy="819" r="1.8" fill="#bed5df"><title>CTRL1.FCES</title></circle>
+<circle cx="491" cy="823" r="1.8" fill="#bed5df"><title>CTRL1.PWM</title></circle>
+<circle cx="491" cy="829" r="1.8" fill="#bed5df"><title>CTRL1.LSR-2P</title></circle>
+<circle cx="491" cy="834" r="1.8" fill="#bed5df"><title>CTRL1.LSR-3P</title></circle>
+<circle cx="491" cy="841" r="1.8" fill="#bed5df"><title>CTRL1.LSR-4P</title></circle>
+<circle cx="603" cy="828" r="1.8" fill="#bed5df"><title>CTRL1.FAN+</title></circle>
+<circle cx="603" cy="833" r="1.8" fill="#bed5df"><title>CTRL1.FAN-</title></circle>
+<circle cx="603" cy="839" r="1.8" fill="#bed5df"><title>CTRL1.SPN+</title></circle>
+<circle cx="603" cy="844" r="1.8" fill="#bed5df"><title>CTRL1.SPN-</title></circle>
+<circle cx="603" cy="849" r="1.8" fill="#bed5df"><title>CTRL1.48V-SPN+</title></circle>
+<circle cx="603" cy="854" r="1.8" fill="#bed5df"><title>CTRL1.48V-SPN-</title></circle>
+<circle cx="595" cy="859" r="1.8" fill="#bed5df"><title>CTRL1.12V-FAN</title></circle>
+<circle cx="498" cy="847" r="1.8" fill="#bed5df"><title>CTRL1.LASER-2P</title></circle>
+<circle cx="506" cy="852" r="1.8" fill="#bed5df"><title>CTRL1.LASER-3P</title></circle>
+<circle cx="513" cy="856" r="1.8" fill="#bed5df"><title>CTRL1.LASER-4P</title></circle>
+<rect x="400" y="726" width="33" height="48" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="403" y="750" font-family="Arial,sans-serif" font-size="12" fill="#fff">MCU1</text>
+<circle cx="406" cy="726" r="1.8" fill="#bed5df"><title>MCU1.5V?</title></circle>
+<circle cx="413" cy="726" r="1.8" fill="#bed5df"><title>MCU1.GND</title></circle>
+<circle cx="419" cy="726" r="1.8" fill="#bed5df"><title>MCU1.RX</title></circle>
+<circle cx="426" cy="726" r="1.8" fill="#bed5df"><title>MCU1.TX</title></circle>
+<circle cx="416" cy="774" r="1.8" fill="#bed5df"><title>MCU1.USB-C</title></circle>
+<rect x="637" y="824" width="86" height="82" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="640" y="865" font-family="Arial,sans-serif" font-size="12" fill="#fff">FAN1</text>
+<circle cx="666" cy="824" r="1.8" fill="#bed5df"><title>FAN1.+?</title></circle>
+<circle cx="694" cy="824" r="1.8" fill="#bed5df"><title>FAN1.-?</title></circle>
+<rect x="397" y="734" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="400" cy="823" r="1.8" fill="#bed5df"><title>SIG1.SIG.in</title></circle>
+<circle cx="403" cy="823" r="1.8" fill="#bed5df"><title>SIG1.0V.in</title></circle>
+<circle cx="400" cy="734" r="1.8" fill="#bed5df"><title>SIG1.SIG.out</title></circle>
+<circle cx="403" cy="734" r="1.8" fill="#bed5df"><title>SIG1.0V.out</title></circle>
+<rect x="411" y="734" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="414" cy="823" r="1.8" fill="#bed5df"><title>SIG2.SIG.in</title></circle>
+<circle cx="417" cy="823" r="1.8" fill="#bed5df"><title>SIG2.0V.in</title></circle>
+<circle cx="414" cy="734" r="1.8" fill="#bed5df"><title>SIG2.SIG.out</title></circle>
+<circle cx="417" cy="734" r="1.8" fill="#bed5df"><title>SIG2.0V.out</title></circle>
+<rect x="425" y="734" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="428" cy="823" r="1.8" fill="#bed5df"><title>SIG3.SIG.in</title></circle>
+<circle cx="431" cy="823" r="1.8" fill="#bed5df"><title>SIG3.0V.in</title></circle>
+<circle cx="428" cy="734" r="1.8" fill="#bed5df"><title>SIG3.SIG.out</title></circle>
+<circle cx="431" cy="734" r="1.8" fill="#bed5df"><title>SIG3.0V.out</title></circle>
+<rect x="439" y="734" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="442" cy="823" r="1.8" fill="#bed5df"><title>SIG4.SIG.in</title></circle>
+<circle cx="445" cy="823" r="1.8" fill="#bed5df"><title>SIG4.0V.in</title></circle>
+<circle cx="442" cy="734" r="1.8" fill="#bed5df"><title>SIG4.SIG.out</title></circle>
+<circle cx="445" cy="734" r="1.8" fill="#bed5df"><title>SIG4.0V.out</title></circle>
+<rect x="453" y="734" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="456" cy="823" r="1.8" fill="#bed5df"><title>SIG5.SIG.in</title></circle>
+<circle cx="459" cy="823" r="1.8" fill="#bed5df"><title>SIG5.0V.in</title></circle>
+<circle cx="456" cy="734" r="1.8" fill="#bed5df"><title>SIG5.SIG.out</title></circle>
+<circle cx="459" cy="734" r="1.8" fill="#bed5df"><title>SIG5.0V.out</title></circle>
+<rect x="467" y="734" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="469" cy="823" r="1.8" fill="#bed5df"><title>SIG6.SIG.in</title></circle>
+<circle cx="472" cy="823" r="1.8" fill="#bed5df"><title>SIG6.0V.in</title></circle>
+<circle cx="469" cy="734" r="1.8" fill="#bed5df"><title>SIG6.SIG.out</title></circle>
+<circle cx="472" cy="734" r="1.8" fill="#bed5df"><title>SIG6.0V.out</title></circle>
+<rect x="539" y="825" width="43" height="38" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="542" y="844" font-family="Arial,sans-serif" font-size="12" fill="#fff">DC1</text>
+<circle cx="553" cy="825" r="1.8" fill="#bed5df"><title>DC1.IN+</title></circle>
+<circle cx="567" cy="825" r="1.8" fill="#bed5df"><title>DC1.IN-</title></circle>
+<circle cx="553" cy="863" r="1.8" fill="#bed5df"><title>DC1.OUT+</title></circle>
+<circle cx="567" cy="863" r="1.8" fill="#bed5df"><title>DC1.OUT-</title></circle>
+<rect x="165" y="866" width="25" height="25" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="168" y="878" font-family="Arial,sans-serif" font-size="7" fill="#fff">PE-CAB</text>
+<circle cx="177" cy="878" r="1.8" fill="#bed5df"><title>PE-CAB.PE</title></circle>
+<rect x="175" y="269" width="25" height="78" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="178" y="309" font-family="Arial,sans-serif" font-size="12" fill="#fff">PE1</text>
+<circle cx="181" cy="348" r="1.8" fill="#bed5df"><title>PE1.IN</title></circle>
+<circle cx="187" cy="269" r="1.8" fill="#bed5df"><title>PE1.DOOR</title></circle>
+<circle cx="194" cy="269" r="1.8" fill="#bed5df"><title>PE1.CHASSIS</title></circle>
+<circle cx="181" cy="348" r="1.8" fill="#bed5df"><title>PE1.PSU-M</title></circle>
+<circle cx="187" cy="348" r="1.8" fill="#bed5df"><title>PE1.PSU-C</title></circle>
+<circle cx="194" cy="348" r="1.8" fill="#bed5df"><title>PE1.VFD</title></circle>
+<circle cx="200" cy="309" r="1.8" fill="#bed5df"><title>PE1.SPINDLE?</title></circle>
+<circle cx="200" cy="326" r="1.8" fill="#bed5df"><title>PE1.FILTER?</title></circle>
+<rect x="373" y="734" width="11" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="377" cy="734" r="1.8" fill="#bed5df"><title>PE-SIG.TOP.1</title></circle>
+<circle cx="381" cy="734" r="1.8" fill="#bed5df"><title>PE-SIG.TOP.2</title></circle>
+<circle cx="377" cy="823" r="1.8" fill="#bed5df"><title>PE-SIG.BOTTOM.1</title></circle>
+<circle cx="381" cy="823" r="1.8" fill="#bed5df"><title>PE-SIG.BOTTOM.2</title></circle>
+<rect x="622" y="737" width="18" height="81" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="626" cy="818" r="1.8" fill="#bed5df"><title>KR01.A1</title></circle>
+<circle cx="635" cy="818" r="1.8" fill="#bed5df"><title>KR01.A2</title></circle>
+<circle cx="626" cy="737" r="1.8" fill="#bed5df"><title>KR01.11</title></circle>
+<circle cx="631" cy="737" r="1.8" fill="#bed5df"><title>KR01.12</title></circle>
+<circle cx="635" cy="737" r="1.8" fill="#bed5df"><title>KR01.14</title></circle>
+<rect x="643" y="737" width="18" height="81" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="648" cy="818" r="1.8" fill="#bed5df"><title>KR02.A1</title></circle>
+<circle cx="657" cy="818" r="1.8" fill="#bed5df"><title>KR02.A2</title></circle>
+<circle cx="648" cy="737" r="1.8" fill="#bed5df"><title>KR02.11</title></circle>
+<circle cx="652" cy="737" r="1.8" fill="#bed5df"><title>KR02.12</title></circle>
+<circle cx="657" cy="737" r="1.8" fill="#bed5df"><title>KR02.14</title></circle>
+<rect x="666" y="737" width="18" height="81" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="671" cy="818" r="1.8" fill="#bed5df"><title>KR03.A1</title></circle>
+<circle cx="679" cy="818" r="1.8" fill="#bed5df"><title>KR03.A2</title></circle>
+<circle cx="671" cy="737" r="1.8" fill="#bed5df"><title>KR03.11</title></circle>
+<circle cx="675" cy="737" r="1.8" fill="#bed5df"><title>KR03.12</title></circle>
+<circle cx="679" cy="737" r="1.8" fill="#bed5df"><title>KR03.14</title></circle>
+<rect x="178" y="394" width="114" height="44" rx="5" fill="#344756" stroke="#728ba1"/>
+<rect x="264" y="480" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="267" cy="480" r="1.8" fill="#bed5df"><title>TB06.U.in</title></circle>
+<circle cx="270" cy="480" r="1.8" fill="#bed5df"><title>TB06.L.in</title></circle>
+<circle cx="267" cy="569" r="1.8" fill="#bed5df"><title>TB06.U.out</title></circle>
+<circle cx="270" cy="569" r="1.8" fill="#bed5df"><title>TB06.L.out</title></circle>
+<rect x="367" y="277" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="370" cy="277" r="1.8" fill="#bed5df"><title>TBAC-L3.U.in</title></circle>
+<circle cx="373" cy="277" r="1.8" fill="#bed5df"><title>TBAC-L3.L.in</title></circle>
+<circle cx="370" cy="365" r="1.8" fill="#bed5df"><title>TBAC-L3.U.out</title></circle>
+<circle cx="373" cy="365" r="1.8" fill="#bed5df"><title>TBAC-L3.L.out</title></circle>
+<rect x="544" y="277" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="547" cy="277" r="1.8" fill="#bed5df"><title>TBAC-R4.U.in</title></circle>
+<circle cx="550" cy="277" r="1.8" fill="#bed5df"><title>TBAC-R4.L.in</title></circle>
+<circle cx="547" cy="365" r="1.8" fill="#bed5df"><title>TBAC-R4.U.out</title></circle>
+<circle cx="550" cy="365" r="1.8" fill="#bed5df"><title>TBAC-R4.L.out</title></circle>
+<rect x="556" y="277" width="9" height="88" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="559" cy="277" r="1.8" fill="#bed5df"><title>TBAC-R5.U.in</title></circle>
+<circle cx="562" cy="277" r="1.8" fill="#bed5df"><title>TBAC-R5.L.in</title></circle>
+<circle cx="559" cy="365" r="1.8" fill="#bed5df"><title>TBAC-R5.U.out</title></circle>
+<circle cx="562" cy="365" r="1.8" fill="#bed5df"><title>TBAC-R5.L.out</title></circle>
+<rect x="156" y="247" width="15" height="21" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="171" cy="250" r="1.8" fill="#bed5df"><title>J-AC-IN.L</title></circle>
+<circle cx="171" cy="257" r="1.8" fill="#bed5df"><title>J-AC-IN.N</title></circle>
+<circle cx="171" cy="264" r="1.8" fill="#bed5df"><title>J-AC-IN.PE</title></circle>
+<text x="47" y="918" font-family="Arial,sans-serif" font-size="12" fill="#a7bfd0">57 components; geometry not verified</text>
+<rect x="865" y="170" width="500" height="760" rx="5" fill="#172937" stroke="#547188"/>
+<text x="880" y="199" font-family="Arial,sans-serif" font-size="20" fill="#fff">Cabinet door</text>
+<path d="M1127 339 H1354" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W106 F06.OUT to START.NO1</title></path>
+<path d="M1117 368 H1088 V339 H1058" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W107 START.STOP.NC2 to ESTOP.NC1</title></path>
+<path d="M1127 368 H1122 V339 H1117" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W108 START.NO2 to START.STOP.NC1</title></path>
+<path d="M1058 368 H876" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W110 ESTOP.NC2 to K1.A1</title></path>
+<path d="M1117 339 H1354" stroke="#eac37e" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W111 K1-AUX.NO?2 to START.STOP.NC1</title></path>
+<path d="M1310 823 H1354" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="none" fill="none" opacity=".8"><title>W117 PE-DOOR.PE to PE-CAB.PE</title></path>
+<path d="M992 531 H876" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-01 VFD1.HMI.01 to HMI1.J1.01</title></path>
+<path d="M996 531 H876" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-02 VFD1.HMI.02 to HMI1.J1.02</title></path>
+<path d="M1001 531 H876" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-03 VFD1.HMI.03 to HMI1.J1.03</title></path>
+<path d="M1005 531 H876" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-04 VFD1.HMI.04 to HMI1.J1.04</title></path>
+<path d="M1009 531 H876" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-05 VFD1.HMI.05 to HMI1.J1.05</title></path>
+<path d="M992 536 H876" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-06 VFD1.HMI.06 to HMI1.J1.06</title></path>
+<path d="M996 536 H876" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-07 VFD1.HMI.07 to HMI1.J1.07</title></path>
+<path d="M1001 536 H876" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-08 VFD1.HMI.08 to HMI1.J1.08</title></path>
+<path d="M1005 536 H876" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-09 VFD1.HMI.09 to HMI1.J1.09</title></path>
+<path d="M1009 536 H876" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-HMI-10 VFD1.HMI.10 to HMI1.J1.10</title></path>
+<rect x="1040" y="339" width="35" height="29" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1043" y="353" font-family="Arial,sans-serif" font-size="10.510116086235488" fill="#fff">ESTOP</text>
+<circle cx="1058" cy="339" r="1.8" fill="#bed5df"><title>ESTOP.NC1</title></circle>
+<circle cx="1058" cy="368" r="1.8" fill="#bed5df"><title>ESTOP.NC2</title></circle>
+<rect x="1110" y="339" width="35" height="29" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1113" y="353" font-family="Arial,sans-serif" font-size="10.510116086235488" fill="#fff">START</text>
+<circle cx="1127" cy="339" r="1.8" fill="#bed5df"><title>START.NO1</title></circle>
+<circle cx="1127" cy="368" r="1.8" fill="#bed5df"><title>START.NO2</title></circle>
+<circle cx="1117" cy="339" r="1.8" fill="#bed5df"><title>START.STOP.NC1</title></circle>
+<circle cx="1117" cy="368" r="1.8" fill="#bed5df"><title>START.STOP.NC2</title></circle>
+<rect x="893" y="520" width="62" height="67" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="896" y="554" font-family="Arial,sans-serif" font-size="8.430574400723653" fill="#fff">DOOR-HANDLE</text>
+<rect x="1212" y="401" width="57" height="33" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1215" y="418" font-family="Arial,sans-serif" font-size="12" fill="#fff">METER1</text>
+<circle cx="1225" cy="434" r="1.8" fill="#bed5df"><title>METER1.SUPPLY?</title></circle>
+<circle cx="1238" cy="434" r="1.8" fill="#bed5df"><title>METER1.RETURN?</title></circle>
+<circle cx="1254" cy="434" r="1.8" fill="#bed5df"><title>METER1.SENSE?</title></circle>
+<rect x="1298" y="812" width="23" height="23" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1301" y="823" font-family="Arial,sans-serif" font-size="7" fill="#fff">PE-DOOR</text>
+<circle cx="1310" cy="823" r="1.8" fill="#bed5df"><title>PE-DOOR.PE</title></circle>
+<rect x="1252" y="307" width="68" height="77" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1255" y="345" font-family="Arial,sans-serif" font-size="12" fill="#fff">S0-DOOR</text>
+<rect x="967" y="487" width="67" height="104" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="970" y="539" font-family="Arial,sans-serif" font-size="12" fill="#fff">HMI1</text>
+<circle cx="992" cy="531" r="1.8" fill="#bed5df"><title>HMI1.J1.01</title></circle>
+<circle cx="996" cy="531" r="1.8" fill="#bed5df"><title>HMI1.J1.02</title></circle>
+<circle cx="1001" cy="531" r="1.8" fill="#bed5df"><title>HMI1.J1.03</title></circle>
+<circle cx="1005" cy="531" r="1.8" fill="#bed5df"><title>HMI1.J1.04</title></circle>
+<circle cx="1009" cy="531" r="1.8" fill="#bed5df"><title>HMI1.J1.05</title></circle>
+<circle cx="992" cy="536" r="1.8" fill="#bed5df"><title>HMI1.J1.06</title></circle>
+<circle cx="996" cy="536" r="1.8" fill="#bed5df"><title>HMI1.J1.07</title></circle>
+<circle cx="1001" cy="536" r="1.8" fill="#bed5df"><title>HMI1.J1.08</title></circle>
+<circle cx="1005" cy="536" r="1.8" fill="#bed5df"><title>HMI1.J1.09</title></circle>
+<circle cx="1009" cy="536" r="1.8" fill="#bed5df"><title>HMI1.J1.10</title></circle>
+<rect x="932" y="770" width="16" height="16" rx="5" fill="#354e62" stroke="#728ba1"/>
+<circle cx="939" cy="777" r="1.8" fill="#bed5df"><title>J-USB-MCU.USB-C</title></circle>
+<text x="877" y="918" font-family="Arial,sans-serif" font-size="12" fill="#a7bfd0">8 components; geometry not verified</text>
+<rect x="1385" y="170" width="500" height="280" rx="5" fill="#172937" stroke="#547188"/>
+<text x="1400" y="199" font-family="Arial,sans-serif" font-size="20" fill="#fff">Bottom panel A / motors + limits</text>
+<path d="M1467 341 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W045 SIG1.SIG.in to J-LIM-X.1</title></path>
+<path d="M1467 341 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W046 J-LIM-X.1 to LS-X-MIN.COM</title></path>
+<path d="M1459 354 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W050 LS-X-MAX.NC to J-LIM-X.2</title></path>
+<path d="M1459 354 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W051 J-LIM-X.2 to SIG1.0V.in</title></path>
+<path d="M1468 279 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W054 DRV-X.A+ to J-MOT-X.1</title></path>
+<path d="M1468 279 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W055 J-MOT-X.1 to MOT-X.A+</title></path>
+<path d="M1477 285 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W056 DRV-X.A- to J-MOT-X.2</title></path>
+<path d="M1477 285 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W057 J-MOT-X.2 to MOT-X.A-</title></path>
+<path d="M1463 296 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W058 DRV-X.B+ to J-MOT-X.4</title></path>
+<path d="M1463 296 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W059 J-MOT-X.4 to MOT-X.B+</title></path>
+<path d="M1459 285 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W060 DRV-X.B- to J-MOT-X.5</title></path>
+<path d="M1459 285 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W061 J-MOT-X.5 to MOT-X.B-</title></path>
+<path d="M1552 279 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W064 SIG2.SIG.in to J-LIM-Y.1</title></path>
+<path d="M1552 279 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W065 J-LIM-Y.1 to LS-Y-MIN.COM</title></path>
+<path d="M1544 292 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W069 LS-Y-MAX.NC to J-LIM-Y.2</title></path>
+<path d="M1544 292 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W070 J-LIM-Y.2 to SIG2.0V.in</title></path>
+<path d="M1553 341 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W073 DRV-Y.A+ to J-MOT-Y.1</title></path>
+<path d="M1553 341 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W074 J-MOT-Y.1 to MOT-Y.A+</title></path>
+<path d="M1562 348 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W075 DRV-Y.A- to J-MOT-Y.2</title></path>
+<path d="M1562 348 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W076 J-MOT-Y.2 to MOT-Y.A-</title></path>
+<path d="M1548 358 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W077 DRV-Y.B+ to J-MOT-Y.4</title></path>
+<path d="M1548 358 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W078 J-MOT-Y.4 to MOT-Y.B+</title></path>
+<path d="M1545 348 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W079 DRV-Y.B- to J-MOT-Y.5</title></path>
+<path d="M1545 348 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W080 J-MOT-Y.5 to MOT-Y.B-</title></path>
+<path d="M1638 341 H1874" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W083 SIG3.SIG.in to J-LIM-Z.1</title></path>
+<path d="M1638 341 H1874" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W084 J-LIM-Z.1 to LS-Z-HOME.COM</title></path>
+<path d="M1630 354 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W086 LS-Z-HOME.NC to J-LIM-Z.2</title></path>
+<path d="M1630 354 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W087 J-LIM-Z.2 to SIG3.0V.in</title></path>
+<path d="M1639 279 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W090 DRV-Z.A+ to J-MOT-Z.1</title></path>
+<path d="M1639 279 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W091 J-MOT-Z.1 to MOT-Z.A+</title></path>
+<path d="M1648 285 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W092 DRV-Z.A- to J-MOT-Z.2</title></path>
+<path d="M1648 285 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W093 J-MOT-Z.2 to MOT-Z.A-</title></path>
+<path d="M1634 296 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W094 DRV-Z.B+ to J-MOT-Z.4</title></path>
+<path d="M1634 296 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W095 J-MOT-Z.4 to MOT-Z.B+</title></path>
+<path d="M1630 285 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W096 DRV-Z.B- to J-MOT-Z.5</title></path>
+<path d="M1630 285 H1396" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W097 J-MOT-Z.5 to MOT-Z.B-</title></path>
+<path d="M1837 366 H1874" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W122 PE-CAB.PE to PE-PLATE-A.PE</title></path>
+<rect x="1454" y="274" width="28" height="28" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1457" y="288" font-family="Arial,sans-serif" font-size="7" fill="#fff">J-MOT-X</text>
+<circle cx="1468" cy="279" r="1.8" fill="#bed5df"><title>J-MOT-X.1</title></circle>
+<circle cx="1477" cy="285" r="1.8" fill="#bed5df"><title>J-MOT-X.2</title></circle>
+<circle cx="1473" cy="296" r="1.8" fill="#bed5df"><title>J-MOT-X.3</title></circle>
+<circle cx="1463" cy="296" r="1.8" fill="#bed5df"><title>J-MOT-X.4</title></circle>
+<circle cx="1459" cy="285" r="1.8" fill="#bed5df"><title>J-MOT-X.5</title></circle>
+<rect x="1539" y="336" width="28" height="28" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1542" y="350" font-family="Arial,sans-serif" font-size="7" fill="#fff">J-MOT-Y</text>
+<circle cx="1553" cy="341" r="1.8" fill="#bed5df"><title>J-MOT-Y.1</title></circle>
+<circle cx="1562" cy="348" r="1.8" fill="#bed5df"><title>J-MOT-Y.2</title></circle>
+<circle cx="1559" cy="358" r="1.8" fill="#bed5df"><title>J-MOT-Y.3</title></circle>
+<circle cx="1548" cy="358" r="1.8" fill="#bed5df"><title>J-MOT-Y.4</title></circle>
+<circle cx="1545" cy="348" r="1.8" fill="#bed5df"><title>J-MOT-Y.5</title></circle>
+<rect x="1625" y="274" width="28" height="28" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1628" y="288" font-family="Arial,sans-serif" font-size="7" fill="#fff">J-MOT-Z</text>
+<circle cx="1639" cy="279" r="1.8" fill="#bed5df"><title>J-MOT-Z.1</title></circle>
+<circle cx="1648" cy="285" r="1.8" fill="#bed5df"><title>J-MOT-Z.2</title></circle>
+<circle cx="1644" cy="296" r="1.8" fill="#bed5df"><title>J-MOT-Z.3</title></circle>
+<circle cx="1634" cy="296" r="1.8" fill="#bed5df"><title>J-MOT-Z.4</title></circle>
+<circle cx="1630" cy="285" r="1.8" fill="#bed5df"><title>J-MOT-Z.5</title></circle>
+<rect x="1454" y="336" width="26" height="26" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1457" y="349" font-family="Arial,sans-serif" font-size="7" fill="#fff">J-LIM-X</text>
+<circle cx="1467" cy="341" r="1.8" fill="#bed5df"><title>J-LIM-X.1</title></circle>
+<circle cx="1459" cy="354" r="1.8" fill="#bed5df"><title>J-LIM-X.2</title></circle>
+<circle cx="1474" cy="354" r="1.8" fill="#bed5df"><title>J-LIM-X.3</title></circle>
+<rect x="1539" y="274" width="26" height="26" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1542" y="287" font-family="Arial,sans-serif" font-size="7" fill="#fff">J-LIM-Y</text>
+<circle cx="1552" cy="279" r="1.8" fill="#bed5df"><title>J-LIM-Y.1</title></circle>
+<circle cx="1544" cy="292" r="1.8" fill="#bed5df"><title>J-LIM-Y.2</title></circle>
+<circle cx="1560" cy="292" r="1.8" fill="#bed5df"><title>J-LIM-Y.3</title></circle>
+<rect x="1625" y="336" width="26" height="26" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1628" y="349" font-family="Arial,sans-serif" font-size="7" fill="#fff">J-LIM-Z</text>
+<circle cx="1638" cy="341" r="1.8" fill="#bed5df"><title>J-LIM-Z.1</title></circle>
+<circle cx="1630" cy="354" r="1.8" fill="#bed5df"><title>J-LIM-Z.2</title></circle>
+<circle cx="1645" cy="354" r="1.8" fill="#bed5df"><title>J-LIM-Z.3</title></circle>
+<rect x="1823" y="352" width="28" height="28" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1826" y="366" font-family="Arial,sans-serif" font-size="7" fill="#fff">PE-PLATE-A</text>
+<circle cx="1837" cy="366" r="1.8" fill="#bed5df"><title>PE-PLATE-A.PE</title></circle>
+<rect x="1732" y="286" width="32" height="32" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1735" y="302" font-family="Arial,sans-serif" font-size="7" fill="#fff">J-AUX-OBS</text>
+<text x="1397" y="438" font-family="Arial,sans-serif" font-size="12" fill="#a7bfd0">8 components; geometry not verified</text>
+<rect x="1385" y="475" width="500" height="280" rx="5" fill="#172937" stroke="#547188"/>
+<text x="1400" y="504" font-family="Arial,sans-serif" font-size="20" fill="#fff">Bottom panel B / spindle + auxiliary</text>
+<path d="M1466 563 H1396" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W118 PE-IN.PE to PE1.IN</title></path>
+<path d="M1800 685 H1874" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W123 PE-CAB.PE to PE-PLATE-B.PE</title></path>
+<path d="M1540 603 H1396" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-1A VFD1.U to J-SPINDLE.1</title></path>
+<path d="M1540 603 H1396" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-1B J-SPINDLE.1 to M-SPINDLE.U</title></path>
+<path d="M1549 603 H1396" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-2A VFD1.V to J-SPINDLE.2</title></path>
+<path d="M1549 603 H1396" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-2B J-SPINDLE.2 to M-SPINDLE.V</title></path>
+<path d="M1558 603 H1396" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-3A VFD1.W to J-SPINDLE.3</title></path>
+<path d="M1558 603 H1396" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-3B J-SPINDLE.3 to M-SPINDLE.W</title></path>
+<path d="M1566 603 H1396" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-4A PE1.SPINDLE? to J-SPINDLE.4</title></path>
+<path d="M1566 603 H1396" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-4B J-SPINDLE.4 to M-SPINDLE.PE</title></path>
+<path d="M1575 603 H1396" stroke="#f2bf60" stroke-width="2.8" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-5A PE1.CHASSIS to J-SPINDLE.5</title></path>
+<path d="M1575 603 H1396" stroke="#f2bf60" stroke-width="2.8" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-5B J-SPINDLE.5 to M-SPINDLE.CABLE-SHIELD</title></path>
+<rect x="1532" y="603" width="52" height="43" rx="5" fill="#7d5e2f" stroke="#ffd681"/>
+<text x="1535" y="624" font-family="Arial,sans-serif" font-size="8.557213930348258" fill="#fff">J-SPINDLE</text>
+<circle cx="1540" cy="603" r="1.8" fill="#bed5df"><title>J-SPINDLE.1</title></circle>
+<circle cx="1549" cy="603" r="1.8" fill="#bed5df"><title>J-SPINDLE.2</title></circle>
+<circle cx="1558" cy="603" r="1.8" fill="#bed5df"><title>J-SPINDLE.3</title></circle>
+<circle cx="1566" cy="603" r="1.8" fill="#bed5df"><title>J-SPINDLE.4</title></circle>
+<circle cx="1575" cy="603" r="4" fill="#ffd681"><title>J-SPINDLE.5</title></circle>
+<rect x="1446" y="563" width="43" height="43" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1449" y="585" font-family="Arial,sans-serif" font-size="12" fill="#fff">PE-IN</text>
+<circle cx="1466" cy="563" r="1.8" fill="#bed5df"><title>PE-IN.PE</title></circle>
+<rect x="1781" y="666" width="38" height="38" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1784" y="685" font-family="Arial,sans-serif" font-size="7" fill="#fff">PE-PLATE-B</text>
+<circle cx="1800" cy="685" r="1.8" fill="#bed5df"><title>PE-PLATE-B.PE</title></circle>
+<rect x="1609" y="603" width="34" height="34" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1612" y="620" font-family="Arial,sans-serif" font-size="7.334754797441364" fill="#fff">J-PROBE</text>
+<circle cx="1620" cy="609" r="1.8" fill="#bed5df"><title>J-PROBE.1</title></circle>
+<circle cx="1633" cy="609" r="1.8" fill="#bed5df"><title>J-PROBE.2</title></circle>
+<rect x="1687" y="603" width="34" height="34" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1690" y="620" font-family="Arial,sans-serif" font-size="8.557213930348258" fill="#fff">J-PUMP</text>
+<circle cx="1697" cy="609" r="1.8" fill="#bed5df"><title>J-PUMP.1</title></circle>
+<circle cx="1711" cy="609" r="1.8" fill="#bed5df"><title>J-PUMP.2</title></circle>
+<rect x="1764" y="592" width="38" height="38" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1767" y="611" font-family="Arial,sans-serif" font-size="9.412935323383083" fill="#fff">J-CTRL</text>
+<circle cx="1774" cy="601" r="1.8" fill="#bed5df"><title>J-CTRL.RUN</title></circle>
+<circle cx="1785" cy="601" r="1.8" fill="#bed5df"><title>J-CTRL.HOLD</title></circle>
+<circle cx="1795" cy="601" r="1.8" fill="#bed5df"><title>J-CTRL.RESET</title></circle>
+<circle cx="1783" cy="621" r="1.8" fill="#bed5df"><title>J-CTRL.REF?</title></circle>
+<rect x="1687" y="666" width="34" height="34" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1690" y="683" font-family="Arial,sans-serif" font-size="8.557213930348258" fill="#fff">J-DUST</text>
+<circle cx="1695" cy="673" r="1.8" fill="#bed5df"><title>J-DUST.ENABLE.1</title></circle>
+<circle cx="1712" cy="673" r="1.8" fill="#bed5df"><title>J-DUST.ENABLE.2</title></circle>
+<text x="1397" y="743" font-family="Arial,sans-serif" font-size="12" fill="#a7bfd0">7 components; geometry not verified</text>
+<rect x="1385" y="780" width="500" height="360" rx="5" fill="#172937" stroke="#547188"/>
+<text x="1400" y="809" font-family="Arial,sans-serif" font-size="20" fill="#fff">Machine / field</text>
+<path d="M1455 866 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W046 J-LIM-X.1 to LS-X-MIN.COM</title></path>
+<path d="M1512 857 H1532 V866 H1552" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W048 LS-X-MIN.NC to LS-X-MAX.COM</title></path>
+<path d="M1609 857 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W050 LS-X-MAX.NC to J-LIM-X.2</title></path>
+<path d="M1709 857 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W055 J-MOT-X.1 to MOT-X.A+</title></path>
+<path d="M1709 868 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W057 J-MOT-X.2 to MOT-X.A-</title></path>
+<path d="M1709 879 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W059 J-MOT-X.4 to MOT-X.B+</title></path>
+<path d="M1709 890 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W061 J-MOT-X.5 to MOT-X.B-</title></path>
+<path d="M1455 949 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W065 J-LIM-Y.1 to LS-Y-MIN.COM</title></path>
+<path d="M1512 940 H1532 V949 H1552" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W067 LS-Y-MIN.NC to LS-Y-MAX.COM</title></path>
+<path d="M1609 940 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W069 LS-Y-MAX.NC to J-LIM-Y.2</title></path>
+<path d="M1709 940 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W074 J-MOT-Y.1 to MOT-Y.A+</title></path>
+<path d="M1709 951 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W076 J-MOT-Y.2 to MOT-Y.A-</title></path>
+<path d="M1709 962 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W078 J-MOT-Y.4 to MOT-Y.B+</title></path>
+<path d="M1709 973 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W080 J-MOT-Y.5 to MOT-Y.B-</title></path>
+<path d="M1455 1032 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W084 J-LIM-Z.1 to LS-Z-HOME.COM</title></path>
+<path d="M1512 1023 H1396" stroke="#7bc2f0" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W086 LS-Z-HOME.NC to J-LIM-Z.2</title></path>
+<path d="M1709 1023 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W091 J-MOT-Z.1 to MOT-Z.A+</title></path>
+<path d="M1709 1034 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W093 J-MOT-Z.2 to MOT-Z.A-</title></path>
+<path d="M1709 1045 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W095 J-MOT-Z.4 to MOT-Z.B+</title></path>
+<path d="M1709 1056 H1874" stroke="#b998f6" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W097 J-MOT-Z.5 to MOT-Z.B-</title></path>
+<path d="M1741 1113 H1874" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-1B J-SPINDLE.1 to M-SPINDLE.U</title></path>
+<path d="M1759 1113 H1874" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-2B J-SPINDLE.2 to M-SPINDLE.V</title></path>
+<path d="M1778 1113 H1874" stroke="#f09a81" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-3B J-SPINDLE.3 to M-SPINDLE.W</title></path>
+<path d="M1796 1113 H1874" stroke="#62dca2" stroke-width="1.3" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-4B J-SPINDLE.4 to M-SPINDLE.PE</title></path>
+<path d="M1810 1113 H1874" stroke="#f2bf60" stroke-width="2.8" stroke-dasharray="5 4" fill="none" opacity=".8"><title>W-SP-5B J-SPINDLE.5 to M-SPINDLE.CABLE-SHIELD</title></path>
+<rect x="1455" y="848" width="57" height="35" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1458" y="866" font-family="Arial,sans-serif" font-size="10.66347947761194" fill="#fff">LS-X-MIN</text>
+<circle cx="1455" cy="866" r="1.8" fill="#bed5df"><title>LS-X-MIN.COM</title></circle>
+<circle cx="1512" cy="857" r="1.8" fill="#bed5df"><title>LS-X-MIN.NC</title></circle>
+<circle cx="1512" cy="874" r="1.8" fill="#bed5df"><title>LS-X-MIN.NO</title></circle>
+<rect x="1552" y="848" width="57" height="35" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1555" y="866" font-family="Arial,sans-serif" font-size="10.66347947761194" fill="#fff">LS-X-MAX</text>
+<circle cx="1552" cy="866" r="1.8" fill="#bed5df"><title>LS-X-MAX.COM</title></circle>
+<circle cx="1609" cy="857" r="1.8" fill="#bed5df"><title>LS-X-MAX.NC</title></circle>
+<circle cx="1609" cy="874" r="1.8" fill="#bed5df"><title>LS-X-MAX.NO</title></circle>
+<rect x="1709" y="848" width="88" height="53" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1712" y="875" font-family="Arial,sans-serif" font-size="12" fill="#fff">MOT-X</text>
+<circle cx="1709" cy="857" r="1.8" fill="#bed5df"><title>MOT-X.A+</title></circle>
+<circle cx="1709" cy="868" r="1.8" fill="#bed5df"><title>MOT-X.A-</title></circle>
+<circle cx="1709" cy="879" r="1.8" fill="#bed5df"><title>MOT-X.B+</title></circle>
+<circle cx="1709" cy="890" r="1.8" fill="#bed5df"><title>MOT-X.B-</title></circle>
+<rect x="1455" y="931" width="57" height="35" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1458" y="949" font-family="Arial,sans-serif" font-size="10.66347947761194" fill="#fff">LS-Y-MIN</text>
+<circle cx="1455" cy="949" r="1.8" fill="#bed5df"><title>LS-Y-MIN.COM</title></circle>
+<circle cx="1512" cy="940" r="1.8" fill="#bed5df"><title>LS-Y-MIN.NC</title></circle>
+<circle cx="1512" cy="957" r="1.8" fill="#bed5df"><title>LS-Y-MIN.NO</title></circle>
+<rect x="1552" y="931" width="57" height="35" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1555" y="949" font-family="Arial,sans-serif" font-size="10.66347947761194" fill="#fff">LS-Y-MAX</text>
+<circle cx="1552" cy="949" r="1.8" fill="#bed5df"><title>LS-Y-MAX.COM</title></circle>
+<circle cx="1609" cy="940" r="1.8" fill="#bed5df"><title>LS-Y-MAX.NC</title></circle>
+<circle cx="1609" cy="957" r="1.8" fill="#bed5df"><title>LS-Y-MAX.NO</title></circle>
+<rect x="1709" y="931" width="88" height="53" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1712" y="958" font-family="Arial,sans-serif" font-size="12" fill="#fff">MOT-Y</text>
+<circle cx="1709" cy="940" r="1.8" fill="#bed5df"><title>MOT-Y.A+</title></circle>
+<circle cx="1709" cy="951" r="1.8" fill="#bed5df"><title>MOT-Y.A-</title></circle>
+<circle cx="1709" cy="962" r="1.8" fill="#bed5df"><title>MOT-Y.B+</title></circle>
+<circle cx="1709" cy="973" r="1.8" fill="#bed5df"><title>MOT-Y.B-</title></circle>
+<rect x="1455" y="1014" width="57" height="35" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1458" y="1032" font-family="Arial,sans-serif" font-size="9.478648424543946" fill="#fff">LS-Z-HOME</text>
+<circle cx="1455" cy="1032" r="1.8" fill="#bed5df"><title>LS-Z-HOME.COM</title></circle>
+<circle cx="1512" cy="1023" r="1.8" fill="#bed5df"><title>LS-Z-HOME.NC</title></circle>
+<circle cx="1512" cy="1040" r="1.8" fill="#bed5df"><title>LS-Z-HOME.NO</title></circle>
+<rect x="1709" y="1014" width="88" height="53" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1712" y="1041" font-family="Arial,sans-serif" font-size="12" fill="#fff">MOT-Z</text>
+<circle cx="1709" cy="1023" r="1.8" fill="#bed5df"><title>MOT-Z.A+</title></circle>
+<circle cx="1709" cy="1034" r="1.8" fill="#bed5df"><title>MOT-Z.A-</title></circle>
+<circle cx="1709" cy="1045" r="1.8" fill="#bed5df"><title>MOT-Z.B+</title></circle>
+<circle cx="1709" cy="1056" r="1.8" fill="#bed5df"><title>MOT-Z.B-</title></circle>
+<rect x="1630" y="1079" width="60" height="28" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1633" y="1092" font-family="Arial,sans-serif" font-size="12" fill="#fff">PROBE1</text>
+<circle cx="1630" cy="1088" r="1.8" fill="#bed5df"><title>PROBE1.SIG</title></circle>
+<circle cx="1630" cy="1099" r="1.8" fill="#bed5df"><title>PROBE1.RETURN</title></circle>
+<rect x="1727" y="1079" width="88" height="33" rx="5" fill="#354e62" stroke="#728ba1"/>
+<text x="1730" y="1096" font-family="Arial,sans-serif" font-size="12" fill="#fff">M-SPINDLE</text>
+<circle cx="1741" cy="1113" r="1.8" fill="#bed5df"><title>M-SPINDLE.U</title></circle>
+<circle cx="1759" cy="1113" r="1.8" fill="#bed5df"><title>M-SPINDLE.V</title></circle>
+<circle cx="1778" cy="1113" r="1.8" fill="#bed5df"><title>M-SPINDLE.W</title></circle>
+<circle cx="1796" cy="1113" r="1.8" fill="#bed5df"><title>M-SPINDLE.PE</title></circle>
+<circle cx="1810" cy="1113" r="1.8" fill="#bed5df"><title>M-SPINDLE.CABLE-SHIELD</title></circle>
+<text x="1397" y="1128" font-family="Arial,sans-serif" font-size="12" fill="#a7bfd0">10 components; geometry not verified</text>
+<rect x="35" y="955" width="1330" height="280" rx="5" fill="#172937" stroke="#d3a95a"/>
+<text x="57" y="990" font-family="Arial,sans-serif" font-size="23" fill="#ffd582">SPINDLE BULKHEAD: FIVE SEPARATE CONTACTS (PROPOSED)</text>
+<path d="M65 1015 H625" stroke="#eb9b7b" stroke-width="4"/>
+<circle cx="350" cy="1015" r="12" fill="#182533" stroke="#eb9b7b" stroke-width="2"/>
+<text x="345" y="1020" font-family="Arial,sans-serif" font-size="15" fill="#fff">1</text>
+<text x="670" y="1020" font-family="Arial,sans-serif" font-size="16" fill="#eb9b7b">U</text>
+<path d="M65 1057 H625" stroke="#c1d4dc" stroke-width="4"/>
+<circle cx="350" cy="1057" r="12" fill="#182533" stroke="#c1d4dc" stroke-width="2"/>
+<text x="345" y="1062" font-family="Arial,sans-serif" font-size="15" fill="#fff">2</text>
+<text x="670" y="1062" font-family="Arial,sans-serif" font-size="16" fill="#c1d4dc">V</text>
+<path d="M65 1099 H625" stroke="#b99ff2" stroke-width="4"/>
+<circle cx="350" cy="1099" r="12" fill="#182533" stroke="#b99ff2" stroke-width="2"/>
+<text x="345" y="1104" font-family="Arial,sans-serif" font-size="15" fill="#fff">3</text>
+<text x="670" y="1104" font-family="Arial,sans-serif" font-size="16" fill="#b99ff2">W</text>
+<path d="M65 1141 H625" stroke="#62dca2" stroke-width="4"/>
+<circle cx="350" cy="1141" r="12" fill="#182533" stroke="#62dca2" stroke-width="2"/>
+<text x="345" y="1146" font-family="Arial,sans-serif" font-size="15" fill="#fff">4</text>
+<text x="670" y="1146" font-family="Arial,sans-serif" font-size="16" fill="#62dca2">PE · dedicated protective earth</text>
+<path d="M65 1183 H625" stroke="#f2bf60" stroke-width="4"/>
+<circle cx="350" cy="1183" r="12" fill="#182533" stroke="#f2bf60" stroke-width="2"/>
+<text x="345" y="1188" font-family="Arial,sans-serif" font-size="15" fill="#fff">5</text>
+<text x="670" y="1188" font-family="Arial,sans-serif" font-size="16" fill="#f2bf60">SHIELD DRAIN · no shared PE pin</text>
+<text x="57" y="1220" font-family="Arial,sans-serif" font-size="13" fill="#ffd582">Field shield endpoint is modeled unbonded to spindle chassis; verify contact/EMC bond in actual hardware.</text>
+<text x="35" y="1300" font-family="Arial,sans-serif" font-size="24" fill="#fff">COMPLETE PROPOSED PROJECT CONNECTION SCHEDULE · 194 records</text>
+<rect x="35" y="1325" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1325" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="1340" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">B-SIG-0V-1  SIG1.0V.out → SIG2.0V.out [planned]</text>
+<rect x="35" y="1345" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1345" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="1360" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">B-SIG-0V-2  SIG2.0V.out → SIG3.0V.out [planned]</text>
+<rect x="35" y="1365" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1365" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="1380" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">B-SIG-0V-3  SIG3.0V.out → SIG4.0V.out [removed]</text>
+<rect x="35" y="1385" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1385" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1400" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-AC-01  J-AC-IN.L → S0.T1 [planned]</text>
+<rect x="35" y="1405" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1405" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1420" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-AC-02  J-AC-IN.N → S0.T2 [planned]</text>
+<rect x="35" y="1425" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1425" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1440" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-AC-03  S0.L1 → Q0.L1 [planned]</text>
+<rect x="35" y="1445" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1445" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1460" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-AC-04  S0.L2 → Q0.L2 [planned]</text>
+<rect x="35" y="1465" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1465" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1480" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-AC-05  Q0.T1 → TBAC-L1.U.out [planned]</text>
+<rect x="35" y="1485" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1485" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1500" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-AC-06  Q0.T2 → TBAC-L1.L.out [planned]</text>
+<rect x="35" y="1505" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1505" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1520" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-AC-07  TBAC-L2.U.out → PSU-02.L [planned]</text>
+<rect x="35" y="1525" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1525" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1540" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-AC-08  TBAC-L2.L.out → PSU-02.N [planned]</text>
+<rect x="35" y="1545" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1545" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1560" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-AC-09  TBAC-L3.U.in → K1.1L1 [planned]</text>
+<rect x="35" y="1565" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1565" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1580" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-AC-10  TBAC-L3.L.in → K1.3L2 [planned]</text>
+<rect x="35" y="1585" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1585" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1600" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-BLK-L1-L  TBAC-L1.U.out → TBAC-L1.U.in [planned]</text>
+<rect x="35" y="1605" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1605" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1620" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-BLK-L1-N  TBAC-L1.L.out → TBAC-L1.L.in [planned]</text>
+<rect x="35" y="1625" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1625" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1640" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-BLK-L2-L  TBAC-L2.U.out → TBAC-L2.U.in [planned]</text>
+<rect x="35" y="1645" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1645" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1660" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-BLK-L2-N  TBAC-L2.L.out → TBAC-L2.L.in [planned]</text>
+<rect x="35" y="1665" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1665" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1680" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-BLK-L3-L  TBAC-L3.U.out → TBAC-L3.U.in [planned]</text>
+<rect x="35" y="1685" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1685" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1700" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-BLK-L3-N  TBAC-L3.L.out → TBAC-L3.L.in [planned]</text>
+<rect x="35" y="1705" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1705" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1720" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-BRG-L-12  TBAC-L1.U.out → TBAC-L2.U.out [planned]</text>
+<rect x="35" y="1725" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1725" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1740" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-BRG-L-23  TBAC-L2.U.out → TBAC-L3.U.out [planned]</text>
+<rect x="35" y="1745" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1745" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1760" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-BRG-N-12  TBAC-L1.L.out → TBAC-L2.L.out [planned]</text>
+<rect x="35" y="1765" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1765" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1780" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-BRG-N-23  TBAC-L2.L.out → TBAC-L3.L.out [planned]</text>
+<rect x="35" y="1785" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1785" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1800" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-CB-L  Q0.L1 → Q0.T1 [planned]</text>
+<rect x="35" y="1805" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1805" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1820" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-CB-N  Q0.L2 → Q0.T2 [planned]</text>
+<rect x="35" y="1825" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1825" width="4" height="20" fill="#b3c4cf"/>
+<text x="45" y="1840" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-DC-01  PSU-02.-V2 → K1.13NO [planned]</text>
+<rect x="35" y="1845" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1845" width="4" height="20" fill="#eac37e"/>
+<text x="45" y="1860" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-DC-02  PSU-02.+V2 → K1-AUX.NO?1 [planned]</text>
+<rect x="35" y="1865" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1865" width="4" height="20" fill="#62dca2"/>
+<text x="45" y="1880" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-PE-REF  J-AC-IN.PE → PE-IN.PE [planned]</text>
+<rect x="35" y="1885" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1885" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1900" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-SW-L  S0.T1 → S0.L1 [planned]</text>
+<rect x="35" y="1905" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1905" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1920" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">R1-SW-N  S0.T2 → S0.L2 [planned]</text>
+<rect x="35" y="1925" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1925" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1940" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-FL-1  QF2.OUT? → FL1.IN-L? [planned]</text>
+<rect x="35" y="1945" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1945" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1960" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-FL-2  QF3.OUT? → FL1.IN-N? [planned]</text>
+<rect x="35" y="1965" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="1965" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="1980" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-FL-3  FL1.OUT-L? → VFD1.AC1? [planned]</text>
+<rect x="35" y="1985" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="1985" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="2000" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-FL-4  FL1.OUT-N? → VFD1.AC2? [planned]</text>
+<rect x="35" y="2005" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2005" width="4" height="20" fill="#62dca2"/>
+<text x="45" y="2020" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-FL-5  PE1.FILTER? → FL1.PE? [planned]</text>
+<rect x="35" y="2025" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2025" width="4" height="20" fill="#62dca2"/>
+<text x="45" y="2040" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-FL-6  PE1.VFD → VFD1.PE? [planned]</text>
+<rect x="35" y="2045" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2045" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2060" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-HMI-01  VFD1.HMI.01 → HMI1.J1.01 [planned]</text>
+<rect x="35" y="2065" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2065" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2080" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-HMI-02  VFD1.HMI.02 → HMI1.J1.02 [planned]</text>
+<rect x="35" y="2085" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2085" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2100" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-HMI-03  VFD1.HMI.03 → HMI1.J1.03 [planned]</text>
+<rect x="35" y="2105" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2105" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2120" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-HMI-04  VFD1.HMI.04 → HMI1.J1.04 [planned]</text>
+<rect x="35" y="2125" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2125" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2140" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-HMI-05  VFD1.HMI.05 → HMI1.J1.05 [planned]</text>
+<rect x="35" y="2145" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2145" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2160" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-HMI-06  VFD1.HMI.06 → HMI1.J1.06 [planned]</text>
+<rect x="35" y="2165" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2165" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2180" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-HMI-07  VFD1.HMI.07 → HMI1.J1.07 [planned]</text>
+<rect x="35" y="2185" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2185" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2200" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-HMI-08  VFD1.HMI.08 → HMI1.J1.08 [planned]</text>
+<rect x="35" y="2205" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2205" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2220" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-HMI-09  VFD1.HMI.09 → HMI1.J1.09 [planned]</text>
+<rect x="35" y="2225" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2225" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2240" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-HMI-10  VFD1.HMI.10 → HMI1.J1.10 [planned]</text>
+<rect x="35" y="2245" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2245" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2260" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-KR01-NC  KR01.11 → KR01.12 [planned]</text>
+<rect x="35" y="2265" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2265" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2280" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-KR02-NC  KR02.11 → KR02.12 [planned]</text>
+<rect x="35" y="2285" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2285" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2300" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-KR02-NO  KR02.11 → KR02.14 [planned]</text>
+<rect x="35" y="2305" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2305" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2320" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-KR03-NC  KR03.11 → KR03.12 [planned]</text>
+<rect x="35" y="2325" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2325" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2340" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-KR03-NO  KR03.11 → KR03.14 [planned]</text>
+<rect x="35" y="2345" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2345" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="2360" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-SP-1A  VFD1.U → J-SPINDLE.1 [planned]</text>
+<rect x="35" y="2365" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2365" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="2380" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-SP-1B  J-SPINDLE.1 → M-SPINDLE.U [planned]</text>
+<rect x="35" y="2385" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2385" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="2400" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-SP-2A  VFD1.V → J-SPINDLE.2 [planned]</text>
+<rect x="35" y="2405" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2405" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="2420" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-SP-2B  J-SPINDLE.2 → M-SPINDLE.V [planned]</text>
+<rect x="35" y="2425" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2425" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="2440" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-SP-3A  VFD1.W → J-SPINDLE.3 [planned]</text>
+<rect x="35" y="2445" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2445" width="4" height="20" fill="#f09a81"/>
+<text x="45" y="2460" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-SP-3B  J-SPINDLE.3 → M-SPINDLE.W [planned]</text>
+<rect x="35" y="2465" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2465" width="4" height="20" fill="#62dca2"/>
+<text x="45" y="2480" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-SP-4A  PE1.SPINDLE? → J-SPINDLE.4 [planned]</text>
+<rect x="35" y="2485" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2485" width="4" height="20" fill="#62dca2"/>
+<text x="45" y="2500" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-SP-4B  J-SPINDLE.4 → M-SPINDLE.PE [planned]</text>
+<rect x="35" y="2505" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2505" width="4" height="20" fill="#f2bf60"/>
+<text x="45" y="2520" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-SP-5A  PE1.CHASSIS → J-SPINDLE.5 [planned]</text>
+<rect x="35" y="2525" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2525" width="4" height="20" fill="#f2bf60"/>
+<text x="45" y="2540" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-SP-5B  J-SPINDLE.5 → M-SPINDLE.CABLE-SHIELD [planned]</text>
+<rect x="35" y="2545" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2545" width="4" height="20" fill="#62dca2"/>
+<text x="45" y="2560" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-SP-PE  PE1.IN → PE1.SPINDLE? [planned]</text>
+<rect x="35" y="2565" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2565" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2580" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-VFD-01  CTRL1.VFD-10V? → VFD1.10V IN [planned]</text>
+<rect x="35" y="2585" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="35" y="2585" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2600" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-VFD-02  CTRL1.VFD-GND? → VFD1.GND [planned]</text>
+<rect x="35" y="2605" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="35" y="2605" width="4" height="20" fill="#7bc2f0"/>
+<text x="45" y="2620" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-VFD-03  VFD1.GND → KR01.11 [planned]</text>
+<rect x="662" y="1325" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1325" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="1340" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-VFD-04  KR01.14 → VFD1.FWD [planned]</text>
+<rect x="662" y="1345" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1345" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="1360" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W-VFD-05  KR01.11 → KR01.14 [planned]</text>
+<rect x="662" y="1365" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1365" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="1380" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W001  F01.OUT → TB01.U.in [planned]</text>
+<rect x="662" y="1385" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1385" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="1400" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W002  TB01.U.out → DRV-X.V+ [planned]</text>
+<rect x="662" y="1405" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1405" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="1420" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W003  TB01.L.out → DRV-X.V- [planned]</text>
+<rect x="662" y="1425" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1425" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="1440" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W004  F02.OUT → TB02.U.in [planned]</text>
+<rect x="662" y="1445" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1445" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="1460" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W005  TB02.U.out → DRV-Y.V+ [planned]</text>
+<rect x="662" y="1465" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1465" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="1480" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W006  TB02.L.out → DRV-Y.V- [planned]</text>
+<rect x="662" y="1485" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1485" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="1500" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W007  F03.OUT → TB03.U.in [planned]</text>
+<rect x="662" y="1505" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1505" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="1520" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W008  TB03.U.out → DRV-Z.V+ [planned]</text>
+<rect x="662" y="1525" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1525" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="1540" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W009  TB03.L.out → DRV-Z.V- [planned]</text>
+<rect x="662" y="1545" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1545" width="4" height="20" fill="#eac37e"/>
+<text x="672" y="1560" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W010  F04.OUT → TB04.U.in [planned]</text>
+<rect x="662" y="1565" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1565" width="4" height="20" fill="#eac37e"/>
+<text x="672" y="1580" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W011  TB04.U.out → CTRL1.VIN [planned]</text>
+<rect x="662" y="1585" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1585" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="1600" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W012  TB04.L.out → CTRL1.GND [planned]</text>
+<rect x="662" y="1605" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1605" width="4" height="20" fill="#eac37e"/>
+<text x="672" y="1620" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W013  F05.OUT → TB05.U.in [planned]</text>
+<rect x="662" y="1625" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1625" width="4" height="20" fill="#eac37e"/>
+<text x="672" y="1640" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W014  TB05.U.out → DC1.IN+ [planned]</text>
+<rect x="662" y="1645" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1645" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="1660" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W015  TB05.L.out → DC1.IN- [planned]</text>
+<rect x="662" y="1665" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1665" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="1680" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W016  PSU-01.+V1 → F01.IN [planned]</text>
+<rect x="662" y="1685" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1685" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="1700" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W017  F01.IN → F02.IN [planned]</text>
+<rect x="662" y="1705" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1705" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="1720" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W018  F02.IN → F03.IN [planned]</text>
+<rect x="662" y="1725" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1725" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="1740" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W019  PSU-01.-V1 → TB01.L.in [planned]</text>
+<rect x="662" y="1745" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1745" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="1760" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W020  TB01.L.in → TB02.L.in [planned]</text>
+<rect x="662" y="1765" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1765" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="1780" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W021  TB02.L.in → TB03.L.in [planned]</text>
+<rect x="662" y="1785" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1785" width="4" height="20" fill="#eac37e"/>
+<text x="672" y="1800" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W022  PSU-02.+V1 → F04.IN [planned]</text>
+<rect x="662" y="1805" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1805" width="4" height="20" fill="#eac37e"/>
+<text x="672" y="1820" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W023  F04.IN → F05.IN [planned]</text>
+<rect x="662" y="1825" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1825" width="4" height="20" fill="#eac37e"/>
+<text x="672" y="1840" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W024  F05.IN → F06.IN [planned]</text>
+<rect x="662" y="1845" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1845" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="1860" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W025  PSU-02.-V1 → TB04.L.in [planned]</text>
+<rect x="662" y="1865" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1865" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="1880" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W026  TB04.L.in → TB05.L.in [planned]</text>
+<rect x="662" y="1885" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1885" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="1900" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W027  TB01.U.in → TB01.U.out [planned]</text>
+<rect x="662" y="1905" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1905" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="1920" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W028  TB01.L.in → TB01.L.out [planned]</text>
+<rect x="662" y="1925" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1925" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="1940" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W029  TB02.U.in → TB02.U.out [planned]</text>
+<rect x="662" y="1945" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1945" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="1960" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W030  TB02.L.in → TB02.L.out [planned]</text>
+<rect x="662" y="1965" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="1965" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="1980" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W031  TB03.U.in → TB03.U.out [planned]</text>
+<rect x="662" y="1985" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="1985" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="2000" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W032  TB03.L.in → TB03.L.out [planned]</text>
+<rect x="662" y="2005" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2005" width="4" height="20" fill="#eac37e"/>
+<text x="672" y="2020" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W033  TB04.U.in → TB04.U.out [planned]</text>
+<rect x="662" y="2025" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2025" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="2040" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W034  TB04.L.in → TB04.L.out [planned]</text>
+<rect x="662" y="2045" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2045" width="4" height="20" fill="#eac37e"/>
+<text x="672" y="2060" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W035  TB05.U.in → TB05.U.out [planned]</text>
+<rect x="662" y="2065" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2065" width="4" height="20" fill="#b3c4cf"/>
+<text x="672" y="2080" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W036  TB05.L.in → TB05.L.out [planned]</text>
+<rect x="662" y="2085" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2085" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="2100" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W037  F01.IN → F01.OUT [planned]</text>
+<rect x="662" y="2105" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2105" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="2120" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W038  F02.IN → F02.OUT [planned]</text>
+<rect x="662" y="2125" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2125" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="2140" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W039  F03.IN → F03.OUT [planned]</text>
+<rect x="662" y="2145" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2145" width="4" height="20" fill="#eac37e"/>
+<text x="672" y="2160" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W040  F04.IN → F04.OUT [planned]</text>
+<rect x="662" y="2165" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2165" width="4" height="20" fill="#eac37e"/>
+<text x="672" y="2180" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W041  F05.IN → F05.OUT [planned]</text>
+<rect x="662" y="2185" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2185" width="4" height="20" fill="#eac37e"/>
+<text x="672" y="2200" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W042  F06.IN → F06.OUT [planned]</text>
+<rect x="662" y="2205" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2205" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2220" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W043  CTRL1.Xlim → SIG1.SIG.out [planned]</text>
+<rect x="662" y="2225" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2225" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2240" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W044  SIG1.SIG.out → SIG1.SIG.in [planned]</text>
+<rect x="662" y="2245" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2245" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2260" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W045  SIG1.SIG.in → J-LIM-X.1 [planned]</text>
+<rect x="662" y="2265" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2265" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2280" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W046  J-LIM-X.1 → LS-X-MIN.COM [planned]</text>
+<rect x="662" y="2285" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2285" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2300" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W047  LS-X-MIN.COM → LS-X-MIN.NC [planned]</text>
+<rect x="662" y="2305" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2305" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2320" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W048  LS-X-MIN.NC → LS-X-MAX.COM [planned]</text>
+<rect x="662" y="2325" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2325" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2340" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W049  LS-X-MAX.COM → LS-X-MAX.NC [planned]</text>
+<rect x="662" y="2345" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2345" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2360" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W050  LS-X-MAX.NC → J-LIM-X.2 [planned]</text>
+<rect x="662" y="2365" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2365" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2380" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W051  J-LIM-X.2 → SIG1.0V.in [planned]</text>
+<rect x="662" y="2385" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2385" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2400" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W052  SIG1.0V.in → SIG1.0V.out [planned]</text>
+<rect x="662" y="2405" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2405" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="2420" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W054  DRV-X.A+ → J-MOT-X.1 [planned]</text>
+<rect x="662" y="2425" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2425" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="2440" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W055  J-MOT-X.1 → MOT-X.A+ [planned]</text>
+<rect x="662" y="2445" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2445" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="2460" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W056  DRV-X.A- → J-MOT-X.2 [planned]</text>
+<rect x="662" y="2465" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2465" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="2480" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W057  J-MOT-X.2 → MOT-X.A- [planned]</text>
+<rect x="662" y="2485" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2485" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="2500" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W058  DRV-X.B+ → J-MOT-X.4 [planned]</text>
+<rect x="662" y="2505" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2505" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="2520" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W059  J-MOT-X.4 → MOT-X.B+ [planned]</text>
+<rect x="662" y="2525" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2525" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="2540" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W060  DRV-X.B- → J-MOT-X.5 [planned]</text>
+<rect x="662" y="2545" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2545" width="4" height="20" fill="#b998f6"/>
+<text x="672" y="2560" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W061  J-MOT-X.5 → MOT-X.B- [planned]</text>
+<rect x="662" y="2565" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2565" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2580" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W062  CTRL1.Ylim → SIG2.SIG.out [planned]</text>
+<rect x="662" y="2585" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="662" y="2585" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2600" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W063  SIG2.SIG.out → SIG2.SIG.in [planned]</text>
+<rect x="662" y="2605" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="662" y="2605" width="4" height="20" fill="#7bc2f0"/>
+<text x="672" y="2620" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W064  SIG2.SIG.in → J-LIM-Y.1 [planned]</text>
+<rect x="1289" y="1325" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1325" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1340" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W065  J-LIM-Y.1 → LS-Y-MIN.COM [planned]</text>
+<rect x="1289" y="1345" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1345" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1360" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W066  LS-Y-MIN.COM → LS-Y-MIN.NC [planned]</text>
+<rect x="1289" y="1365" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1365" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1380" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W067  LS-Y-MIN.NC → LS-Y-MAX.COM [planned]</text>
+<rect x="1289" y="1385" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1385" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1400" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W068  LS-Y-MAX.COM → LS-Y-MAX.NC [planned]</text>
+<rect x="1289" y="1405" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1405" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1420" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W069  LS-Y-MAX.NC → J-LIM-Y.2 [planned]</text>
+<rect x="1289" y="1425" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1425" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1440" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W070  J-LIM-Y.2 → SIG2.0V.in [planned]</text>
+<rect x="1289" y="1445" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1445" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1460" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W071  SIG2.0V.in → SIG2.0V.out [planned]</text>
+<rect x="1289" y="1465" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1465" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1480" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W073  DRV-Y.A+ → J-MOT-Y.1 [planned]</text>
+<rect x="1289" y="1485" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1485" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1500" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W074  J-MOT-Y.1 → MOT-Y.A+ [planned]</text>
+<rect x="1289" y="1505" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1505" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1520" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W075  DRV-Y.A- → J-MOT-Y.2 [planned]</text>
+<rect x="1289" y="1525" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1525" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1540" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W076  J-MOT-Y.2 → MOT-Y.A- [planned]</text>
+<rect x="1289" y="1545" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1545" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1560" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W077  DRV-Y.B+ → J-MOT-Y.4 [planned]</text>
+<rect x="1289" y="1565" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1565" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1580" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W078  J-MOT-Y.4 → MOT-Y.B+ [planned]</text>
+<rect x="1289" y="1585" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1585" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1600" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W079  DRV-Y.B- → J-MOT-Y.5 [planned]</text>
+<rect x="1289" y="1605" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1605" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1620" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W080  J-MOT-Y.5 → MOT-Y.B- [planned]</text>
+<rect x="1289" y="1625" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1625" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1640" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W081  CTRL1.Zlim → SIG3.SIG.out [planned]</text>
+<rect x="1289" y="1645" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1645" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1660" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W082  SIG3.SIG.out → SIG3.SIG.in [planned]</text>
+<rect x="1289" y="1665" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1665" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1680" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W083  SIG3.SIG.in → J-LIM-Z.1 [planned]</text>
+<rect x="1289" y="1685" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1685" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1700" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W084  J-LIM-Z.1 → LS-Z-HOME.COM [planned]</text>
+<rect x="1289" y="1705" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1705" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1720" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W085  LS-Z-HOME.COM → LS-Z-HOME.NC [planned]</text>
+<rect x="1289" y="1725" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1725" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1740" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W086  LS-Z-HOME.NC → J-LIM-Z.2 [planned]</text>
+<rect x="1289" y="1745" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1745" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1760" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W087  J-LIM-Z.2 → SIG3.0V.in [planned]</text>
+<rect x="1289" y="1765" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1765" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1780" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W088  SIG3.0V.in → SIG3.0V.out [planned]</text>
+<rect x="1289" y="1785" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1785" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1800" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W090  DRV-Z.A+ → J-MOT-Z.1 [planned]</text>
+<rect x="1289" y="1805" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1805" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1820" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W091  J-MOT-Z.1 → MOT-Z.A+ [planned]</text>
+<rect x="1289" y="1825" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1825" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1840" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W092  DRV-Z.A- → J-MOT-Z.2 [planned]</text>
+<rect x="1289" y="1845" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1845" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1860" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W093  J-MOT-Z.2 → MOT-Z.A- [planned]</text>
+<rect x="1289" y="1865" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1865" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1880" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W094  DRV-Z.B+ → J-MOT-Z.4 [planned]</text>
+<rect x="1289" y="1885" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1885" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1900" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W095  J-MOT-Z.4 → MOT-Z.B+ [planned]</text>
+<rect x="1289" y="1905" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1905" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1920" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W096  DRV-Z.B- → J-MOT-Z.5 [planned]</text>
+<rect x="1289" y="1925" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1925" width="4" height="20" fill="#b998f6"/>
+<text x="1299" y="1940" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W097  J-MOT-Z.5 → MOT-Z.B- [planned]</text>
+<rect x="1289" y="1945" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1945" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1960" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W098  CTRL1.Probe → SIG4.SIG.out [removed]</text>
+<rect x="1289" y="1965" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="1965" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="1980" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W099  SIG4.SIG.in → J-PROBE.1 [removed]</text>
+<rect x="1289" y="1985" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="1985" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="2000" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W100  J-PROBE.1 → PROBE1.SIG [removed]</text>
+<rect x="1289" y="2005" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2005" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="2020" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W101  PROBE1.RETURN → J-PROBE.2 [removed]</text>
+<rect x="1289" y="2025" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2025" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="2040" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W102  J-PROBE.2 → SIG4.0V.in [removed]</text>
+<rect x="1289" y="2045" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2045" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="2060" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W103  SIG3.0V.out → CTRL1.SIG-GND [planned]</text>
+<rect x="1289" y="2065" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2065" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="2080" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W104  SIG4.SIG.in → SIG4.SIG.out [planned]</text>
+<rect x="1289" y="2085" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2085" width="4" height="20" fill="#7bc2f0"/>
+<text x="1299" y="2100" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W105  SIG4.0V.in → SIG4.0V.out [planned]</text>
+<rect x="1289" y="2105" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2105" width="4" height="20" fill="#eac37e"/>
+<text x="1299" y="2120" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W106  F06.OUT → START.NO1 [planned]</text>
+<rect x="1289" y="2125" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2125" width="4" height="20" fill="#eac37e"/>
+<text x="1299" y="2140" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W107  START.STOP.NC2 → ESTOP.NC1 [planned]</text>
+<rect x="1289" y="2145" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2145" width="4" height="20" fill="#eac37e"/>
+<text x="1299" y="2160" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W108  START.NO2 → START.STOP.NC1 [planned]</text>
+<rect x="1289" y="2165" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2165" width="4" height="20" fill="#eac37e"/>
+<text x="1299" y="2180" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W109  F06.OUT → K1-AUX.NO?1 [planned]</text>
+<rect x="1289" y="2185" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2185" width="4" height="20" fill="#eac37e"/>
+<text x="1299" y="2200" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W110  ESTOP.NC2 → K1.A1 [planned]</text>
+<rect x="1289" y="2205" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2205" width="4" height="20" fill="#eac37e"/>
+<text x="1299" y="2220" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W111  K1-AUX.NO?2 → START.STOP.NC1 [planned]</text>
+<rect x="1289" y="2225" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2225" width="4" height="20" fill="#eac37e"/>
+<text x="1299" y="2240" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W112  K1.A2 → PSU-02.-V2 [planned]</text>
+<rect x="1289" y="2245" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2245" width="4" height="20" fill="#eac37e"/>
+<text x="1299" y="2260" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W113  ESTOP.NC1 → ESTOP.NC2 [planned]</text>
+<rect x="1289" y="2265" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2265" width="4" height="20" fill="#eac37e"/>
+<text x="1299" y="2280" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W114  START.STOP.NC1 → START.STOP.NC2 [planned]</text>
+<rect x="1289" y="2285" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2285" width="4" height="20" fill="#eac37e"/>
+<text x="1299" y="2300" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W115  START.NO1 → START.NO2 [planned]</text>
+<rect x="1289" y="2305" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2305" width="4" height="20" fill="#eac37e"/>
+<text x="1299" y="2320" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W116  K1-AUX.NO?1 → K1-AUX.NO?2 [planned]</text>
+<rect x="1289" y="2325" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2325" width="4" height="20" fill="#62dca2"/>
+<text x="1299" y="2340" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W117  PE-DOOR.PE → PE-CAB.PE [wired]</text>
+<rect x="1289" y="2345" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2345" width="4" height="20" fill="#62dca2"/>
+<text x="1299" y="2360" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W118  PE-IN.PE → PE1.IN [planned]</text>
+<rect x="1289" y="2365" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2365" width="4" height="20" fill="#62dca2"/>
+<text x="1299" y="2380" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W119  PE1.CHASSIS → PE-CAB.PE [planned]</text>
+<rect x="1289" y="2385" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2385" width="4" height="20" fill="#62dca2"/>
+<text x="1299" y="2400" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W120  PE1.PSU-M → PSU-01.PE [planned]</text>
+<rect x="1289" y="2405" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2405" width="4" height="20" fill="#62dca2"/>
+<text x="1299" y="2420" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W121  PE1.PSU-C → PSU-02.PE [planned]</text>
+<rect x="1289" y="2425" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2425" width="4" height="20" fill="#62dca2"/>
+<text x="1299" y="2440" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W122  PE-CAB.PE → PE-PLATE-A.PE [planned]</text>
+<rect x="1289" y="2445" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2445" width="4" height="20" fill="#62dca2"/>
+<text x="1299" y="2460" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W123  PE-CAB.PE → PE-PLATE-B.PE [planned]</text>
+<rect x="1289" y="2465" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2465" width="4" height="20" fill="#62dca2"/>
+<text x="1299" y="2480" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W124  PE1.IN → PE1.DOOR [planned]</text>
+<rect x="1289" y="2485" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2485" width="4" height="20" fill="#62dca2"/>
+<text x="1299" y="2500" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W125  PE1.IN → PE1.CHASSIS [planned]</text>
+<rect x="1289" y="2505" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2505" width="4" height="20" fill="#62dca2"/>
+<text x="1299" y="2520" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W126  PE1.IN → PE1.PSU-M [planned]</text>
+<rect x="1289" y="2525" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2525" width="4" height="20" fill="#62dca2"/>
+<text x="1299" y="2540" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W127  PE1.IN → PE1.PSU-C [planned]</text>
+<rect x="1289" y="2545" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2545" width="4" height="20" fill="#62dca2"/>
+<text x="1299" y="2560" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W128  PE1.IN → PE1.VFD [planned]</text>
+<rect x="1289" y="2565" width="614" height="20" rx="5" fill="#22384a" stroke="#22384a"/>
+<rect x="1289" y="2565" width="4" height="20" fill="#eac37e"/>
+<text x="1299" y="2580" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W129  DC1.OUT+ → MCU1.5V? [planned]</text>
+<rect x="1289" y="2585" width="614" height="20" rx="5" fill="#172937" stroke="#22384a"/>
+<rect x="1289" y="2585" width="4" height="20" fill="#b3c4cf"/>
+<text x="1299" y="2600" font-family="Arial,sans-serif" font-size="11" fill="#e4edf5">W130  DC1.OUT- → MCU1.GND [planned]</text>
+<text x="35" y="2695" font-family="Arial,sans-serif" font-size="17" fill="#ffd582">REFERENCE ONLY · Model endpoints are proposals and schematic paths are not measured wiring routes.</text>
+<text x="35" y="2718" font-family="Arial,sans-serif" font-size="13" fill="#b9cbd9">Check PE continuity, connector specifications, chassis bonding and 360-degree shielding options before energization.</text></svg>

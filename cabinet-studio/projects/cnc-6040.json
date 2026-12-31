@@ -2794,10 +2794,10 @@
     },
     {
       "id": "J-SPINDLE",
-      "name": "Spindle connector",
+      "name": "Spindle bulkhead · proposed 5-contact",
       "x": 65,
       "y": 48,
-      "w": 25,
+      "w": 30,
       "h": 25,
       "depth": null,
       "kind": "connector",
@@ -2829,9 +2829,17 @@
           "x": 20,
           "y": 0,
           "verified": false
+        },
+        {
+          "id": "5",
+          "x": 25,
+          "y": 0,
+          "verified": false,
+          "status": "planned",
+          "purpose": "shield drain only"
         }
       ],
-      "notes": "User intends four pins including PE; exact installed connection unknown. Separate spindle port; four-pin plan retained, exact installed pin count/phase/PE assignment unverified.",
+      "notes": "Installed four-contact bulkhead is retained as existing hardware. A FIVE-contact replacement is PROPOSED, not yet installed or electrically verified. Schematic pins: 1 U; 2 V; 3 W; 4 PE protective earth; 5 shield drain exclusively. Manufacturer connector pin numbering, mounting orientation, ratings and PE continuity unverified. Distinct shield contact is not equivalent to a 360-degree EMC termination; prefer 360-degree shield bonding where practical. Never unplug a live VFD output.",
       "evidence": "E01",
       "surface": "panel-b"
     },
@@ -4011,9 +4019,17 @@
           "x": 75,
           "y": 36,
           "verified": false
+        },
+        {
+          "id": "CABLE-SHIELD",
+          "x": 90,
+          "y": 36,
+          "verified": false,
+          "status": "planned",
+          "purpose": "isolated shield cable end, NOT spindle body"
         }
       ],
-      "notes": "Owner reports spindle exists; U/V/W are logical phase endpoints, not connector pin identification. PE must be confirmed continuous to metal spindle body before operation; previous pin-4 continuity was unresolved.",
+      "notes": "Owner reports spindle exists; U/V/W are logical phase endpoints, not connector pin identification. PE must be confirmed continuous to metal spindle body before operation; previous pin-4 continuity was unresolved. CABLE-SHIELD denotes the proposed shield/drain endpoint of field cable, NOT a second protective-earth or connected spindle body. Existing spindle-side braid is owner-reported ungrounded.",
       "evidence": ""
     },
     {
@@ -8945,6 +8961,48 @@
       "conductorColor": "unknown",
       "conductorColorStatus": "unknown",
       "verificationRequired": true
+    },
+    {
+      "id": "W-SP-5A",
+      "from": {
+        "component": "PE1",
+        "pin": "CHASSIS"
+      },
+      "to": {
+        "component": "J-SPINDLE",
+        "pin": "5"
+      },
+      "domain": "shield",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#eab308",
+      "gauge": "",
+      "label": "SH-INT",
+      "notes": "PROPOSED cabinet shield-drain bonding at rated chassis/EMC termination; PE1.CHASSIS is a reference location, not permission for double-landing or using an unsuitable PE terminal. Prefer a 360-degree EMC clamp. Verify chassis bond and pin rating.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
+    },
+    {
+      "id": "W-SP-5B",
+      "from": {
+        "component": "J-SPINDLE",
+        "pin": "5"
+      },
+      "to": {
+        "component": "M-SPINDLE",
+        "pin": "CABLE-SHIELD"
+      },
+      "domain": "shield",
+      "kind": "wire",
+      "status": "planned",
+      "color": "#eab308",
+      "gauge": "",
+      "label": "SH-EXT",
+      "notes": "PROPOSED cable shield/drain to a dedicated fifth connector contact; field endpoint indicates braid only, no asserted ground at spindle body; PE remains separate on pin 4. Check mating contacts and actual continuity.",
+      "route": [],
+      "conductorColor": "unknown",
+      "conductorColorStatus": "unknown"
     }
   ],
   "notes": "Photo-based provisional layout. No physical dimensions have been verified. No complete point-to-point wiring has been verified. Main AC, protective earth, E-stop, VFD and signal interfaces require inspection. Do not energize from this model.\n2026-12-03: Door controls, connector plate, field switches and PE network expanded. Source photos IMG_0116, IMG_0117, IMG_0118, IMG_0120 and IMG_2AE1D56C-2E95-4500-A182-5F6A08391F1C.webp; original bytes archived in evidence/originals with checksums; resized previews embedded. Do not infer tested bonding or shield termination from owner report.\n2026-12-04: Owner screenshot IMG_0164 door placements and S0 projection. Physical routing unverified.\n2026-12-04: Owner circuit-reference screenshots and cabinet photos establish control topology, attached auxiliary and meter functional intent. Actual mains point-to-point wiring remains unverified.\nAs-built correction: 25 speculative AC candidate links withdrawn from active graph, archived separately. Observed installed conductor ends recorded independently of connectivity.\n2026-12-21: New owner-reported SIG ground block and three HF41F relay modules added as unverified physical inventory proposals. Earlier SIG4 probe and K2 wiring proposals preserved; conflict documented; no energized connections created.",
@@ -9882,7 +9940,7 @@
     },
     "J-SPINDLE": {
       "fraction": 0.7555555555555555,
-      "label": "Spindle",
+      "label": "Spindle · 5-contact proposed",
       "verified": false
     }
   },
@@ -11868,5 +11926,6 @@
       "A NO contact should not be treated as a direct supply-to-load jumper; open/closed conductive states require validation"
     ],
     "safety": "CAD is for inspection only. Do not energize, install, or assert that the emergency-stop function is compliant."
-  }
+  },
+  "spindleShieldRevision": 1
 }

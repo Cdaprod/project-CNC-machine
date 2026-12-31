@@ -4,7 +4,7 @@
 'use strict';
 const $=id=>document.getElementById(id),copy=x=>JSON.parse(JSON.stringify(x)),seed=JSON.parse($('seed').textContent),photos=JSON.parse($('photos').textContent),KEY='cabinet-studio-cnc6040-v2';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const domains=['motion','control','return','signal','AC','PE','mechanical','unknown'],statuses=['planned','installed','wired','verified','unknown','removed'],kinds=['driver','controller','psu','vfd','hmi','breaker','contactor','aux','terminal','fuse','switch','connector','rail','duct','module','converter','fan','filter','divider','label','other'];
+const domains=['motion','control','return','signal','AC','PE','shield','mechanical','unknown'],statuses=['planned','installed','wired','verified','unknown','removed'],kinds=['driver','controller','psu','vfd','hmi','breaker','contactor','aux','terminal','fuse','switch','connector','rail','duct','module','converter','fan','filter','divider','label','other'];
 const colors={motion:'#e85a55',control:'#f59e0b',return:'#9aaabd',signal:'#60a5fa',AC:'#e5e7eb','AC L':'#fbbf24','AC N':'#60a5fa','AC L?':'#f472b6','AC N?':'#cbd5e1',PE:'#67d998',mechanical:'#8994a4',unknown:'#b5a2ce'};
 
 const conductorChoices=['unknown','red','black','white','blue','orange','yellow','green','green/yellow','brown','purple','gray','pink','other'];
