@@ -1,20 +1,26 @@
-# CNC 6040 Cabinet Rebuild — Photos & Layout
+# CNC 6040 Cabinet Rebuild
 
-A short visual overview of a long-running Chinese 6040 CNC retrofit, assembled for Vince (`corvetteguy50`).
+A little look at what I've been working on, for Vince (corvetteguy50). Thanks for sharing your knowledge over the years!
 
-## Project context
+I've had this machine for nearly 12 years. What started as a Chinese 6040 has become a hands-on learning experience in CNC controls, electrical engineering and EMI mitigation. I'm rebuilding the controller around a mobile enclosure and exploring whether careful routing, shielding, bonding and filtering can make a shared VFD/controller cabinet practical. A second enclosure is available if testing shows separation is necessary.
 
-The original all-in-one controller is being rebuilt as a mobile CNC electrical cabinet. The experiment is to evaluate whether the VFD, motor drivers, controller and Wi-Fi antenna interface can coexist inside one approximately 16 × 20-inch enclosure with careful routing, bonding, shielding and EMC filtering.
+## Workshop and rebuild photos
 
-The preferred design keeps the installation mobile. If measured interference proves unacceptable, a separate smaller 10 × 12-inch junction box is available for the controller and drives, leaving the larger enclosure for AC circuitry and the VFD.
+| | |
+| --- | --- |
+| ![Rebuild photograph 1](IMG_2354.jpeg) | ![Rebuild photograph 2](IMG_2356.jpeg) |
+| ![Rebuild photograph 3](IMG_2358.jpeg) | ![Rebuild photograph 4](IMG_2359.jpeg) |
 
-The cabinet layout is a **proposed wiring model**, not a declaration that the electrical system has been safety-verified or commissioned. Spindle PE continuity, shielding terminations, isolation, and electrical protection require independent physical verification.
+## Cabinet Studio — proposed layout
 
-## Supporting project
+| Backplate | Door |
+| --- | --- |
+| [![Proposed backplate](../../../cabinet-studio/docs/wiring-guides/backplate-planned.svg)](../../../cabinet-studio/docs/wiring-guides/backplate-planned.svg) | [![Proposed door](../../../cabinet-studio/docs/wiring-guides/door-planned.svg)](../../../cabinet-studio/docs/wiring-guides/door-planned.svg) |
 
-- [CNC cabinet source repository](https://github.com/Cdaprod/project-CNC-machine)
-- [Cabinet Studio](https://github.com/Cdaprod/project-CNC-machine/tree/main/cabinet-studio)
+These are proposed wiring drawings, not a commissioned or safety-verified installation. Click either drawing to inspect it at full size.
 
-## Media
+[Cabinet Studio source](../../../cabinet-studio/) · [Project repository](https://github.com/Cdaprod/project-CNC-machine)
 
-The photography and cropped layout images are packaged separately for upload into this directory. Do not interpret their absence from the branch as a verified wiring status.
+Happy New Year!
+
+— David
