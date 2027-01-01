@@ -6,39 +6,37 @@ I've had this machine for nearly 12 years. What started as a Chinese 6040 has be
 
 ## Rebuild photographs
 
-![Rebuild photograph](IMG_2358.jpeg)
+<a href="IMG_2358.jpeg"><img src="https://raw.githubusercontent.com/Cdaprod/project-CNC-machine/showcase/corvetteguy50/docs/images/corvetteguy50/IMG_2358.jpeg" width="640" alt="CNC rebuild photograph 1"></a>
 
-[Open full-size photograph](IMG_2358.jpeg)
+[Open photograph 1](IMG_2358.jpeg)
 
-![Rebuild photograph](IMG_2356.jpeg)
+<a href="IMG_2356.jpeg"><img src="https://raw.githubusercontent.com/Cdaprod/project-CNC-machine/showcase/corvetteguy50/docs/images/corvetteguy50/IMG_2356.jpeg" width="640" alt="CNC rebuild photograph 2"></a>
 
-[Open full-size photograph](IMG_2356.jpeg)
+[Open photograph 2](IMG_2356.jpeg)
 
-![Rebuild photograph](IMG_2359.jpeg)
+<a href="IMG_2359.jpeg"><img src="https://raw.githubusercontent.com/Cdaprod/project-CNC-machine/showcase/corvetteguy50/docs/images/corvetteguy50/IMG_2359.jpeg" width="640" alt="CNC rebuild photograph 3"></a>
 
-[Open full-size photograph](IMG_2359.jpeg)
+[Open photograph 3](IMG_2359.jpeg)
 
-![Workshop photograph](IMG_2354.jpeg)
+<a href="IMG_2354.jpeg"><img src="https://raw.githubusercontent.com/Cdaprod/project-CNC-machine/showcase/corvetteguy50/docs/images/corvetteguy50/IMG_2354.jpeg" width="320" alt="CNC rebuild photograph 4"></a>
 
-[Open full-size photograph](IMG_2354.jpeg)
+[Open photograph 4](IMG_2354.jpeg)
 
 ## Cabinet Studio — proposed layout
 
-### Backplate
+### Cabinet backplate
 
-![Proposed backplate](../../../cabinet-studio/docs/wiring-guides/backplate-planned.svg)
+<a href="https://github.com/Cdaprod/project-CNC-machine/blob/main/cabinet-studio/docs/exported/cabinet-backplate.svg"><img src="https://raw.githubusercontent.com/Cdaprod/project-CNC-machine/main/cabinet-studio/docs/exported/cabinet-backplate.svg" width="640" alt="Cabinet backplate export"></a>
 
-[Open full-size backplate drawing](../../../cabinet-studio/docs/wiring-guides/backplate-planned.svg)
+[Open full-size SVG](https://github.com/Cdaprod/project-CNC-machine/blob/main/cabinet-studio/docs/exported/cabinet-backplate.svg)
 
-### Door
+### Cabinet door
 
-![Proposed door](../../../cabinet-studio/docs/wiring-guides/door-planned.svg)
+<a href="https://github.com/Cdaprod/project-CNC-machine/blob/main/cabinet-studio/docs/exported/cabinet-door.svg"><img src="https://raw.githubusercontent.com/Cdaprod/project-CNC-machine/main/cabinet-studio/docs/exported/cabinet-door.svg" width="640" alt="Cabinet door export"></a>
 
-[Open full-size door drawing](../../../cabinet-studio/docs/wiring-guides/door-planned.svg)
+[Open full-size SVG](https://github.com/Cdaprod/project-CNC-machine/blob/main/cabinet-studio/docs/exported/cabinet-door.svg)
 
 These are proposed wiring drawings, not a commissioned or safety-verified installation.
-
-[Cabinet Studio source](../../../cabinet-studio/) · [Project repository](https://github.com/Cdaprod/project-CNC-machine)
 
 Happy New Year!
 
